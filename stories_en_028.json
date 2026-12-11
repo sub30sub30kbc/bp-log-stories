@@ -1,0 +1,135 @@
+{
+  "language": "en",
+  "stories": [
+    {
+      "id": 271,
+      "story": "Mother picks yellow lemons from the tree. She squeezes the juice into a jug, adds sugar and cold water, and stirs it well. The children drink it on a hot day and smile. What does Mother make from the lemons?",
+      "options": [
+        "Milk",
+        "Tea",
+        "Lemonade",
+        "Soup"
+      ],
+      "answerIndex": 2,
+      "hint": "What drink is made from lemons?",
+      "icon": "park"
+    },
+    {
+      "id": 272,
+      "story": "A girl jumps in the puddles after the rain. She splashes and laughs, jumping from one puddle to the next. When she comes home, her dress is covered in brown spots. What made the brown spots on her dress?",
+      "options": [
+        "The rain",
+        "The grass",
+        "The sand",
+        "The muddy puddles"
+      ],
+      "answerIndex": 3,
+      "hint": "What did she jump in?",
+      "icon": "umbrella"
+    },
+    {
+      "id": 273,
+      "story": "Mother puts the shopping on the table in a big paper bag. The bag moves! A small paw comes out, then a little head pops up. The cat was hiding inside the bag all along. Where was the cat hiding?",
+      "options": [
+        "In the paper bag",
+        "In the garden",
+        "Under the bed",
+        "On the roof"
+      ],
+      "answerIndex": 0,
+      "hint": "What rustles when it moves?",
+      "icon": "pets"
+    },
+    {
+      "id": 274,
+      "story": "In autumn, the wind blows hard through the apple tree. The branches shake and shake. Ripe apples fall to the ground one by one. The children fill their baskets with apples. What shakes the apples down?",
+      "options": [
+        "The rain",
+        "The wind",
+        "The birds",
+        "The farmer"
+      ],
+      "answerIndex": 1,
+      "hint": "What blows hard in autumn?",
+      "icon": "park"
+    },
+    {
+      "id": 275,
+      "story": "A girl walks to school on a breezy morning. Her long hair blows across her face, and she pushes it back again and again. Her hat nearly blows off too. What blows her hair across her face?",
+      "options": [
+        "The rain",
+        "The sun",
+        "The wind",
+        "The fan"
+      ],
+      "answerIndex": 2,
+      "hint": "What blows on a breezy day?",
+      "icon": "school"
+    },
+    {
+      "id": 276,
+      "story": "A rabbit is eating grass in the meadow when it hears a loud noise. It thumps one back foot on the ground again and again. The other rabbits hear the sound and hop away to safety. How does the rabbit warn the others?",
+      "options": [
+        "It runs away",
+        "It sleeps",
+        "It eats grass",
+        "It thumps its foot"
+      ],
+      "answerIndex": 3,
+      "hint": "What does it do with its back foot?",
+      "icon": "pets"
+    },
+    {
+      "id": 277,
+      "story": "A farmer carries a bucket of oats to the stable. His horse hears the bucket and neighs loudly. The horse eats the oats happily from the bucket. The farmer smiles and pats the horse. What does the horse eat from the bucket?",
+      "options": [
+        "Oats",
+        "Carrots",
+        "Apples",
+        "Hay"
+      ],
+      "answerIndex": 0,
+      "hint": "What did the farmer carry in the bucket?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 278,
+      "story": "A boy rides his bicycle to school. He pedals hard, but the bicycle will not move. He looks down and sees that the chain has come off the wheel. What stopped the bicycle?",
+      "options": [
+        "The bell broke",
+        "The chain came off",
+        "The tyre burst",
+        "The seat fell off"
+      ],
+      "answerIndex": 1,
+      "hint": "What joins the pedals to the wheel?",
+      "icon": "school"
+    },
+    {
+      "id": 279,
+      "story": "A cat sleeps in a warm patch of sunlight on the carpet. As the sun moves across the room, the patch of sunlight moves too. The cat wakes up, walks over, and lies down in the sunny patch again. What does the cat follow across the room?",
+      "options": [
+        "The dog",
+        "The food",
+        "The warm sunlight",
+        "The moon"
+      ],
+      "answerIndex": 2,
+      "hint": "What is warm on the carpet?",
+      "icon": "pets"
+    },
+    {
+      "id": 280,
+      "story": "Mother hangs the clean washing on the line to dry. A goat from next door comes into the garden. It reaches up and eats a white shirt off the line. Mother laughs, but the shirt is gone. What did the goat eat?",
+      "options": [
+        "The grass",
+        "The fence",
+        "The flowers",
+        "The white shirt"
+      ],
+      "answerIndex": 3,
+      "hint": "Who loves to eat almost anything?",
+      "icon": "grass"
+    }
+  ]
+}

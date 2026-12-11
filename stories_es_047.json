@@ -1,0 +1,135 @@
+{
+  "language": "es",
+  "stories": [
+    {
+      "id": 461,
+      "story": "En los días de lluvia, los paraguas mojados gotean sobre el suelo del recibidor. Papá pone una maceta alta y redonda junto a la puerta. Ahora todos ponen su paraguas mojado en la maceta, y el suelo queda seco. ¿Qué mantiene seco el suelo del recibidor?",
+      "options": [
+        "El paragüero",
+        "El perchero",
+        "El felpudo",
+        "El zapatero"
+      ],
+      "answerIndex": 0,
+      "hint": "Los paraguas mojados están en él junto a la puerta.",
+      "icon": "celebration"
+    },
+    {
+      "id": 462,
+      "story": "Junto a la puerta hay un palo alto con ganchitos. Cuando llegan invitados, cuelgan sus abrigos en los ganchos. En invierno, el palo está lleno de abrigos gruesos y sombreros. ¿Qué guarda los abrigos de los invitados?",
+      "options": [
+        "La silla",
+        "El perchero",
+        "El estante",
+        "La puerta"
+      ],
+      "answerIndex": 1,
+      "hint": "Tiene ganchitos para abrigos y sombreros.",
+      "icon": "celebration"
+    },
+    {
+      "id": 463,
+      "story": "Junto a la puerta hay un marco bajo de madera con estantes planos. Cada noche, la familia pone sus zapatos en los estantes en pares ordenados. Por la mañana, cada uno encuentra sus zapatos enseguida. ¿Qué guarda los zapatos en pares ordenados?",
+      "options": [
+        "La caja",
+        "La cesta",
+        "El zapatero",
+        "El armario"
+      ],
+      "answerIndex": 2,
+      "hint": "Tiene estantes planos para los zapatos junto a la puerta.",
+      "icon": "celebration"
+    },
+    {
+      "id": 464,
+      "story": "Delante de la puerta hay una alfombra áspera y marrón. Cuando la gente entra del jardín, frota sus zapatos en la alfombra. El barro queda en la alfombra, y el suelo limpio queda limpio. ¿Qué atrapa el barro de los zapatos?",
+      "options": [
+        "La alfombra",
+        "La moqueta",
+        "La toalla",
+        "El felpudo"
+      ],
+      "answerIndex": 3,
+      "hint": "Frotas tus zapatos en él antes de entrar.",
+      "icon": "celebration"
+    },
+    {
+      "id": 465,
+      "story": "Un repartidor conduce despacio por nuestra calle. Mira cada puerta, pero no encuentra la casa correcta. Entonces ve dos números negros y grandes en nuestra puerta: 24. Sonríe y nos trae la caja. ¿Qué le dijo que esta era la casa correcta?",
+      "options": [
+        "El número de la casa",
+        "El buzón",
+        "El timbre",
+        "La puerta"
+      ],
+      "answerIndex": 0,
+      "hint": "Son dos números negros y grandes en la puerta.",
+      "icon": "celebration"
+    },
+    {
+      "id": 466,
+      "story": "Por la mañana, el sol brilla directo por la ventana, y es demasiado brillante para leer. Mamá tira de un cordón, y unas tiras largas y planas cubren la ventana. La habitación está fresca y suave ahora. ¿Qué cubrió la ventana?",
+      "options": [
+        "La cortina",
+        "Las persianas",
+        "El cristal",
+        "La puerta"
+      ],
+      "answerIndex": 1,
+      "hint": "Tiras de un cordón, y unas tiras largas y planas se cierran.",
+      "icon": "celebration"
+    },
+    {
+      "id": 467,
+      "story": "En un día caluroso, el aire de la habitación está quieto y cálido. Papá tira de un cordón en el techo, y tres aspas largas empiezan a girar. Una brisa fresca sopla sobre todos, y la habitación se siente fresca. ¿Qué hizo la brisa fresca?",
+      "options": [
+        "La ventana",
+        "La lámpara",
+        "El ventilador de techo",
+        "La puerta"
+      ],
+      "answerIndex": 2,
+      "hint": "Sus tres aspas largas giran en el techo.",
+      "icon": "celebration"
+    },
+    {
+      "id": 468,
+      "story": "En invierno, la habitación está fría por la mañana. Debajo de la ventana hay una caja blanca de metal con agua caliente dentro. Da calor todo el día, y la habitación está caliente. ¿Qué calienta la habitación en invierno?",
+      "options": [
+        "El fuego",
+        "La manta",
+        "La lámpara",
+        "El radiador"
+      ],
+      "answerIndex": 3,
+      "hint": "Es una caja blanca de metal debajo de la ventana.",
+      "icon": "celebration"
+    },
+    {
+      "id": 469,
+      "story": "En la pared cuelga una cajita redonda con números. Papá gira un dialito hasta el 20, y la casa se calienta. Cuando la casa está bastante caliente, la calefacción se apaga sola. ¿Qué le dice a la calefacción cuándo parar?",
+      "options": [
+        "El termostato",
+        "El reloj",
+        "El interruptor",
+        "El grifo"
+      ],
+      "answerIndex": 0,
+      "hint": "Giras su dialito para elegir el calor.",
+      "icon": "celebration"
+    },
+    {
+      "id": 470,
+      "story": "En el techo de la cocina, hay un disco blanco y pequeño. Un día, empieza a pitar fuerte, una y otra vez. Papá agita una toalla debajo de él, y el pitido para. Era el humo de la tostada. ¿Qué pitó por el humo?",
+      "options": [
+        "El reloj",
+        "La alarma de humo",
+        "La caldera",
+        "El teléfono"
+      ],
+      "answerIndex": 1,
+      "hint": "Está en el techo y pita por el humo.",
+      "icon": "celebration"
+    }
+  ]
+}

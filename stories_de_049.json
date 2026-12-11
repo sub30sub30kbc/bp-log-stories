@@ -1,0 +1,135 @@
+{
+  "language": "de",
+  "stories": [
+    {
+      "id": 481,
+      "story": "Auf der Straße sind breite weiße Streifen auf den Boden gemalt. Wenn Kinder überqueren wollen, halten die Autos an, und die Kinder gehen sicher über die Streifen. Mama hält ihre Hände. Worüber gehen die Kinder, um sicher zu überqueren?",
+      "options": [
+        "Der Zebrastreifen",
+        "Die Brücke",
+        "Der Bürgersteig",
+        "Der Weg"
+      ],
+      "answerIndex": 0,
+      "hint": "Es sind breite weiße Streifen, die auf die Straße gemalt sind.",
+      "icon": "celebration"
+    },
+    {
+      "id": 482,
+      "story": "Ein Junge steht auf einem flachen Brett mit vier kleinen Rädern. Er stößt sich mit einem Fuß ab, und das Brett rollt den Weg hinunter. Er springt, und das Brett springt mit ihm. Was rollt den Weg unter seinen Füßen hinunter?",
+      "options": [
+        "Das Fahrrad",
+        "Das Skateboard",
+        "Der Roller",
+        "Die Rollschuhe"
+      ],
+      "answerIndex": 1,
+      "hint": "Es ist ein flaches Brett mit vier kleinen Rädern.",
+      "icon": "celebration"
+    },
+    {
+      "id": 483,
+      "story": "Ein Mädchen zieht Stiefel mit vier Rädern an jedem Fuß an. Sie stößt sich ab und gleitet schnell und sanft durch den Park. Sie trägt einen Helm und lacht dabei. Was hat vier Räder an jedem Fuß?",
+      "options": [
+        "Die Schuhe",
+        "Die Stiefel",
+        "Die Rollschuhe",
+        "Das Fahrrad"
+      ],
+      "answerIndex": 2,
+      "hint": "Du trägst sie an deinen Füßen, um schnell zu gleiten.",
+      "icon": "park"
+    },
+    {
+      "id": 484,
+      "story": "Auf dem Schulhof hält ein Mädchen ein langes Seil mit einem Griff an jedem Ende. Sie schwingt das Seil über ihren Kopf und springt darüber, immer wieder. Eins, zwei, drei, zählt sie beim Springen. Worüber springt sie?",
+      "options": [
+        "Die Schaukel",
+        "Der Ball",
+        "Der Reifen",
+        "Das Springseil"
+      ],
+      "answerIndex": 3,
+      "hint": "Du schwingst es über deinen Kopf und springst darüber.",
+      "icon": "celebration"
+    },
+    {
+      "id": 485,
+      "story": "Ein Mädchen legt einen großen runden Reifen um ihre Taille. Sie bewegt ihre Hüften, und der Reifen dreht sich immer wieder, ohne zu fallen. Ihre Freundinnen klatschen und zählen, wie lange sie ihn oben halten kann. Was dreht sich um ihre Taille?",
+      "options": [
+        "Der Hula-Hoop-Reifen",
+        "Das Seil",
+        "Der Gürtel",
+        "Der Ball"
+      ],
+      "answerIndex": 0,
+      "hint": "Es ist ein großer runder Reifen, der sich um deine Taille dreht.",
+      "icon": "celebration"
+    },
+    {
+      "id": 486,
+      "story": "Auf dem Schulhof spielen zwei Jungen mit kleinen Glaskugeln. Ein Junge rollt seine Kugel, und sie trifft die Kugel des anderen Jungen. Die Kugeln stoßen zusammen und rollen weg. Der Junge, der die meisten Kugeln trifft, gewinnt. Was sind die kleinen Glaskugeln?",
+      "options": [
+        "Die Steine",
+        "Die Murmeln",
+        "Die Perlen",
+        "Die Knöpfe"
+      ],
+      "answerIndex": 1,
+      "hint": "Es sind kleine Glaskugeln, die zusammenstoßen.",
+      "icon": "celebration"
+    },
+    {
+      "id": 487,
+      "story": "Auf dem Tisch stellt ein Junge kleine schwarze Rechtecke mit weißen Punkten in einer Reihe auf. Er stößt das erste an, und sie fallen alle um, eines nach dem anderen, klick, klick, klick. Was ist eines nach dem anderen umgefallen?",
+      "options": [
+        "Die Karten",
+        "Die Bausteine",
+        "Die Dominosteine",
+        "Die Bücher"
+      ],
+      "answerIndex": 2,
+      "hint": "Es sind kleine schwarze Rechtecke mit weißen Punkten.",
+      "icon": "celebration"
+    },
+    {
+      "id": 488,
+      "story": "Vier Freunde sitzen an einem Tisch mit einem Stapel dünner Papierkarten. Jede Karte hat eine Zahl oder ein Bild: einen König, eine Königin oder einen Buben. Abwechselnd legen sie Karten ab, und wer die meisten Punkte hat, gewinnt. Womit spielen sie?",
+      "options": [
+        "Das Brett",
+        "Die Würfel",
+        "Die Münzen",
+        "Die Spielkarten"
+      ],
+      "answerIndex": 3,
+      "hint": "Jede hat eine Zahl oder ein Bild darauf.",
+      "icon": "celebration"
+    },
+    {
+      "id": 489,
+      "story": "Auf einem Tisch liegt ein quadratisches Brett mit schwarzen und weißen Feldern. Zwei Spieler bewegen kleine Figuren: einen König, eine Königin und kleine Pferde. Der Spieler, der den König des anderen nimmt, gewinnt das Spiel. Was hat schwarze und weiße Felder?",
+      "options": [
+        "Das Schachbrett",
+        "Der Tisch",
+        "Das Buch",
+        "Der Boden"
+      ],
+      "answerIndex": 0,
+      "hint": "Seine Figuren sind ein König, eine Königin und kleine Pferde.",
+      "icon": "celebration"
+    },
+    {
+      "id": 490,
+      "story": "Auf dem Tisch liegen Hunderte kleiner Teile mit seltsamen Formen. Ein Mädchen dreht sie einzeln um und setzt sie zusammen. Langsam erscheint ein Bild von einem Schloss. Was setzt sie zusammen?",
+      "options": [
+        "Ein Gemälde",
+        "Das Puzzle",
+        "Ein Poster",
+        "Ein Buch"
+      ],
+      "answerIndex": 1,
+      "hint": "Es hat Hunderte kleiner Teile, die zusammenpassen.",
+      "icon": "celebration"
+    }
+  ]
+}

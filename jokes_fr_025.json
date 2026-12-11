@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "jokes": [
+    {
+      "id": 241,
+      "joke": "J'ai essayé une veste dans le magasin. Elle m'allait si bien que j'ai oublié que je la portais encore en sortant."
+    },
+    {
+      "id": 242,
+      "joke": "Le chariot du supermarché a une roue qui va de son côté. Je le pousse tout droit, et il tourne à gauche. Nous nous disputons chaque semaine."
+    },
+    {
+      "id": 243,
+      "joke": "Le marchand de légumes arrange ses pommes en une haute pyramide. Chaque jour, une pomme roule et tombe, et il l'attrape comme un jongleur."
+    },
+    {
+      "id": 244,
+      "joke": "La banque a une file d'attente qui avance si lentement que j'ai fini mon livre en attendant. Le livre parlait de la patience."
+    },
+    {
+      "id": 245,
+      "joke": "À l'arrêt de bus, un vieil homme nourrit les moineaux tous les matins. Les moineaux l'attendent comme s'il était leur bus."
+    },
+    {
+      "id": 246,
+      "joke": "Le tramway sonne sa cloche à chaque coin de rue. La cloche dit bonjour à toute la rue, et la rue répond bonjour."
+    },
+    {
+      "id": 247,
+      "joke": "À l'aéroport, les avions font la queue comme de grands oiseaux qui attendent leur tour pour voler. Le plus petit avion passe en premier, parce qu'il est le plus impatient."
+    },
+    {
+      "id": 248,
+      "joke": "L'hôtel nous a donné une chambre au dernier étage. Depuis la fenêtre, toute la ville ressemblait à une ville miniature."
+    },
+    {
+      "id": 249,
+      "joke": "Le restaurant a un menu si long qu'il faut dix minutes pour le lire. Quand nous choisissons, nous avons déjà assez faim pour manger le menu."
+    },
+    {
+      "id": 250,
+      "joke": "Le café est si petit que seulement quatre personnes peuvent entrer. La cinquième personne attend dehors et sent l'odeur du café."
+    }
+  ]
+}

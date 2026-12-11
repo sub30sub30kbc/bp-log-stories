@@ -1,0 +1,135 @@
+{
+  "language": "es",
+  "stories": [
+    {
+      "id": 401,
+      "story": "Una niña recoge una piña marrón en el bosque. Está bien cerrada. Se la lleva a casa y, en la habitación cálida, se abre despacio como una flor. ¿Qué se abre en la habitación cálida?",
+      "options": [
+        "Una flor",
+        "Una nuez",
+        "Una hoja",
+        "Una piña"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué se abre como una flor?",
+      "icon": "celebration"
+    },
+    {
+      "id": 402,
+      "story": "Un niño camina por el bosque y ve una seta roja con manchas blancas bajo un árbol. Se sostiene sobre un tallo blanco y fino como un paraguas pequeño. La mira, pero no la toca. ¿Qué encuentra el niño bajo el árbol?",
+      "options": [
+        "Una flor",
+        "Una seta",
+        "Una manzana",
+        "Una piedra"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué se sostiene como un paraguas pequeño?",
+      "icon": "celebration"
+    },
+    {
+      "id": 403,
+      "story": "Una niña recoge una florecilla amarilla de la hierba. Se la pone bajo la barbilla y su barbilla brilla de amarillo con la luz. Sus amigas se ríen y se turnan. ¿Qué flor amarilla brilla bajo su barbilla?",
+      "options": [
+        "Una margarita",
+        "Un girasol",
+        "Un botón de oro",
+        "Un tulipán"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué hace brillar su barbilla de amarillo?",
+      "icon": "celebration"
+    },
+    {
+      "id": 404,
+      "story": "De noche, una niña lleva una linterna por el camino oscuro del jardín. La luz cálida brilla sobre las piedras y las flores. Puede ver el camino hasta la puerta y no tiene miedo. ¿Qué alumbra su camino en la oscuridad?",
+      "options": [
+        "Una linterna",
+        "Una vela",
+        "Una antorcha",
+        "La luna"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué brilla en el camino oscuro?",
+      "icon": "celebration"
+    },
+    {
+      "id": 405,
+      "story": "Un niño mira por un tubo largo al cielo nocturno. La luna se ve grande y cercana, y puede ver los cráteres redondos en su cara. La mira durante mucho tiempo, maravillado. ¿A través de qué mira el niño para ver la luna?",
+      "options": [
+        "Un telescopio",
+        "Un espejo",
+        "Una ventana",
+        "Una cámara"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué hace que la luna se vea grande y cercana?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 406,
+      "story": "Una niña se pone dos tubitos en los ojos en el parque. A lo lejos, un pájaro en una rama se ve grande y claro. Puede ver su pecho rojo y su piquito. ¿Qué se pone la niña en los ojos?",
+      "options": [
+        "Unas gafas",
+        "Un espejo",
+        "Una cámara",
+        "Unos prismáticos"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué hace que las cosas lejanas se vean cerca?",
+      "icon": "celebration"
+    },
+    {
+      "id": 407,
+      "story": "Un niño sostiene un cristal redondo sobre una hoja verde. A través del cristal, la hoja se ve enorme y puede ver cada rayita en ella. El cristal hace que las cosas pequeñas se vean grandes. ¿Qué hace que la hoja se vea enorme?",
+      "options": [
+        "Un espejo",
+        "Una lupa",
+        "Una ventana",
+        "Una linterna"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué hace que las cosas pequeñas se vean grandes?",
+      "icon": "celebration"
+    },
+    {
+      "id": 408,
+      "story": "Un niño sopla un silbato pequeño en el parque. ¡Pii! El perro oye el sonido y viene corriendo rápido por la hierba. El niño acaricia al perro y le da un premio. ¿Qué sonido llama al perro?",
+      "options": [
+        "Una campana",
+        "Un tambor",
+        "Un silbato",
+        "Una canción"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué sonido sopla el niño?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 409,
+      "story": "Una niña toca una flauta larga de madera en la escuela. Cubre los agujeritos con los dedos y sopla suavemente. Sale una melodía dulce y sus amigos escuchan en silencio. ¿Qué instrumento toca la niña?",
+      "options": [
+        "Un tambor",
+        "Una flauta",
+        "Un piano",
+        "Una guitarra"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué tiene agujeritos para los dedos?",
+      "icon": "celebration"
+    },
+    {
+      "id": 410,
+      "story": "Un niño se sienta ante un piano negro y grande y pulsa las teclas blancas. Las notas claras suenan una tras otra y pronto toca una melodía. Su madre escucha y sonríe. ¿Qué toca el niño?",
+      "options": [
+        "Un piano",
+        "Un tambor",
+        "Una flauta",
+        "Una guitarra"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué tiene teclas blancas y negras?",
+      "icon": "celebration"
+    }
+  ]
+}

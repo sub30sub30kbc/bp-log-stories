@@ -1,0 +1,135 @@
+{
+  "language": "fr",
+  "stories": [
+    {
+      "id": 201,
+      "story": "Une fille lâche son ballon rouge dans le parc. Le ballon monte en flottant vers le ciel bleu. Elle le regarde jusqu'à ce qu'il devienne un petit point rouge. Où le ballon flotte-t-il?",
+      "options": [
+        "Vers le ciel",
+        "Dans l'étang",
+        "Sous la table",
+        "Dans la maison"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'est-ce qui est au-dessus du parc?",
+      "icon": "sports_soccer"
+    },
+    {
+      "id": 202,
+      "story": "Le vent emporte le chapeau de la tête d'un garçon. Le chapeau roule dans la rue, et le garçon court après. Enfin, il l'attrape près de la clôture. Qu'est-ce qui emporte le chapeau?",
+      "options": [
+        "La pluie",
+        "Le chien",
+        "Le soleil",
+        "Le vent"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce qui souffle un jour de tempête?",
+      "icon": "celebration"
+    },
+    {
+      "id": 203,
+      "story": "La pelote de laine de grand-mère roule de la chaise. Le chaton saute dessus et la poursuit dans la pièce. La laine se déroule derrière le chaton en une longue ligne. Qu'est-ce que le chaton poursuit?",
+      "options": [
+        "Une souris",
+        "Une pelote de laine",
+        "Un papillon",
+        "Une chaussure"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce qui a roulé de la chaise?",
+      "icon": "celebration"
+    },
+    {
+      "id": 204,
+      "story": "Un garçon termine un grand puzzle. Une pièce manque, alors il regarde sous le canapé. La voilà, avec un peu de poussière. Il la met en place, et l'image est complète. Où était la pièce manquante?",
+      "options": [
+        "Dans le jardin",
+        "Dans le frigo",
+        "Sous le canapé",
+        "Sur le toit"
+      ],
+      "answerIndex": 2,
+      "hint": "Sous quoi a-t-il regardé?",
+      "icon": "celebration"
+    },
+    {
+      "id": 205,
+      "story": "Une fille aligne des dominos en une longue rangée. Elle pousse le premier, et ils tombent l'un après l'autre avec un bruit de clic. Toute la rangée tombe. Qu'est-ce qui tombe après le premier?",
+      "options": [
+        "Les dominos",
+        "Les livres",
+        "Les chaises",
+        "Les tasses"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'est-ce qu'elle a aligné?",
+      "icon": "celebration"
+    },
+    {
+      "id": 206,
+      "story": "Un garçon fait rouler une bille sur le sol. La bille roule sous la porte et entre dans la pièce voisine. Sa sœur la trouve sous la table. Par où la bille a-t-elle roulé?",
+      "options": [
+        "Sur le toit",
+        "Dans l'étang",
+        "Dans l'arbre",
+        "Sous la porte"
+      ],
+      "answerIndex": 3,
+      "hint": "Sous quoi a-t-elle roulé?",
+      "icon": "celebration"
+    },
+    {
+      "id": 207,
+      "story": "Un garçon renverse un verre de lait au petit-déjeuner. Le lait s'étale sur la table en une flaque blanche. Le chat le lape joyeusement sur la table. Qu'est-ce que le chat lape?",
+      "options": [
+        "Le jus",
+        "Le lait",
+        "L'eau",
+        "La soupe"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce qui est blanc dans la flaque?",
+      "icon": "celebration"
+    },
+    {
+      "id": 208,
+      "story": "Maman soulève la théière et verse du thé chaud dans une tasse. La vapeur monte de la tasse, et le thé sent bon, chaud et sucré. Elle ajoute une cuillère de sucre. Qu'est-ce que Maman verse?",
+      "options": [
+        "Du lait",
+        "Du jus",
+        "Du thé chaud",
+        "De l'eau"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce qui sent bon et chaud dans la tasse?",
+      "icon": "celebration"
+    },
+    {
+      "id": 209,
+      "story": "Un garçon s'allonge sur l'herbe et regarde les nuages. Un nuage ressemble à un grand dragon, et un autre à un bateau. Les nuages changent lentement de forme. À quoi ressemble un nuage?",
+      "options": [
+        "Un dragon",
+        "Une voiture",
+        "Une maison",
+        "Un arbre"
+      ],
+      "answerIndex": 0,
+      "hint": "Quel animal vole dans les contes de fées?",
+      "icon": "celebration"
+    },
+    {
+      "id": 210,
+      "story": "Des nuages sombres couvrent le ciel. Un éclair brillant illumine tout le ciel, et un fort tonnerre suit. Les enfants comptent jusqu'à l'arrivée du tonnerre. Qu'est-ce qui illumine le ciel?",
+      "options": [
+        "Le soleil",
+        "La lune",
+        "L'éclair",
+        "Les étoiles"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce qui brille avant le tonnerre?",
+      "icon": "celebration"
+    }
+  ]
+}

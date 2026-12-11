@@ -1,0 +1,135 @@
+{
+  "language": "pt",
+  "stories": [
+    {
+      "id": 241,
+      "story": "Uma girafa alta fica no zoológico. O seu pescoço comprido chega aos galhos mais altos da árvore. Ela come as folhas verdes que nenhum outro animal alcança. O que a girafa come?",
+      "options": [
+        "Grama",
+        "Folhas",
+        "Flores",
+        "Fruta"
+      ],
+      "answerIndex": 1,
+      "hint": "O que cresce nos galhos mais altos?",
+      "icon": "celebration"
+    },
+    {
+      "id": 242,
+      "story": "Um canguru pula pela grama seca em grandes saltos. Numa bolsa quentinha na sua barriga, o seu bebê viaja com ela, olhando o mundo. Onde o bebê canguru viaja?",
+      "options": [
+        "Na bolsa dela",
+        "Nas costas dela",
+        "Num ninho",
+        "Na cabeça dela"
+      ],
+      "answerIndex": 0,
+      "hint": "Que lugar quentinho há na barriga dela?",
+      "icon": "celebration"
+    },
+    {
+      "id": 243,
+      "story": "Um coala cinza senta bem alto numa árvore grande. Ele dorme o dia todo nos galhos, agarrado forte. À noite ele acorda e come as folhas verdes. Quando o coala acorda?",
+      "options": [
+        "À noite",
+        "Na hora do almoço",
+        "Ao amanhecer",
+        "Ao meio-dia"
+      ],
+      "answerIndex": 0,
+      "hint": "Quando ele para de dormir?",
+      "icon": "celebration"
+    },
+    {
+      "id": 244,
+      "story": "Um panda preto e branco senta na floresta de bambu. Ele segura um talo verde de bambu nas patas e mastiga devagar. Ele come bambu o dia todo. O que o panda come?",
+      "options": [
+        "Grama",
+        "Bambu",
+        "Folhas",
+        "Fruta"
+      ],
+      "answerIndex": 1,
+      "hint": "O que cresce na floresta ao redor dele?",
+      "icon": "celebration"
+    },
+    {
+      "id": 245,
+      "story": "Um flamingo rosa fica na água rasa. Ele fica numa perna comprida, e a outra perna está dobrada debaixo do corpo. Ele não cai nada. Em quantas pernas o flamingo fica?",
+      "options": [
+        "Duas",
+        "Três",
+        "Uma",
+        "Quatro"
+      ],
+      "answerIndex": 2,
+      "hint": "Conte as pernas que tocam a água.",
+      "icon": "celebration"
+    },
+    {
+      "id": 246,
+      "story": "Um pica-pau senta no tronco de uma árvore. Toc, toc, toc! Ele bica a casca com o seu bico forte. Logo ele acha um bicho gordo escondido debaixo da casca. O que o pica-pau acha?",
+      "options": [
+        "Uma semente",
+        "Uma noz",
+        "Uma folha",
+        "Um bicho"
+      ],
+      "answerIndex": 3,
+      "hint": "O que se esconde debaixo da casca?",
+      "icon": "celebration"
+    },
+    {
+      "id": 247,
+      "story": "Um beija-flor bem pequeno flutua no ar na frente de uma flor vermelha. As suas asas se movem tão rápido que o menino não consegue vê-las. Ele bebe o suco doce da flor. O que o beija-flor bebe?",
+      "options": [
+        "Água",
+        "Chuva",
+        "Leite",
+        "O suco doce"
+      ],
+      "answerIndex": 3,
+      "hint": "O que é doce dentro da flor?",
+      "icon": "celebration"
+    },
+    {
+      "id": 248,
+      "story": "Um ganso branco grande vive no quintal da fazenda. Quando o carteiro chega ao portão, o ganso corre para ele e grasna alto. O carteiro vai embora rápido, e o ganso fica orgulhoso. Quem o ganso afasta?",
+      "options": [
+        "O fazendeiro",
+        "O cachorro",
+        "O carteiro",
+        "O gato"
+      ],
+      "answerIndex": 2,
+      "hint": "Quem traz as cartas?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 249,
+      "story": "Um camelo caminha no deserto quente com um homem. Antes da viagem, o camelo bebe e bebe e bebe muita água. Depois ele caminha muitos dias sem beber de novo. O que o camelo bebe muito antes da viagem?",
+      "options": [
+        "Leite",
+        "Água",
+        "Suco",
+        "Chá"
+      ],
+      "answerIndex": 1,
+      "hint": "O que ele bebe de novo e de novo?",
+      "icon": "celebration"
+    },
+    {
+      "id": 250,
+      "story": "Um hamster pequeno vive numa gaiola no quarto do menino. A noite toda, ele corre sem parar na sua rodinha. De manhã, ele dorme no seu ninho macio. Quando o hamster corre na sua roda?",
+      "options": [
+        "À noite",
+        "De manhã",
+        "Ao meio-dia",
+        "À tarde"
+      ],
+      "answerIndex": 0,
+      "hint": "Quando o quarto está escuro e silencioso?",
+      "icon": "celebration"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "jokes": [
+    {
+      "id": 491,
+      "joke": "Lleno el comedero de pájaros por la mañana. Los pájaros comen todo en una hora. Lo lleno otra vez, y los pájaros siguen con hambre."
+    },
+    {
+      "id": 492,
+      "joke": "Mi cobertizo está lleno de herramientas. Busco un martillo, y encuentro tres martillos y ningún clavo. Los clavos se esconden en otro lugar."
+    },
+    {
+      "id": 493,
+      "joke": "Giro el tornillo con mi destornillador, y el tornillo gira hacia atrás. Discutimos durante una hora, y el tornillo gana."
+    },
+    {
+      "id": 494,
+      "joke": "La pastilla de jabón se hace más pequeña cada día. Pronto será tan pequeña que no podré sujetarla, y se escapará para siempre."
+    },
+    {
+      "id": 495,
+      "joke": "La botella de champú dice que es para el pelo brillante. Mi pelo brilla ahora, pero la botella está vacía después de una semana."
+    },
+    {
+      "id": 496,
+      "joke": "Mi taza es tan grande que caben dos tazas de té. Bebo una taza por la mañana, y estoy despierto todo el día."
+    },
+    {
+      "id": 497,
+      "joke": "Mi tenedor se dobla cuando lo aprieto sobre una patata. El tenedor está cansado, y la patata es demasiado fuerte."
+    },
+    {
+      "id": 498,
+      "joke": "Mi cuchillo no corta. Aplasta el tomate en lugar de cortarlo. El tomate sobrevive, y me lo como entero."
+    },
+    {
+      "id": 499,
+      "joke": "La sartén es muy pesada. Intenté dar la vuelta a una tortita, y la tortita cayó al suelo. La sartén es inocente."
+    },
+    {
+      "id": 500,
+      "joke": "La tapa no encaja en la olla. Traquetea cuando hierve el agua, y baila encima de la olla como si estuviera contenta."
+    }
+  ]
+}

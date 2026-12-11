@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "jokes": [
+    {
+      "id": 401,
+      "joke": "Le globe tourne sur mon bureau. Je le fais tourner, je ferme les yeux et je pointe. Chaque pays que je touche est un endroit que je veux visiter."
+    },
+    {
+      "id": 402,
+      "joke": "Ma gomme est plus petite chaque semaine. Elle mange mes erreurs, et elle devient de plus en plus fine à force de travailler."
+    },
+    {
+      "id": 403,
+      "joke": "Le trombone tient mes papiers ensemble. Il se plie, mais il ne se casse jamais. C'est la plus petite chose la plus forte de mon bureau."
+    },
+    {
+      "id": 404,
+      "joke": "Le moulin à vent tourne lentement dans le vent. Ses grands bras font signe aux nuages, et les nuages répondent."
+    },
+    {
+      "id": 405,
+      "joke": "Le château se dresse sur la colline. Ses murs sont épais, et ses tours touchent les nuages. Le roi est parti il y a longtemps, mais le château reste."
+    },
+    {
+      "id": 406,
+      "joke": "Le tunnel est sombre et long. Nous le traversons en voiture, et les lumières défilent une à une comme des étoiles."
+    },
+    {
+      "id": 407,
+      "joke": "Le port est plein de bateaux. Ils se balancent sur l'eau, et les cordes grincent comme une chanson endormie."
+    },
+    {
+      "id": 408,
+      "joke": "La fontaine projette de l'eau très haut dans l'air. L'eau retombe, et les pigeons prennent une douche."
+    },
+    {
+      "id": 409,
+      "joke": "La statue se dresse sur la place. Elle est là depuis cent ans, et elle a tout vu. Elle ne dit jamais un mot."
+    },
+    {
+      "id": 410,
+      "joke": "Chaque flocon de neige est différent. Ils tombent comme de petites étoiles, et ils fondent dans ma main comme un secret."
+    }
+  ]
+}

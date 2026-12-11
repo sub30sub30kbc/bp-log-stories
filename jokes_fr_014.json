@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "jokes": [
+    {
+      "id": 131,
+      "joke": "Le chauffeur du bus me fait signe tous les matins, même le dimanche, quand il n'y a pas de bus. Je lui réponds depuis ma fenêtre."
+    },
+    {
+      "id": 132,
+      "joke": "Le vendeur de fruits du marché connaît mes pommes préférées. Il me garde les meilleures le samedi."
+    },
+    {
+      "id": 133,
+      "joke": "Mon grand-père raconte la même histoire tous les dimanches. Nous la connaissons tous par cœur, mais nous rions à la même partie chaque fois."
+    },
+    {
+      "id": 134,
+      "joke": "Ma grand-mère fait de la soupe avec ce qu'il y a dans le réfrigérateur. Elle a toujours un goût différent, et elle est toujours bonne."
+    },
+    {
+      "id": 135,
+      "joke": "Ma petite sœur se cache derrière les rideaux. Ses pieds dépassent, mais elle croit qu'elle est invisible."
+    },
+    {
+      "id": 136,
+      "joke": "Mon fils a demandé un animal de compagnie. Je lui ai donné une plante. Il l'a nommée, il lui parle, et il la promène dans son pot."
+    },
+    {
+      "id": 137,
+      "joke": "Les enfants ont construit un fort avec des couvertures. Il a une porte, une fenêtre, et un panneau qui dit \"interdit aux adultes\". J'ai frappé à la porte et j'ai demandé la permission d'entrer."
+    },
+    {
+      "id": 138,
+      "joke": "Ma fille chante pour ses poupées. Les poupées écoutent mieux que son frère."
+    },
+    {
+      "id": 139,
+      "joke": "Le premier mot du bébé était \"voiture\". Nous n'avons pas de voiture. Le bébé a appris le mot depuis la fenêtre."
+    },
+    {
+      "id": 140,
+      "joke": "Mon grand-père lit le journal à l'envers. Il dit que les nouvelles sont meilleures comme ça."
+    }
+  ]
+}

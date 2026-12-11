@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "jokes": [
+    {
+      "id": 301,
+      "joke": "My headphones are tangled in my pocket. I pull them out and they are tied in a knot. My pocket is a sailor."
+    },
+    {
+      "id": 302,
+      "joke": "I wear a watch that stops when I run. It likes to rest while I exercise."
+    },
+    {
+      "id": 303,
+      "joke": "My wall calendar is still on January. I live in January all year. It is a very long month."
+    },
+    {
+      "id": 304,
+      "joke": "I press the snooze button five times every morning. My alarm clock and I have an agreement: it wakes me, and I ignore it."
+    },
+    {
+      "id": 305,
+      "joke": "My doormat says \"Welcome\". The cat sleeps on it all day, so now it says \"Welcome\" in cat."
+    },
+    {
+      "id": 306,
+      "joke": "Our stairs creak at night. They tell us when someone is sneaking to the kitchen."
+    },
+    {
+      "id": 307,
+      "joke": "I washed the windows. Now I can see the garden clearly, and the garden can see me."
+    },
+    {
+      "id": 308,
+      "joke": "The waterfall never stops talking. It has been telling the same story for a thousand years."
+    },
+    {
+      "id": 309,
+      "joke": "The fog came in the morning. I could not see the garden, the road, or the neighbour's house. The fog took the whole town for a walk."
+    },
+    {
+      "id": 310,
+      "joke": "The frost painted the windows white. I drew a small face in the frost, and the sun melted it by lunch."
+    }
+  ]
+}

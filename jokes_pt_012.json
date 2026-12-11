@@ -1,0 +1,45 @@
+{
+  "language": "pt",
+  "jokes": [
+    {
+      "id": 111,
+      "joke": "Plantei cenouras no jardim. Elas cresceram em formatos estranhos. Uma parece um homem dançando. Guardamos ela como a estrela do jardim."
+    },
+    {
+      "id": 112,
+      "joke": "As maçãs caíram da nossa árvore. Fizemos torta de maçã, suco de maçã e geleia de maçã. A árvore nos deu um menu completo."
+    },
+    {
+      "id": 113,
+      "joke": "Minhas rosas têm espinhos. Uso luvas, mas as rosas ainda ganham às vezes."
+    },
+    {
+      "id": 114,
+      "joke": "As abelhas visitam minhas flores todas as manhãs. Acho que elas têm um horário, e meu jardim é a primeira parada delas."
+    },
+    {
+      "id": 115,
+      "joke": "Plantei hortelã no jardim. Agora a hortelã cresce em todo lugar. O jardim cheira bem, e a hortelã é dona do jardim."
+    },
+    {
+      "id": 116,
+      "joke": "Nossa abóbora cresceu tanto que não consegui carregá-la. Rolamos ela para casa como uma roda."
+    },
+    {
+      "id": 117,
+      "joke": "Meu filho plantou uma semente e rega todos os dias. Toda manhã ele pergunta: \"Você já é uma árvore?\""
+    },
+    {
+      "id": 118,
+      "joke": "A chuva encheu meu regador. A natureza regou o jardim por mim, e eu fiquei com o crédito."
+    },
+    {
+      "id": 119,
+      "joke": "Plantamos flores para as borboletas. As borboletas vieram, e agora meu jardim é um hotel de borboletas."
+    },
+    {
+      "id": 120,
+      "joke": "Fiz um espantalho para o jardim. Os pássaros sentam nos ombros dele e usam ele como ponto de ônibus."
+    }
+  ]
+}

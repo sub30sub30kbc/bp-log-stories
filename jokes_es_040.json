@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "jokes": [
+    {
+      "id": 391,
+      "joke": "El colador tiene cien agujeros. Deja salir el agua y guarda la pasta dentro. Es el cuenco más listo de la cocina."
+    },
+    {
+      "id": 392,
+      "joke": "La espátula da la vuelta a las tortitas en el aire. Una tortita aterrizó en el techo. Se quedó allí hasta la hora del almuerzo."
+    },
+    {
+      "id": 393,
+      "joke": "El rallador convierte un bloque grande en nieve pequeña. La nieve se derrite sobre la pasta, y la cena está lista."
+    },
+    {
+      "id": 394,
+      "joke": "Mi termo mantiene el té caliente todo el día. Lo abro a la hora del almuerzo, y el vapor sale como una pequeña nube."
+    },
+    {
+      "id": 395,
+      "joke": "Mi botella de agua va a todas partes conmigo. Ha estado en el parque, en la escuela y en la playa. Viaja más que yo."
+    },
+    {
+      "id": 396,
+      "joke": "Mi estantería está tan llena que los libros están unos encima de otros. Los libros de arriba son los afortunados, porque pueden ver la habitación."
+    },
+    {
+      "id": 397,
+      "joke": "La vela arde despacio sobre la mesa. Su luz baila, y las sombras bailan con ella."
+    },
+    {
+      "id": 398,
+      "joke": "El telescopio de mi abuelo muestra la luna tan cerca que puedo ver sus colinas. La luna me mira de vuelta."
+    },
+    {
+      "id": 399,
+      "joke": "Mi hijo mira las hormigas con una lupa. Las hormigas parecen gigantes, y mi hijo se siente como un científico."
+    },
+    {
+      "id": 400,
+      "joke": "Mi brújula apunta al norte vaya donde vaya. La giro, y sigue apuntando al norte. La brújula es terca, pero siempre tiene razón."
+    }
+  ]
+}

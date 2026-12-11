@@ -1,0 +1,135 @@
+{
+  "language": "fr",
+  "stories": [
+    {
+      "id": 141,
+      "story": "Une fille tend une carotte dans sa main. Le cheval mange doucement la carotte dans sa main et frotte doucement son épaule. La fille rit de joie. Que mange le cheval dans la main de la fille ?",
+      "options": [
+        "Une pomme",
+        "Un biscuit",
+        "Une carotte",
+        "Une fleur"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce que la fille tenait ?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 142,
+      "story": "Un âne porte deux jarres d'eau le long du chemin poussiéreux. Les jarres tintent doucement pendant qu'il marche, mais l'eau reste bien à l'intérieur. Il arrive enfin au village. Qu'est-ce que l'âne porte ?",
+      "options": [
+        "Des jarres d'eau",
+        "Des paniers de pain",
+        "Des pots de fleurs",
+        "Des boîtes de jouets"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'est-ce qui tinte pendant qu'il marche ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 143,
+      "story": "Un garçon visite le zoo avec sa famille. L'éléphant lève sa longue trompe et s'asperge d'eau fraîche sur le dos. Le garçon rit et applaudit. Avec quoi l'éléphant s'asperge-t-il d'eau ?",
+      "options": [
+        "Avec sa queue",
+        "Avec ses oreilles",
+        "Avec ses pieds",
+        "Avec sa trompe"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce qui soulève l'eau ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 144,
+      "story": "Au zoo, un singe épluche une banane jaune avec ses doigts habiles. Il mange la banane lentement, et les visiteurs rient et regardent. Qu'est-ce que le singe épluche ?",
+      "options": [
+        "Une orange",
+        "Une banane",
+        "Une pomme",
+        "Une carotte"
+      ],
+      "answerIndex": 1,
+      "hint": "Quel est le fruit jaune ?",
+      "icon": "grass"
+    },
+    {
+      "id": 145,
+      "story": "Un pingouin se dandine jusqu'à la glace du zoo. Il glisse sur son ventre, vite et doucement. Les visiteurs applaudissent, et le pingouin glisse de nouveau. Comment le pingouin se déplace-t-il sur la glace ?",
+      "options": [
+        "Il vole",
+        "Il court",
+        "Il glisse sur son ventre",
+        "Il nage"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce qu'il fait sur la glace ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 146,
+      "story": "Un enfant visite une ferme et nourrit un petit agneau au biberon. L'agneau boit le lait chaud avec plaisir et remue sa petite queue. Que boit l'agneau au biberon ?",
+      "options": [
+        "Du lait",
+        "De l'eau",
+        "Du jus",
+        "Du thé"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'y a-t-il dans le biberon ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 147,
+      "story": "Une fille ramasse des œufs dans un panier au poulailler. Un œuf est chaud dans sa main. La poule vient juste de le pondre. Pourquoi un œuf est-il chaud ?",
+      "options": [
+        "Le soleil l'a réchauffé",
+        "Le panier l'a réchauffé",
+        "La fille l'a réchauffé",
+        "La poule vient de le pondre"
+      ],
+      "answerIndex": 3,
+      "hint": "Qui vient de le pondre ?",
+      "icon": "water"
+    },
+    {
+      "id": 148,
+      "story": "Un garçon aide son père à laver la voiture. Il la frotte avec une éponge, et des bulles de savon couvrent la voiture. Après le rinçage, la voiture brille fort au soleil. Qu'est-ce qui fait briller la voiture ?",
+      "options": [
+        "La pluie",
+        "Le savon et l'eau",
+        "La poussière",
+        "Les feuilles"
+      ],
+      "answerIndex": 1,
+      "hint": "Avec quoi le garçon a-t-il frotté ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 149,
+      "story": "Grand-père montre au garçon sa vieille montre de poche. La montre fait un doux tic-tac, et les petites aiguilles tournent lentement. Le garçon écoute le doux son. Quel son la montre fait-elle ?",
+      "options": [
+        "Une sonnerie",
+        "Un aboiement",
+        "Un doux tic-tac",
+        "Un bourdonnement"
+      ],
+      "answerIndex": 2,
+      "hint": "Que font les montres ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 150,
+      "story": "Un garçon plie une feuille de papier pour faire un avion en papier. Il le lance doucement, et l'avion vole à travers la pièce. Il atterrit doucement sur l'étagère. Qu'est-ce qui vole à travers la pièce ?",
+      "options": [
+        "L'avion en papier",
+        "Le livre",
+        "Le ballon",
+        "L'oiseau"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'est-ce que le garçon a plié ?",
+      "icon": "celebration"
+    }
+  ]
+}

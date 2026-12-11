@@ -1,0 +1,135 @@
+{
+  "language": "es",
+  "stories": [
+    {
+      "id": 351,
+      "story": "Un niño dibuja un gran sol y una casa en la acera con tizas de colores. Su dibujo es brillante y alegre. Luego empieza a llover y la lluvia borra el dibujo. ¿Qué borra el dibujo de tiza?",
+      "options": [
+        "La lluvia",
+        "El viento",
+        "El perro",
+        "El sol"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué cae del cielo?",
+      "icon": "celebration"
+    },
+    {
+      "id": 352,
+      "story": "Cada mañana, el perro espera junto a la verja. Cuando llega el cartero, el perro toma el periódico con la boca y lo lleva a la casa. Su dueño le da una palmadita y dice: «¡Buen perro!». ¿Qué lleva el perro a la casa?",
+      "options": [
+        "Un palo",
+        "El periódico",
+        "Un zapato",
+        "Un hueso"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué trae el cartero?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 353,
+      "story": "A un niño se le cae un diente, y lo pone debajo de la almohada antes de dormir. Por la mañana, el diente ya no está, y una moneda brillante está debajo de la almohada. ¿Quién deja una moneda debajo de la almohada?",
+      "options": [
+        "Su madre",
+        "Su padre",
+        "El ratoncito Pérez",
+        "El cartero"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué pasa mientras el niño duerme?",
+      "icon": "celebration"
+    },
+    {
+      "id": 354,
+      "story": "Un niño no puede dormirse, así que cierra los ojos y cuenta ovejas que saltan una valla. Una, dos, tres, cuatro, cinco, seis, siete. A las siete, sus ojos se cierran y se queda dormido. ¿Cuántas ovejas cuenta antes de dormirse?",
+      "options": [
+        "Tres",
+        "Cinco",
+        "Siete",
+        "Diez"
+      ],
+      "answerIndex": 2,
+      "hint": "Cuenta las ovejas con él.",
+      "icon": "celebration"
+    },
+    {
+      "id": 355,
+      "story": "Al mediodía, el sol está alto en el cielo. Una niña mira hacia abajo y ve su sombra escondida justo bajo sus pies. Es corta y pequeña, no larga como por la tarde. ¿Cuándo es corta y pequeña la sombra de la niña?",
+      "options": [
+        "Al mediodía",
+        "A medianoche",
+        "Por la tarde",
+        "Por la mañana"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Cuándo está alto el sol en el cielo?",
+      "icon": "celebration"
+    },
+    {
+      "id": 356,
+      "story": "Una mariquita roja se posa en una hoja verde. Una niña mira de cerca y cuenta las manchas negras de su espalda: una, dos, tres, cuatro, cinco, seis, siete. ¿Cuántas manchas tiene la mariquita?",
+      "options": [
+        "Cinco",
+        "Siete",
+        "Tres",
+        "Nueve"
+      ],
+      "answerIndex": 1,
+      "hint": "Cuenta las manchas negras con la niña.",
+      "icon": "celebration"
+    },
+    {
+      "id": 357,
+      "story": "Una abeja ocupada se posa en una flor amarilla brillante. Bebe el jugo dulce y camina por la flor. Cuando se va volando, sus patitas están cubiertas de polvo amarillo. ¿Qué cubre las patitas de la abeja?",
+      "options": [
+        "Agua",
+        "Lluvia",
+        "Polen",
+        "Barro"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué polvo amarillo hay dentro de la flor?",
+      "icon": "celebration"
+    },
+    {
+      "id": 358,
+      "story": "La lluvia cae suavemente del cielo gris. Una niña abre bien la boca y atrapa las gotas de lluvia con la lengua. Se ríe y atrapa algunas más. ¿Qué atrapa la niña con la lengua?",
+      "options": [
+        "Copos de nieve",
+        "Hojas",
+        "Piedras",
+        "Gotas de lluvia"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué cae suavemente del cielo?",
+      "icon": "celebration"
+    },
+    {
+      "id": 359,
+      "story": "Un niño cava un hoyo profundo en la arena de la playa. Cava y cava hasta que el hoyo es muy profundo. Luego llega el mar, y el agua llena el hoyo hasta arriba. ¿Qué llena el hoyo de agua?",
+      "options": [
+        "El mar",
+        "La lluvia",
+        "El río",
+        "El grifo"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué llega a la playa?",
+      "icon": "celebration"
+    },
+    {
+      "id": 360,
+      "story": "Una niña atrapa una mariposa bonita con su red en el jardín. Mira sus alas brillantes por un momento. Luego abre la red y la deja volar hacia las flores. ¿Qué hace la niña con la mariposa?",
+      "options": [
+        "Se la queda",
+        "La deja libre",
+        "La alimenta",
+        "La pinta"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué pasa cuando abre la red?",
+      "icon": "celebration"
+    }
+  ]
+}

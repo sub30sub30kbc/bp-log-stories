@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "jokes": [
+    {
+      "id": 381,
+      "joke": "Una oruga come una hoja al día. A este ritmo, todo el árbol le llevará un año. No tiene prisa."
+    },
+    {
+      "id": 382,
+      "joke": "El murciélago duerme boca abajo todo el día. Por la noche, sale volando como una pequeña sombra con alas."
+    },
+    {
+      "id": 383,
+      "joke": "El perezoso se mueve tan despacio que las hojas crecen a su alrededor. Nunca llega tarde, porque nunca tiene prisa."
+    },
+    {
+      "id": 384,
+      "joke": "El delfín salta fuera del agua y vuelve a sumergirse. Lo hace una y otra vez, solo porque es divertido."
+    },
+    {
+      "id": 385,
+      "joke": "El camaleón cambia de color para parecerse a la hoja. Hoy es verde, mañana es marrón. Es un arcoíris andante a cámara lenta."
+    },
+    {
+      "id": 386,
+      "joke": "El geco camina por el techo. Me mira desde arriba, y yo lo miro desde abajo. Somos vecinos de mundos diferentes."
+    },
+    {
+      "id": 387,
+      "joke": "El colibrí bate las alas tan rápido que no puedo verlas. Se queda flotando como un pequeño helicóptero y bebe de las flores."
+    },
+    {
+      "id": 388,
+      "joke": "El avestruz corre tan rápido que el viento no puede alcanzarlo. Sus patas son largas, y su cuello es aún más largo."
+    },
+    {
+      "id": 389,
+      "joke": "El cocodrilo está tumbado todo el día al sol sin moverse. Parece un tronco, y los pájaros se sientan sobre él como en un banco."
+    },
+    {
+      "id": 390,
+      "joke": "Mi tetera sirve el té tan despacio que la taza se llena como un pequeño río. El té sabe mejor cuando se toma su tiempo."
+    }
+  ]
+}

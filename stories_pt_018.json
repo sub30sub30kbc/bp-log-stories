@@ -1,0 +1,135 @@
+{
+  "language": "pt",
+  "stories": [
+    {
+      "id": 171,
+      "story": "Uma menina encontra uma estrela-do-mar na praia depois que a maré baixa. A estrela tem cinco braços e está na areia. Ela a devolve ao mar com cuidado. Quantos braços tem a estrela-do-mar?",
+      "options": [
+        "Três",
+        "Quatro",
+        "Cinco",
+        "Seis"
+      ],
+      "answerIndex": 2,
+      "hint": "Conte os braços.",
+      "icon": "celebration"
+    },
+    {
+      "id": 172,
+      "story": "Um menino come batatas fritas na praia. Uma gaivota mergulha e arranca uma batata da mão dele. O menino ri e segura sua comida com mais força. O que a gaivota levou?",
+      "options": [
+        "Uma batata frita",
+        "Um chapéu",
+        "Um sapato",
+        "Uma bola"
+      ],
+      "answerIndex": 0,
+      "hint": "O que o menino estava comendo?",
+      "icon": "celebration"
+    },
+    {
+      "id": 173,
+      "story": "À noite, uma luz brilhante gira e gira na torre alta junto ao mar. Os navios veem a luz e ficam longe das rochas. Para que a luz ajuda os navios?",
+      "options": [
+        "Encontrar peixes",
+        "Ficar longe das rochas",
+        "Dormir à noite",
+        "Ir mais rápido"
+      ],
+      "answerIndex": 1,
+      "hint": "Que perigo há perto da costa?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 174,
+      "story": "Uma menina colhe um dente-de-leão branco e fofo. Ela sopra, e as sementinhas flutuam no vento como pequenos paraquedas. Para onde as sementes flutuam?",
+      "options": [
+        "Para o lago",
+        "Debaixo da mesa",
+        "Para a geladeira",
+        "No vento"
+      ],
+      "answerIndex": 3,
+      "hint": "O que carrega as sementes?",
+      "icon": "celebration"
+    },
+    {
+      "id": 175,
+      "story": "Depois que a chuva para, o sol aparece. Uma linda faixa de cores se arqueia no céu. As crianças contam as cores e sorriem. Quando o arco-íris aparece?",
+      "options": [
+        "Depois da chuva",
+        "À meia-noite",
+        "Na neve",
+        "Antes da tempestade"
+      ],
+      "answerIndex": 0,
+      "hint": "O que para pouco antes dele aparecer?",
+      "icon": "celebration"
+    },
+    {
+      "id": 176,
+      "story": "Depois da chuva, um menino olha para uma poça. Ele vê o céu azul e as nuvens brancas na água. Ele sorri para o próprio rosto na poça. O que o menino vê na poça?",
+      "options": [
+        "Os peixes",
+        "As estrelas",
+        "O céu e as nuvens",
+        "A lua"
+      ],
+      "answerIndex": 2,
+      "hint": "O que está acima dele?",
+      "icon": "celebration"
+    },
+    {
+      "id": 177,
+      "story": "Numa manhã fria, a janela está coberta de pequenos desenhos brancos. A criança desenha uma flor na geada com um dedo. Os desenhos parecem folhas de prata. O que cobre a janela?",
+      "options": [
+        "A chuva",
+        "A poeira",
+        "A tinta",
+        "A geada"
+      ],
+      "answerIndex": 3,
+      "hint": "O que chega numa manhã fria?",
+      "icon": "celebration"
+    },
+    {
+      "id": 178,
+      "story": "Um floco de neve cai na mão quente de uma menina. Ele é branco e perfeito por um momento. Depois vira uma gotinha de água. Em que o floco de neve se transforma?",
+      "options": [
+        "Uma pedra",
+        "Uma gota de água",
+        "Uma flor",
+        "Uma folha"
+      ],
+      "answerIndex": 1,
+      "hint": "O que as mãos quentes fazem com a neve?",
+      "icon": "celebration"
+    },
+    {
+      "id": 179,
+      "story": "Um pingente de gelo longo está pendurado no telhado. O sol brilha sobre ele, e gotas de água caem da sua ponta. Ao anoitecer, o pingente está bem mais curto. O que acontece com o pingente de gelo no sol?",
+      "options": [
+        "Ele derrete",
+        "Ele cresce mais",
+        "Ele fica vermelho",
+        "Ele voa embora"
+      ],
+      "answerIndex": 0,
+      "hint": "O que o sol faz com o gelo?",
+      "icon": "celebration"
+    },
+    {
+      "id": 180,
+      "story": "Numa colina ventosa, um moinho gira e gira. Suas grandes pás pegam o vento e movem as pedras lá dentro. O moleiro faz farinha com o trigo. O que move o moinho?",
+      "options": [
+        "A chuva",
+        "O sol",
+        "O vento",
+        "O rio"
+      ],
+      "answerIndex": 2,
+      "hint": "O que sopra na colina?",
+      "icon": "celebration"
+    }
+  ]
+}

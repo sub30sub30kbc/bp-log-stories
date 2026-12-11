@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "jokes": [
+    {
+      "id": 21,
+      "joke": "La bibliotecaria me dijo que guardara silencio. Susurré: \"Perdón.\" Ella susurró: \"Mejor. Ahora, aún más silencio.\""
+    },
+    {
+      "id": 22,
+      "joke": "Compré zapatos nuevos para correr. Corrí a la tienda, compré los zapatos y volví a casa andando. Los zapatos eran muy rápidos."
+    },
+    {
+      "id": 23,
+      "joke": "Mi gata tiró mi taza de la mesa. Luego me miró como si la taza hubiera saltado sola."
+    },
+    {
+      "id": 24,
+      "joke": "La vaca del granjero aprendió a abrir la puerta. Ahora la vaca visita a los vecinos cada mañana para desayunar."
+    },
+    {
+      "id": 25,
+      "joke": "Mi amigo intentó hornear pan. El pan salió plano. Dijo: \"No está plano. Es una tortita con grandes sueños.\""
+    },
+    {
+      "id": 26,
+      "joke": "Mi hijo preguntó por qué la luna sigue a nuestro coche. Le dije que la luna solo tiene curiosidad. Ahora le hace un gesto con la mano todas las noches."
+    },
+    {
+      "id": 27,
+      "joke": "El pato entró en la panadería y pidió pan. El panadero le dio pan. El pato pagó con una pluma."
+    },
+    {
+      "id": 28,
+      "joke": "Perdí mis llaves otra vez. Las encontré en el frigorífico, junto a la leche. Hasta mis llaves quieren desayunar."
+    },
+    {
+      "id": 29,
+      "joke": "Mi tía habla con sus plantas todos los días. Las plantas crecen muy rápido. Creo que tienen miedo de sus historias."
+    },
+    {
+      "id": 30,
+      "joke": "El autobús estaba lleno de gente que iba a la misma boda. El conductor dijo: \"¡No más pasajeros!\" Todos se rieron."
+    }
+  ]
+}

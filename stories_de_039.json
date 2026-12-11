@@ -1,0 +1,135 @@
+{
+  "language": "de",
+  "stories": [
+    {
+      "id": 381,
+      "story": "Ein Mädchen öffnet grüne Schoten im Garten und findet darin Reihen kleiner runder Erbsen. Die Erbsen springen eine nach der anderen in ihre Schüssel. Sie isst eine, und sie schmeckt süß und frisch. Was springt aus den grünen Schoten?",
+      "options": [
+        "Bohnen",
+        "Erbsen",
+        "Steine",
+        "Samen"
+      ],
+      "answerIndex": 1,
+      "hint": "Was ist klein, rund und grün?",
+      "icon": "celebration"
+    },
+    {
+      "id": 382,
+      "story": "Der Vater kocht Maiskolben zum Abendessen. Der Mais ist gelb und süß, und Butter schmilzt darauf. Der Junge hält ihn mit beiden Händen und isst ihn rundherum. Was isst der Junge mit beiden Händen?",
+      "options": [
+        "Eine Karotte",
+        "Ein Sandwich",
+        "Ein Apfel",
+        "Ein Maiskolben"
+      ],
+      "answerIndex": 3,
+      "hint": "Was ist gelb und süß?",
+      "icon": "celebration"
+    },
+    {
+      "id": 383,
+      "story": "Jeden Morgen macht der Vater in der Küche ein heißes Getränk. Der Dampf steigt aus seiner Tasse auf, und der Duft weckt das ganze Haus. Er trinkt es langsam und liest seine Zeitung. Welches heiße Getränk macht der Vater jeden Morgen?",
+      "options": [
+        "Tee",
+        "Milch",
+        "Kaffee",
+        "Saft"
+      ],
+      "answerIndex": 2,
+      "hint": "Was duftet und weckt das Haus?",
+      "icon": "celebration"
+    },
+    {
+      "id": 384,
+      "story": "Ein Junge pflückt Obst vom Baum im Garten. Das Obst ist rund, lila und süß. Er isst eines, und der Saft läuft ihm über das Kinn. Sein Korb ist bald voll. Welches Obst pflückt der Junge?",
+      "options": [
+        "Pflaumen",
+        "Äpfel",
+        "Orangen",
+        "Birnen"
+      ],
+      "answerIndex": 0,
+      "hint": "Welches Obst ist rund und lila?",
+      "icon": "celebration"
+    },
+    {
+      "id": 385,
+      "story": "Ein Mädchen pflückt Obst vom alten Baum an der Mauer. Das Obst ist grün und süß, und es ist weich, wenn sie es vorsichtig drückt. Sie legt vier in ihren Korb für das Mittagessen. Welches Obst pflückt das Mädchen?",
+      "options": [
+        "Äpfel",
+        "Pflaumen",
+        "Zitronen",
+        "Birnen"
+      ],
+      "answerIndex": 3,
+      "hint": "Welches Obst ist grün und weich?",
+      "icon": "celebration"
+    },
+    {
+      "id": 386,
+      "story": "Die Mutter schält in der Küche eine Zwiebel für die Suppe. Ihre Augen beginnen zu tränen, und bald laufen Tränen über ihre Wangen. Sie lacht und öffnet das Fenster. Was bringt die Augen der Mutter zum Tränen?",
+      "options": [
+        "Der Rauch",
+        "Die Seife",
+        "Eine Zwiebel",
+        "Der Pfeffer"
+      ],
+      "answerIndex": 2,
+      "hint": "Was geben wir in die Suppe?",
+      "icon": "celebration"
+    },
+    {
+      "id": 387,
+      "story": "Ein Mädchen schneidet ein langes grünes Gemüse auf dem Brett. Innen ist es blassgrün und voller Wasser. Sie isst eine Scheibe, und sie ist kühl und frisch. Welches Gemüse schneidet das Mädchen?",
+      "options": [
+        "Eine Gurke",
+        "Eine Karotte",
+        "Eine Kartoffel",
+        "Ein Kohl"
+      ],
+      "answerIndex": 0,
+      "hint": "Was ist lang, grün und kühl?",
+      "icon": "celebration"
+    },
+    {
+      "id": 388,
+      "story": "Ein Mädchen hält ein kleines Meerschweinchen in einem Stall im Garten. Wenn sie frischen Salat bringt, quietscht das kleine Tier vor Freude und knabbert glücklich daran. Es hat weiches braunes Fell und winzige Füße. Was quietscht nach Salat?",
+      "options": [
+        "Eine Maus",
+        "Ein Meerschweinchen",
+        "Ein Kaninchen",
+        "Ein Hamster"
+      ],
+      "answerIndex": 1,
+      "hint": "Wer quietscht vor Freude?",
+      "icon": "celebration"
+    },
+    {
+      "id": 389,
+      "story": "Ein kleiner blauer Wellensittich lebt in einem Käfig am Fenster. Jeden Morgen singt er ein süßes Lied, und manchmal sagt er ein klares Wort: „Hallo!\" Die ganze Familie lächelt, wenn sie ihn hört. Welcher Vogel sagt „Hallo\"?",
+      "options": [
+        "Ein Wellensittich",
+        "Ein Kanarienvogel",
+        "Ein Rotkehlchen",
+        "Ein Papagei"
+      ],
+      "answerIndex": 0,
+      "hint": "Wer sagt ein klares Wort?",
+      "icon": "music_note"
+    },
+    {
+      "id": 390,
+      "story": "Ein kleiner brauner Spatz hüpft den Gartenweg entlang. Er ist klein und schnell und pickt die Krümel, die das Mädchen auf der Stufe gelassen hat. Dann fliegt er in den Baum und singt. Welcher kleine braune Vogel hüpft auf dem Weg?",
+      "options": [
+        "Ein Rotkehlchen",
+        "Ein Spatz",
+        "Eine Taube",
+        "Eine Krähe"
+      ],
+      "answerIndex": 1,
+      "hint": "Was ist klein und braun?",
+      "icon": "music_note"
+    }
+  ]
+}

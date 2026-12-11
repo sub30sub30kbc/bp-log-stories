@@ -1,0 +1,135 @@
+{
+  "language": "fr",
+  "stories": [
+    {
+      "id": 421,
+      "story": "Au mur est accrochée une image dans un cadre en bois. Elle montre une jeune fille aux longs cheveux près d'un grand arbre. Grand-mère montre l'image et dit que la fille, c'est elle, il y a soixante ans. L'image n'a pas changé du tout. Qu'est-ce qui montre grand-mère jeune ?",
+      "options": [
+        "Une peinture",
+        "Un miroir",
+        "Une photographie",
+        "Un livre"
+      ],
+      "answerIndex": 2,
+      "hint": "Elle a été prise avec un appareil photo il y a longtemps.",
+      "icon": "celebration"
+    },
+    {
+      "id": 422,
+      "story": "Sur l'étagère se trouve une boule de verre ronde sur une petite base. Dans la boule se tient une petite maison au toit enneigé. Quand le garçon secoue la boule, des flocons blancs tombent sur la petite maison comme de la neige. Qu'est-ce qui fait neiger dans la maison ?",
+      "options": [
+        "Une maison de poupée",
+        "Une boule de verre",
+        "Un bonhomme de neige",
+        "La boule à neige"
+      ],
+      "answerIndex": 3,
+      "hint": "Secoue-la et des flocons blancs tombent.",
+      "icon": "celebration"
+    },
+    {
+      "id": 423,
+      "story": "Un garçon marche dans le bois avec une petite boîte ronde dans la main. Dans la boîte, une fine aiguille rouge bouge puis s'arrête. Elle montre toujours le nord, alors le garçon sait par où marcher pour rentrer chez lui. Qu'est-ce qui montre toujours le nord ?",
+      "options": [
+        "La boussole",
+        "L'horloge",
+        "La carte",
+        "La torche"
+      ],
+      "answerIndex": 0,
+      "hint": "Son aiguille trouve toujours le nord.",
+      "icon": "celebration"
+    },
+    {
+      "id": 424,
+      "story": "Papa ouvre un grand papier plié sur la table. Il montre des routes, des rivières et des villages en fines lignes et en couleurs. Il met le doigt sur un village et dit que nous sommes ici, et que le lac est là. Puis il replie le papier. Qu'est-ce qui montre les routes et les villages ?",
+      "options": [
+        "Un livre",
+        "Une carte",
+        "Une lettre",
+        "Un tableau"
+      ],
+      "answerIndex": 1,
+      "hint": "Tu la plies et tu l'emportes en voyage.",
+      "icon": "directions_car"
+    },
+    {
+      "id": 425,
+      "story": "La nuit, les lumières s'éteignent dans la maison. Un garçon sort un petit tube en métal du tiroir et appuie sur un bouton. Un rayon brillant éclaire les escaliers sombres, et il peut marcher en sécurité. Le matin, le rayon est faible, et la lumière meurt. Qu'est-ce qui a éclairé les escaliers sombres ?",
+      "options": [
+        "Une bougie",
+        "Une lampe",
+        "La lampe de poche",
+        "Le soleil"
+      ],
+      "answerIndex": 2,
+      "hint": "Elle a besoin de piles neuves quand la lumière meurt.",
+      "icon": "celebration"
+    },
+    {
+      "id": 426,
+      "story": "Maman tient une petite épingle en argent avec un petit trou à un bout. Elle passe un long fil dans le trou et fait un nœud. Puis elle recoud le bouton lâche de la chemise de papa avec de petits points rapides. Qu'est-ce qui recoud le bouton ?",
+      "options": [
+        "Le fil",
+        "Les ciseaux",
+        "L'épingle",
+        "L'aiguille"
+      ],
+      "answerIndex": 3,
+      "hint": "Elle a un petit trou pour le fil.",
+      "icon": "celebration"
+    },
+    {
+      "id": 427,
+      "story": "Il manque une petite chose ronde devant la chemise du garçon. Sa chemise ne reste pas fermée, et le vent l'ouvre. Maman trouve la petite chose ronde par terre et la recoud. Maintenant la chemise reste fermée. Qu'est-ce qui tient la chemise fermée ?",
+      "options": [
+        "Le bouton",
+        "La fermeture éclair",
+        "La poche",
+        "Le col"
+      ],
+      "answerIndex": 0,
+      "hint": "Il est petit, rond, et passe par un petit trou.",
+      "icon": "celebration"
+    },
+    {
+      "id": 428,
+      "story": "Une fille met sa veste chaude un matin froid. Elle tire une petite pièce en métal du bas vers le haut. Les deux côtés de la veste se rejoignent, et elle a chaud. Mais un jour la pièce se coince à mi-chemin, et la veste reste ouverte. Qu'est-ce qui joint les deux côtés de la veste ?",
+      "options": [
+        "Un bouton",
+        "La fermeture éclair",
+        "Un ruban",
+        "Une ceinture"
+      ],
+      "answerIndex": 1,
+      "hint": "Tu tires sa petite pièce vers le haut et vers le bas.",
+      "icon": "celebration"
+    },
+    {
+      "id": 429,
+      "story": "Chaque matin et chaque soir, un garçon prend un petit bâton aux poils doux sur l'étagère de la salle de bain. Il met de la pâte blanche sur les poils et se brosse les dents de haut en bas. Ses dents sont propres, et son haleine sent frais. Qu'est-ce qui nettoie ses dents ?",
+      "options": [
+        "Le savon",
+        "La serviette",
+        "La brosse à dents",
+        "Le peigne"
+      ],
+      "answerIndex": 2,
+      "hint": "Tu mets de la pâte blanche dessus.",
+      "icon": "celebration"
+    },
+    {
+      "id": 430,
+      "story": "Dans le bain, une fille frotte un pain blanc et lisse dans ses mains. Il fait de douces bulles et sent les fleurs. Chaque semaine le pain devient un peu plus petit, et un jour il est si petit qu'elle ne peut plus le tenir. Qu'est-ce qui fait les bulles dans le bain ?",
+      "options": [
+        "La serviette",
+        "L'eau",
+        "L'éponge",
+        "Le savon"
+      ],
+      "answerIndex": 3,
+      "hint": "Il devient plus petit chaque fois que tu l'utilises.",
+      "icon": "celebration"
+    }
+  ]
+}

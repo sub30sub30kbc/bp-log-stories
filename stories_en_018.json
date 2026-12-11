@@ -1,0 +1,135 @@
+{
+  "language": "en",
+  "stories": [
+    {
+      "id": 171,
+      "story": "A girl finds a starfish on the beach after the tide goes out. The starfish has five arms and lies on the sand. She gently puts it back into the sea. How many arms does the starfish have?",
+      "options": [
+        "Three",
+        "Four",
+        "Five",
+        "Six"
+      ],
+      "answerIndex": 2,
+      "hint": "Count the arms.",
+      "icon": "waves"
+    },
+    {
+      "id": 172,
+      "story": "A boy eats chips on the beach. A seagull swoops down and snatches a chip from his hand. The boy laughs and holds his food tighter. What did the seagull take?",
+      "options": [
+        "A chip",
+        "A hat",
+        "A shoe",
+        "A ball"
+      ],
+      "answerIndex": 0,
+      "hint": "What was the boy eating?",
+      "icon": "waves"
+    },
+    {
+      "id": 173,
+      "story": "At night, a bright light turns round and round on the tall tower by the sea. The ships see the light and stay away from the rocks. What does the light help the ships do?",
+      "options": [
+        "Find fish",
+        "Stay away from the rocks",
+        "Sleep at night",
+        "Go faster"
+      ],
+      "answerIndex": 1,
+      "hint": "What danger is near the shore?",
+      "icon": "nights_stay"
+    },
+    {
+      "id": 174,
+      "story": "A girl picks a fluffy white dandelion. She blows on it, and the tiny seeds float away on the wind like little parachutes. Where do the seeds float away?",
+      "options": [
+        "Into the pond",
+        "Under the table",
+        "Into the fridge",
+        "On the wind"
+      ],
+      "answerIndex": 3,
+      "hint": "What carries the seeds?",
+      "icon": "celebration"
+    },
+    {
+      "id": 175,
+      "story": "After the rain stops, the sun comes out. A beautiful band of colours arches across the sky. The children count the colours and smile. When does the rainbow appear?",
+      "options": [
+        "After the rain",
+        "At midnight",
+        "In the snow",
+        "Before the storm"
+      ],
+      "answerIndex": 0,
+      "hint": "What stops just before it appears?",
+      "icon": "umbrella"
+    },
+    {
+      "id": 176,
+      "story": "After the rain, a boy looks into a puddle. He sees the blue sky and the white clouds in the water. He smiles at his own face in the puddle. What does the boy see in the puddle?",
+      "options": [
+        "The fish",
+        "The stars",
+        "The sky and the clouds",
+        "The moon"
+      ],
+      "answerIndex": 2,
+      "hint": "What is above him?",
+      "icon": "umbrella"
+    },
+    {
+      "id": 177,
+      "story": "On a cold morning, the window is covered with tiny white patterns. The child draws a flower on the frost with one finger. The patterns look like silver leaves. What covers the window?",
+      "options": [
+        "Rain",
+        "Dust",
+        "Paint",
+        "Frost"
+      ],
+      "answerIndex": 3,
+      "hint": "What comes on a cold morning?",
+      "icon": "spa"
+    },
+    {
+      "id": 178,
+      "story": "A snowflake falls on a girl's warm hand. It is white and perfect for a moment. Then it turns into a tiny drop of water. What does the snowflake become?",
+      "options": [
+        "A stone",
+        "A drop of water",
+        "A flower",
+        "A leaf"
+      ],
+      "answerIndex": 1,
+      "hint": "What do warm hands do to snow?",
+      "icon": "ac_unit"
+    },
+    {
+      "id": 179,
+      "story": "A long icicle hangs from the roof. The sun shines on it, and drops of water fall from its tip. By evening, the icicle is much shorter. What happens to the icicle in the sun?",
+      "options": [
+        "It melts",
+        "It grows longer",
+        "It turns red",
+        "It flies away"
+      ],
+      "answerIndex": 0,
+      "hint": "What does the sun do to ice?",
+      "icon": "wb_sunny"
+    },
+    {
+      "id": 180,
+      "story": "On a windy hill, a windmill turns round and round. Its big sails catch the wind and turn the stones inside. The miller makes flour from the wheat. What turns the windmill?",
+      "options": [
+        "The rain",
+        "The sun",
+        "The wind",
+        "The river"
+      ],
+      "answerIndex": 2,
+      "hint": "What blows on the hill?",
+      "icon": "pets"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "language": "es",
+  "stories": [
+    {
+      "id": 221,
+      "story": "Nubes oscuras cubren el pueblo, y caen del cielo pequeñas bolas de hielo. Rebotan en el tejado y en la carretera. Los niños las recogen en un tazón y ríen. ¿Qué cae del cielo?",
+      "options": [
+        "Nieve",
+        "Lluvia",
+        "Granizo",
+        "Hojas"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué bolitas de hielo rebotan en el tejado?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 222,
+      "story": "Temprano por la mañana, una niebla espesa cubre todo el valle. Las casas y los árboles apenas se ven. Luego sale el sol, y la niebla se derrite poco a poco. ¿Qué se derrite con el sol de la mañana?",
+      "options": [
+        "La nieve",
+        "La lluvia",
+        "El río",
+        "La niebla"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué cubre el valle por la mañana?",
+      "icon": "celebration"
+    },
+    {
+      "id": 223,
+      "story": "Un niño está junto al río y tira una piedra plana sobre el agua. La piedra salta una, dos, tres, luego cuatro, luego cinco veces, antes de hundirse. ¿Cuántas veces salta la piedra?",
+      "options": [
+        "Dos",
+        "Tres",
+        "Cuatro",
+        "Cinco"
+      ],
+      "answerIndex": 3,
+      "hint": "Cuenta los saltitos sobre el agua.",
+      "icon": "celebration"
+    },
+    {
+      "id": 224,
+      "story": "Un niño camina hasta la gran cascada de las colinas. El agua cae con un fuerte rugido. Pequeñas gotas de agua vuelan por el aire y le mojan la cara. ¿Qué le moja la cara al niño?",
+      "options": [
+        "La lluvia",
+        "La nieve",
+        "La niebla de la cascada",
+        "El río"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué vuela por el aire cerca del agua que cae?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 225,
+      "story": "Una niña encuentra una concha rosa grande en la playa. Se la pone en la oreja y escucha. Oye un sonido suave como el mar, muy lejos. ¿Qué oye la niña en la concha?",
+      "options": [
+        "Una canción",
+        "El sonido del mar",
+        "Un pájaro",
+        "El viento en los árboles"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué sonido hace la playa?",
+      "icon": "celebration"
+    },
+    {
+      "id": 226,
+      "story": "Un cangrejo ermitaño vive en una concha pequeña en la playa. El cangrejo crece más y más. Un día encuentra una concha más grande y se muda a su casa nueva. ¿A qué se muda el cangrejo?",
+      "options": [
+        "Una concha más grande",
+        "Una roca",
+        "Un agujero",
+        "Un cubo"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué se le queda pequeño al cangrejo?",
+      "icon": "celebration"
+    },
+    {
+      "id": 227,
+      "story": "Un niño camina por la playa y ve una medusa en la arena. Es blanda y clara como gelatina, con largas tiras colgando. Su padre dice, no la toques. ¿Qué no debe tocar el niño?",
+      "options": [
+        "La medusa",
+        "La estrella de mar",
+        "La concha",
+        "El cangrejo"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué es blando y claro como gelatina?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 228,
+      "story": "Una ballena grande nada en el mar. Sube a la superficie y echa agua muy alto por un agujero en su espalda. El agua cae como una fuente. ¿Qué echa la ballena al aire?",
+      "options": [
+        "Arena",
+        "Agua",
+        "Burbujas",
+        "Peces"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué cae como una fuente?",
+      "icon": "sports_soccer"
+    },
+    {
+      "id": 229,
+      "story": "Un delfín salta fuera del mar azul y vuelve a caer con un gran chapoteo. Salta una y otra vez, jugando en las olas. Los niños del barco aplauden y ríen. ¿Qué salta fuera del mar?",
+      "options": [
+        "Un pez",
+        "Un tiburón",
+        "Un delfín",
+        "Una ballena"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Quién juega en las olas?",
+      "icon": "celebration"
+    },
+    {
+      "id": 230,
+      "story": "Una foca está tumbada en las rocas cálidas junto al mar. Junta sus aletas y aplaude, y los visitantes ríen. Luego se desliza al agua y nada lejos. ¿Qué aplaude la foca?",
+      "options": [
+        "Su cola",
+        "Su cabeza",
+        "Su nariz",
+        "Sus aletas"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué junta para aplaudir?",
+      "icon": "celebration"
+    }
+  ]
+}

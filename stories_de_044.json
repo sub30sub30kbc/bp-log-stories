@@ -1,0 +1,135 @@
+{
+  "language": "de",
+  "stories": [
+    {
+      "id": 431,
+      "story": "Nach seinem Bad ist ein Junge ganz nass. Er nimmt ein großes weiches Tuch vom Haken und reibt seine Arme und Beine, bis er trocken ist. Dann hängt er das Tuch wieder an den Haken, und jetzt ist das Tuch nass statt ihm. Was hat den Jungen getrocknet?",
+      "options": [
+        "Das Handtuch",
+        "Die Seife",
+        "Der Schwamm",
+        "Das Hemd"
+      ],
+      "answerIndex": 0,
+      "hint": "Du hängst es nach deinem Bad an einen Haken.",
+      "icon": "celebration"
+    },
+    {
+      "id": 432,
+      "story": "Jeden Morgen nimmt ein Mädchen eine flache Bürste aus ihrer Schublade. Sie zieht sie immer wieder durch ihr langes Haar, bis ihr Haar glatt und ordentlich ist. Die Bürste ist voller loser Haare, und sie reinigt sie mit ihren Fingern. Was macht ihr Haar glatt?",
+      "options": [
+        "Der Kamm",
+        "Die Bürste",
+        "Der Spiegel",
+        "Das Handtuch"
+      ],
+      "answerIndex": 1,
+      "hint": "Du ziehst sie durch dein Haar.",
+      "icon": "celebration"
+    },
+    {
+      "id": 433,
+      "story": "Im Küchenspülbecken liegt ein weicher gelber Block voller kleiner Löcher. Wenn das Mädchen ihn unter dem Wasserhahn drückt, füllt er sich mit Wasser. Wenn sie ihn über einem Teller ausdrückt, läuft das Wasser heraus und der Teller ist sauber. Was saugt das Wasser auf?",
+      "options": [
+        "Das Tuch",
+        "Das Handtuch",
+        "Der Schwamm",
+        "Die Seife"
+      ],
+      "answerIndex": 2,
+      "hint": "Er ist voller kleiner Löcher und saugt Wasser auf.",
+      "icon": "celebration"
+    },
+    {
+      "id": 434,
+      "story": "Der Küchenboden ist nach dem Mittagessen schmutzig. Mama füllt einen Eimer mit warmem Wasser und nimmt einen langen Stock mit weichen Streifen am Ende. Sie taucht ihn in den Eimer und wischt den Boden, bis er glänzt. Was hat den Boden sauber gemacht?",
+      "options": [
+        "Der Besen",
+        "Das Tuch",
+        "Die Bürste",
+        "Der Wischmopp"
+      ],
+      "answerIndex": 3,
+      "hint": "Er hat weiche Streifen und geht in einen Eimer.",
+      "icon": "celebration"
+    },
+    {
+      "id": 435,
+      "story": "Ein Junge rennt jeden Abend in sein Schlafzimmer hinauf. Er zählt die Stufen beim Hochgehen: eins, zwei, drei, bis zwölf. Nachts knarren die Stufen unter seinen Füßen, und seine Mutter hört ihn von unten. Was steigt er hoch, um in sein Schlafzimmer zu kommen?",
+      "options": [
+        "Die Treppe",
+        "Die Leiter",
+        "Der Aufzug",
+        "Der Hügel"
+      ],
+      "answerIndex": 0,
+      "hint": "Du zählst ihre Stufen beim Hochgehen.",
+      "icon": "celebration"
+    },
+    {
+      "id": 436,
+      "story": "Nachts ist das Zimmer dunkel. Ein Mädchen greift nach einem kleinen weißen Quadrat an der Wand neben der Tür. Sie drückt es mit einem Finger herunter, und das Zimmer füllt sich mit hellem Licht. Sie drückt es wieder, und das Zimmer ist wieder dunkel. Was schaltet das Licht an und aus?",
+      "options": [
+        "Die Lampe",
+        "Der Lichtschalter",
+        "Die Glühbirne",
+        "Die Kerze"
+      ],
+      "answerIndex": 1,
+      "hint": "Es ist ein kleines Quadrat an der Wand neben der Tür.",
+      "icon": "celebration"
+    },
+    {
+      "id": 437,
+      "story": "Auf dem Schreibtisch steht ein hohes Licht mit einem runden Schirm. Am Abend schaltet Papa es ein, um sein Buch zu lesen. Sein weiches Licht fällt auf die Seiten, und die Wörter sind gut zu sehen. Wenn er fertig ist, schaltet er es aus und das Zimmer ist dunkel. Was beleuchtet die Seiten des Buches?",
+      "options": [
+        "Die Kerze",
+        "Die Sonne",
+        "Die Lampe",
+        "Die Taschenlampe"
+      ],
+      "answerIndex": 2,
+      "hint": "Sie steht auf dem Schreibtisch mit einem runden Schirm.",
+      "icon": "celebration"
+    },
+    {
+      "id": 438,
+      "story": "Im Wohnzimmer liegt ein weicher gemusterter Stoff auf dem Boden. Eines Tages rollt Mama ihn zusammen und trägt ihn nach draußen. Darunter ist der Boden staubig, und sie fegt ihn sauber. Dann rollt sie den Stoff wieder aus, und das Zimmer sieht neu aus. Was liegt auf dem Boden des Wohnzimmers?",
+      "options": [
+        "Der Vorhang",
+        "Die Decke",
+        "Das Handtuch",
+        "Der Teppich"
+      ],
+      "answerIndex": 3,
+      "hint": "Du rollst ihn zusammen, um den Boden darunter zu reinigen.",
+      "icon": "celebration"
+    },
+    {
+      "id": 439,
+      "story": "Auf dem Sofa liegt ein weicher quadratischer Sack voller Federn. Ein Junge nimmt ihn und legt ihn hinter seinen Rücken, um bequem zu sitzen. Später fällt er auf den Boden, und der Hund schläft den ganzen Nachmittag darauf. Was macht das Sitzen auf dem Sofa bequem?",
+      "options": [
+        "Das Kissen",
+        "Die Decke",
+        "Das Kopfkissen",
+        "Der Stuhl"
+      ],
+      "answerIndex": 0,
+      "hint": "Es ist weich, quadratisch und voller Federn.",
+      "icon": "celebration"
+    },
+    {
+      "id": 440,
+      "story": "An der Wand steht ein hoher Holzrahmen mit langen flachen Brettern. Mama stellt ihre Bücher auf die Bretter in ordentlichen Reihen. Eines Tages zieht der Junge ein Buch heraus, und drei weitere Bücher fallen auf den Boden. Was hält die Bücher in ordentlichen Reihen?",
+      "options": [
+        "Der Tisch",
+        "Das Bücherregal",
+        "Die Kiste",
+        "Die Schublade"
+      ],
+      "answerIndex": 1,
+      "hint": "Es hat lange flache Bretter für die Bücher.",
+      "icon": "celebration"
+    }
+  ]
+}

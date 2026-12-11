@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "jokes": [
+    {
+      "id": 121,
+      "joke": "La maestra preguntó quién rompió la ventana. Todos miraron el balón. El balón no dijo nada."
+    },
+    {
+      "id": 122,
+      "joke": "La mochila de mi hijo pesa tanto que necesita su propio asiento en el autobús."
+    },
+    {
+      "id": 123,
+      "joke": "Llevé los papeles del trabajo a casa. Salieron volando por la ventana y el viento terminó mi informe."
+    },
+    {
+      "id": 124,
+      "joke": "La impresora de la oficina se atascó otra vez. Todos nos quedamos mirándola como médicos alrededor de un paciente."
+    },
+    {
+      "id": 125,
+      "joke": "Mi compañero trae el almuerzo en una caja pequeña todos los días. Un día la abrió y estaba vacía. Se había comido el almuerzo por el camino."
+    },
+    {
+      "id": 126,
+      "joke": "Mi hija dice que el timbre de la escuela es el sonido más feliz del mundo, porque significa almuerzo."
+    },
+    {
+      "id": 127,
+      "joke": "Me olvidé el bolígrafo en la reunión. Pedí uno prestado, luego otro y luego otro. Ahora tengo tres bolígrafos prestados."
+    },
+    {
+      "id": 128,
+      "joke": "La maestra nos puso tarea un viernes. Mi hijo dice que la tarea del viernes es la más difícil, porque espera todo el fin de semana."
+    },
+    {
+      "id": 129,
+      "joke": "Mi hija dibujó nuestra casa más grande que su escuela, porque la casa es más importante."
+    },
+    {
+      "id": 130,
+      "joke": "Fui a la oficina de correos. La cola era tan larga que hice un amigo nuevo, conocí toda su vida e intercambiamos los números de teléfono."
+    }
+  ]
+}

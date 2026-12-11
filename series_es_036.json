@@ -1,0 +1,68 @@
+{
+  "series_id": "S036",
+  "language": "es",
+  "title": "La cascada escondida",
+  "type": "adventure",
+  "episodes": [
+    {
+      "episode": 1,
+      "id": "S036E01",
+      "title": "El sonido detrás de la colina",
+      "text": "Lily, Jack y el pequeño Max vivían en un pueblito al pie de una colina verde. Una tarde soleada, caminaron por el viejo sendero detrás de la colina. De repente, Lily se detuvo. «Escuchen», dijo. «¿Oyen agua?» Los niños escucharon. Muy lejos, suave y bajo, llegaba el sonido del agua que caía. Pero no había ningún río cerca del pueblo, y nadie había visto jamás una cascada allí. «Debe estar detrás de la colina», dijo Jack. Los ojos de Max se abrieron mucho. «¡Vamos a buscarla!», gritó. Pero el sol se ponía y sus madres los llamaron a casa. El sonido se quedó en sus oídos toda la noche."
+    },
+    {
+      "episode": 2,
+      "id": "S036E02",
+      "title": "El mapa viejo",
+      "text": "A la mañana siguiente, los tres amigos fueron a la biblioteca de la escuela. En un libro viejo sobre el pueblo, encontraron un mapa amarillo. En el mapa, detrás de la colina, alguien había dibujado una pequeña cascada azul. «¡Miren!», dijo Lily. «Alguien lo sabía hace mucho tiempo». El mapa mostraba un sendero entre los árboles altos, pasando una piedra grande con forma de silla. Jack copió el mapa en un papel. «Mañana lo seguiremos», dijo. Max guardó pan y manzanas en su bolsa. Pero esa noche cayó una lluvia fuerte sobre el pueblo, y el viejo sendero se volvió barro."
+    },
+    {
+      "episode": 3,
+      "id": "S036E03",
+      "title": "El árbol caído",
+      "text": "El sábado por la mañana, la lluvia había parado, y los tres amigos salieron con el mapa. Caminaron entre los árboles altos y encontraron la piedra grande con forma de silla. «¡Vamos por el buen camino!», gritó Jack. Pero justo después de la piedra, un árbol enorme había caído sobre el sendero. Sus ramas eran gruesas y sus raíces se levantaban como un muro. Los niños intentaron trepar por encima, pero la madera estaba mojada y resbalaba. Lily miró el mapa otra vez. «Debe haber otro camino alrededor», dijo. Pero los árboles eran espesos a ambos lados, y el sonido del agua seguía lejos."
+    },
+    {
+      "episode": 4,
+      "id": "S036E04",
+      "title": "Cruzando el arroyo",
+      "text": "Lily encontró un paso estrecho alrededor del árbol caído, entre dos rocas grandes. Los amigos se deslizaron por allí y siguieron caminando. Pronto llegaron a un arroyo pequeño. El agua era fría y clara, y corría rápida sobre piedras lisas. Jack pasó de piedra en piedra y llegó al otro lado. Lily lo siguió con cuidado. Pero el pequeño Max resbaló y metió el pie en el agua fría. «¡Estoy todo mojado!», se rio, y los demás también se rieron. En la otra orilla, vieron algo nuevo: huellas pequeñas en el barro suave. No eran huellas de una persona. Pero ¿de quién eran?"
+    },
+    {
+      "episode": 5,
+      "id": "S036E05",
+      "title": "Las huellas de la cabra",
+      "text": "Las huellas eran pequeñas y redondas, como los pies de una cabra. Los amigos las siguieron a lo largo del arroyo. El sendero subía y subía, y los árboles crecían más altos. El sonido del agua se hacía más fuerte a cada paso. Entonces oyeron un llanto triste y pequeño. Detrás de un arbusto había una cabrita blanca. Tenía la pata atrapada en una cuerda vieja enredada. «Pobrecita», dijo Lily. Se arrodilló y liberó la pata de la cabra con suavidad. La cabra se sacudió, los miró y corrió sendero arriba. «¡Conoce el camino!», gritó Max. «¡Sigan a la cabra!» Pero nubes oscuras se juntaban sobre la colina."
+    },
+    {
+      "episode": 6,
+      "id": "S036E06",
+      "title": "Llega la tormenta",
+      "text": "Los amigos siguieron a la cabra blanca por el sendero empinado. El sonido del agua estaba muy cerca ahora. Entonces el trueno rodó sobre la colina y empezó a llover. El sendero se volvió barro y las piedras resbalaban. «¡Debemos volver!», gritó Jack. «¡No es seguro!» Lily miró el cielo oscuro. Quería seguir, pero Jack tenía razón. Se dieron la vuelta y corrieron sendero abajo, mojados y con frío. La cabra había desaparecido entre los árboles. En casa, sus madres les dieron sopa caliente y ropa seca. «Estábamos tan cerca», dijo Max con tristeza. Pero Lily tenía una idea nueva."
+    },
+    {
+      "episode": 7,
+      "id": "S036E07",
+      "title": "La historia del abuelo",
+      "text": "Al día siguiente, Lily fue a ver a su abuelo. Era un anciano de pelo blanco que había vivido en el pueblo toda su vida. «Abuelo», preguntó, «¿viste alguna vez una cascada detrás de la colina?» El anciano sonrió. «Cuando yo era niño, oí el mismo sonido», dijo. «Mis amigos y yo la buscamos. Encontramos una roca alta y una cueva pequeña, pero la lluvia también nos mandó a casa». Le dio a Lily una cuerda vieja y una lamparita. «Lleva esto», dijo. «Y espera un día despejado». Lily corrió a casa con la cuerda y la lamparita. La cascada los estaba esperando."
+    },
+    {
+      "episode": 8,
+      "id": "S036E08",
+      "title": "Un puente de madera",
+      "text": "En una mañana clara y brillante, los tres amigos salieron otra vez. Esta vez llevaban la cuerda vieja, la lamparita y unas tablas de madera. En el arroyo, pusieron las tablas sobre las piedras y las ataron con la cuerda. «¡Ahora tenemos un puente!», dijo Jack con orgullo. El pequeño Max cruzó primero, seguro y seco. Subieron el sendero empinado, pasaron el árbol caído, pasaron el lugar donde habían encontrado a la cabra. El sonido del agua era más fuerte que nunca. Entonces llegaron a un muro de roca gris y alta. El sonido del agua venía de detrás. Pero ¿cómo podían pasar la roca?"
+    },
+    {
+      "episode": 9,
+      "id": "S036E09",
+      "title": "A través de la niebla",
+      "text": "Detrás de la roca alta, los amigos encontraron una grieta estrecha, apenas lo bastante ancha para un niño. Lily encendió la lamparita y pasó primero. Jack la siguió, y Max vino el último, agarrado de la mano de Lily. Dentro, el aire era fresco y el sonido del agua llenaba sus oídos. Caminaron despacio por la grieta oscura. Entonces, de repente, la niebla se abrió ante ellos. Salieron a la luz brillante del sol. Frente a ellos, en lo alto del acantilado verde, el agua blanca caía en una cortina brillante. ¡Era la cascada! Max se quedó sin aliento. Pero entonces Lily vio algo aún más maravilloso detrás del agua que caía."
+    },
+    {
+      "episode": 10,
+      "id": "S036E10",
+      "title": "La cueva detrás del agua",
+      "text": "Detrás del agua que caía, Lily vio una cueva pequeña. Los amigos caminaron con cuidado por la roca mojada y entraron. La cueva era seca y cálida, y en su pared alguien había dibujado figuras hace mucho tiempo: un sol, una cabra y una cascada. «La gente conocía este lugar», susurró Jack. «También era su secreto». Se sentaron en la cueva y comieron su pan y sus manzanas mientras la cascada cantaba fuera. Al día siguiente, mostraron el camino a todo el pueblo. El pueblo lo llamó la Cascada Escondida. Y cada verano desde entonces, los tres amigos vuelven a caminar el sendero, solo para oír cantar el agua."
+    }
+  ]
+}

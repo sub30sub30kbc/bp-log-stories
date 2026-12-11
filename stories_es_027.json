@@ -1,0 +1,135 @@
+{
+  "language": "es",
+  "stories": [
+    {
+      "id": 261,
+      "story": "Una niña deja su calcetín blanco en la hierba durante la noche. No llovió nada. Por la mañana, el calcetín está mojado por todas partes. La hierba también está mojada. ¿Qué mojó el calcetín?",
+      "options": [
+        "El rocío",
+        "La lluvia",
+        "El río",
+        "El perro"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué moja la hierba en una mañana fresca?",
+      "icon": "celebration"
+    },
+    {
+      "id": 262,
+      "story": "Una niña se ata una cinta roja en el pelo. El viento se la lleva y cae en un árbol. Un pájaro la recoge y se la lleva. El pájaro está construyendo algo en el árbol. ¿Qué hace el pájaro con la cinta?",
+      "options": [
+        "Se la come",
+        "La usa para su nido",
+        "Se la pone",
+        "La tira"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué está construyendo el pájaro en el árbol?",
+      "icon": "celebration"
+    },
+    {
+      "id": 263,
+      "story": "Un niño está junto a la gran fuente de la plaza. Tiene una moneda pequeña en la mano. Cierra los ojos, tira la moneda al agua y sonríe. ¿Qué hace el niño en la fuente?",
+      "options": [
+        "Compra una bebida",
+        "Se lava las manos",
+        "Pide un deseo",
+        "Da de comer a los peces"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué hace la gente cuando tira una moneda en una fuente?",
+      "icon": "celebration"
+    },
+    {
+      "id": 264,
+      "story": "Una niña se olvida de regar su planta durante una semana. Las hojas verdes se caen y se ven tristes. Le da a la planta un buen trago de agua. Por la tarde, las hojas se levantan de nuevo. ¿Qué hizo que la planta se levantara de nuevo?",
+      "options": [
+        "El sol",
+        "El viento",
+        "La música",
+        "El agua"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué necesitan las plantas sedientas?",
+      "icon": "celebration"
+    },
+    {
+      "id": 265,
+      "story": "Un niño sostiene un gran globo rojo en el jardín. El viento lo empuja contra un rosal. Hay una espina afilada en la rosa. ¡Pum! El globo desaparece. ¿Qué reventó el globo?",
+      "options": [
+        "Una espina",
+        "El sol",
+        "La lluvia",
+        "El viento"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué es afilado en una rosa?",
+      "icon": "celebration"
+    },
+    {
+      "id": 266,
+      "story": "Un niño coge una manzana roja del árbol y le da un mordisco. Dentro de la manzana, ve un agujerito y un gusanito blanco. El gusano se ha comido parte de la manzana. ¿Qué se comió parte de la manzana?",
+      "options": [
+        "Un pájaro",
+        "Un gusano",
+        "La lluvia",
+        "El sol"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué animalito vive dentro de las manzanas?",
+      "icon": "celebration"
+    },
+    {
+      "id": 267,
+      "story": "En el jardín, una fila de girasoles altos está junto a la valla. Por la mañana, todos miran hacia el este. Por la tarde, todos miran hacia el oeste. Siguen algo por el cielo todo el día. ¿Qué siguen los girasoles?",
+      "options": [
+        "La luna",
+        "El viento",
+        "El sol",
+        "La lluvia"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué cruza el cielo de este a oeste?",
+      "icon": "celebration"
+    },
+    {
+      "id": 268,
+      "story": "Un niño corre por el jardín bajo el sol. Algo corre con él, pero nunca hace ruido. Es oscuro y largo sobre la hierba. Por la noche, desaparece. ¿Qué corre con el niño bajo el sol?",
+      "options": [
+        "Su perro",
+        "Su amigo",
+        "Su cometa",
+        "Su sombra"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué desaparece en la oscuridad?",
+      "icon": "celebration"
+    },
+    {
+      "id": 269,
+      "story": "Una vaca camina despacio por el campo, comiendo hierba. Mientras camina, un suave sonido de campana la sigue. El sonido viene de una campana alrededor de su cuello. El granjero oye la campana y sabe dónde está. ¿Qué suena mientras camina la vaca?",
+      "options": [
+        "Su campana",
+        "Su cola",
+        "La puerta",
+        "El viento"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué cuelga de su cuello?",
+      "icon": "celebration"
+    },
+    {
+      "id": 270,
+      "story": "El jardinero recoge rosas rojas del rosal. Las rosas tienen espinas afiladas en los tallos. Lleva guantes gruesos en las manos para que las espinas no le hagan daño. ¿Qué protege sus manos de las espinas?",
+      "options": [
+        "Su sombrero",
+        "Sus guantes",
+        "Sus botas",
+        "Su bufanda"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué cubre sus manos?",
+      "icon": "celebration"
+    }
+  ]
+}

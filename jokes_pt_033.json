@@ -1,0 +1,45 @@
+{
+  "language": "pt",
+  "jokes": [
+    {
+      "id": 321,
+      "joke": "A bicicleta da minha filha tem rodinhas. Ela pedala tão rápido que as rodinhas pedem um descanso."
+    },
+    {
+      "id": 322,
+      "joke": "Usei luvas para abrir o congelador. O congelador estava mais frio do que o inverno lá fora."
+    },
+    {
+      "id": 323,
+      "joke": "Tentei pegar uma borboleta com uma rede. A borboleta voou em círculo e pousou na minha cabeça. A rede me pegou."
+    },
+    {
+      "id": 324,
+      "joke": "Meu gato dorme no cesto de roupa. Pus roupa limpa em cima dele. Agora a roupa cheira a gato, e o gato cheira a roupa limpa."
+    },
+    {
+      "id": 325,
+      "joke": "Meu filho perdeu um dente. Colocou o dente debaixo do travesseiro. De manhã, o dente tinha sumido e havia uma moeda. A fada dos dentes trabalha à noite."
+    },
+    {
+      "id": 326,
+      "joke": "Fiz pipoca em casa. Um grão saltou tão alto que bateu no teto. Chamamos ele de o corajoso."
+    },
+    {
+      "id": 327,
+      "joke": "O banco do ponto de ônibus está sempre molhado de manhã. Agora levo uma toalhinha. O banco e eu somos bons amigos."
+    },
+    {
+      "id": 328,
+      "joke": "A boneca da minha filha perdeu um braço. Ela fez um curativo com um band-aid e disse que a boneca agora é uma soldado corajosa."
+    },
+    {
+      "id": 329,
+      "joke": "Tentei aprender a tocar trompete. Os vizinhos também aprenderam, porque conseguiam ouvir cada nota."
+    },
+    {
+      "id": 330,
+      "joke": "O padeiro da padaria da esquina dá ao meu filho um pãozinho todas as manhãs. Meu filho acha que o padeiro é seu melhor amigo. O padeiro acha que meu filho é seu melhor cliente."
+    }
+  ]
+}

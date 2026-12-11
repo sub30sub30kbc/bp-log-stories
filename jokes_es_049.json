@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "jokes": [
+    {
+      "id": 481,
+      "joke": "La tabla de planchar se tambalea cuando plancho. Mi camisa se resbala, y plancho más la tabla que la camisa."
+    },
+    {
+      "id": 482,
+      "joke": "Barro el polvo hacia el recogedor, y el polvo vuelve a salir volando. Hacemos el mismo baile todos los días, el polvo y yo."
+    },
+    {
+      "id": 483,
+      "joke": "Colgué la ropa en el tendedero. El viento se llevó un calcetín, y ahora el calcetín está volando por encima de la ciudad."
+    },
+    {
+      "id": 484,
+      "joke": "El radiador está caliente por un lado y frío por el otro. No puede decidir si es verano o invierno."
+    },
+    {
+      "id": 485,
+      "joke": "Subo el termostato, y la habitación está demasiado caliente. Lo bajo, y la habitación está demasiado fría. El termostato y yo nunca estamos de acuerdo."
+    },
+    {
+      "id": 486,
+      "joke": "Las persianas de mi habitación están atascadas a la mitad. Tiro de la cuerda, suben. Tiro otra vez, bajan. Nunca se quedan donde yo quiero."
+    },
+    {
+      "id": 487,
+      "joke": "Corto el césped cada sábado, y vuelve a crecer el viernes. El césped y yo tenemos una reunión semanal, y el césped siempre gana."
+    },
+    {
+      "id": 488,
+      "joke": "Amontono las hojas con el rastrillo. El viento las devuelve por todo el jardín. El viento y yo rastrillamos las mismas hojas todo el día."
+    },
+    {
+      "id": 489,
+      "joke": "Mi carretilla tiene una rueda, y se tambalea. La empujo en línea recta, y va hacia la izquierda. Nunca vamos adonde yo quiero."
+    },
+    {
+      "id": 490,
+      "joke": "Construí una casita para pájaros en el jardín. Ningún pájaro se mudó en todo un año. Luego vino un pájaro, miró dentro y se fue volando."
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "language": "fr",
+  "stories": [
+    {
+      "id": 21,
+      "story": "Mon oncle arrose le jardin chaque soir. Il parle aux tomates pendant qu'il les arrose. Les tomates deviennent très grosses. Pourquoi les tomates deviennent-elles si grosses ?",
+      "options": [
+        "Elles aiment les histoires",
+        "Elles boivent beaucoup",
+        "Elles aiment l'eau",
+        "Elles aiment le soleil"
+      ],
+      "answerIndex": 0,
+      "hint": "Que fait mon oncle pendant qu'il les arrose ?",
+      "icon": "grass"
+    },
+    {
+      "id": 22,
+      "story": "La cloche de l'école a sonné et les enfants sont sortis en courant comme une rivière. Un garçon marchait lentement. Sa maîtresse lui a demandé pourquoi. Qu'a dit le garçon ?",
+      "options": [
+        "Il est fatigué",
+        "Il a perdu ses chaussures",
+        "Il aime marcher",
+        "Il garde ses jambes pour le retour"
+      ],
+      "answerIndex": 3,
+      "hint": "Quand veut-il courir ?",
+      "icon": "school"
+    },
+    {
+      "id": 23,
+      "story": "Dans le train de nuit, un vieil homme a partagé son pain avec un étranger. L'étranger a partagé son thé. Ils ont parlé jusqu'au matin. Qu'ont partagé les deux hommes ?",
+      "options": [
+        "De l'argent",
+        "Du pain et du thé",
+        "Des billets",
+        "Des places"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce que chaque homme a donné à l'autre ?",
+      "icon": "train"
+    },
+    {
+      "id": 24,
+      "story": "La grenouille était assise sur la même pierre chaque jour. Les enfants l'appelaient le roi de l'étang. Un jour, une deuxième grenouille est arrivée et s'est assise sur la même pierre. Combien de rois l'étang a-t-il maintenant ?",
+      "options": [
+        "Deux",
+        "Un",
+        "Trois",
+        "Aucun"
+      ],
+      "answerIndex": 0,
+      "hint": "Compte les grenouilles sur la pierre.",
+      "icon": "water"
+    },
+    {
+      "id": 25,
+      "story": "En hiver, ma mère tricote un manteau pour le chien. Le chien le porte fièrement. Les voisins rient, mais le chien s'en moque. Pourquoi le chien s'en moque-t-il ?",
+      "options": [
+        "Il aime la couleur",
+        "Il aime les voisins",
+        "Il a chaud",
+        "Il dort"
+      ],
+      "answerIndex": 2,
+      "hint": "Que fait le manteau pour lui ?",
+      "icon": "ac_unit"
+    },
+    {
+      "id": 26,
+      "story": "L'horloge de la cuisine s'est arrêtée à trois heures et demie. Mon père ne l'a jamais réparée. Il dit qu'elle a raison deux fois par jour. Quand l'horloge arrêtée a-t-elle raison ?",
+      "options": [
+        "Jamais",
+        "Deux fois par jour",
+        "Une fois par semaine",
+        "Seulement le matin"
+      ],
+      "answerIndex": 1,
+      "hint": "Combien de fois les aiguilles indiquent-elles la bonne heure ?",
+      "icon": "schedule"
+    },
+    {
+      "id": 27,
+      "story": "Deux enfants ont ouvert un stand de limonade dans notre rue. Ils ont vendu un verre pendant toute la matinée. Ils ont bu le reste eux-mêmes. Qu'est-il arrivé à la limonade ?",
+      "options": [
+        "Ils l'ont bue",
+        "Ils ont tout vendu",
+        "Ils l'ont donnée",
+        "Elle est tombée"
+      ],
+      "answerIndex": 0,
+      "hint": "Qui a bu le reste ?",
+      "icon": "store"
+    },
+    {
+      "id": 28,
+      "story": "Un pigeon se pose sur la statue de la place chaque jour. La statue ne bouge jamais. Le pigeon pense que la statue est son meilleur ami. Que pense le pigeon que la statue est ?",
+      "options": [
+        "Son dîner",
+        "Son nid",
+        "Son ennemi",
+        "Son meilleur ami"
+      ],
+      "answerIndex": 3,
+      "hint": "Qui ne quitte jamais la place ?",
+      "icon": "account_balance"
+    },
+    {
+      "id": 29,
+      "story": "Mon petit frère cache ses chaussettes sous son lit chaque soir. Ce matin, il manque une chaussette. Le chien dort sur le lit et une chaussette dépasse sous sa patte. Où est la chaussette perdue ?",
+      "options": [
+        "Dans la machine à laver",
+        "Sous la patte du chien",
+        "Dans le jardin",
+        "Dans le tiroir"
+      ],
+      "answerIndex": 1,
+      "hint": "Regarde où dort le chien.",
+      "icon": "bed"
+    },
+    {
+      "id": 30,
+      "story": "La chèvre du fermier s'est échappée dans le jardin et a mangé toute la laitue. Le fermier a ri. Le lendemain, la chèvre est revenue, en regardant le carré de carottes. Pourquoi la chèvre est-elle revenue ?",
+      "options": [
+        "Pour la laitue",
+        "Pour les carottes",
+        "Pour le fermier",
+        "Pour la clôture"
+      ],
+      "answerIndex": 1,
+      "hint": "Que regardait la chèvre ?",
+      "icon": "park"
+    }
+  ]
+}

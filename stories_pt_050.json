@@ -1,0 +1,135 @@
+{
+  "language": "pt",
+  "stories": [
+    {
+      "id": 491,
+      "story": "Na festa, um menino segura um fio fino. Na ponta do fio flutua uma bola grande e redonda cheia de ar. Sobe e desce, e o menino tem de a segurar com força, ou ela voará. O que flutua na ponta do fio?",
+      "options": [
+        "O papagaio",
+        "A bandeira",
+        "O balão",
+        "A bola"
+      ],
+      "answerIndex": 2,
+      "hint": "Está cheio de ar e flutua para cima.",
+      "icon": "celebration"
+    },
+    {
+      "id": 492,
+      "story": "Na cama está um urso macio e castanho com orelhas redondas e uma fita vermelha. Uma menina pequena abraça-o todas as noites antes de dormir. Quando está triste, aperta-o com força, e sente-se melhor. O que abraça a menina todas as noites?",
+      "options": [
+        "A boneca",
+        "O travesseiro",
+        "A manta",
+        "O ursinho de peluche"
+      ],
+      "answerIndex": 3,
+      "hint": "É macio e castanho, com orelhas redondas.",
+      "icon": "celebration"
+    },
+    {
+      "id": 493,
+      "story": "No canto do quarto está uma casinha com quartos pequenos. Lá dentro há cadeirinhas, uma mesinha e uma caminha. Uma menina move as suas bonequinhas de quarto em quarto e inventa histórias. O que é a casinha?",
+      "options": [
+        "A casinha de bonecas",
+        "A loja de brinquedos",
+        "A caixa",
+        "O armário"
+      ],
+      "answerIndex": 0,
+      "hint": "Tem quartos pequenos com cadeirinhas e uma caminha.",
+      "icon": "celebration"
+    },
+    {
+      "id": 494,
+      "story": "No chão, um menino constrói uma via comprida com peças curvas. Uma maquinazinha com três carruagens corre pela via, deitando fumo e apitando. O menino vê-a andar às voltas. O que corre pela via?",
+      "options": [
+        "O carro",
+        "O comboio de brincar",
+        "O autocarro",
+        "A bicicleta"
+      ],
+      "answerIndex": 1,
+      "hint": "É uma maquinazinha com três carruagens.",
+      "icon": "directions_car"
+    },
+    {
+      "id": 495,
+      "story": "Na prateleira está um homenzinho de metal com luzes a piscar. Quando o menino carrega num botão, o homenzinho anda para a frente e diz olá com uma voz engraçada. O menino ri-se e carrega no botão outra vez. O que anda e fala quando carregas no seu botão?",
+      "options": [
+        "A boneca",
+        "O carro",
+        "O robô de brincar",
+        "O telefone"
+      ],
+      "answerIndex": 2,
+      "hint": "É um homenzinho de metal com luzes a piscar.",
+      "icon": "directions_car"
+    },
+    {
+      "id": 496,
+      "story": "Um menino segura um brinquedo redondo numa corda. Atira-o para baixo, e ele gira na ponta da corda. Com um movimento do pulso, ele volta para a sua mão. Ele faz isso sem parar. O que gira na ponta da corda?",
+      "options": [
+        "A bola",
+        "O pião",
+        "O papagaio",
+        "O ioiô"
+      ],
+      "answerIndex": 3,
+      "hint": "Atiras-o para baixo, e ele volta para a tua mão.",
+      "icon": "celebration"
+    },
+    {
+      "id": 497,
+      "story": "No jardim, uma menina mergulha um aro pequeno num pau em água com sabão. Sopra suavemente pelo aro, e grandes bolhas brilhantes flutuam no ar. As bolhas brilham com todas as cores do arco-íris. O que faz as bolhas brilhantes?",
+      "options": [
+        "A varinha de bolhas",
+        "A palhinha",
+        "O sabão",
+        "O balão"
+      ],
+      "answerIndex": 0,
+      "hint": "Mergulhas o seu aro em água com sabão e sopras.",
+      "icon": "celebration"
+    },
+    {
+      "id": 498,
+      "story": "No jardim, as flores estão secas e sedentas. Uma menina leva um regador de metal com um bico comprido e deita água suave sobre as flores. As flores bebem a água, e as suas folhas brilham. O que deita água sobre as flores?",
+      "options": [
+        "A mangueira",
+        "O regador",
+        "O balde",
+        "A torneira"
+      ],
+      "answerIndex": 1,
+      "hint": "Tem um bico comprido para deitar água suave.",
+      "icon": "celebration"
+    },
+    {
+      "id": 499,
+      "story": "No jardim, o pai carrega folhas secas numa bandeja funda de metal com uma roda e duas pegas. Empurra-a até ao fundo do jardim e despeja as folhas. O que leva as folhas até ao fundo do jardim?",
+      "options": [
+        "O carrinho",
+        "O cesto",
+        "O carrinho de mão",
+        "A caixa"
+      ],
+      "answerIndex": 2,
+      "hint": "Tem uma roda e duas pegas.",
+      "icon": "directions_car"
+    },
+    {
+      "id": 500,
+      "story": "No jardim está pendurada uma casinha pequena de madeira cheia de sementes. Os passarinhos voam para ela todas as manhãs e bicam as sementes. A menina enche-a outra vez quando está vazia, e os pássaros cantam uma canção alegre. O que guarda as sementes para os pássaros?",
+      "options": [
+        "O ninho",
+        "A gaiola",
+        "A tigela",
+        "O comedouro de pássaros"
+      ],
+      "answerIndex": 3,
+      "hint": "Os passarinhos voam para ele todas as manhãs por sementes.",
+      "icon": "celebration"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "language": "de",
+  "stories": [
+    {
+      "id": 111,
+      "story": "Ein Mädchen lernt, ihre Schnürsenkel zu binden. Sie macht zwei Schlaufen, bindet sie zu einer Schleife und zieht sie fest. Jetzt bleiben ihre Schuhe den ganzen Tag an ihren Füßen. Was bindet das Mädchen?",
+      "options": [
+        "Ihre Haare",
+        "Ihr Kleid",
+        "Ihre Tasche",
+        "Ihre Schnürsenkel"
+      ],
+      "answerIndex": 3,
+      "hint": "Was hält ihre Schuhe an?",
+      "icon": "celebration"
+    },
+    {
+      "id": 112,
+      "story": "Der Großvater erzählt eine Geschichte am warmen Feuer. Die Kinder sitzen nah dabei und hören leise zu. Das Feuer knistert leise, während die Geschichte weitergeht. Was machen die Kinder am Feuer?",
+      "options": [
+        "Sie spielen Ball",
+        "Sie hören eine Geschichte",
+        "Sie essen Eis",
+        "Sie schlafen im Garten"
+      ],
+      "answerIndex": 1,
+      "hint": "Was erzählt der Großvater?",
+      "icon": "celebration"
+    },
+    {
+      "id": 113,
+      "story": "Ein Junge trägt einen gelben Regenmantel und starke Stiefel. Er springt in die Pfützen und spritzt das Wasser hoch. Seine Kleidung bleibt trocken und er lacht. Was hält den Jungen im Regen trocken?",
+      "options": [
+        "Sein Hut",
+        "Seine Handschuhe",
+        "Sein Regenmantel",
+        "Sein Schal"
+      ],
+      "answerIndex": 2,
+      "hint": "Was ist gelb und hält den Regen ab?",
+      "icon": "celebration"
+    },
+    {
+      "id": 114,
+      "story": "Der Wind weht stark und dreht den Regenschirm um. Der Vater dreht ihn wieder richtig herum und hält ihn fest. Sie gehen zusammen nach Hause und bleiben trocken. Was hat der Wind mit dem Regenschirm gemacht?",
+      "options": [
+        "Er hat ihn umgedreht",
+        "Er hat ihn wegfliegen lassen",
+        "Er hat ihn mit Wasser gefüllt",
+        "Er hat ihn rot gemacht"
+      ],
+      "answerIndex": 0,
+      "hint": "Welche Form hat der Wind gemacht?",
+      "icon": "celebration"
+    },
+    {
+      "id": 115,
+      "story": "Die Sonne geht tief am Himmel unter. Die Schatten der Kinder werden lang auf dem Gras. Sie jagen ihre Schatten lachend durch den Garten. Wann werden ihre Schatten lang?",
+      "options": [
+        "Am Mittag",
+        "Um Mitternacht",
+        "Am Morgen",
+        "Am Abend"
+      ],
+      "answerIndex": 3,
+      "hint": "Wann geht die Sonne unter?",
+      "icon": "celebration"
+    },
+    {
+      "id": 116,
+      "story": "Ein Frosch springt mit einem großen Platsch in den Teich. Wellen breiten sich in weiten Kreisen über das Wasser aus. Der Frosch schwimmt ans andere Ufer. Was breitet sich über das Wasser aus?",
+      "options": [
+        "Blätter",
+        "Wellen",
+        "Steine",
+        "Wolken"
+      ],
+      "answerIndex": 1,
+      "hint": "Was folgt auf einen Platsch?",
+      "icon": "celebration"
+    },
+    {
+      "id": 117,
+      "story": "Eine Schildkröte läuft sehr langsam durch den Garten. Endlich erreicht sie das Salatbeet und frisst fröhlich ein grünes Blatt. Sie hat überhaupt keine Eile. Was frisst die Schildkröte?",
+      "options": [
+        "Karotten",
+        "Äpfel",
+        "Salat",
+        "Brot"
+      ],
+      "answerIndex": 2,
+      "hint": "Was wächst im Beet?",
+      "icon": "celebration"
+    },
+    {
+      "id": 118,
+      "story": "Ein Kaninchen sitzt im Gras und hört ein leises Rascheln. Seine langen Ohren zucken, und es hüpft schnell in die Büsche. Was sagt dem Kaninchen, dass etwas in der Nähe ist?",
+      "options": [
+        "Seine Ohren",
+        "Sein Schwanz",
+        "Seine Pfoten",
+        "Seine Schnurrhaare"
+      ],
+      "answerIndex": 0,
+      "hint": "Was hat gezuckt?",
+      "icon": "celebration"
+    },
+    {
+      "id": 119,
+      "story": "Eine Eule ruft nachts im dunklen Baum. Die kleinen Mäuse hören den Ruf und verstecken sich unter den trockenen Blättern. Sie bleiben bis zum Morgen ganz still. Warum verstecken sich die Mäuse?",
+      "options": [
+        "Sie hören den Regen",
+        "Sie hören den Hund",
+        "Sie hören die Glocke",
+        "Sie hören die Eule"
+      ],
+      "answerIndex": 3,
+      "hint": "Wer ruft nachts?",
+      "icon": "celebration"
+    },
+    {
+      "id": 120,
+      "story": "Der Schäferhund läuft auf dem Feld um die Schafe herum. Er führt sie sanft durch das Tor in den Pferch. Der Bauer schließt das Tor und die Schafe sind sicher. Wer führt die Schafe in den Pferch?",
+      "options": [
+        "Die Katze",
+        "Der Schäferhund",
+        "Die Ziege",
+        "Das Pferd"
+      ],
+      "answerIndex": 1,
+      "hint": "Wer läuft um die Schafe herum?",
+      "icon": "celebration"
+    }
+  ]
+}

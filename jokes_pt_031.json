@@ -1,0 +1,45 @@
+{
+  "language": "pt",
+  "jokes": [
+    {
+      "id": 301,
+      "joke": "Os meus auscultadores ficam emaranhados no bolso. Tiro-os e estão atados com um nó. O meu bolso é um marinheiro."
+    },
+    {
+      "id": 302,
+      "joke": "Uso um relógio que para quando corro. Gosta de descansar enquanto eu faço exercício."
+    },
+    {
+      "id": 303,
+      "joke": "O meu calendário de parede ainda está em janeiro. Vivo em janeiro o ano todo. É um mês muito comprido."
+    },
+    {
+      "id": 304,
+      "joke": "Carrego no botão de adiar cinco vezes todas as manhãs. O meu despertador e eu temos um acordo: ele acorda-me e eu ignoro-o."
+    },
+    {
+      "id": 305,
+      "joke": "O meu tapete da porta diz \"Bem-vindos\". O gato dorme em cima dele o dia todo, por isso agora diz \"Bem-vindos\" em gato."
+    },
+    {
+      "id": 306,
+      "joke": "As nossas escadas rangem à noite. Avisam-nos quando alguém vai às escondidas para a cozinha."
+    },
+    {
+      "id": 307,
+      "joke": "Lavei as janelas. Agora vejo o jardim com clareza, e o jardim pode ver-me a mim."
+    },
+    {
+      "id": 308,
+      "joke": "A cascata nunca para de falar. Está a contar a mesma história há mil anos."
+    },
+    {
+      "id": 309,
+      "joke": "O nevoeiro chegou de manhã. Não conseguia ver o jardim, a estrada nem a casa do vizinho. O nevoeiro levou a cidade inteira a passear."
+    },
+    {
+      "id": 310,
+      "joke": "A geada pintou as janelas de branco. Desenhei uma carinha na geada, e o sol derreteu-a antes do almoço."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "language": "pt",
+  "jokes": [
+    {
+      "id": 241,
+      "joke": "Experimentei uma jaqueta na loja. Ela serviu tão bem que esqueci que ainda estava vestindo ela quando saí."
+    },
+    {
+      "id": 242,
+      "joke": "O carrinho do supermercado tem uma rodinha que vai por conta própria. Eu empurro reto, e ele vira à esquerda. Brigamos toda semana."
+    },
+    {
+      "id": 243,
+      "joke": "O verdureiro arruma as maçãs dele numa pirâmide alta. Todo dia, uma maçã rola e cai, e ele pega ela como um malabarista."
+    },
+    {
+      "id": 244,
+      "joke": "O banco tem uma fila que anda tão devagar que terminei meu livro enquanto esperava. O livro era sobre paciência."
+    },
+    {
+      "id": 245,
+      "joke": "No ponto de ônibus, um senhor idoso alimenta os pardais todas as manhãs. Os pardais esperam por ele como se ele fosse o ônibus deles."
+    },
+    {
+      "id": 246,
+      "joke": "O bonde toca a campainha em cada esquina. A campainha cumprimenta a rua inteira, e a rua cumprimenta de volta."
+    },
+    {
+      "id": 247,
+      "joke": "No aeroporto, os aviões fazem fila como pássaros grandes esperando a vez de voar. O avião menor vai primeiro, porque é o mais animado."
+    },
+    {
+      "id": 248,
+      "joke": "O hotel nos deu um quarto no último andar. Da janela, a cidade inteira parecia uma cidade de brinquedo."
+    },
+    {
+      "id": 249,
+      "joke": "O restaurante tem um cardápio tão comprido que leva dez minutos para ler. Quando escolhemos, já estamos com fome suficiente para comer o cardápio."
+    },
+    {
+      "id": 250,
+      "joke": "O café é tão pequeno que só cabem quatro pessoas dentro. A quinta pessoa espera do lado de fora e sente o cheiro do café."
+    }
+  ]
+}

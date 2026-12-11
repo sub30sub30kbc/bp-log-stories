@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "jokes": [
+    {
+      "id": 281,
+      "joke": "La cebra tiene rayas blancas y negras. Nadie sabe si es un caballo blanco con rayas negras o un caballo negro con rayas blancas. La cebra lo sabe, pero no lo dice."
+    },
+    {
+      "id": 282,
+      "joke": "El canguro salta a todas partes. Nunca camina y nunca corre. Saltar es su única forma de moverse, y le gusta."
+    },
+    {
+      "id": 283,
+      "joke": "El panda come bambú todo el día. Se sienta, come, se da la vuelta y come otra vez. Es el trabajo más tranquilo del zoológico."
+    },
+    {
+      "id": 284,
+      "joke": "El pulpo tiene ocho brazos. Puede abrir frascos, sostener tazas y saludar a todo el mundo al mismo tiempo."
+    },
+    {
+      "id": 285,
+      "joke": "La estrella de mar está tumbada en la arena todo el día. Tiene cinco brazos y ninguna preocupación."
+    },
+    {
+      "id": 286,
+      "joke": "El caballito de mar nada de pie. Es el único pez que parece estar haciendo cola."
+    },
+    {
+      "id": 287,
+      "joke": "Mi tostadora quema un lado de cada rebanada. Cree que el pan debería tener bronceado."
+    },
+    {
+      "id": 288,
+      "joke": "Mi tetera silba cuando el agua está lista. Suena como un tren pequeño saliendo de la cocina."
+    },
+    {
+      "id": 289,
+      "joke": "Mi microondas pita cuando la comida está lista, y vuelve a pitar si lo ignoro. Es el único de la casa que me lo recuerda dos veces."
+    },
+    {
+      "id": 290,
+      "joke": "Mi batidora hace tanto ruido que los vecinos creen que estoy taladrando un agujero en la cocina."
+    }
+  ]
+}

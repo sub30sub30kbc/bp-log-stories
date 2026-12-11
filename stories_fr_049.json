@@ -1,0 +1,135 @@
+{
+  "language": "fr",
+  "stories": [
+    {
+      "id": 481,
+      "story": "Sur la route, il y a de larges bandes blanches peintes sur le sol. Quand les enfants veulent traverser, les voitures s'arrêtent, et les enfants marchent sur les bandes en sécurité. Maman leur tient la main. Sur quoi les enfants marchent-ils pour traverser en sécurité ?",
+      "options": [
+        "Le passage piéton",
+        "Le pont",
+        "Le trottoir",
+        "Le chemin"
+      ],
+      "answerIndex": 0,
+      "hint": "Ce sont de larges bandes blanches peintes sur la route.",
+      "icon": "celebration"
+    },
+    {
+      "id": 482,
+      "story": "Un garçon se tient sur une planche plate avec quatre petites roues. Il pousse avec un pied, et la planche roule sur le chemin. Il saute, et la planche saute avec lui. Qu'est-ce qui roule sur le chemin sous ses pieds ?",
+      "options": [
+        "Le vélo",
+        "La planche à roulettes",
+        "La trottinette",
+        "Les patins à roulettes"
+      ],
+      "answerIndex": 1,
+      "hint": "C'est une planche plate avec quatre petites roues.",
+      "icon": "celebration"
+    },
+    {
+      "id": 483,
+      "story": "Une fille met des bottes avec quatre roues à chaque pied. Elle s'élance et glisse dans le parc, vite et doucement. Elle porte un casque, et elle rit en allant. Qu'est-ce qui a quatre roues à chaque pied ?",
+      "options": [
+        "Les chaussures",
+        "Les bottes",
+        "Les patins à roulettes",
+        "Le vélo"
+      ],
+      "answerIndex": 2,
+      "hint": "Tu les portes aux pieds pour glisser vite.",
+      "icon": "celebration"
+    },
+    {
+      "id": 484,
+      "story": "Dans la cour, une fille tient une longue corde avec une poignée à chaque bout. Elle balance la corde au-dessus de sa tête et saute par-dessus, encore et encore. Un, deux, trois, elle compte en sautant. Par-dessus quoi saute-t-elle ?",
+      "options": [
+        "La balançoire",
+        "Le ballon",
+        "Le cerceau",
+        "La corde à sauter"
+      ],
+      "answerIndex": 3,
+      "hint": "Tu la balances au-dessus de ta tête et tu sautes par-dessus.",
+      "icon": "celebration"
+    },
+    {
+      "id": 485,
+      "story": "Une fille met un grand cerceau rond autour de sa taille. Elle bouge ses hanches, et le cerceau tourne sans arrêt sans tomber. Ses amies applaudissent et comptent combien de temps elle le garde. Qu'est-ce qui tourne autour de sa taille ?",
+      "options": [
+        "Le cerceau",
+        "La corde",
+        "La ceinture",
+        "Le ballon"
+      ],
+      "answerIndex": 0,
+      "hint": "C'est un grand cerceau rond qui tourne autour de ta taille.",
+      "icon": "celebration"
+    },
+    {
+      "id": 486,
+      "story": "Dans la cour, deux garçons jouent avec de petites billes de verre. Un garçon fait rouler sa bille, et elle heurte la bille de l'autre garçon. Les billes se heurtent et roulent. Le garçon qui touche le plus de billes gagne. Que sont les petites billes de verre ?",
+      "options": [
+        "Les pierres",
+        "Les billes",
+        "Les perles",
+        "Les boutons"
+      ],
+      "answerIndex": 1,
+      "hint": "Ce sont de petites billes de verre qui se heurtent.",
+      "icon": "celebration"
+    },
+    {
+      "id": 487,
+      "story": "Sur la table, un garçon aligne de petits rectangles noirs avec des points blancs. Il pousse le premier, et ils tombent tous, l'un après l'autre, clic, clic, clic. Qu'est-ce qui est tombé l'un après l'autre ?",
+      "options": [
+        "Les cartes",
+        "Les cubes",
+        "Les dominos",
+        "Les livres"
+      ],
+      "answerIndex": 2,
+      "hint": "Ce sont de petits rectangles noirs avec des points blancs.",
+      "icon": "celebration"
+    },
+    {
+      "id": 488,
+      "story": "Quatre amis s'assoient à une table avec un paquet de fines cartes en papier. Chaque carte a un numéro ou une image : un roi, une reine ou un valet. À tour de rôle, ils posent des cartes, et celui qui a le plus de points gagne. Avec quoi jouent-ils ?",
+      "options": [
+        "Le plateau",
+        "Les dés",
+        "Les pièces",
+        "Les cartes à jouer"
+      ],
+      "answerIndex": 3,
+      "hint": "Chacune a un numéro ou une image dessus.",
+      "icon": "directions_car"
+    },
+    {
+      "id": 489,
+      "story": "Sur une table se trouve un plateau carré avec des cases noires et blanches. Deux joueurs déplacent de petites pièces : un roi, une reine et des petits chevaux. Le joueur qui prend le roi de l'autre gagne la partie. Qu'est-ce qui a des cases noires et blanches ?",
+      "options": [
+        "L'échiquier",
+        "La table",
+        "Le livre",
+        "Le sol"
+      ],
+      "answerIndex": 0,
+      "hint": "Ses pièces sont un roi, une reine et des petits chevaux.",
+      "icon": "directions_car"
+    },
+    {
+      "id": 490,
+      "story": "Sur la table se trouvent des centaines de petites pièces aux formes étranges. Une fille les retourne, une par une, et les assemble. Peu à peu, une image de château apparaît. Qu'est-ce qu'elle assemble ?",
+      "options": [
+        "Une peinture",
+        "Le puzzle",
+        "Une affiche",
+        "Un livre"
+      ],
+      "answerIndex": 1,
+      "hint": "Il a des centaines de petites pièces qui s'assemblent.",
+      "icon": "celebration"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "language": "es",
+  "stories": [
+    {
+      "id": 291,
+      "story": "Mamá dobla la ropa limpia y la pone en una pila ordenada sobre la cama. El gato salta y se acurruca encima de la ropa caliente. Ronronea suave y se duerme. ¿Dónde duerme el gato?",
+      "options": [
+        "En el jardín",
+        "En el tejado",
+        "Sobre la ropa limpia",
+        "Debajo de la mesa"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué está caliente y suave después del lavado?",
+      "icon": "celebration"
+    },
+    {
+      "id": 292,
+      "story": "Por la noche, una niña mira por la ventana al jardín oscuro. Ve dos lucecitas verdes que brillan en la oscuridad. Es el gato, mirándola desde la hierba. ¿Qué brilla verde en el jardín oscuro?",
+      "options": [
+        "La luna",
+        "La lámpara",
+        "Las estrellas",
+        "Los ojos del gato"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué brilla cuando el gato te mira?",
+      "icon": "celebration"
+    },
+    {
+      "id": 293,
+      "story": "A principios de primavera, las flores amarillas se abren en el jardín. Crecen de bulbos que durmieron en la tierra todo el invierno. El jardín está lleno de trompetas amarillas. Los niños recogen algunas para Mamá. ¿Qué flores amarillas florecen en primavera?",
+      "options": [
+        "Narcisos",
+        "Rosas",
+        "Tulipanes",
+        "Girasoles"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué flores amarillas llegan primero en primavera?",
+      "icon": "celebration"
+    },
+    {
+      "id": 294,
+      "story": "Mamá cultiva una planta verde en una maceta en el alféizar de la cocina. Recoge sus hojas y las pone en el té. El té huele fresco y frío. La planta hace que toda la cocina huela muy bien. ¿Qué planta cultiva Mamá?",
+      "options": [
+        "Rosas",
+        "Menta",
+        "Lavanda",
+        "Hierba"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué huele fresco en la cocina?",
+      "icon": "celebration"
+    },
+    {
+      "id": 295,
+      "story": "Un niño pasea a su perro en el parque. El perro ve una ardilla y corre tras ella. La correa se enreda una y otra vez alrededor de un árbol, y el perro no puede correr más. El niño desenreda la correa y vuelven a casa. ¿Qué impidió que el perro corriera?",
+      "options": [
+        "La valla",
+        "La lluvia",
+        "La correa enredada en el árbol",
+        "La puerta"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué se enredó alrededor del árbol?",
+      "icon": "waves"
+    },
+    {
+      "id": 296,
+      "story": "Mamá cuelga un cuadro nuevo en la pared. Da un paso atrás para mirarlo. Un lado está más alto que el otro. Lo mueve un poco hasta que se ve bien. ¿Cómo cuelga el cuadro al principio?",
+      "options": [
+        "Derecho",
+        "Demasiado grande",
+        "Boca abajo",
+        "Torcido"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué lado está más alto?",
+      "icon": "celebration"
+    },
+    {
+      "id": 297,
+      "story": "Empieza a llover en la granja. Las gallinas del corral corren rápido bajo el techo del granero. Se quedan allí, secas y seguras, hasta que para la lluvia. Luego salen de nuevo. ¿Adónde van las gallinas cuando llueve?",
+      "options": [
+        "Corren bajo el techo del granero",
+        "Nadan en el estanque",
+        "Salen volando",
+        "Cantan bajo la lluvia"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Dónde hay un lugar seco con lluvia?",
+      "icon": "celebration"
+    },
+    {
+      "id": 298,
+      "story": "Un niño pequeño bebe su leche con una pajita. Sopla por la pajita en lugar de beber. Suben burbujas en la leche, y la leche se derrama por encima del vaso. Su madre se ríe. ¿Qué sube en la leche?",
+      "options": [
+        "Cubitos de hielo",
+        "Burbujas",
+        "Azúcar",
+        "Piedras"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué sale de la pajita?",
+      "icon": "celebration"
+    },
+    {
+      "id": 299,
+      "story": "Un perro ve a otro perro en el espejo grande de la pared. Ladra al otro perro, y el otro perro le ladra también. Mueve la cola, y el otro perro mueve la cola también. ¿Quién es el otro perro del espejo?",
+      "options": [
+        "Un gato",
+        "Un pájaro",
+        "Su propio reflejo",
+        "El cartero"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Quién está en el espejo?",
+      "icon": "celebration"
+    },
+    {
+      "id": 300,
+      "story": "Mamá hace una ensalada de frutas en un tazón grande. Pone manzanas, plátanos, naranjas y uvas. Los niños se comen primero todas las uvas pequeñas y redondas, porque son las que más les gustan. ¿Qué se comen primero los niños?",
+      "options": [
+        "Las manzanas",
+        "Los plátanos",
+        "Las naranjas",
+        "Las uvas"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué fruta pequeña y redonda eligen primero?",
+      "icon": "celebration"
+    }
+  ]
+}

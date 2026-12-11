@@ -1,0 +1,45 @@
+{
+  "language": "de",
+  "jokes": [
+    {
+      "id": 1,
+      "joke": "Meine Katze saß auf meinem Laptop und schrieb eine lange E-Mail. Ich habe sie trotzdem abgeschickt. Mein Chef antwortete: „Das ist der beste Bericht, den du je geschrieben hast.\""
+    },
+    {
+      "id": 2,
+      "joke": "Ich sagte meinem Hund, dass wir spazieren gehen. Er brachte mir seine Leine, meine Schuhe und den Hund vom Nachbarn."
+    },
+    {
+      "id": 3,
+      "joke": "Meine Großmutter wollte mich per Video anrufen. Aus Versehen rief sie den Toaster an. Das Toastbrot freute sich sehr, sie zu sehen."
+    },
+    {
+      "id": 4,
+      "joke": "Ich kaufte eine Pflanze, damit mein Zuhause lebendig aussieht. Die Pflanze starb. Jetzt sieht mein Zuhause ehrlich aus."
+    },
+    {
+      "id": 5,
+      "joke": "Mein Hahn kräht jeden Tag um 5 Uhr morgens. Ich fragte ihn, warum. Er sagte, er mag es, den Tag vor dem Wecker zu beginnen."
+    },
+    {
+      "id": 6,
+      "joke": "Ich versteckte Schokolade im obersten Regal, damit die Kinder sie nicht finden. Jetzt kann ich sie auch nicht erreichen. Die Schokolade hat gewonnen."
+    },
+    {
+      "id": 7,
+      "joke": "Unser Papagei lernte, „Hallo\" zu sagen. Jetzt sagt er es zum Postboten, zur Katze und zum Kühlschrank."
+    },
+    {
+      "id": 8,
+      "joke": "Mein Fisch starrt mich den ganzen Tag an. Ich glaube, er wartet darauf, dass ich etwas Interessantes mache. Er wird lange warten."
+    },
+    {
+      "id": 9,
+      "joke": "Ich sagte meinem Sohn, er soll sein Zimmer aufräumen. Er schob alles unter das Bett. Er nennt das „Aufräumen mit Dach\"."
+    },
+    {
+      "id": 10,
+      "joke": "Das Brot des Bäckers war so frisch, dass die ganze Straße nach Frühstück roch. Sogar die Katzen kamen, um etwas zu kaufen."
+    }
+  ]
+}

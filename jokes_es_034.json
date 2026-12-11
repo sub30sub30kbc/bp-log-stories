@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "jokes": [
+    {
+      "id": 331,
+      "joke": "Intenté fotografiar la luna con mi teléfono. La luna salió como un puntito blanco. Mi teléfono cree que la luna es una estrella."
+    },
+    {
+      "id": 332,
+      "joke": "La radio de mi abuelo solo tiene una emisora. Dice que las otras emisoras son demasiado ruidosas, demasiado rápidas o demasiado jóvenes."
+    },
+    {
+      "id": 333,
+      "joke": "Planté judías en una maceta. Crecieron por la ventana hasta el tejado. Ahora las judías tienen mejor vista que yo."
+    },
+    {
+      "id": 334,
+      "joke": "El vendedor del mercado pesa mis manzanas con las manos. Dice que sus manos nunca se equivocan. Mis manzanas siempre pesan más en casa."
+    },
+    {
+      "id": 335,
+      "joke": "Me tumbé en la nieve para hacer un ángel. El ángel quedó tan bien que no quería levantarme. Me quedé hasta que se me enfrió la espalda."
+    },
+    {
+      "id": 336,
+      "joke": "Mi hijo hizo un avión de papel. Voló por toda la habitación y aterrizó en la sopa. Ahora es un avión de sopa."
+    },
+    {
+      "id": 337,
+      "joke": "El puente nuevo del pueblo es tan largo que necesito un tentempié a mitad de camino. Llevo la comida para el puente."
+    },
+    {
+      "id": 338,
+      "joke": "Intenté escribir con un bolígrafo sin tinta. Apreté más fuerte, y el papel se agujereó. El bolígrafo ganó."
+    },
+    {
+      "id": 339,
+      "joke": "Mi hija cuenta los pasos hasta la escuela cada mañana. Son doscientos catorce. Dice que los escalones hasta el aula son la parte más difícil."
+    },
+    {
+      "id": 340,
+      "joke": "Hice un muñeco de nieve con tres botones. El muñeco se veía tan contento que le di mi bufanda. Ahora es el muñeco de nieve más calentito de la calle."
+    }
+  ]
+}

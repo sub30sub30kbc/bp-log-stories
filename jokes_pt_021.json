@@ -1,0 +1,45 @@
+{
+  "language": "pt",
+  "jokes": [
+    {
+      "id": 201,
+      "joke": "O marinheiro acenou do barco dele. Ele acena há vinte anos, e o mar ainda acena de volta."
+    },
+    {
+      "id": 202,
+      "joke": "O guarda do farol acende a luz todas as noites. Os navios agradecem com as buzinas."
+    },
+    {
+      "id": 203,
+      "joke": "Subimos uma montanha. Lá de cima, podíamos ver três cidades e um carro bem pequeno. A montanha fazia tudo parecer minúsculo."
+    },
+    {
+      "id": 204,
+      "joke": "Montamos uma barraca no jardim. Ela caiu duas vezes, mas na terceira vez ficou em pé. A barraca também gosta de dormir ao ar livre."
+    },
+    {
+      "id": 205,
+      "joke": "Sentamos ao redor da fogueira e contamos histórias. O fogo ouviu cada história e bateu palmas com as faíscas."
+    },
+    {
+      "id": 206,
+      "joke": "Estendemos nossa toalha de piquenique embaixo de uma árvore grande. A árvore deixou cair uma folha nos nossos sanduíches, como um presentinho."
+    },
+    {
+      "id": 207,
+      "joke": "Meu pai acendeu a churrasqueira, e a fumaça foi direto para o jardim ao lado. Nossos amigos vieram com pratos, e agora a churrasqueira também é deles."
+    },
+    {
+      "id": 208,
+      "joke": "Liguei a mangueira do jardim, e ela me molhou em vez das flores. Acho que as flores riram."
+    },
+    {
+      "id": 209,
+      "joke": "O jardineiro corta a cerca viva no formato de uma bola grande. Os vizinhos acham que temos um balão verde no jardim."
+    },
+    {
+      "id": 210,
+      "joke": "O apicultor usa um chapéu grande com uma rede. As abelhas tentam achar o rosto dele, mas a rede sempre ganha."
+    }
+  ]
+}

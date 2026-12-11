@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "jokes": [
+    {
+      "id": 341,
+      "joke": "J'ai acheté un cerf-volant avec une longue queue. La queue s'est coincée dans un arbre. Le cerf-volant est toujours dans l'arbre, en attendant que le vent change d'avis."
+    },
+    {
+      "id": 342,
+      "joke": "La rivière près de chez moi est si claire que je peux voir les pierres au fond. Les poissons me regardent d'en bas, et je les regarde d'en haut. Nous sommes voisins maintenant."
+    },
+    {
+      "id": 343,
+      "joke": "Les chaussures de mon fils ont des lumières. La nuit, ses pieds brillent comme deux petites lanternes. Je peux le trouver dans le noir."
+    },
+    {
+      "id": 344,
+      "joke": "J'ai essayé d'ouvrir une noix de coco. Je l'ai frappée avec un marteau, et le marteau a rebondi. La noix de coco est toujours fermée, et le marteau a peur."
+    },
+    {
+      "id": 345,
+      "joke": "Le carillon à vent de mon porche sonne toute la nuit. Il chante pour le vent, et le vent lui répond en chantant. Ils forment un duo."
+    },
+    {
+      "id": 346,
+      "joke": "Mon oncle joue de l'accordéon à chaque fête de famille. L'accordéon est plus fort que toute la famille. Personne ne se dispute pendant qu'il joue."
+    },
+    {
+      "id": 347,
+      "joke": "J'ai essayé de faire un bateau en papier. Il a flotté dix secondes, puis il a coulé. Le bateau a eu une vie courte mais courageuse."
+    },
+    {
+      "id": 348,
+      "joke": "Les cheveux de ma fille sont si bouclés que sa brosse se perd dedans. On retrouve la brosse le dimanche, quand on va la chercher."
+    },
+    {
+      "id": 349,
+      "joke": "J'ai acheté une nouvelle paire de chaussettes. Elles sont si douces que mes pieds s'endorment avant moi."
+    },
+    {
+      "id": 350,
+      "joke": "Le facteur distribue le courrier sous la pluie. Il porte un grand sac, et le sac porte les lettres. La pluie ne porte rien, mais elle essaie."
+    }
+  ]
+}

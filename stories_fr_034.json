@@ -1,0 +1,135 @@
+{
+  "language": "fr",
+  "stories": [
+    {
+      "id": 331,
+      "story": "Après la chute de neige, une fille se couche sur le dos dans la neige douce et blanche. Elle bouge ses bras de haut en bas comme des ailes. Quand elle se lève, un ange de neige reste dans la neige. Que fait la fille dans la neige ?",
+      "options": [
+        "Un ange de neige",
+        "Un bonhomme de neige",
+        "Une boule de neige",
+        "Une maison de neige"
+      ],
+      "answerIndex": 0,
+      "hint": "Quelle forme laisse-t-elle derrière elle ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 332,
+      "story": "Un garçon tire sa luge jusqu'en haut de la colline enneigée. Il s'assoit dessus et se pousse. La luge glisse en bas de la colline, vite et doucement, et le garçon rit tout le long. Qu'est-ce qui glisse en bas de la colline enneigée ?",
+      "options": [
+        "Le vélo",
+        "La luge",
+        "Le chariot",
+        "Le bateau"
+      ],
+      "answerIndex": 1,
+      "hint": "Sur quoi le garçon s'assoit-il ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 333,
+      "story": "Un garçon met ses pièces dans la poche de son manteau. En marchant vers l'école, les pièces tombent une à une sur la route. À la maison, maman trouve un petit trou dans la poche. Qu'est-ce qui a fait tomber les pièces ?",
+      "options": [
+        "Le vent",
+        "La pluie",
+        "Le trou dans la poche",
+        "Le chien"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce que maman a trouvé dans la poche ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 334,
+      "story": "Un garçon cueille des oranges mûres sur l'arbre et les presse dans un presse-agrumes. Le jus sucré coule dans un verre. Il le boit au petit-déjeuner et sourit. Que fait le garçon avec les oranges ?",
+      "options": [
+        "Du lait",
+        "Du thé",
+        "De la soupe",
+        "Du jus d'orange frais"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'y a-t-il de sucré dans le verre ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 335,
+      "story": "Le fermier attache une corde à un seau et le descend dans le puits profond. Le seau se remplit d'eau froide et claire. Il tire la corde, et le seau remonte plein. D'où le fermier tire-t-il l'eau ?",
+      "options": [
+        "Du puits",
+        "De la rivière",
+        "Du robinet",
+        "De l'étang"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'est-ce qui est profond dans la terre ?",
+      "icon": "waves"
+    },
+    {
+      "id": 336,
+      "story": "Dans l'atelier du forgeron, le feu brûle fort et chaud. Le forgeron sort le fer brillant du feu et le frappe avec son marteau sur l'enclume. Des étincelles brillantes volent dans toutes les directions. Qui frappe le fer chaud ?",
+      "options": [
+        "Le fermier",
+        "Le forgeron",
+        "Le boulanger",
+        "Le tailleur"
+      ],
+      "answerIndex": 1,
+      "hint": "À qui est l'atelier ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 337,
+      "story": "Un camion de pompiers rouge roule dans la rue, sirène hurlante. Les enfants s'arrêtent et lui font signe en le voyant passer à toute vitesse. Les pompiers leur font signe en retour depuis le camion. Qu'est-ce qui passe en trombe, sirène hurlante ?",
+      "options": [
+        "Le bus",
+        "La voiture",
+        "Le camion de pompiers",
+        "Le train"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce qui est rouge et a une sirène ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 338,
+      "story": "Un petit garçon se tient au bord de la route très passante. Il ne sait pas comment traverser. Le policier lui prend la main et marche avec lui jusqu'à l'autre côté. Qui aide le garçon à traverser la route ?",
+      "options": [
+        "Le facteur",
+        "Le fermier",
+        "Le maître",
+        "Le policier"
+      ],
+      "answerIndex": 3,
+      "hint": "Qui lui prend la main ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 339,
+      "story": "Un garçon regarde le ciel bleu et voit un avion voler très haut. Derrière l'avion, une longue ligne blanche s'étend dans le ciel. Le garçon la regarde jusqu'à ce qu'elle disparaisse. Que laisse l'avion derrière lui dans le ciel ?",
+      "options": [
+        "Une traînée blanche",
+        "Un nuage noir",
+        "Un arc-en-ciel",
+        "Un ruban rouge"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'est-ce qui s'étend dans le ciel ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 340,
+      "story": "Tôt le matin, une grande montgolfière s'élève au-dessus des champs verts. Ses couleurs vives brillent au soleil. Les gens dans la nacelle saluent les fermiers en bas. Qu'est-ce qui flotte au-dessus des champs ?",
+      "options": [
+        "Un cerf-volant",
+        "La montgolfière",
+        "Un avion",
+        "Un nuage"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce qui a une nacelle en dessous ?",
+      "icon": "celebration"
+    }
+  ]
+}

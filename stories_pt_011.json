@@ -1,0 +1,135 @@
+{
+  "language": "pt",
+  "stories": [
+    {
+      "id": 101,
+      "story": "O dono chega em casa depois do trabalho e abre a porta. O cachorro corre até a porta, abana o rabo bem rápido e pula de alegria. Como o cachorro mostra que está feliz?",
+      "options": [
+        "Ele late para a lua",
+        "Ele se esconde debaixo da cama",
+        "Ele abana o rabo",
+        "Ele dorme no jardim"
+      ],
+      "answerIndex": 2,
+      "hint": "O que se move rápido atrás dele?",
+      "icon": "celebration"
+    },
+    {
+      "id": 102,
+      "story": "A avó tricota um cachecol vermelho comprido. A lã vermelha dela acaba perto do fim, então ela termina a última parte com lã azul. O cachecol é vermelho com a ponta azul. De que cor é a ponta do cachecol?",
+      "options": [
+        "Azul",
+        "Vermelho",
+        "Verde",
+        "Amarelo"
+      ],
+      "answerIndex": 0,
+      "hint": "Que lã ela usou para terminar?",
+      "icon": "celebration"
+    },
+    {
+      "id": 103,
+      "story": "Um menino procura o lápis dele em todo lugar. Ele procura na mesa e na mochila. A professora dele sorri e aponta para cima. O lápis está atrás da orelha dele. Onde estava o lápis?",
+      "options": [
+        "Na mochila dele",
+        "Debaixo da mesa",
+        "No bolso dele",
+        "Atrás da orelha dele"
+      ],
+      "answerIndex": 3,
+      "hint": "Para o que a professora sorriu?",
+      "icon": "celebration"
+    },
+    {
+      "id": 104,
+      "story": "Uma menina desenha uma casa com os lápis de cor dela. Ela desenha uma porta vermelha, janelas azuis e um sol amarelo no céu. O desenho dela é alegre e colorido. De que cor é a porta no desenho dela?",
+      "options": [
+        "Azul",
+        "Vermelha",
+        "Verde",
+        "Amarela"
+      ],
+      "answerIndex": 1,
+      "hint": "De que cor ela desenhou a porta?",
+      "icon": "celebration"
+    },
+    {
+      "id": 105,
+      "story": "O fazendeiro balança um saco de milho no quintal. As galinhas ouvem o som e correm até ele de todos os cantos do quintal. Elas bicam o milho felizes. O que faz as galinhas correrem até o fazendeiro?",
+      "options": [
+        "A chuva",
+        "O sino",
+        "O milho",
+        "O cachorro"
+      ],
+      "answerIndex": 2,
+      "hint": "O que há no saco?",
+      "icon": "celebration"
+    },
+    {
+      "id": 106,
+      "story": "Uma criança rega uma plantinha no parapeito todos os dias. Uma manhã, ela vê uma folhinha verde nova crescendo na planta. Ela sorri e rega de novo. O que cresceu na planta?",
+      "options": [
+        "Uma folha nova",
+        "Uma flor",
+        "Uma maçã",
+        "Uma pedra"
+      ],
+      "answerIndex": 0,
+      "hint": "O que é pequenino e verde?",
+      "icon": "celebration"
+    },
+    {
+      "id": 107,
+      "story": "A neve cai suave a manhã toda. As crianças caminham para casa pela neve branca, e as pegadas delas mostram o caminho de volta para casa. A mãe vê as pegadas e sorri. O que mostra o caminho para casa?",
+      "options": [
+        "As estrelas",
+        "As nuvens",
+        "Os pássaros",
+        "As pegadas"
+      ],
+      "answerIndex": 3,
+      "hint": "O que os pés deixam na neve?",
+      "icon": "celebration"
+    },
+    {
+      "id": 108,
+      "story": "A mãe cozinha sopa na cozinha, e o vapor embaça a janela. Uma criança desenha um rostinho sorridente na janela embaçada com um dedo. Todo mundo ri do rostinho engraçado. Em que a criança desenha?",
+      "options": [
+        "No espelho",
+        "Na janela embaçada",
+        "No livro",
+        "Na parede"
+      ],
+      "answerIndex": 1,
+      "hint": "O que o vapor embaçou?",
+      "icon": "celebration"
+    },
+    {
+      "id": 109,
+      "story": "Um menino chuta a bola dele no parque, e a bola rola para debaixo de um carro. O menino não consegue alcançar. O pai dele deita, alcança debaixo do carro e puxa a bola. Quem ajuda o menino a pegar a bola?",
+      "options": [
+        "A professora dele",
+        "O cachorro",
+        "O pai dele",
+        "O carteiro"
+      ],
+      "answerIndex": 2,
+      "hint": "Quem deitou para alcançar?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 110,
+      "story": "O cachorro come o jantar dele na tigela. Quando a tigela fica vazia, ele lambe até limpar e olha para o dono com olhos de esperança. O que o cachorro faz depois de comer?",
+      "options": [
+        "Ele lambe a tigela",
+        "Ele esconde a tigela",
+        "Ele quebra a tigela",
+        "Ele enterra a tigela"
+      ],
+      "answerIndex": 0,
+      "hint": "O que está vazio?",
+      "icon": "celebration"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "jokes": [
+    {
+      "id": 171,
+      "joke": "Notre gardien de but est si bon que le ballon ne l'atteint jamais. Il passe tout le match à regarder les nuages."
+    },
+    {
+      "id": 172,
+      "joke": "Mon vélo a un panier devant. J'y mets mes courses, et maintenant le vélo porte les courses, et je porte le vélo dans les escaliers."
+    },
+    {
+      "id": 173,
+      "joke": "J'ai sauté par-dessus une flaque et je suis tombé dans une flaque plus grande. Les flaques sont amies, et elles travaillent ensemble."
+    },
+    {
+      "id": 174,
+      "joke": "Mon fils a compté les étoiles hier soir. Il s'est arrêté à cent et a dit que le reste peut attendre jusqu'à demain."
+    },
+    {
+      "id": 175,
+      "joke": "La rivière est toujours pressée, mais elle n'arrive jamais en retard. J'aimerais que mon bus soit comme la rivière."
+    },
+    {
+      "id": 176,
+      "joke": "Les canards du lac nagent en rond toute la journée. Je crois qu'ils dessinent des images sur l'eau."
+    },
+    {
+      "id": 177,
+      "joke": "Dans la forêt, les arbres chuchotent quand le vent souffle. J'ai écouté pendant une heure, mais je ne sais toujours pas ce qu'ils ont dit."
+    },
+    {
+      "id": 178,
+      "joke": "Les poules de la cour pondent des œufs tous les matins. Une poule pond son œuf dans le pot de fleurs. Elle croit que les fleurs ont besoin d'œufs."
+    },
+    {
+      "id": 179,
+      "joke": "J'ai fait voler un cerf-volant si haut qu'il a touché un nuage. Le nuage me l'a rendu avec un peu de pluie."
+    },
+    {
+      "id": 180,
+      "joke": "Ma fille se balance si haut que ses pieds touchent le ciel. Elle dit que le ciel lui chatouille les orteils."
+    }
+  ]
+}

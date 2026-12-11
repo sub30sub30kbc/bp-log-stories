@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "jokes": [
+    {
+      "id": 351,
+      "joke": "Mi hijo guardó su sándwich en la mochila. A la hora de comer, el sándwich estaba plano como un papel. Se lo comió igual y lo llamó sándwich panqueque."
+    },
+    {
+      "id": 352,
+      "joke": "Intenté silbar. El sonido salió como una tetera pequeña. La tetera de la cocina respondió."
+    },
+    {
+      "id": 353,
+      "joke": "El semáforo cerca de mi casa tarda tanto en cambiar que tengo tiempo de terminar una canción entera. Los conductores cantan conmigo."
+    },
+    {
+      "id": 354,
+      "joke": "La escalera mecánica del centro comercial se paró. Todos subimos las escaleras como si fuera una subida a la montaña. La escalera mecánica nos miró y no hizo nada."
+    },
+    {
+      "id": 355,
+      "joke": "Compré una planta que no necesita agua. Aun así la riego, porque no me fío de ella. La planta está confundida."
+    },
+    {
+      "id": 356,
+      "joke": "Mi hija dibujó un sol con cara. El sol sonríe todo el día, incluso cuando llueve."
+    },
+    {
+      "id": 357,
+      "joke": "Intenté hacer un pastel en una taza. El pastel subió, luego bajó, luego subió otra vez. No podía decidirse."
+    },
+    {
+      "id": 358,
+      "joke": "El coche de juguete de mi hijo perdió una rueda. Lo empuja con una mano y dice que es un coche de carreras de tres ruedas."
+    },
+    {
+      "id": 359,
+      "joke": "Puse mi teléfono en silencio. Vibró en mi bolsillo toda la tarde. Mi bolsillo tuvo una fiesta sin mí."
+    },
+    {
+      "id": 360,
+      "joke": "Mi tía teje bufandas para toda la familia. Las bufandas son tan largas que tropezamos con ellas. El invierno es cálido, pero caminar es difícil."
+    }
+  ]
+}

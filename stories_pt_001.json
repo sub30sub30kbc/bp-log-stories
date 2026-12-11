@@ -1,0 +1,135 @@
+{
+  "language": "pt",
+  "stories": [
+    {
+      "id": 1,
+      "story": "Toda manhã, minha gata senta na janela e olha a rua. Quando o carro azul passa, ela continua dormindo. Quando o carro vermelho passa, ela corre para a porta. O que a gata está esperando?",
+      "options": [
+        "O dono dela",
+        "O carteiro",
+        "O café da manhã dela",
+        "O sol"
+      ],
+      "answerIndex": 0,
+      "hint": "Quem chega em casa no carro vermelho?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 2,
+      "story": "De manhã, o leite sumiu e havia migalhas no chão. O cachorro dormiu a noite toda. A gata dormiu a noite toda. O menino está com leite no queixo. Quem bebeu o leite?",
+      "options": [
+        "A geladeira",
+        "A gata",
+        "O menino",
+        "O cachorro"
+      ],
+      "answerIndex": 2,
+      "hint": "Olhe o leite no queixo de alguém.",
+      "icon": "local_drink"
+    },
+    {
+      "id": 3,
+      "story": "Um sapato está perto da porta. O outro sapato está no jardim. O cachorro está dormindo ao lado do sapato no jardim. O que aconteceu com o sapato?",
+      "options": [
+        "O vento levou",
+        "O cachorro levou",
+        "Ele saiu andando",
+        "A gata escondeu"
+      ],
+      "answerIndex": 1,
+      "hint": "Quem está dormindo ao lado do sapato?",
+      "icon": "meeting_room"
+    },
+    {
+      "id": 4,
+      "story": "A avó colocou doze biscoitos num prato e saiu. As crianças estavam brincando no jardim. O avô estava lendo um livro na cozinha. Uma hora depois, só restavam quatro biscoitos. Quem comeu os biscoitos?",
+      "options": [
+        "O avô",
+        "As crianças",
+        "A gata",
+        "O cachorro"
+      ],
+      "answerIndex": 0,
+      "hint": "Quem ficou na cozinha o tempo todo?",
+      "icon": "cookie"
+    },
+    {
+      "id": 5,
+      "story": "Hoje não choveu. O pai regou o jardim com a mangueira. O cachorro correu pela água. O guarda-chuva estava no jardim. Agora o guarda-chuva está molhado. O que o molhou?",
+      "options": [
+        "A chuva",
+        "O rio",
+        "O banho",
+        "A água da mangueira"
+      ],
+      "answerIndex": 3,
+      "hint": "Quem estava regando o jardim?",
+      "icon": "umbrella"
+    },
+    {
+      "id": 6,
+      "story": "A campainha tocou cinco vezes hoje, mas não havia ninguém na porta. O carteiro não veio. Os vizinhos não vieram. Nosso papagaio estava sentado perto da porta, parecendo muito satisfeito. Quem tocou a campainha?",
+      "options": [
+        "O papagaio",
+        "O carteiro",
+        "O vizinho",
+        "O vento"
+      ],
+      "answerIndex": 0,
+      "hint": "Quem aprendeu o som da campainha?",
+      "icon": "doorbell"
+    },
+    {
+      "id": 7,
+      "story": "Coloquei um espelhinho ao lado do aquário. O peixe nada até o espelho todos os dias e olha para ele por muito tempo. O que o peixe está olhando?",
+      "options": [
+        "A comida",
+        "O espelho",
+        "Ele mesmo",
+        "Outro peixe"
+      ],
+      "answerIndex": 2,
+      "hint": "Só há um peixe no aquário.",
+      "icon": "water_drop"
+    },
+    {
+      "id": 8,
+      "story": "No trem, um menino contou uma coisa nos campos. Ele contou quarenta e três. No fim, ele disse: \"Eles estão ganhando!\" O que ele estava contando?",
+      "options": [
+        "Nuvens",
+        "Vacas",
+        "Carros",
+        "Pássaros"
+      ],
+      "answerIndex": 1,
+      "hint": "Elas ficam no campo e comem grama.",
+      "icon": "train"
+    },
+    {
+      "id": 9,
+      "story": "Toda manhã às quatro horas, a rua inteira cheira a pão quentinho. A padaria ainda está fechada. O padeiro já está trabalhando lá dentro. Quem acorda a rua com o cheiro?",
+      "options": [
+        "O padeiro",
+        "O leiteiro",
+        "O sol",
+        "O galo"
+      ],
+      "answerIndex": 0,
+      "hint": "Quem trabalha antes de o sol nascer?",
+      "icon": "bakery_dining"
+    },
+    {
+      "id": 10,
+      "story": "Comprei uma caminha macia para minha gata. Ela nunca dorme nela. Toda noite ela dorme na caixa de papelão em que a cama veio. Onde a gata dorme?",
+      "options": [
+        "Na cama",
+        "Na cadeira",
+        "Debaixo da mesa",
+        "Na caixa"
+      ],
+      "answerIndex": 3,
+      "hint": "Em que a cama veio?",
+      "icon": "pets"
+    }
+  ]
+}

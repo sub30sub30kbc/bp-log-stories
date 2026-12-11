@@ -1,0 +1,135 @@
+{
+  "language": "fr",
+  "stories": [
+    {
+      "id": 321,
+      "story": "Un petit poulpe nage parmi les rochers au fond de la mer. Un gros poisson passe, et le poulpe change de couleur pour ressembler aux rochers gris. Le poisson continue à nager sans le voir. Comment le poulpe se cache-t-il ?",
+      "options": [
+        "Il nage vite",
+        "Il se cache dans un coquillage",
+        "Il saute hors de l'eau",
+        "Il change de couleur"
+      ],
+      "answerIndex": 3,
+      "hint": "Que fait-il pour ressembler aux rochers ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 322,
+      "story": "Une grande tortue de mer nage lentement dans la mer chaude. La nuit, elle rampe jusqu'à la plage de sable. Elle creuse un trou dans le sable et y pond ses œufs. Où la tortue de mer pond-elle ses œufs ?",
+      "options": [
+        "Dans la mer",
+        "Sur la plage de sable",
+        "Sur un rocher",
+        "Dans un nid dans un arbre"
+      ],
+      "answerIndex": 1,
+      "hint": "Où rampe-t-elle la nuit ?",
+      "icon": "water"
+    },
+    {
+      "id": 323,
+      "story": "La nuit, un gros crapaud saute lentement dans le jardin. Il ne mange ni les fleurs ni les feuilles. Il mange les petites limaces qui grignotent la laitue. Le jardinier est content de le voir. Que mange le crapaud ?",
+      "options": [
+        "Les fleurs",
+        "Les feuilles",
+        "Les limaces",
+        "Les graines"
+      ],
+      "answerIndex": 2,
+      "hint": "Qui grignote la laitue ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 324,
+      "story": "Au pique-nique, une guêpe bourdonne sans arrêt autour du pot de confiture ouvert. Elle se pose sur le bord et goûte la confiture sucrée. Les enfants la chassent, mais elle revient aussitôt. Qu'est-ce qui bourdonne autour du pot de confiture ?",
+      "options": [
+        "La guêpe",
+        "L'abeille",
+        "Le papillon",
+        "La mouche"
+      ],
+      "answerIndex": 0,
+      "hint": "Qui adore la confiture sucrée ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 325,
+      "story": "Au pique-nique, le garçon tient un sandwich à la main. Le sandwich glisse de ses doigts et tombe sur l'herbe. Rapide comme l'éclair, le chien court et le mange. Qui mange le sandwich tombé ?",
+      "options": [
+        "Le chat",
+        "Le chien",
+        "L'oiseau",
+        "Le lapin"
+      ],
+      "answerIndex": 1,
+      "hint": "Qui court en un éclair ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 326,
+      "story": "C'est l'anniversaire du garçon, et maman allume les bougies du gâteau. Le garçon les compte : une, deux, trois, quatre, cinq. Il prend une grande inspiration et les souffle toutes. Combien y a-t-il de bougies sur le gâteau ?",
+      "options": [
+        "Trois",
+        "Quatre",
+        "Cinq",
+        "Six"
+      ],
+      "answerIndex": 2,
+      "hint": "Compte les bougies avec le garçon.",
+      "icon": "celebration"
+    },
+    {
+      "id": 327,
+      "story": "Une fille trouve une grande boîte en carton dans le jardin. Elle y découpe une petite porte et une fenêtre, et la peint en rose avec ses crayons de couleur. Maintenant, elle joue dedans tous les jours. Que fait la fille avec la boîte ?",
+      "options": [
+        "Une petite maison",
+        "Un bateau",
+        "Une voiture",
+        "Un chapeau"
+      ],
+      "answerIndex": 0,
+      "hint": "Dans quoi joue-t-elle ?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 328,
+      "story": "Un garçon met son petit train jouet sur les rails. Il appuie sur un bouton, et le train roule encore et encore sur les rails. Il fume et siffle en passant devant les petites maisons. Qu'est-ce qui roule encore et encore sur les rails ?",
+      "options": [
+        "Le bus",
+        "Le train jouet",
+        "La voiture",
+        "L'avion"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce qui roule et siffle ?",
+      "icon": "train"
+    },
+    {
+      "id": 329,
+      "story": "Une fille tient un yoyo à la main et le lance vers le bas. Le yoyo tourne jusqu'au bout de sa ficelle, puis remonte. Il descend, il monte, encore et encore. Qu'est-ce qui monte et descend sur une ficelle ?",
+      "options": [
+        "Un cerf-volant",
+        "Un ballon",
+        "Le yoyo",
+        "Une balançoire"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce qui tourne au bout de sa ficelle ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 330,
+      "story": "Une fille met un grand cerceau autour de sa taille et le fait tourner. Le cerceau tourne et tourne sans tomber. Elle rit et le fait tourner de plus en plus vite. Qu'est-ce qui tourne autour de sa taille ?",
+      "options": [
+        "Une corde",
+        "Une ceinture",
+        "Une écharpe",
+        "Le cerceau"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce qui tourne sans tomber ?",
+      "icon": "celebration"
+    }
+  ]
+}

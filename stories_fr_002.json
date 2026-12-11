@@ -1,0 +1,135 @@
+{
+  "language": "fr",
+  "stories": [
+    {
+      "id": 11,
+      "story": "Une abeille est entrée dans notre cuisine et ne trouvait pas la fenêtre. Mon fils a ouvert la porte et a dit : « Par ici, s'il vous plaît. » L'abeille est sortie. Comment l'abeille a-t-elle quitté la maison ?",
+      "options": [
+        "Par la fenêtre",
+        "Par la porte",
+        "Par la cheminée",
+        "Par le mur"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce que mon fils a ouvert ?",
+      "icon": "kitchen"
+    },
+    {
+      "id": 12,
+      "story": "Chaque soir, mon père range ses chaussures près de la porte. Ce matin, une chaussure manquait. Le chien dormait dans le coin. Qu'est-il arrivé à la chaussure ?",
+      "options": [
+        "Le chien dort dessus",
+        "Le chat l'a prise",
+        "Elle est tombée dans la rivière",
+        "Elle est partie toute seule"
+      ],
+      "answerIndex": 0,
+      "hint": "Regarde sous le chien qui dort.",
+      "icon": "meeting_room"
+    },
+    {
+      "id": 13,
+      "story": "La poule a pondu ses œufs dans le pot de fleurs. Le fermier les a déplacés dans le nid. Le lendemain, elle les a pondus de nouveau dans le pot de fleurs. Où la poule aime-t-elle pondre ses œufs ?",
+      "options": [
+        "Dans la grange",
+        "Sur le toit",
+        "Dans le pot de fleurs",
+        "Dans le nid"
+      ],
+      "answerIndex": 2,
+      "hint": "Où les a-t-elle pondus deux fois ?",
+      "icon": "agriculture"
+    },
+    {
+      "id": 14,
+      "story": "Chaque nuit, un petit garçon fait signe à la lune depuis sa fenêtre. Une nuit, les nuages ont caché la lune. Le garçon a fait signe quand même. À qui le garçon faisait-il signe ?",
+      "options": [
+        "Aux nuages",
+        "À la lune",
+        "Aux étoiles",
+        "À son ami"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'y avait-il derrière les nuages ?",
+      "icon": "cloud"
+    },
+    {
+      "id": 15,
+      "story": "Le chat du tailleur dort sur le tissu toute la journée. Le tailleur dit que si le chat dort dessus, le tissu est bon. Aujourd'hui, le chat dort sur le tissu bleu. Que pense le tailleur du tissu bleu ?",
+      "options": [
+        "Il est bon",
+        "Il est mauvais",
+        "Il est trop doux",
+        "Il est trop vieux"
+      ],
+      "answerIndex": 0,
+      "hint": "Que veut dire le chat qui dort dessus ?",
+      "icon": "content_cut"
+    },
+    {
+      "id": 16,
+      "story": "Il a plu toute la nuit. Le matin, il y avait de l'eau sur le toit plat. Un canard s'est posé dans l'eau, l'air très content. Qu'est-ce que le canard a trouvé sur le toit ?",
+      "options": [
+        "Un nid",
+        "Du pain",
+        "Un ami",
+        "Une petite mare"
+      ],
+      "answerIndex": 3,
+      "hint": "Que laisse la pluie derrière elle ?",
+      "icon": "roofing"
+    },
+    {
+      "id": 17,
+      "story": "Le cuisinier a mis du sel dans la soupe deux fois par erreur. Il l'a goûtée et il a souri. Tout le monde l'a mangée avec du pain en plus. Qu'a fait le cuisinier à la soupe ?",
+      "options": [
+        "Il a mis du sucre",
+        "Il a oublié le sel",
+        "Il a mis du sel deux fois",
+        "Il l'a brûlée"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'a-t-il ajouté par erreur ?",
+      "icon": "soup_kitchen"
+    },
+    {
+      "id": 18,
+      "story": "L'âne s'est arrêté au milieu du pont et a refusé de bouger. Le fermier a attendu. Puis le fermier a porté les carottes de l'autre côté du pont. L'âne a suivi. Qu'est-ce qui a fait bouger l'âne ?",
+      "options": [
+        "Les carottes",
+        "La voix du fermier",
+        "La pluie",
+        "Le vent"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'est-ce que le fermier a porté de l'autre côté ?",
+      "icon": "landscape"
+    },
+    {
+      "id": 19,
+      "story": "Un petit oiseau tapait à notre fenêtre chaque matin. Ma fille a mis des graines sur le rebord de la fenêtre. Maintenant, l'oiseau vient chaque matin et chante. Avec quoi l'oiseau paie-t-il ?",
+      "options": [
+        "Des graines",
+        "Des chansons",
+        "Des plumes",
+        "De l'argent"
+      ],
+      "answerIndex": 1,
+      "hint": "Que fait l'oiseau chaque matin ?",
+      "icon": "eco"
+    },
+    {
+      "id": 20,
+      "story": "La chaise du coiffeur est très vieille. Elle grince quand on s'assoit dessus. Le coiffeur dit que le grincement, c'est la chaise qui dit bonjour. Que dit la chaise quand on s'assoit dessus ?",
+      "options": [
+        "Au revoir",
+        "Chut",
+        "Bonjour",
+        "Reste tranquille"
+      ],
+      "answerIndex": 2,
+      "hint": "Que dit le coiffeur que le grincement veut dire ?",
+      "icon": "chair"
+    }
+  ]
+}

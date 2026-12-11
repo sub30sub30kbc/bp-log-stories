@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "jokes": [
+    {
+      "id": 231,
+      "joke": "Mon fils lit des bandes dessinées sous sa couverture avec une lampe de poche. Il dit que les histoires sont meilleures dans le noir."
+    },
+    {
+      "id": 232,
+      "joke": "Le livreur de journaux jette le journal par-dessus la clôture tous les matins. Un jour, il est tombé dans le jardin, et les fleurs ont lu les nouvelles en premier."
+    },
+    {
+      "id": 233,
+      "joke": "J'ai écrit une lettre à mon ami. Elle a mis trois jours à arriver, et il m'a répondu en un jour. Sa lettre était plus rapide que la mienne."
+    },
+    {
+      "id": 234,
+      "joke": "Mon grand-père utilise encore un téléphone avec un fil. Il dit que le fil empêche le téléphone de s'enfuir."
+    },
+    {
+      "id": 235,
+      "joke": "Mon ordinateur est si lent que je peux préparer du thé pendant qu'il démarre. Quand il est prêt, le thé est prêt aussi."
+    },
+    {
+      "id": 236,
+      "joke": "J'écoute la radio pendant que je cuisine. La radio chante, je chante, et la soupe écoute."
+    },
+    {
+      "id": 237,
+      "joke": "Mon père prend des photos de tout. Notre album de famille est si grand qu'il lui faut sa propre étagère."
+    },
+    {
+      "id": 238,
+      "joke": "Le magasin d'horloges a cent horloges, et elles font toutes tic-tac à des rythmes différents. Le commerçant dit que c'est la boutique silencieuse la plus bruyante de la ville."
+    },
+    {
+      "id": 239,
+      "joke": "Le magasin de jouets a un train qui fait le tour de toute la boutique. Les enfants le suivent comme si c'était un vrai train."
+    },
+    {
+      "id": 240,
+      "joke": "Le magasin de chaussures a des chaussures de toutes les couleurs. J'ai essayé dix paires, et mes pieds n'ont pas pu décider lesquelles garder."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "jokes": [
+    {
+      "id": 291,
+      "joke": "Mi lavavajillas limpia los platos, pero deja una mancha en cada vaso. Es su firma."
+    },
+    {
+      "id": 292,
+      "joke": "Mi esponja de cocina es vieja y plana. Ha lavado mil platos y no ha pedido nada."
+    },
+    {
+      "id": 293,
+      "joke": "Mi escoba está en la esquina todo el día. Solo trabaja cuando le tomo la mano."
+    },
+    {
+      "id": 294,
+      "joke": "Fregué el suelo. Estuvo limpio cinco minutos, y luego el perro cruzó con las patas llenas de barro."
+    },
+    {
+      "id": 295,
+      "joke": "Mis cordones se desatan solos todos los días. Creo que están planeando escapar."
+    },
+    {
+      "id": 296,
+      "joke": "Mi cartera está tan vacía que las monedas de dentro hacen eco."
+    },
+    {
+      "id": 297,
+      "joke": "Mi llavero tiene doce llaves. Solo sé lo que abren dos de ellas."
+    },
+    {
+      "id": 298,
+      "joke": "El cargador de mi teléfono es tan corto que tengo que sentarme en el suelo para cargar el teléfono. El suelo es ahora mi oficina."
+    },
+    {
+      "id": 299,
+      "joke": "Mi wifi es lento en la cocina. La señal se detiene en la puerta, como si tuviera miedo de la cocina."
+    },
+    {
+      "id": 300,
+      "joke": "Una tecla de mi teclado dejó de funcionar. Es la barra espaciadora, así que ahora todas mis palabras van juntas."
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "language": "en",
+  "stories": [
+    {
+      "id": 291,
+      "story": "Mother folds the clean laundry and puts it in a neat pile on the bed. The cat jumps up and curls into a ball on top of the warm clothes. She purrs softly and falls asleep. Where does the cat sleep?",
+      "options": [
+        "In the garden",
+        "On the roof",
+        "On the clean laundry",
+        "Under the table"
+      ],
+      "answerIndex": 2,
+      "hint": "What is warm and soft from the wash?",
+      "icon": "pets"
+    },
+    {
+      "id": 292,
+      "story": "At night, a girl looks out of her window into the dark garden. She sees two little green lights glowing in the dark. It is the cat, watching her from the grass. What glows green in the dark garden?",
+      "options": [
+        "The moon",
+        "The lamp",
+        "The stars",
+        "The cat's eyes"
+      ],
+      "answerIndex": 3,
+      "hint": "What shines when the cat looks at you?",
+      "icon": "grass"
+    },
+    {
+      "id": 293,
+      "story": "In early spring, yellow flowers open in the garden. They grow from bulbs that slept in the earth all winter. The garden is full of yellow trumpets. The children pick some for Mother. What yellow flowers bloom in spring?",
+      "options": [
+        "Daffodils",
+        "Roses",
+        "Tulips",
+        "Sunflowers"
+      ],
+      "answerIndex": 0,
+      "hint": "What yellow flowers come first in spring?",
+      "icon": "grass"
+    },
+    {
+      "id": 294,
+      "story": "Mother grows a green plant in a pot on the kitchen windowsill. She picks its leaves and puts them in the tea. The tea smells fresh and cool. The plant makes the whole kitchen smell lovely. What plant does Mother grow?",
+      "options": [
+        "Roses",
+        "Mint",
+        "Lavender",
+        "Grass"
+      ],
+      "answerIndex": 1,
+      "hint": "What smells fresh in the kitchen?",
+      "icon": "kitchen"
+    },
+    {
+      "id": 295,
+      "story": "A boy walks his dog in the park. The dog sees a squirrel and runs after it. The lead wraps round and round a tree, and the dog cannot run any further. The boy untangles the lead and they walk home. What stopped the dog from running?",
+      "options": [
+        "The fence",
+        "The rain",
+        "The lead tangled round the tree",
+        "The gate"
+      ],
+      "answerIndex": 2,
+      "hint": "What wrapped round the tree?",
+      "icon": "park"
+    },
+    {
+      "id": 296,
+      "story": "Mother hangs a new picture on the wall. She steps back to look at it. One side is higher than the other side. She moves it a little until it looks right. How does the picture hang at first?",
+      "options": [
+        "Straight",
+        "Too big",
+        "Upside down",
+        "Crooked"
+      ],
+      "answerIndex": 3,
+      "hint": "Which side is higher?",
+      "icon": "celebration"
+    },
+    {
+      "id": 297,
+      "story": "Rain begins to fall on the farm. The hens in the yard run quickly under the roof of the barn. They stay there, dry and safe, until the rain stops. Then they come out again. Where do the hens go when it rains?",
+      "options": [
+        "They run under the barn roof",
+        "They swim in the pond",
+        "They fly away",
+        "They sing in the rain"
+      ],
+      "answerIndex": 0,
+      "hint": "Where is it dry in the rain?",
+      "icon": "umbrella"
+    },
+    {
+      "id": 298,
+      "story": "A little boy drinks his milk through a straw. He blows into the straw instead of drinking. Bubbles rise up in the milk, and the milk spills over the top of the glass. His mother laughs. What rises in the milk?",
+      "options": [
+        "Ice cubes",
+        "Bubbles",
+        "Sugar",
+        "Stones"
+      ],
+      "answerIndex": 1,
+      "hint": "What comes out of the straw?",
+      "icon": "local_drink"
+    },
+    {
+      "id": 299,
+      "story": "A dog sees another dog in the big mirror on the wall. He barks at the other dog, and the other dog barks back at him. He wags his tail, and the other dog wags its tail too. Who is the other dog in the mirror?",
+      "options": [
+        "A cat",
+        "A bird",
+        "His own reflection",
+        "The postman"
+      ],
+      "answerIndex": 2,
+      "hint": "Who is in the mirror?",
+      "icon": "pets"
+    },
+    {
+      "id": 300,
+      "story": "Mother makes a fruit salad in a big bowl. She puts in apples, bananas, oranges, and grapes. The children eat all the small round grapes first, because they like them best. What do the children eat first?",
+      "options": [
+        "The apples",
+        "The bananas",
+        "The oranges",
+        "The grapes"
+      ],
+      "answerIndex": 3,
+      "hint": "What small round fruit do they pick first?",
+      "icon": "celebration"
+    }
+  ]
+}

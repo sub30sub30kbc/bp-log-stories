@@ -1,0 +1,135 @@
+{
+  "language": "de",
+  "stories": [
+    {
+      "id": 311,
+      "story": "Eine Spinne webt in der Nacht ein Netz über die Hintertür. Am Morgen öffnet Papa die Tür und läuft direkt in das klebrige Netz. Er lacht und wischt es sich vom Gesicht. Wogegen läuft Papa?",
+      "options": [
+        "Einen Vorhang",
+        "Ein Seil",
+        "Das Spinnennetz",
+        "Ein Handtuch"
+      ],
+      "answerIndex": 2,
+      "hint": "Was hat die Spinne in der Nacht gebaut?",
+      "icon": "celebration"
+    },
+    {
+      "id": 312,
+      "story": "Ein Mädchen zieht ihre nagelneuen Schuhe für einen Spaziergang im Park an. Nach ein paar Schritten beginnen ihre Füße wehzutun. Die neuen Schuhe sind zu eng, also geht sie nach Hause und zieht ihre alten Schuhe an. Warum tun dem Mädchen die Füße weh?",
+      "options": [
+        "Ihre neuen Schuhe sind zu eng",
+        "Ihre Socken sind nass",
+        "Die Straße ist heiß",
+        "Ihre Füße sind kalt"
+      ],
+      "answerIndex": 0,
+      "hint": "Was hat sie für den Spaziergang angezogen?",
+      "icon": "park"
+    },
+    {
+      "id": 313,
+      "story": "Ein grüner Frosch sitzt still auf einem großen Blatt am Teich. Eine Fliege summt dicht an seiner Nase vorbei. Blitzschnell streckt der Frosch seine lange Zunge aus und fängt die Fliege. Womit fängt der Frosch die Fliege?",
+      "options": [
+        "Mit den Füßen",
+        "Mit der Zunge",
+        "Mit dem Schwanz",
+        "Mit einem Netz"
+      ],
+      "answerIndex": 1,
+      "hint": "Was schießt aus dem Mund des Frosches?",
+      "icon": "celebration"
+    },
+    {
+      "id": 314,
+      "story": "An einem heißen Tag füllt Mama das Vogelbad aus Stein mit kühlem Wasser. Bald fliegen kleine Vögel herab und planschen im Wasser. Sie schütteln ihre Federn und singen fröhlich. Wo planschen und baden die Vögel?",
+      "options": [
+        "Im Teich",
+        "Im Fluss",
+        "Im Eimer",
+        "Im Vogelbad"
+      ],
+      "answerIndex": 3,
+      "hint": "Was hat Mama mit Wasser gefüllt?",
+      "icon": "music_note"
+    },
+    {
+      "id": 315,
+      "story": "Mama stellt eine Schüssel heiße Suppe auf den Tisch. Der Junge hat Hunger, aber die Suppe ist zu heiß zum Essen. Er pustet wieder und wieder auf die Suppe, bis sie abkühlt. Dann isst er sie ganz auf. Wie kühlt der Junge seine Suppe ab?",
+      "options": [
+        "Er wartet den ganzen Tag",
+        "Er pustet darauf",
+        "Er gibt kaltes Wasser dazu",
+        "Er stellt sie in den Kühlschrank"
+      ],
+      "answerIndex": 1,
+      "hint": "Was macht er mit dem Mund?",
+      "icon": "celebration"
+    },
+    {
+      "id": 316,
+      "story": "Eine kleine Schnecke beginnt am Morgen, die Gartenmauer hochzuklettern. Sie bewegt sich sehr, sehr langsam, aber sie bleibt nie stehen. Am nächsten Morgen sitzt sie ganz oben auf der Mauer. Wo ist die Schnecke am nächsten Morgen?",
+      "options": [
+        "Oben auf der Mauer",
+        "Unter der Mauer",
+        "Im Teich",
+        "Auf dem Dach"
+      ],
+      "answerIndex": 0,
+      "hint": "Wie weit ist die langsame Schnecke geklettert?",
+      "icon": "mail"
+    },
+    {
+      "id": 317,
+      "story": "Nach dem Regen liegt ein dicker Wurm auf dem Gartenweg. Der Junge weiß, dass die heiße Sonne ihn austrocknen würde, also nimmt er ihn vorsichtig auf und legt ihn auf das weiche Gras. Der Wurm windet sich sicher davon. Warum bewegt der Junge den Wurm?",
+      "options": [
+        "Um ihn den Vögeln zu geben",
+        "Um mit ihm zu spielen",
+        "Um ihn zu verstecken",
+        "Um ihn zu schützen"
+      ],
+      "answerIndex": 3,
+      "hint": "Was würde die heiße Sonne mit dem Wurm machen?",
+      "icon": "celebration"
+    },
+    {
+      "id": 318,
+      "story": "Nachts kommt ein Dachs aus dem dunklen Wald in den Garten. Er rührt weder die Blumen noch das Gemüse an. Er frisst die süßen Äpfel, die vom Baum gefallen sind. Was frisst der Dachs?",
+      "options": [
+        "Die Blumen",
+        "Die gefallenen Äpfel",
+        "Das Gemüse",
+        "Das Brot"
+      ],
+      "answerIndex": 1,
+      "hint": "Was ist vom Baum gefallen?",
+      "icon": "celebration"
+    },
+    {
+      "id": 319,
+      "story": "Ein großer Truthahn stolziert mit aufgeplusterten Federn über den Hof. Er kollert laut, koll, koll, koll, und die Hühner laufen davon. Der Bauer lacht über den lauten Vogel. Welches Geräusch macht der Truthahn?",
+      "options": [
+        "Ein Brüllen",
+        "Ein Lied",
+        "Ein Kollern",
+        "Ein Bellen"
+      ],
+      "answerIndex": 2,
+      "hint": "Was sagt der Truthahn?",
+      "icon": "celebration"
+    },
+    {
+      "id": 320,
+      "story": "Hoch über den Hügeln fliegt ein großer Adler in weiten Kreisen. Seine Flügel bewegen sich gar nicht, während er auf dem Wind reitet. Tief unten sieht er ein kleines Kaninchen im Gras. Was fliegt hoch über den Hügeln?",
+      "options": [
+        "Der Adler",
+        "Die Krähe",
+        "Das Flugzeug",
+        "Der Drachen"
+      ],
+      "answerIndex": 0,
+      "hint": "Wer reitet auf dem Wind, ohne die Flügel zu bewegen?",
+      "icon": "celebration"
+    }
+  ]
+}

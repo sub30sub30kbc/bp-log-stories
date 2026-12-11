@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "jokes": [
+    {
+      "id": 301,
+      "joke": "Mes écouteurs s'emmêlent dans ma poche. Je les sors et ils sont noués. Ma poche est un marin."
+    },
+    {
+      "id": 302,
+      "joke": "Je porte une montre qui s'arrête quand je cours. Elle aime se reposer pendant que je fais de l'exercice."
+    },
+    {
+      "id": 303,
+      "joke": "Mon calendrier mural est toujours sur janvier. Je vis en janvier toute l'année. C'est un très long mois."
+    },
+    {
+      "id": 304,
+      "joke": "J'appuie cinq fois sur le bouton de répétition chaque matin. Mon réveil et moi avons un accord : il me réveille, et je l'ignore."
+    },
+    {
+      "id": 305,
+      "joke": "Mon paillasson dit \"Bienvenue\". Le chat dort dessus toute la journée, alors maintenant il dit \"Bienvenue\" en chat."
+    },
+    {
+      "id": 306,
+      "joke": "Nos escaliers grincent la nuit. Ils nous disent quand quelqu'un va en cachette dans la cuisine."
+    },
+    {
+      "id": 307,
+      "joke": "J'ai lavé les fenêtres. Maintenant je vois bien le jardin, et le jardin peut me voir."
+    },
+    {
+      "id": 308,
+      "joke": "La cascade ne s'arrête jamais de parler. Elle raconte la même histoire depuis mille ans."
+    },
+    {
+      "id": 309,
+      "joke": "Le brouillard est arrivé le matin. Je ne pouvais voir ni le jardin, ni la route, ni la maison du voisin. Le brouillard a emmené toute la ville en promenade."
+    },
+    {
+      "id": 310,
+      "joke": "Le givre a peint les fenêtres en blanc. J'ai dessiné un petit visage dans le givre, et le soleil l'a fait fondre avant le déjeuner."
+    }
+  ]
+}

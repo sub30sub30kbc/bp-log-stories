@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "jokes": [
+    {
+      "id": 301,
+      "joke": "Mis auriculares se enredan en mi bolsillo. Los saco y están atados con un nudo. Mi bolsillo es un marinero."
+    },
+    {
+      "id": 302,
+      "joke": "Llevo un reloj que se para cuando corro. Le gusta descansar mientras yo hago ejercicio."
+    },
+    {
+      "id": 303,
+      "joke": "Mi calendario de pared sigue en enero. Vivo en enero todo el año. Es un mes muy largo."
+    },
+    {
+      "id": 304,
+      "joke": "Pulso el botón de repetición cinco veces cada mañana. Mi despertador y yo tenemos un acuerdo: él me despierta y yo lo ignoro."
+    },
+    {
+      "id": 305,
+      "joke": "Mi felpudo dice \"Bienvenidos\". El gato duerme sobre él todo el día, así que ahora dice \"Bienvenidos\" en gato."
+    },
+    {
+      "id": 306,
+      "joke": "Nuestras escaleras crujen por la noche. Nos avisan cuando alguien va a escondidas a la cocina."
+    },
+    {
+      "id": 307,
+      "joke": "Lavé las ventanas. Ahora puedo ver el jardín con claridad, y el jardín puede verme a mí."
+    },
+    {
+      "id": 308,
+      "joke": "La cascada nunca deja de hablar. Lleva mil años contando la misma historia."
+    },
+    {
+      "id": 309,
+      "joke": "La niebla llegó por la mañana. No podía ver el jardín, la carretera ni la casa del vecino. La niebla se llevó a todo el pueblo de paseo."
+    },
+    {
+      "id": 310,
+      "joke": "La escarcha pintó las ventanas de blanco. Dibujé una carita en la escarcha, y el sol la derritió antes del almuerzo."
+    }
+  ]
+}

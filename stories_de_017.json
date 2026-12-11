@@ -1,0 +1,135 @@
+{
+  "language": "de",
+  "stories": [
+    {
+      "id": 161,
+      "story": "Eine kleine grüne Raupe frisst die ganze Woche Blätter von einem Kohl. Eines Morgens hängt sie an einem Blatt in einem kleinen Kokon. Eine Woche später fliegt ein schöner Schmetterling heraus. Wozu wurde die Raupe?",
+      "options": [
+        "Eine Biene",
+        "Ein Vogel",
+        "Ein Marienkäfer",
+        "Ein Schmetterling"
+      ],
+      "answerIndex": 3,
+      "hint": "Was fliegt aus dem kleinen Kokon?",
+      "icon": "celebration"
+    },
+    {
+      "id": 162,
+      "story": "Eine winzige Kaulquappe schwimmt im Teich. Jeden Tag wächst sie ein wenig. Bald wachsen ihr zwei Beine, dann vier, und sie verliert ihren Schwanz. Wozu wird die Kaulquappe?",
+      "options": [
+        "Ein Fisch",
+        "Ein Frosch",
+        "Eine Ente",
+        "Eine Schnecke"
+      ],
+      "answerIndex": 1,
+      "hint": "Was hüpft am Ufer des Teichs?",
+      "icon": "celebration"
+    },
+    {
+      "id": 163,
+      "story": "Ein Igel findet Futter im Garten. Ein Hund kommt näher, und der Igel rollt sich zu einer festen Kugel zusammen. Der Hund schnuppert daran und geht weg. Was macht der Igel, wenn der Hund näher kommt?",
+      "options": [
+        "Er rollt sich zu einer Kugel",
+        "Er läuft weg",
+        "Er klettert auf einen Baum",
+        "Er schwimmt weg"
+      ],
+      "answerIndex": 0,
+      "hint": "Welche Form nimmt er an?",
+      "icon": "celebration"
+    },
+    {
+      "id": 164,
+      "story": "Ein Eichhörnchen sammelt im Herbst Eicheln und versteckt sie unter den Blättern. Im Winter ist der Boden weiß vor Schnee, aber das Eichhörnchen findet trotzdem Futter. Wo hat das Eichhörnchen sein Futter versteckt?",
+      "options": [
+        "Im Fluss",
+        "Im Himmel",
+        "Unter den Blättern",
+        "Auf dem Dach"
+      ],
+      "answerIndex": 2,
+      "hint": "Was bedeckt den Boden im Herbst?",
+      "icon": "ac_unit"
+    },
+    {
+      "id": 165,
+      "story": "Tagsüber hängt eine Fledermaus am Dach der alten Scheune. Sie schläft mit gefalteten Flügeln, an ihren Füßen hängend. Wenn die Nacht kommt, wacht sie auf und fliegt weg. Wie schläft die Fledermaus?",
+      "options": [
+        "Im Stehen",
+        "Auf dem Boden liegend",
+        "Im Teich schwimmend",
+        "Kopfüber hängend"
+      ],
+      "answerIndex": 3,
+      "hint": "Wie hängt sie am Dach?",
+      "icon": "celebration"
+    },
+    {
+      "id": 166,
+      "story": "Im Herbst frisst ein Bär viel und wird dick. Wenn der Schnee kommt, schläft er den ganzen Winter in einer Höhle. Im Frühling wacht er hungrig auf. Wann schläft der Bär den ganzen Winter?",
+      "options": [
+        "Im Sommer",
+        "Im Winter",
+        "Im Herbst",
+        "Im Frühling"
+      ],
+      "answerIndex": 1,
+      "hint": "Wann liegt Schnee in der Höhle?",
+      "icon": "ac_unit"
+    },
+    {
+      "id": 167,
+      "story": "Ein weißer Schwan gleitet über den See. Sein langer Hals beugt sich nach unten, und er frisst die grünen Pflanzen unter dem Wasser. Die kleinen Entenküken folgen ihm in einer Reihe. Welche Farbe hat der Schwan?",
+      "options": [
+        "Weiß",
+        "Schwarz",
+        "Braun",
+        "Grau"
+      ],
+      "answerIndex": 0,
+      "hint": "Welche Farbe hat der Schnee?",
+      "icon": "celebration"
+    },
+    {
+      "id": 168,
+      "story": "Im Zoo öffnet ein Pfau seinen Schwanz. Der Schwanz ist voller leuchtend blauer und grüner Federn mit goldenen Augen. Alle Besucher bleiben stehen und schauen. Was öffnet der Pfau?",
+      "options": [
+        "Seinen Schnabel",
+        "Seine Flügel",
+        "Seinen Schwanz",
+        "Sein Nest"
+      ],
+      "answerIndex": 2,
+      "hint": "Was ist voller leuchtender Federn?",
+      "icon": "celebration"
+    },
+    {
+      "id": 169,
+      "story": "Eine durstige Krähe findet einen hohen Krug mit ein wenig Wasser am Boden. Ihr Schnabel kann das Wasser nicht erreichen. Die Krähe lässt kleine Steine in den Krug fallen, und das Wasser steigt. Was lässt das Wasser steigen?",
+      "options": [
+        "Der Regen",
+        "Die Sonne",
+        "Der Wind",
+        "Die kleinen Steine"
+      ],
+      "answerIndex": 3,
+      "hint": "Was hat die Krähe hineingeworfen?",
+      "icon": "celebration"
+    },
+    {
+      "id": 170,
+      "story": "Eine kleine Krabbe läuft über den nassen Sand. Sie läuft nicht gerade wie die anderen Tiere. Sie läuft seitwärts, klick-klack, ins Meer. Wie läuft die Krabbe?",
+      "options": [
+        "Rückwärts",
+        "Seitwärts",
+        "Im Kreis",
+        "Auf dem Kopf"
+      ],
+      "answerIndex": 1,
+      "hint": "In welche Richtung tragen sie ihre Beine?",
+      "icon": "celebration"
+    }
+  ]
+}

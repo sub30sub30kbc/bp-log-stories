@@ -1,0 +1,135 @@
+{
+  "language": "de",
+  "stories": [
+    {
+      "id": 101,
+      "story": "Der Besitzer kommt nach der Arbeit nach Hause und öffnet die Tür. Der Hund läuft zur Tür, wedelt sehr schnell mit dem Schwanz und springt vor Freude hoch. Wie zeigt der Hund, dass er glücklich ist?",
+      "options": [
+        "Er bellt den Mond an",
+        "Er versteckt sich unter dem Bett",
+        "Er wedelt mit dem Schwanz",
+        "Er schläft im Garten"
+      ],
+      "answerIndex": 2,
+      "hint": "Was bewegt sich schnell hinter ihm?",
+      "icon": "celebration"
+    },
+    {
+      "id": 102,
+      "story": "Die Großmutter strickt einen langen roten Schal. Ihre rote Wolle geht kurz vor dem Ende aus, also beendet sie den letzten Teil mit blauer Wolle. Der Schal ist rot mit einem blauen Ende. Welche Farbe hat das Ende des Schals?",
+      "options": [
+        "Blau",
+        "Rot",
+        "Grün",
+        "Gelb"
+      ],
+      "answerIndex": 0,
+      "hint": "Welche Wolle hat sie zum Fertigstellen benutzt?",
+      "icon": "celebration"
+    },
+    {
+      "id": 103,
+      "story": "Ein Junge sucht überall nach seinem Bleistift. Er sucht auf dem Tisch und in seiner Tasche. Seine Lehrerin lächelt und zeigt nach oben. Der Bleistift steckt hinter seinem Ohr. Wo war der Bleistift?",
+      "options": [
+        "In seiner Tasche",
+        "Unter dem Tisch",
+        "In seiner Hosentasche",
+        "Hinter seinem Ohr"
+      ],
+      "answerIndex": 3,
+      "hint": "Worüber hat die Lehrerin gelächelt?",
+      "icon": "celebration"
+    },
+    {
+      "id": 104,
+      "story": "Ein Mädchen malt ein Haus mit ihren Buntstiften. Sie malt eine rote Tür, blaue Fenster und eine gelbe Sonne an den Himmel. Ihr Bild ist hell und fröhlich. Welche Farbe hat die Tür in ihrem Bild?",
+      "options": [
+        "Blau",
+        "Rot",
+        "Grün",
+        "Gelb"
+      ],
+      "answerIndex": 1,
+      "hint": "Welche Farbe hat sie für die Tür genommen?",
+      "icon": "celebration"
+    },
+    {
+      "id": 105,
+      "story": "Der Bauer schüttelt einen Sack Mais im Hof. Die Hühner hören das Geräusch und laufen aus allen Ecken des Hofes zu ihm. Sie picken fröhlich den Mais. Was lässt die Hühner zum Bauern laufen?",
+      "options": [
+        "Der Regen",
+        "Die Glocke",
+        "Der Mais",
+        "Der Hund"
+      ],
+      "answerIndex": 2,
+      "hint": "Was ist in dem Sack?",
+      "icon": "celebration"
+    },
+    {
+      "id": 106,
+      "story": "Ein Kind gießt jeden Tag eine kleine Pflanze auf der Fensterbank. Eines Morgens sieht es ein winziges neues grünes Blatt an der Pflanze wachsen. Es lächelt und gießt sie wieder. Was ist an der Pflanze gewachsen?",
+      "options": [
+        "Ein neues Blatt",
+        "Eine Blume",
+        "Ein Apfel",
+        "Ein Stein"
+      ],
+      "answerIndex": 0,
+      "hint": "Was ist winzig und grün?",
+      "icon": "celebration"
+    },
+    {
+      "id": 107,
+      "story": "Es schneit den ganzen Morgen leise. Die Kinder laufen durch den weißen Schnee nach Hause, und ihre Fußspuren zeigen den Weg zurück zum Haus. Die Mutter sieht die Fußspuren und lächelt. Was zeigt den Weg nach Hause?",
+      "options": [
+        "Die Sterne",
+        "Die Wolken",
+        "Die Vögel",
+        "Die Fußspuren"
+      ],
+      "answerIndex": 3,
+      "hint": "Was hinterlassen die Füße im Schnee?",
+      "icon": "celebration"
+    },
+    {
+      "id": 108,
+      "story": "Die Mutter kocht Suppe in der Küche, und der Dampf beschlägt das Fenster. Ein Kind malt mit einem Finger ein großes lächelndes Gesicht auf das beschlagene Fenster. Alle lachen über das lustige Gesicht. Worauf malt das Kind?",
+      "options": [
+        "Auf den Spiegel",
+        "Auf das beschlagene Fenster",
+        "Auf das Buch",
+        "Auf die Wand"
+      ],
+      "answerIndex": 1,
+      "hint": "Was hat der Dampf beschlagen?",
+      "icon": "celebration"
+    },
+    {
+      "id": 109,
+      "story": "Ein Junge kickt seinen Ball im Park, und der Ball rollt unter ein Auto. Der Junge kann ihn nicht erreichen. Sein Vater legt sich hin, greift unter das Auto und zieht den Ball heraus. Wer hilft dem Jungen, seinen Ball zu holen?",
+      "options": [
+        "Seine Lehrerin",
+        "Der Hund",
+        "Sein Vater",
+        "Der Postbote"
+      ],
+      "answerIndex": 2,
+      "hint": "Wer hat sich hingelegt, um ihn zu erreichen?",
+      "icon": "park"
+    },
+    {
+      "id": 110,
+      "story": "Der Hund frisst sein Abendessen aus seiner Schale. Wenn die Schale leer ist, leckt er sie sauber und schaut seinen Besitzer mit hoffnungsvollen Augen an. Was macht der Hund nach dem Fressen?",
+      "options": [
+        "Er leckt die Schale",
+        "Er versteckt die Schale",
+        "Er zerbricht die Schale",
+        "Er vergräbt die Schale"
+      ],
+      "answerIndex": 0,
+      "hint": "Was ist leer?",
+      "icon": "celebration"
+    }
+  ]
+}

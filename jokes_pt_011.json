@@ -1,0 +1,45 @@
+{
+  "language": "pt",
+  "jokes": [
+    {
+      "id": 101,
+      "joke": "Coloquei um tapete novo no corredor. Todo mundo tropeça nele. Agora passamos por cima dele como se fosse um riozinho."
+    },
+    {
+      "id": 102,
+      "joke": "O controle remoto estava sumido. Encontramos na caixa de brinquedos. O bebê estava usando para trocar o canal do ursinho de pelúcia."
+    },
+    {
+      "id": 103,
+      "joke": "Passei minha camisa e queimei um buraquinho nela. Agora é uma camisa de verão com ar extra."
+    },
+    {
+      "id": 104,
+      "joke": "As meias do meu filho sempre somem na lavagem. Acho que a máquina de lavar come uma meia de cada par."
+    },
+    {
+      "id": 105,
+      "joke": "Nossa campainha toca quando o vento sopra. Abrimos a porta e não há ninguém. Agora abrimos a porta para o vento."
+    },
+    {
+      "id": 106,
+      "joke": "Comprei um espelho grande para a sala. Agora a sala parece duas vezes maior, e eu me vejo duas vezes mais."
+    },
+    {
+      "id": 107,
+      "joke": "O relógio da cozinha está dez minutos adiantado. Estamos sempre cedo para o almoço e atrasados para nada."
+    },
+    {
+      "id": 108,
+      "joke": "Minha cadeira range toda vez que sento. Ela diz olá do jeito dela."
+    },
+    {
+      "id": 109,
+      "joke": "Tentei pendurar um quadro na parede. Bati no polegar com o martelo. O quadro está reto, mas meu polegar não está feliz."
+    },
+    {
+      "id": 110,
+      "joke": "Nossas cortinas são curtas demais. O sol entra todas as manhãs e me acorda antes do despertador. O sol agora é meu despertador."
+    }
+  ]
+}

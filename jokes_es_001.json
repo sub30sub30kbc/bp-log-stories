@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "jokes": [
+    {
+      "id": 1,
+      "joke": "Mi gato se sentó en mi portátil y escribió un correo muy largo. Lo envié de todas formas. Mi jefe respondió: \"Es el mejor informe que has escrito.\""
+    },
+    {
+      "id": 2,
+      "joke": "Le dije a mi perro que íbamos a pasear. Me trajo su correa, mis zapatos y el perro del vecino."
+    },
+    {
+      "id": 3,
+      "joke": "Mi abuela intentó llamarme por videollamada. Llamó a la tostadora por error. El pan tostado estaba muy contento de verla."
+    },
+    {
+      "id": 4,
+      "joke": "Compré una planta para que mi casa pareciera viva. La planta se murió. Ahora mi casa parece honesta."
+    },
+    {
+      "id": 5,
+      "joke": "Mi gallo canta a las cinco de la mañana todos los días. Le pregunté por qué. Dijo que le gusta empezar el día antes que el despertador."
+    },
+    {
+      "id": 6,
+      "joke": "Escondí el chocolate en el estante más alto para que los niños no lo encontraran. Ahora yo tampoco puedo alcanzarlo. El chocolate ganó."
+    },
+    {
+      "id": 7,
+      "joke": "Nuestro loro aprendió a decir \"hola\". Ahora se lo dice al cartero, al gato y al frigorífico."
+    },
+    {
+      "id": 8,
+      "joke": "Mi pez me mira fijamente todo el día. Creo que está esperando que haga algo interesante. Va a esperar mucho tiempo."
+    },
+    {
+      "id": 9,
+      "joke": "Le dije a mi hijo que limpiara su cuarto. Movió todo debajo de la cama. Lo llama \"limpieza con techo\"."
+    },
+    {
+      "id": 10,
+      "joke": "El pan del panadero era tan fresco que toda la calle olía a desayuno. Hasta los gatos vinieron a comprar pan."
+    }
+  ]
+}

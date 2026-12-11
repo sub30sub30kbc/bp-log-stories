@@ -1,0 +1,135 @@
+{
+  "language": "fr",
+  "stories": [
+    {
+      "id": 61,
+      "story": "Maman met un gâteau au four et règle la minuterie sur trente minutes. La minuterie sonne fort. Maman sort le gâteau, doré et chaud. Comment Maman sait-elle que le gâteau est prêt ?",
+      "options": [
+        "Le chat miaule",
+        "Le soleil se couche",
+        "La minuterie sonne",
+        "Le téléphone sonne"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce qui sonne après trente minutes ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 62,
+      "story": "Le robinet de la cuisine goutte toute la journée, goutte à goutte. Notre chat s'assoit près de l'évier et boit les gouttes quand elles tombent. D'où le chat boit-il ?",
+      "options": [
+        "Le robinet qui goutte",
+        "Le bol",
+        "L'étang",
+        "La bouteille"
+      ],
+      "answerIndex": 0,
+      "hint": "Où tombent les gouttes ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 63,
+      "story": "Un garçon laisse sa boîte à lunch sur la table à la maison. À l'heure du déjeuner, sa mère court jusqu'à la porte de l'école avec la boîte. Le garçon mange son déjeuner avec plaisir. Qui a apporté le déjeuner à l'école ?",
+      "options": [
+        "Sa maîtresse",
+        "Son ami",
+        "Le cuisinier",
+        "Sa mère"
+      ],
+      "answerIndex": 3,
+      "hint": "Qui a couru jusqu'à la porte de l'école ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 64,
+      "story": "Une maman cane marche jusqu'à l'étang. Cinq petits canetons la suivent en file, l'un derrière l'autre. Ils plongent tous dans l'eau ensemble. Combien de canetons suivent leur mère ?",
+      "options": [
+        "Quatre",
+        "Cinq",
+        "Deux",
+        "Dix"
+      ],
+      "answerIndex": 1,
+      "hint": "Compte les canetons dans la file.",
+      "icon": "celebration"
+    },
+    {
+      "id": 65,
+      "story": "Les enfants font un bonhomme de neige dans le jardin. Le soleil chaud brille tout l'après-midi. Le bonhomme devient de plus en plus petit, et son nez en carotte tombe sur l'herbe. Qu'est-il arrivé au bonhomme de neige ?",
+      "options": [
+        "Il est parti à pied",
+        "Il s'est envolé",
+        "Il a fondu au soleil",
+        "Il s'est caché dans la maison"
+      ],
+      "answerIndex": 2,
+      "hint": "Que fait le soleil chaud à la neige ?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 66,
+      "story": "Une fille plante des haricots près d'un grand bâton dans le jardin. Elle les arrose tous les jours. Les haricots grimpent de plus en plus haut jusqu'en haut du bâton. Sur quoi les haricots grimpent-ils ?",
+      "options": [
+        "Sur le bâton",
+        "Sur la clôture",
+        "Sur l'arbre",
+        "Sur le mur"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'est-ce qui est à côté des haricots ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 67,
+      "story": "Le fermier trait sa vache chaque matin. Le lait blanc remplit le seau. Le chat attend tout près pour un peu de lait pour lui. Qu'est-ce qui remplit le seau ?",
+      "options": [
+        "L'eau",
+        "Le jus",
+        "La pluie",
+        "Le lait"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce qui vient de la vache ?",
+      "icon": "waves"
+    },
+    {
+      "id": 68,
+      "story": "Les enfants construisent un grand château de sable à la plage. Les vagues arrivent et recouvrent le sable. Le château s'efface, et les enfants rient et le reconstruisent. Qu'est-ce qui a emporté le château ?",
+      "options": [
+        "Le vent",
+        "Les vagues de la mer",
+        "La pluie",
+        "Le chien"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce qui vient de la mer ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 69,
+      "story": "En automne, un écureuil enterre des glands sous les feuilles sèches. Il oublie un gland dans la terre douce. Au printemps, une petite pousse verte sort à cet endroit. Qu'est-ce qui a poussé du gland oublié ?",
+      "options": [
+        "Une fleur",
+        "Une carotte",
+        "Un petit chêne",
+        "Un pommier"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce qui pousse d'un gland ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 70,
+      "story": "Le coq chante fort quand le soleil se lève. Le fermier se réveille et ouvre la porte de la grange. Tout le village se réveille avec ce son. Quand le coq chante-t-il ?",
+      "options": [
+        "Au lever du soleil",
+        "À minuit",
+        "À midi",
+        "Le soir"
+      ],
+      "answerIndex": 0,
+      "hint": "Quand le soleil se lève-t-il ?",
+      "icon": "celebration"
+    }
+  ]
+}

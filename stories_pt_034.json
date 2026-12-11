@@ -1,0 +1,135 @@
+{
+  "language": "pt",
+  "stories": [
+    {
+      "id": 331,
+      "story": "Depois que a neve cai, uma menina se deita de costas na neve macia e branca. Ela move os braços para cima e para baixo como asas. Quando ela se levanta, um anjo de neve fica na neve. O que a menina faz na neve?",
+      "options": [
+        "Um anjo de neve",
+        "Um boneco de neve",
+        "Uma bola de neve",
+        "Uma casa de neve"
+      ],
+      "answerIndex": 0,
+      "hint": "Que forma ela deixa para trás?",
+      "icon": "celebration"
+    },
+    {
+      "id": 332,
+      "story": "Um menino puxa seu trenó até o topo da colina nevada. Ele senta nele e se empurra. O trenó desce a colina, rápido e suave, e o menino ri o caminho todo. O que desce a colina nevada?",
+      "options": [
+        "A bicicleta",
+        "O trenó",
+        "O carrinho",
+        "O barco"
+      ],
+      "answerIndex": 1,
+      "hint": "Em que o menino senta?",
+      "icon": "celebration"
+    },
+    {
+      "id": 333,
+      "story": "Um menino põe suas moedas no bolso do casaco. Enquanto caminha para a escola, as moedas caem uma a uma na rua. Em casa, a mamãe encontra um buraquinho no bolso. O que fez as moedas caírem?",
+      "options": [
+        "O vento",
+        "A chuva",
+        "O buraco no bolso",
+        "O cachorro"
+      ],
+      "answerIndex": 2,
+      "hint": "O que a mamãe encontrou no bolso?",
+      "icon": "celebration"
+    },
+    {
+      "id": 334,
+      "story": "Um menino pega laranjas maduras da árvore e as espreme no espremedor. O suco doce escorre para um copo. Ele o bebe no café da manhã e sorri. O que o menino faz com as laranjas?",
+      "options": [
+        "Leite",
+        "Chá",
+        "Sopa",
+        "Suco de laranja natural"
+      ],
+      "answerIndex": 3,
+      "hint": "O que há de doce no copo?",
+      "icon": "celebration"
+    },
+    {
+      "id": 335,
+      "story": "O fazendeiro amarra uma corda a um balde e o desce no poço fundo. O balde se enche de água fria e clara. Ele puxa a corda, e o balde sobe cheio. De onde o fazendeiro tira a água?",
+      "options": [
+        "Do poço",
+        "Do rio",
+        "Da torneira",
+        "Do lago"
+      ],
+      "answerIndex": 0,
+      "hint": "O que é fundo na terra?",
+      "icon": "celebration"
+    },
+    {
+      "id": 336,
+      "story": "Na oficina do ferreiro, o fogo queima forte e quente. O ferreiro tira o ferro brilhante do fogo e o martela na bigorna. Faíscas brilhantes voam para todos os lados. Quem martela o ferro quente?",
+      "options": [
+        "O fazendeiro",
+        "O ferreiro",
+        "O padeiro",
+        "O alfaiate"
+      ],
+      "answerIndex": 1,
+      "hint": "De quem é a oficina?",
+      "icon": "celebration"
+    },
+    {
+      "id": 337,
+      "story": "Um caminhão de bombeiros vermelho corre pela rua com a sirene tocando. As crianças param e acenam enquanto ele passa depressa. Os bombeiros acenam de volta do caminhão. O que passa correndo com a sirene tocando?",
+      "options": [
+        "O ônibus",
+        "O carro",
+        "O caminhão de bombeiros",
+        "O trem"
+      ],
+      "answerIndex": 2,
+      "hint": "O que é vermelho e tem sirene?",
+      "icon": "celebration"
+    },
+    {
+      "id": 338,
+      "story": "Um menino pequeno está na beira da rua movimentada. Ele não sabe como atravessar. O policial segura a sua mão e caminha com ele até o outro lado. Quem ajuda o menino a atravessar a rua?",
+      "options": [
+        "O carteiro",
+        "O fazendeiro",
+        "O professor",
+        "O policial"
+      ],
+      "answerIndex": 3,
+      "hint": "Quem segura a mão dele?",
+      "icon": "celebration"
+    },
+    {
+      "id": 339,
+      "story": "Um menino olha para o céu azul e vê um avião voando alto. Atrás do avião, uma longa linha branca se estende pelo céu. O menino a observa até ela sumir. O que o avião deixa no céu?",
+      "options": [
+        "Um rastro branco",
+        "Uma nuvem preta",
+        "Um arco-íris",
+        "Uma fita vermelha"
+      ],
+      "answerIndex": 0,
+      "hint": "O que se estende pelo céu?",
+      "icon": "celebration"
+    },
+    {
+      "id": 340,
+      "story": "De manhã cedo, um grande balão de ar quente sobe sobre os campos verdes. Suas cores vivas brilham ao sol. As pessoas na cesta acenam para os fazendeiros lá embaixo. O que flutua sobre os campos?",
+      "options": [
+        "Uma pipa",
+        "O balão de ar quente",
+        "Um avião",
+        "Uma nuvem"
+      ],
+      "answerIndex": 1,
+      "hint": "O que tem uma cesta embaixo?",
+      "icon": "celebration"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "language": "de",
+  "jokes": [
+    {
+      "id": 321,
+      "joke": "Das Fahrrad meiner Tochter hat Stützräder. Sie fährt so schnell, dass die Stützräder um eine Pause bitten."
+    },
+    {
+      "id": 322,
+      "joke": "Ich zog Handschuhe an, um den Gefrierschrank zu öffnen. Der Gefrierschrank war kälter als der Winter draußen."
+    },
+    {
+      "id": 323,
+      "joke": "Ich versuchte, einen Schmetterling mit einem Netz zu fangen. Der Schmetterling flog im Kreis und landete auf meinem Kopf. Das Netz fing mich."
+    },
+    {
+      "id": 324,
+      "joke": "Meine Katze schläft im Wäschekorb. Ich legte saubere Wäsche auf sie. Jetzt riecht die Wäsche nach Katze, und die Katze riecht nach sauberer Wäsche."
+    },
+    {
+      "id": 325,
+      "joke": "Mein Sohn verlor einen Zahn. Er legte ihn unter sein Kissen. Am Morgen war der Zahn weg und eine Münze lag da. Die Zahnfee arbeitet nachts."
+    },
+    {
+      "id": 326,
+      "joke": "Ich machte zu Hause Popcorn. Ein Korn sprang so hoch, dass es die Decke traf. Wir nennen es das Mutige."
+    },
+    {
+      "id": 327,
+      "joke": "Die Bank an der Bushaltestelle ist morgens immer nass. Jetzt nehme ich ein kleines Handtuch mit. Die Bank und ich sind gute Freunde."
+    },
+    {
+      "id": 328,
+      "joke": "Die Puppe meiner Tochter verlor einen Arm. Sie verband ihn mit einem Pflaster und sagte, die Puppe ist jetzt eine tapfere Soldatin."
+    },
+    {
+      "id": 329,
+      "joke": "Ich versuchte, Trompete zu lernen. Die Nachbarn lernten sie auch, weil sie jede Note hören konnten."
+    },
+    {
+      "id": 330,
+      "joke": "Der Bäcker an der Ecke gibt meinem Sohn jeden Morgen ein kleines Brötchen. Mein Sohn denkt, der Bäcker ist sein bester Freund. Der Bäcker denkt, mein Sohn ist sein bester Kunde."
+    }
+  ]
+}

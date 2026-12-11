@@ -1,0 +1,45 @@
+{
+  "language": "de",
+  "jokes": [
+    {
+      "id": 271,
+      "joke": "Das Schwein im Schlamm sieht sehr glücklich aus. Es hat das beste Bad auf dem ganzen Bauernhof, und es ist kostenlos."
+    },
+    {
+      "id": 272,
+      "joke": "Das kleine Lamm folgt seiner Mutter überallhin. Es ist der kleinste Schatten auf der Wiese."
+    },
+    {
+      "id": 273,
+      "joke": "Das Kalb auf der Wiese versuchte, über den Zaun zu springen. Es sprang, es verfehlte, und es versuchte es wieder. Es ist ein sehr hoffnungsvolles Kalb."
+    },
+    {
+      "id": 274,
+      "joke": "Die kleinen Küken folgen der Henne in einer Reihe. Das letzte Küken ist immer zwei Schritte hinten, aber es gibt nie auf."
+    },
+    {
+      "id": 275,
+      "joke": "Mein Meerschweinchen quiekt, wenn es den Kühlschrank hört. Es kennt das Geräusch von Essen aus drei Zimmern Entfernung."
+    },
+    {
+      "id": 276,
+      "joke": "Das Streifenhörnchen stopft seine Backen mit Nüssen voll, bis es den Mund nicht mehr schließen kann. Es sieht aus, als würde es mit vollem Mund lächeln."
+    },
+    {
+      "id": 277,
+      "joke": "Der Maulwurf gräbt Tunnel unter meinem Garten. Das Gras sieht holprig aus, aber der Maulwurf glaubt, er hätte eine U-Bahn gebaut."
+    },
+    {
+      "id": 278,
+      "joke": "Der Fuchs besucht nachts unseren Garten. Am Morgen hinterlässt er kleine Fußspuren, wie einen Brief, den er vergessen hat abzuschicken."
+    },
+    {
+      "id": 279,
+      "joke": "Das Reh im Wald frisst die Blätter von den niedrigen Bäumen. Es schaut zu den hohen Ästen hoch und seufzt."
+    },
+    {
+      "id": 280,
+      "joke": "Der Löwe im Zoo brüllt einmal am Tag. Der ganze Zoo hört zu, und dann schläft der Löwe wieder ein."
+    }
+  ]
+}

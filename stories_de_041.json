@@ -1,0 +1,135 @@
+{
+  "language": "de",
+  "stories": [
+    {
+      "id": 401,
+      "story": "Ein Mädchen hebt im Wald einen braunen Tannenzapfen auf. Er ist fest geschlossen. Sie nimmt ihn mit nach Hause, und im warmen Zimmer öffnet er sich langsam wie eine Blume. Was öffnet sich im warmen Zimmer?",
+      "options": [
+        "Eine Blume",
+        "Eine Nuss",
+        "Ein Blatt",
+        "Ein Tannenzapfen"
+      ],
+      "answerIndex": 3,
+      "hint": "Was öffnet sich wie eine Blume?",
+      "icon": "celebration"
+    },
+    {
+      "id": 402,
+      "story": "Ein Junge geht im Wald spazieren und sieht einen roten Pilz mit weißen Punkten unter einem Baum. Er steht auf einem dünnen weißen Stiel wie ein kleiner Schirm. Er schaut ihn an, berührt ihn aber nicht. Was findet der Junge unter dem Baum?",
+      "options": [
+        "Eine Blume",
+        "Ein Pilz",
+        "Ein Apfel",
+        "Ein Stein"
+      ],
+      "answerIndex": 1,
+      "hint": "Was steht wie ein kleiner Schirm?",
+      "icon": "celebration"
+    },
+    {
+      "id": 403,
+      "story": "Ein Mädchen pflückt eine kleine gelbe Blume aus dem Gras. Sie hält sie unter ihr Kinn, und ihr Kinn leuchtet im Licht gelb. Ihre Freundinnen lachen und sind abwechselnd dran. Welche gelbe Blume leuchtet unter ihrem Kinn?",
+      "options": [
+        "Ein Gänseblümchen",
+        "Eine Sonnenblume",
+        "Eine Butterblume",
+        "Eine Tulpe"
+      ],
+      "answerIndex": 2,
+      "hint": "Was lässt ihr Kinn gelb leuchten?",
+      "icon": "celebration"
+    },
+    {
+      "id": 404,
+      "story": "Nachts trägt ein Mädchen eine Laterne den dunklen Gartenweg entlang. Das warme Licht scheint auf die Steine und die Blumen. Sie kann den Weg zum Tor sehen und hat keine Angst. Was erhellt ihren Weg im Dunkeln?",
+      "options": [
+        "Eine Laterne",
+        "Eine Kerze",
+        "Eine Taschenlampe",
+        "Der Mond"
+      ],
+      "answerIndex": 0,
+      "hint": "Was leuchtet auf dem dunklen Weg?",
+      "icon": "celebration"
+    },
+    {
+      "id": 405,
+      "story": "Ein Junge schaut durch ein langes Rohr in den Nachthimmel. Der Mond sieht groß und nah aus, und er kann die runden Krater auf seinem Gesicht sehen. Er schaut lange staunend zu. Wodurch schaut der Junge, um den Mond zu sehen?",
+      "options": [
+        "Ein Teleskop",
+        "Ein Spiegel",
+        "Ein Fenster",
+        "Eine Kamera"
+      ],
+      "answerIndex": 0,
+      "hint": "Was lässt den Mond groß und nah aussehen?",
+      "icon": "celebration"
+    },
+    {
+      "id": 406,
+      "story": "Ein Mädchen hält im Park zwei kleine Röhren an ihre Augen. In der Ferne sieht ein Vogel auf einem Ast groß und klar aus. Sie kann seine rote Brust und seinen winzigen Schnabel sehen. Was hält das Mädchen an ihre Augen?",
+      "options": [
+        "Eine Brille",
+        "Ein Spiegel",
+        "Eine Kamera",
+        "Ein Fernglas"
+      ],
+      "answerIndex": 3,
+      "hint": "Was lässt ferne Dinge nah aussehen?",
+      "icon": "park"
+    },
+    {
+      "id": 407,
+      "story": "Ein Junge hält ein rundes Glas über ein grünes Blatt. Durch das Glas sieht das Blatt riesig aus, und er kann jede winzige Linie darauf sehen. Das Glas lässt kleine Dinge groß aussehen. Was lässt das Blatt riesig aussehen?",
+      "options": [
+        "Ein Spiegel",
+        "Eine Lupe",
+        "Ein Fenster",
+        "Eine Taschenlampe"
+      ],
+      "answerIndex": 1,
+      "hint": "Was lässt kleine Dinge groß aussehen?",
+      "icon": "celebration"
+    },
+    {
+      "id": 408,
+      "story": "Ein Junge bläst im Park in eine kleine Pfeife. Piep! Der Hund hört den Klang und kommt schnell über das Gras gelaufen. Der Junge streichelt den Hund und gibt ihm ein Leckerli. Welcher Klang ruft den Hund zurück?",
+      "options": [
+        "Eine Glocke",
+        "Eine Trommel",
+        "Eine Pfeife",
+        "Ein Lied"
+      ],
+      "answerIndex": 2,
+      "hint": "Welchen Klang bläst der Junge?",
+      "icon": "park"
+    },
+    {
+      "id": 409,
+      "story": "Ein Mädchen spielt in der Schule auf einer langen Holzpfeife. Sie deckt die kleinen Löcher mit ihren Fingern ab und bläst sanft. Eine süße Melodie kommt heraus, und ihre Freunde hören leise zu. Welches Instrument spielt das Mädchen?",
+      "options": [
+        "Eine Trommel",
+        "Eine Flöte",
+        "Ein Klavier",
+        "Eine Gitarre"
+      ],
+      "answerIndex": 1,
+      "hint": "Was hat kleine Löcher für die Finger?",
+      "icon": "celebration"
+    },
+    {
+      "id": 410,
+      "story": "Ein Junge sitzt an einem großen schwarzen Klavier und drückt die weißen Tasten. Klare Töne erklingen, einer nach dem anderen, und bald spielt er eine kleine Melodie. Seine Mutter hört zu und lächelt. Was spielt der Junge?",
+      "options": [
+        "Ein Klavier",
+        "Eine Trommel",
+        "Eine Flöte",
+        "Eine Gitarre"
+      ],
+      "answerIndex": 0,
+      "hint": "Was hat schwarze und weiße Tasten?",
+      "icon": "celebration"
+    }
+  ]
+}

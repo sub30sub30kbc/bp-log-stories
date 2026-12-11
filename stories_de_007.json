@@ -1,0 +1,135 @@
+{
+  "language": "de",
+  "stories": [
+    {
+      "id": 61,
+      "story": "Die Mutter stellt einen Kuchen in den Ofen und stellt den Wecker auf dreißig Minuten. Der Wecker klingelt laut. Die Mutter holt den Kuchen heraus, goldbraun und warm. Woran weiß die Mutter, dass der Kuchen fertig ist?",
+      "options": [
+        "Die Katze miaut",
+        "Die Sonne geht unter",
+        "Der Wecker klingelt",
+        "Das Telefon klingelt"
+      ],
+      "answerIndex": 2,
+      "hint": "Was klingelt nach dreißig Minuten?",
+      "icon": "celebration"
+    },
+    {
+      "id": 62,
+      "story": "Der Wasserhahn in der Küche tropft den ganzen Tag, Tropfen für Tropfen. Unsere Katze sitzt am Spülbecken und trinkt die Tropfen, wenn sie fallen. Woraus trinkt die Katze?",
+      "options": [
+        "Der tropfende Wasserhahn",
+        "Die Schale",
+        "Der Teich",
+        "Die Flasche"
+      ],
+      "answerIndex": 0,
+      "hint": "Wohin fallen die Tropfen?",
+      "icon": "celebration"
+    },
+    {
+      "id": 63,
+      "story": "Ein Junge lässt seine Brotdose zu Hause auf dem Tisch. Zur Mittagszeit läuft seine Mutter mit der Brotdose bis zum Schultor. Der Junge isst sein Mittagessen fröhlich. Wer hat das Mittagessen zur Schule gebracht?",
+      "options": [
+        "Seine Lehrerin",
+        "Sein Freund",
+        "Der Koch",
+        "Seine Mutter"
+      ],
+      "answerIndex": 3,
+      "hint": "Wer ist bis zum Schultor gelaufen?",
+      "icon": "celebration"
+    },
+    {
+      "id": 64,
+      "story": "Eine Entenmama läuft zum Teich. Fünf kleine Entenküken folgen ihr in einer Reihe, eines hinter dem anderen. Sie planschen alle zusammen ins Wasser. Wie viele Entenküken folgen ihrer Mutter?",
+      "options": [
+        "Vier",
+        "Fünf",
+        "Zwei",
+        "Zehn"
+      ],
+      "answerIndex": 1,
+      "hint": "Zähl die Entenküken in der Reihe.",
+      "icon": "celebration"
+    },
+    {
+      "id": 65,
+      "story": "Die Kinder bauen einen Schneemann im Garten. Die warme Sonne scheint den ganzen Nachmittag. Der Schneemann wird immer kleiner, und seine Karottennase fällt auf das Gras. Was ist mit dem Schneemann passiert?",
+      "options": [
+        "Er ist weggegangen",
+        "Er ist weggeflogen",
+        "Er ist in der Sonne geschmolzen",
+        "Er hat sich im Haus versteckt"
+      ],
+      "answerIndex": 2,
+      "hint": "Was macht die warme Sonne mit dem Schnee?",
+      "icon": "celebration"
+    },
+    {
+      "id": 66,
+      "story": "Ein Mädchen pflanzt Bohnen neben eine hohe Stange im Garten. Sie gießt sie jeden Tag. Die Bohnen klettern immer höher, bis sie oben an der Stange ankommen. Woran klettern die Bohnen hoch?",
+      "options": [
+        "An der Stange",
+        "Am Zaun",
+        "Am Baum",
+        "An der Mauer"
+      ],
+      "answerIndex": 0,
+      "hint": "Was steht neben den Bohnen?",
+      "icon": "mail"
+    },
+    {
+      "id": 67,
+      "story": "Der Bauer melkt jeden Morgen seine Kuh. Die weiße Milch füllt den Eimer. Die Katze wartet in der Nähe auf ein wenig Milch für sich. Was füllt den Eimer?",
+      "options": [
+        "Das Wasser",
+        "Der Saft",
+        "Der Regen",
+        "Die Milch"
+      ],
+      "answerIndex": 3,
+      "hint": "Was kommt von der Kuh?",
+      "icon": "celebration"
+    },
+    {
+      "id": 68,
+      "story": "Die Kinder bauen eine große Sandburg am Strand. Die Wellen kommen und spülen über den Sand. Die Burg verschwindet, und die Kinder lachen und bauen sie wieder auf. Was hat die Burg weggespült?",
+      "options": [
+        "Der Wind",
+        "Die Meereswellen",
+        "Der Regen",
+        "Der Hund"
+      ],
+      "answerIndex": 1,
+      "hint": "Was kommt vom Meer her?",
+      "icon": "celebration"
+    },
+    {
+      "id": 69,
+      "story": "Im Herbst vergräbt ein Eichhörnchen Eicheln unter den trockenen Blättern. Eine Eichel vergisst es in der weichen Erde. Im Frühling wächst an genau dieser Stelle ein kleiner grüner Spross. Was ist aus der vergessenen Eichel gewachsen?",
+      "options": [
+        "Eine Blume",
+        "Eine Karotte",
+        "Eine kleine Eiche",
+        "Ein Apfelbaum"
+      ],
+      "answerIndex": 2,
+      "hint": "Was wächst aus einer Eichel?",
+      "icon": "celebration"
+    },
+    {
+      "id": 70,
+      "story": "Der Hahn kräht laut, wenn die Sonne aufgeht. Der Bauer wacht auf und öffnet die Scheunentür. Das ganze Dorf wacht bei dem Klang auf. Wann kräht der Hahn?",
+      "options": [
+        "Bei Sonnenaufgang",
+        "Um Mitternacht",
+        "Am Mittag",
+        "Am Abend"
+      ],
+      "answerIndex": 0,
+      "hint": "Wann geht die Sonne auf?",
+      "icon": "celebration"
+    }
+  ]
+}

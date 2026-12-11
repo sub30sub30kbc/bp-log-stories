@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "jokes": [
+    {
+      "id": 461,
+      "joke": "J'ai joué aux échecs avec mon grand-père. Il a pris ma reine et lui a dit pardon. Puis il a pris mon roi et n'a rien dit du tout."
+    },
+    {
+      "id": 462,
+      "joke": "La caisse automatique a dit : « Article inattendu dans la zone d'ensachage. » Je n'avais encore rien posé là. La machine s'inquiétait pour rien."
+    },
+    {
+      "id": 463,
+      "joke": "Je montre ma carte de fidélité au magasin chaque semaine. J'ai maintenant mille points, et je ne sais toujours pas ce qu'ils achètent."
+    },
+    {
+      "id": 464,
+      "joke": "Le ticket de caisse du supermarché est plus long que ma liste de courses. Je le lis sur le chemin du retour comme une petite histoire."
+    },
+    {
+      "id": 465,
+      "joke": "J'écris des rappels sur des pense-bêtes. Les notes tombent du frigo, et ensuite j'oublie ce que j'ai oublié."
+    },
+    {
+      "id": 466,
+      "joke": "Le bâton de colle colle mes doigts ensemble, mais il ne colle pas le papier. Le papier est libre, et moi je suis collé."
+    },
+    {
+      "id": 467,
+      "joke": "Mes ciseaux coupent très bien le papier, mais ils ne coupent pas le ruban. Le ruban est trop fort, et les ciseaux ont abandonné."
+    },
+    {
+      "id": 468,
+      "joke": "Mon agrafeuse n'a plus d'agrafes. J'appuie dessus, et elle fait un clic. Ce n'est plus une agrafeuse, c'est un faiseur de clics."
+    },
+    {
+      "id": 469,
+      "joke": "J'ai mesuré le mur deux fois et coupé le bois une fois. Le bois est toujours trop court. Le mur a dû grandir."
+    },
+    {
+      "id": 470,
+      "joke": "Ma boîte à outils contient tous les outils sauf celui dont j'ai besoin. L'outil dont j'ai besoin est toujours dans l'autre boîte, chez mon voisin."
+    }
+  ]
+}

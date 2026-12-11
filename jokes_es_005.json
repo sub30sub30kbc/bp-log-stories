@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "jokes": [
+    {
+      "id": 41,
+      "joke": "Intenté regar el jardín con una taza pequeña. Las flores no parecían impresionadas. Ahora uso un cubo, y las flores me respetan."
+    },
+    {
+      "id": 42,
+      "joke": "Nuestro conejo se escapó del jardín. Lo encontramos en casa del vecino, comiendo sus zanahorias. Tuvo un almuerzo mejor que el nuestro."
+    },
+    {
+      "id": 43,
+      "joke": "Mi abuelo dice que la televisión está demasiado alta. Baja el volumen y luego pregunta por qué todo el mundo en la pantalla susurra."
+    },
+    {
+      "id": 44,
+      "joke": "Hice un sándwich tan grande que no cabía en la caja. Comí la mitad en el almuerzo y la otra mitad en la cena. El sándwich fue un plan de dos días."
+    },
+    {
+      "id": 45,
+      "joke": "El autobús escolar llegó tarde hoy. El conductor dijo que el autobús estaba cansado. Todos los niños le creyeron."
+    },
+    {
+      "id": 46,
+      "joke": "Mi hermana canta mientras lava los platos. Los platos salen limpios, pero los vecinos cierran las ventanas."
+    },
+    {
+      "id": 47,
+      "joke": "Intenté aprender a bailar. Mis pies aprendieron más rápido que mi cerebro. Ahora mis pies bailan y yo solo los miro."
+    },
+    {
+      "id": 48,
+      "joke": "El tendero me dio demasiado cambio. Se lo devolví. Dijo: \"Eres el primer cliente honesto de hoy.\" Me sentí un héroe durante cinco minutos."
+    },
+    {
+      "id": 49,
+      "joke": "Mi perro cree que la aspiradora es un monstruo. Se esconde debajo de la cama cada vez que limpio la casa. La cama es el lugar más seguro del mundo."
+    },
+    {
+      "id": 50,
+      "joke": "Olvidé mi almuerzo en casa. Mi amigo compartió su sándwich conmigo. Fue el mejor sándwich de mi vida, porque yo no lo hice."
+    }
+  ]
+}

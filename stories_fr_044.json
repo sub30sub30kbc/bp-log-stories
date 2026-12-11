@@ -1,0 +1,135 @@
+{
+  "language": "fr",
+  "stories": [
+    {
+      "id": 431,
+      "story": "Après son bain, un garçon est tout mouillé. Il prend un grand tissu doux au crochet et se frotte les bras et les jambes jusqu'à être sec. Puis il raccroche le tissu au crochet, et c'est lui maintenant qui est mouillé à sa place. Qu'est-ce qui a séché le garçon ?",
+      "options": [
+        "La serviette",
+        "Le savon",
+        "L'éponge",
+        "La chemise"
+      ],
+      "answerIndex": 0,
+      "hint": "Tu la raccroches à un crochet après ton bain.",
+      "icon": "celebration"
+    },
+    {
+      "id": 432,
+      "story": "Chaque matin, une fille prend une brosse plate dans son tiroir. Elle la passe dans ses longs cheveux encore et encore jusqu'à ce que ses cheveux soient lisses et bien rangés. La brosse est pleine de cheveux perdus, et elle la nettoie avec ses doigts. Qu'est-ce qui rend ses cheveux lisses ?",
+      "options": [
+        "Le peigne",
+        "La brosse",
+        "Le miroir",
+        "La serviette"
+      ],
+      "answerIndex": 1,
+      "hint": "Tu la passes dans tes cheveux.",
+      "icon": "celebration"
+    },
+    {
+      "id": 433,
+      "story": "Dans l'évier de la cuisine, il y a un bloc jaune et doux plein de petits trous. Quand la fille le presse sous le robinet, il se remplit d'eau. Quand elle le presse sur une assiette, l'eau sort et l'assiette est propre. Qu'est-ce qui absorbe l'eau ?",
+      "options": [
+        "Le chiffon",
+        "La serviette",
+        "L'éponge",
+        "Le savon"
+      ],
+      "answerIndex": 2,
+      "hint": "Il est plein de petits trous et absorbe l'eau.",
+      "icon": "celebration"
+    },
+    {
+      "id": 434,
+      "story": "Le sol de la cuisine est sale après le déjeuner. Maman remplit un seau d'eau chaude et prend un long bâton avec des bandes douces au bout. Elle le trempe dans le seau et nettoie le sol jusqu'à ce qu'il brille. Qu'est-ce qui a nettoyé le sol ?",
+      "options": [
+        "Le balai",
+        "Le chiffon",
+        "La brosse",
+        "La serpillière"
+      ],
+      "answerIndex": 3,
+      "hint": "Elle a des bandes douces et va dans un seau.",
+      "icon": "waves"
+    },
+    {
+      "id": 435,
+      "story": "Un garçon monte en courant dans sa chambre chaque soir. Il compte les marches en montant : un, deux, trois, jusqu'à douze. La nuit, les marches craquent sous ses pieds, et sa mère l'entend d'en bas. Qu'est-ce qu'il monte pour arriver dans sa chambre ?",
+      "options": [
+        "L'escalier",
+        "L'échelle",
+        "L'ascenseur",
+        "La colline"
+      ],
+      "answerIndex": 0,
+      "hint": "Tu comptes ses marches en montant.",
+      "icon": "water"
+    },
+    {
+      "id": 436,
+      "story": "La nuit, la pièce est sombre. Une fille cherche un petit carré blanc sur le mur près de la porte. Elle appuie dessus avec un doigt, et la pièce se remplit de lumière. Elle appuie encore, et la pièce est sombre à nouveau. Qu'est-ce qui allume et éteint la lumière ?",
+      "options": [
+        "La lampe",
+        "L'interrupteur",
+        "L'ampoule",
+        "La bougie"
+      ],
+      "answerIndex": 1,
+      "hint": "C'est un petit carré sur le mur près de la porte.",
+      "icon": "directions_car"
+    },
+    {
+      "id": 437,
+      "story": "Sur le bureau se tient une grande lampe avec un abat-jour rond. Le soir, papa l'allume pour lire son livre. Sa douce lumière tombe sur les pages, et les mots sont faciles à voir. Quand il a fini, il l'éteint et la pièce est sombre. Qu'est-ce qui éclaire les pages du livre ?",
+      "options": [
+        "La bougie",
+        "Le soleil",
+        "La lampe",
+        "La torche"
+      ],
+      "answerIndex": 2,
+      "hint": "Elle est sur le bureau avec un abat-jour rond.",
+      "icon": "celebration"
+    },
+    {
+      "id": 438,
+      "story": "Dans le salon, un tissu doux à motifs est posé sur le sol. Un jour, maman le roule et le porte dehors. Dessous, le sol est poussiéreux, et elle le balaie. Puis elle déroule le tissu à nouveau, et la pièce semble neuve. Qu'est-ce qui est posé sur le sol du salon ?",
+      "options": [
+        "Le rideau",
+        "La couverture",
+        "La serviette",
+        "Le tapis"
+      ],
+      "answerIndex": 3,
+      "hint": "Tu le roules pour nettoyer le sol dessous.",
+      "icon": "celebration"
+    },
+    {
+      "id": 439,
+      "story": "Sur le canapé se trouve un sac carré et doux plein de plumes. Un garçon le prend et le met derrière son dos pour s'asseoir confortablement. Plus tard, il tombe par terre, et le chien dort dessus tout l'après-midi. Qu'est-ce qui rend confortable le fait de s'asseoir sur le canapé ?",
+      "options": [
+        "Le coussin",
+        "La couverture",
+        "L'oreiller",
+        "La chaise"
+      ],
+      "answerIndex": 0,
+      "hint": "Il est doux, carré, et plein de plumes.",
+      "icon": "directions_car"
+    },
+    {
+      "id": 440,
+      "story": "Contre le mur se tient un grand cadre en bois avec de longues planches plates. Maman range ses livres sur les planches en rangées bien ordonnées. Un jour, le garçon sort un livre, et trois autres livres tombent par terre. Qu'est-ce qui tient les livres en rangées bien ordonnées ?",
+      "options": [
+        "La table",
+        "La bibliothèque",
+        "La boîte",
+        "Le tiroir"
+      ],
+      "answerIndex": 1,
+      "hint": "Elle a de longues planches plates pour les livres.",
+      "icon": "celebration"
+    }
+  ]
+}

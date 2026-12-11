@@ -1,0 +1,135 @@
+{
+  "language": "es",
+  "stories": [
+    {
+      "id": 151,
+      "story": "Una niña planta una semilla en una taza en el alféizar. La riega todos los días. Un brote verde pequeño crece y se inclina hacia la luz. ¿Hacia dónde crece el brote?",
+      "options": [
+        "Hacia la oscuridad",
+        "Debajo de la mesa",
+        "Hacia la nevera",
+        "Hacia la luz"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Hacia qué crecen las plantas?",
+      "icon": "celebration"
+    },
+    {
+      "id": 152,
+      "story": "Un niño lleva botas fuertes en un día de lluvia. Salpica en los charcos y el agua vuela muy alto. Sus pies se mantienen secos dentro de sus botas. ¿Qué mantiene secos sus pies en los charcos?",
+      "options": [
+        "Sus calcetines",
+        "Sus botas",
+        "Su gorro",
+        "Sus guantes"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué cubre sus pies?",
+      "icon": "celebration"
+    },
+    {
+      "id": 153,
+      "story": "Mamá cose un botón flojo de nuevo en la camisa de papá. Enrolla el hilo una y otra vez, y el botón queda firme y fuerte. ¿Qué cose mamá de nuevo?",
+      "options": [
+        "Un bolsillo",
+        "Un cuello",
+        "Un botón",
+        "Una cremallera"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué estaba flojo?",
+      "icon": "celebration"
+    },
+    {
+      "id": 154,
+      "story": "Papá hace una casita de madera para pájaros con sus herramientas. La cuelga de una rama del árbol grande. Al día siguiente, los pajaritos vienen a visitarla. ¿Qué cuelga papá del árbol?",
+      "options": [
+        "Una casita para pájaros",
+        "Una linterna",
+        "Un columpio",
+        "Una cometa"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué hizo de madera?",
+      "icon": "celebration"
+    },
+    {
+      "id": 155,
+      "story": "Una niña canta una nana suave a su hermanito bebé. El bebé cierra los ojos y se duerme con una sonrisa. La habitación está tranquila y caliente. ¿Qué ayuda al bebé a dormirse?",
+      "options": [
+        "La campana fuerte",
+        "La luz brillante",
+        "El viento frío",
+        "La nana suave"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué cantó la niña?",
+      "icon": "celebration"
+    },
+    {
+      "id": 156,
+      "story": "Un niño comparte sus lápices de colores con su amigo en el colegio. Su amigo dibuja un coche rojo grande con ellos. Los dos niños sonríen ante el dibujo alegre. ¿Qué comparte el niño?",
+      "options": [
+        "Sus zapatos",
+        "Sus lápices de colores",
+        "Su almuerzo",
+        "Su gorro"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Con qué dibuja su amigo?",
+      "icon": "celebration"
+    },
+    {
+      "id": 157,
+      "story": "Nuestra vecina hace pan fresco en casa. Llama a nuestra puerta y nos trae una barra caliente. La comemos con mantequilla para cenar y sabe de maravilla. ¿Quién trajo el pan?",
+      "options": [
+        "El cartero",
+        "La profesora",
+        "La vecina",
+        "El granjero"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Quién llamó con una barra?",
+      "icon": "celebration"
+    },
+    {
+      "id": 158,
+      "story": "Un niño tira un palo lejos por el parque. Su perro corre rápido, recoge el palo y se lo trae de vuelta. El niño lo tira otra vez y el perro corre otra vez. ¿Qué trae de vuelta el perro?",
+      "options": [
+        "El palo",
+        "La pelota",
+        "El zapato",
+        "La hoja"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué tiró el niño?",
+      "icon": "celebration"
+    },
+    {
+      "id": 159,
+      "story": "Una niña apunta una lucecita roja a la pared. La gata ve el punto rojo y lo persigue, saltando y abalanzándose. La niña mueve la luz y la gata la sigue. ¿Qué persigue la gata?",
+      "options": [
+        "Un ratón",
+        "Una mariposa",
+        "Una pelota",
+        "El punto rojo de luz"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué brilla en la pared?",
+      "icon": "celebration"
+    },
+    {
+      "id": 160,
+      "story": "Por la noche, los niños cuentan las lucecitas del jardín. Diez luciérnagas pequeñas brillan suave y vuelan despacio entre las flores. Los niños las miran con asombro. ¿Qué brilla por la noche en el jardín?",
+      "options": [
+        "La luna",
+        "Las luciérnagas",
+        "Las lámparas",
+        "Las velas"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué lucecitas vuelan?",
+      "icon": "celebration"
+    }
+  ]
+}

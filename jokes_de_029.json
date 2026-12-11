@@ -1,0 +1,45 @@
+{
+  "language": "de",
+  "jokes": [
+    {
+      "id": 281,
+      "joke": "Das Zebra hat schwarze und weiße Streifen. Niemand weiß, ob es ein weißes Pferd mit schwarzen Streifen ist oder ein schwarzes Pferd mit weißen Streifen. Das Zebra weiß es, aber es verrät es nicht."
+    },
+    {
+      "id": 282,
+      "joke": "Das Känguru hüpft überallhin. Es geht nie und es rennt nie. Hüpfen ist seine einzige Art, sich zu bewegen, und es mag sie."
+    },
+    {
+      "id": 283,
+      "joke": "Der Panda frisst den ganzen Tag Bambus. Er sitzt, er frisst, er rollt sich herum und frisst wieder. Es ist der ruhigste Job im Zoo."
+    },
+    {
+      "id": 284,
+      "joke": "Der Oktopus hat acht Arme. Er kann Gläser öffnen, Tassen halten und allen gleichzeitig zuwinken."
+    },
+    {
+      "id": 285,
+      "joke": "Der Seestern liegt den ganzen Tag auf dem Sand. Er hat fünf Arme und keine Sorgen."
+    },
+    {
+      "id": 286,
+      "joke": "Das Seepferdchen schwimmt im Stehen. Es ist der einzige Fisch, der aussieht, als stünde er in einer Schlange."
+    },
+    {
+      "id": 287,
+      "joke": "Mein Toaster verbrennt eine Seite von jeder Scheibe. Er denkt, Brot sollte braun sein."
+    },
+    {
+      "id": 288,
+      "joke": "Mein Wasserkocher pfeift, wenn das Wasser fertig ist. Es klingt wie ein kleiner Zug, der die Küche verlässt."
+    },
+    {
+      "id": 289,
+      "joke": "Meine Mikrowelle piept, wenn das Essen fertig ist, und piept wieder, wenn ich sie ignoriere. Sie ist die Einzige im Haus, die mich zweimal erinnert."
+    },
+    {
+      "id": 290,
+      "joke": "Mein Mixer ist so laut, dass die Nachbarn denken, ich bohre ein Loch in die Küche."
+    }
+  ]
+}

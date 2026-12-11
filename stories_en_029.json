@@ -1,0 +1,135 @@
+{
+  "language": "en",
+  "stories": [
+    {
+      "id": 281,
+      "story": "A boy drops a round red apple on the hill. The apple rolls down and down, faster and faster, until it stops at the bottom by the fence. The boy runs after it and picks it up. What does the apple do on the hill?",
+      "options": [
+        "It rolls down the hill",
+        "It flies away",
+        "It floats away",
+        "It hides"
+      ],
+      "answerIndex": 0,
+      "hint": "What do round things do on a hill?",
+      "icon": "celebration"
+    },
+    {
+      "id": 282,
+      "story": "Mother plants carrot seeds in the garden. She waters them every day. Green leaves grow above the ground, but the carrots grow hidden below. When she pulls one up, it is long and orange. Where do the carrots grow?",
+      "options": [
+        "On the tree",
+        "Under the ground",
+        "In the air",
+        "On the roof"
+      ],
+      "answerIndex": 1,
+      "hint": "What is hidden below the soil?",
+      "icon": "grass"
+    },
+    {
+      "id": 283,
+      "story": "In spring, the farmer cuts the thick wool from his sheep. Grandmother washes the wool and knits a warm sweater from it. The boy wears the sweater in winter and stays warm. What is the sweater made from?",
+      "options": [
+        "Cotton",
+        "Silk",
+        "Wool",
+        "Straw"
+      ],
+      "answerIndex": 2,
+      "hint": "What comes from the sheep?",
+      "icon": "ac_unit"
+    },
+    {
+      "id": 284,
+      "story": "A girl picks white daisies in the meadow. She joins the stems together one by one, making a long chain of flowers. She puts the chain around her neck like a necklace. What does the girl make from the daisies?",
+      "options": [
+        "A bunch of grapes",
+        "A crown of leaves",
+        "A bracelet",
+        "A daisy chain"
+      ],
+      "answerIndex": 3,
+      "hint": "What does she join together?",
+      "icon": "spa"
+    },
+    {
+      "id": 285,
+      "story": "A cat sits on the rug and sees something moving behind her. She spins round and round, chasing it. She can never catch it, because it is always behind her. What is the cat chasing?",
+      "options": [
+        "Its own tail",
+        "A mouse",
+        "A ball",
+        "A bird"
+      ],
+      "answerIndex": 0,
+      "hint": "What is always behind the cat?",
+      "icon": "pets"
+    },
+    {
+      "id": 286,
+      "story": "A boy sleeps in a tent in the garden. It is very dark inside the tent. He switches on his torch, and a bright light shines on the tent walls. Now he can read his book. What lights up the tent?",
+      "options": [
+        "The moon",
+        "A torch",
+        "A candle",
+        "The sun"
+      ],
+      "answerIndex": 1,
+      "hint": "What did he switch on?",
+      "icon": "grass"
+    },
+    {
+      "id": 287,
+      "story": "At night, a fox creeps into the farmyard and looks at the hen house. The farm dog hears the fox and barks loudly. The fox runs away into the dark field. The hens are safe. Who scares the fox away?",
+      "options": [
+        "The cat",
+        "The farmer",
+        "The dog",
+        "The rooster"
+      ],
+      "answerIndex": 2,
+      "hint": "Who guards the hens at night?",
+      "icon": "nights_stay"
+    },
+    {
+      "id": 288,
+      "story": "Mother hangs a little bird feeder in the tree. She fills it with seeds every morning. Soon, small birds visit the tree every day to eat the seeds. They sing happily in the branches. Who visits the bird feeder every day?",
+      "options": [
+        "The cats",
+        "The dogs",
+        "The bees",
+        "The birds"
+      ],
+      "answerIndex": 3,
+      "hint": "Who eats seeds from a feeder?",
+      "icon": "pets"
+    },
+    {
+      "id": 289,
+      "story": "A girl hangs her red scarf on the washing line. The wind blows hard and lifts the scarf off the line. It flies through the air and lands on the big bush in the garden. Where did the scarf land?",
+      "options": [
+        "On the bush",
+        "In the pond",
+        "On the roof",
+        "In the house"
+      ],
+      "answerIndex": 0,
+      "hint": "What is next to the washing line?",
+      "icon": "grass"
+    },
+    {
+      "id": 290,
+      "story": "A boy stands under the apple tree with a basket. He reaches up and shakes a low branch. Apples fall down into the grass, and he fills his basket with them. How does the boy get the apples down?",
+      "options": [
+        "He climbs the tree",
+        "He shakes the branch",
+        "He waits for rain",
+        "He picks them one by one"
+      ],
+      "answerIndex": 1,
+      "hint": "What makes the apples fall?",
+      "icon": "park"
+    }
+  ]
+}

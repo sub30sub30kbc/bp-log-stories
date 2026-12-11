@@ -1,0 +1,45 @@
+{
+  "language": "de",
+  "jokes": [
+    {
+      "id": 31,
+      "joke": "Mein Nachbar singt jeden Morgen unter der Dusche. Gestern sang er aus Versehen im Garten. Die Blumen sahen sehr verwirrt aus."
+    },
+    {
+      "id": 32,
+      "joke": "Ich folgte dem Rezept ganz genau. Der Reis wurde trotzdem hart wie kleine Steine. Ich nannte das Gericht „Bergsuppe\", und alle haben es gegessen."
+    },
+    {
+      "id": 33,
+      "joke": "Mein Hund hat gelernt, den Kühlschrank zu öffnen. Jetzt bringt er mir einen Snack, wenn ich traurig aussehe. Er ist ein besserer Freund als die meisten Menschen."
+    },
+    {
+      "id": 34,
+      "joke": "Die Lehrerin fragte meine Tochter, was sie werden will, wenn sie groß ist. Sie sagte: „Eine Katze, denn Katzen schlafen den ganzen Tag, und alle haben sie lieb.\""
+    },
+    {
+      "id": 35,
+      "joke": "Ich pflanzte eine Sonnenblume im Garten. Sie wurde so groß, dass sie in den Garten des Nachbarn sehen kann. Jetzt kennt die Sonnenblume den ganzen Klatsch."
+    },
+    {
+      "id": 36,
+      "joke": "Mein Regenschirm ging im Regen kaputt. Ich nahm stattdessen eine Zeitung. Die Nachrichten von heute waren sehr nass."
+    },
+    {
+      "id": 37,
+      "joke": "Ich kaufte einen neuen Wecker. Er klingelt so laut, dass jetzt sogar die Nachbarn pünktlich aufwachen."
+    },
+    {
+      "id": 38,
+      "joke": "Meine Katze schaut jeden Abend mit mir fern. Sie mag nur die Sendungen über Vögel. Sie wechselt den Kanal mit ihrer Pfote."
+    },
+    {
+      "id": 39,
+      "joke": "Der Schneemann in unserem Garten schmolz in der Sonne. Er hinterließ eine Karotte und einen Zettel, auf dem stand: „Bis zum nächsten Winter.\""
+    },
+    {
+      "id": 40,
+      "joke": "Mein kleiner Bruder versteckte mein Handy und nannte es eine Schatzsuche. Ich suche den Schatz immer noch."
+    }
+  ]
+}

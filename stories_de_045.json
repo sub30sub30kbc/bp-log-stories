@@ -1,0 +1,135 @@
+{
+  "language": "de",
+  "stories": [
+    {
+      "id": 441,
+      "story": "Der Bleistift eines Jungen ist stumpf und schreibt nicht gut. Er steckt die Spitze in eine kleine Plastikdose und dreht einen kleinen Griff. Dünne Holzspäne fallen heraus, und der Bleistift ist wieder spitz. Was hat den Bleistift spitz gemacht?",
+      "options": [
+        "Die Schere",
+        "Der Radiergummi",
+        "Der Bleistiftspitzer",
+        "Das Messer"
+      ],
+      "answerIndex": 2,
+      "hint": "Du drehst seinen kleinen Griff, um den Bleistift zu spitzen.",
+      "icon": "celebration"
+    },
+    {
+      "id": 442,
+      "story": "Ein Mädchen schreibt ein Wort mit ihrem Bleistift, aber das Wort ist falsch. Sie nimmt einen kleinen weichen Block und reibt damit über das Wort. Das Wort verschwindet, und das Papier ist wieder sauber. Aber der Block wird jedes Mal kleiner, wenn sie ihn benutzt. Was hat das falsche Wort wegradiert?",
+      "options": [
+        "Der Bleistift",
+        "Das Lineal",
+        "Das Tuch",
+        "Der Radiergummi"
+      ],
+      "answerIndex": 3,
+      "hint": "Er wird jedes Mal kleiner, wenn du damit radierst.",
+      "icon": "celebration"
+    },
+    {
+      "id": 443,
+      "story": "Ein Mädchen schneidet einen Papierstern aus und will ihn auf eine Karte kleben. Sie nimmt einen kleinen Stift und dreht am unteren Ende. Eine klare klebrige Masse kommt heraus, und sie streicht sie auf den Stern. Sie drückt den Stern auf die Karte, und er bleibt. Was hat den Stern auf die Karte geklebt?",
+      "options": [
+        "Der Kleber",
+        "Das Klebeband",
+        "Die Farbe",
+        "Das Wasser"
+      ],
+      "answerIndex": 0,
+      "hint": "Er ist klebrig und kommt aus einem kleinen Stift.",
+      "icon": "celebration"
+    },
+    {
+      "id": 444,
+      "story": "Ein Junge will sein Papier in einen Ringordner stecken. Er nimmt eine kleine Maschine mit zwei runden Löchern und drückt einen Hebel herunter. Zwei saubere runde Löcher erscheinen im Papier, und das Papier passt in den Ordner. Was hat die Löcher in das Papier gemacht?",
+      "options": [
+        "Die Schere",
+        "Der Locher",
+        "Der Hefter",
+        "Das Lineal"
+      ],
+      "answerIndex": 1,
+      "hint": "Er drückt herunter und macht saubere runde Löcher.",
+      "icon": "celebration"
+    },
+    {
+      "id": 445,
+      "story": "Ein Mädchen will eine gerade Linie in ihr Buch zeichnen. Sie nimmt ein langes flaches Stück Holz mit Zahlen darauf. Sie hält es still und zieht ihren Bleistift an seiner Kante entlang. Die Linie ist perfekt gerade. Was hat ihr geholfen, die gerade Linie zu zeichnen?",
+      "options": [
+        "Der Bleistift",
+        "Das Buch",
+        "Das Lineal",
+        "Der Radiergummi"
+      ],
+      "answerIndex": 2,
+      "hint": "Es ist lang und flach, mit Zahlen darauf.",
+      "icon": "celebration"
+    },
+    {
+      "id": 446,
+      "story": "Jeden Morgen packt ein Junge seine Bücher, Bleistifte und sein Mittagessen in eine große Tasche. Er setzt die Tasche auf seinen Rücken und geht zur Schule. Bis Freitag ist die Tasche so schwer, dass seine Schultern wehtun. Was trägt seine Bücher zur Schule?",
+      "options": [
+        "Die Kiste",
+        "Der Korb",
+        "Die Tasche",
+        "Der Schulranzen"
+      ],
+      "answerIndex": 3,
+      "hint": "Du trägst ihn auf deinem Rücken.",
+      "icon": "celebration"
+    },
+    {
+      "id": 447,
+      "story": "Ein Junge steckt seine Wasserflasche in seinen Schulranzen. Auf dem Weg zur Schule lockert sich der Deckel, und Wasser läuft heraus. Als er seinen Ranzen öffnet, sind seine Bücher ganz nass. Was ist in seinem Ranzen ausgelaufen?",
+      "options": [
+        "Die Wasserflasche",
+        "Die Brotdose",
+        "Das Tintenfass",
+        "Der Saftkarton"
+      ],
+      "answerIndex": 0,
+      "hint": "Sie hält das Wasser, das du trinkst.",
+      "icon": "celebration"
+    },
+    {
+      "id": 448,
+      "story": "Papa gießt heißen Tee in eine hohe silberne Thermosflasche und schließt den Deckel fest. Er nimmt sie zur Arbeit, und zur Mittagszeit, sechs Stunden später, öffnet er sie. Der Tee ist noch heiß, und Dampf steigt aus der Tasse. Was hat den Tee den ganzen Tag heiß gehalten?",
+      "options": [
+        "Die Tasse",
+        "Die Thermosflasche",
+        "Der Wasserkocher",
+        "Der Topf"
+      ],
+      "answerIndex": 1,
+      "hint": "Es ist eine hohe silberne Flasche mit einem festen Deckel.",
+      "icon": "celebration"
+    },
+    {
+      "id": 449,
+      "story": "In der Küche steht eine hohe weiße Kiste, die Tag und Nacht leise brummt. Darin bleiben Milch, Käse und Butter kalt. Wenn der Junge die Tür öffnet, geht drinnen ein kleines Licht an. Was hält die Milch kalt?",
+      "options": [
+        "Der Schrank",
+        "Der Ofen",
+        "Der Kühlschrank",
+        "Das Gefrierfach"
+      ],
+      "answerIndex": 2,
+      "hint": "Ein kleines Licht geht an, wenn du seine Tür öffnest.",
+      "icon": "celebration"
+    },
+    {
+      "id": 450,
+      "story": "Mama öffnet den heißen Ofen und nimmt ein Blech mit Brot heraus. Sie trägt dicke Stoffhüllen an ihren Händen, damit die Hitze sie nicht verbrennt. Das Brot ist heiß, aber ihre Hände sind sicher. Was hat ihre Hände vor dem heißen Blech geschützt?",
+      "options": [
+        "Das Handtuch",
+        "Die Schürze",
+        "Das Tuch",
+        "Die Ofenhandschuhe"
+      ],
+      "answerIndex": 3,
+      "hint": "Du trägst sie an deinen Händen, um heiße Dinge zu halten.",
+      "icon": "celebration"
+    }
+  ]
+}

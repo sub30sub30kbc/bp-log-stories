@@ -1,0 +1,135 @@
+{
+  "language": "es",
+  "stories": [
+    {
+      "id": 171,
+      "story": "Una niña encuentra una estrella de mar en la playa cuando baja la marea. La estrella tiene cinco brazos y está en la arena. Ella la devuelve al mar con cuidado. ¿Cuántos brazos tiene la estrella de mar?",
+      "options": [
+        "Tres",
+        "Cuatro",
+        "Cinco",
+        "Seis"
+      ],
+      "answerIndex": 2,
+      "hint": "Cuenta los brazos.",
+      "icon": "celebration"
+    },
+    {
+      "id": 172,
+      "story": "Un niño come patatas fritas en la playa. Una gaviota baja en picado y le quita una patata de la mano. El niño se ríe y agarra su comida más fuerte. ¿Qué se llevó la gaviota?",
+      "options": [
+        "Una patata frita",
+        "Un sombrero",
+        "Un zapato",
+        "Una pelota"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué estaba comiendo el niño?",
+      "icon": "celebration"
+    },
+    {
+      "id": 173,
+      "story": "De noche, una luz brillante gira y gira en la torre alta junto al mar. Los barcos ven la luz y se alejan de las rocas. ¿Para qué ayuda la luz a los barcos?",
+      "options": [
+        "Encontrar peces",
+        "Alejarse de las rocas",
+        "Dormir de noche",
+        "Ir más rápido"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué peligro hay cerca de la orilla?",
+      "icon": "celebration"
+    },
+    {
+      "id": 174,
+      "story": "Una niña recoge un diente de león blanco y esponjoso. Sopla sobre él, y las semillitas se van flotando en el viento como pequeños paracaídas. ¿Adónde se van flotando las semillas?",
+      "options": [
+        "Al estanque",
+        "Bajo la mesa",
+        "A la nevera",
+        "En el viento"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué lleva las semillas?",
+      "icon": "celebration"
+    },
+    {
+      "id": 175,
+      "story": "Cuando deja de llover, sale el sol. Una hermosa banda de colores se arquea por el cielo. Los niños cuentan los colores y sonríen. ¿Cuándo aparece el arcoíris?",
+      "options": [
+        "Después de la lluvia",
+        "A medianoche",
+        "En la nieve",
+        "Antes de la tormenta"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué se detiene justo antes de que aparezca?",
+      "icon": "celebration"
+    },
+    {
+      "id": 176,
+      "story": "Después de la lluvia, un niño mira un charco. Ve el cielo azul y las nubes blancas en el agua. Sonríe a su propia cara en el charco. ¿Qué ve el niño en el charco?",
+      "options": [
+        "Los peces",
+        "Las estrellas",
+        "El cielo y las nubes",
+        "La luna"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué hay sobre él?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 177,
+      "story": "En una mañana fría, la ventana está cubierta de pequeños dibujos blancos. El niño dibuja una flor en la escarcha con un dedo. Los dibujos parecen hojas de plata. ¿Qué cubre la ventana?",
+      "options": [
+        "La lluvia",
+        "El polvo",
+        "La pintura",
+        "La escarcha"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué llega en una mañana fría?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 178,
+      "story": "Un copo de nieve cae en la mano caliente de una niña. Es blanco y perfecto por un momento. Luego se convierte en una gotita de agua. ¿En qué se convierte el copo de nieve?",
+      "options": [
+        "Una piedra",
+        "Una gota de agua",
+        "Una flor",
+        "Una hoja"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué hacen las manos calientes con la nieve?",
+      "icon": "celebration"
+    },
+    {
+      "id": 179,
+      "story": "Un carámbano largo cuelga del tejado. El sol brilla sobre él, y caen gotas de agua de su punta. Al anochecer, el carámbano es mucho más corto. ¿Qué le pasa al carámbano al sol?",
+      "options": [
+        "Se derrite",
+        "Crece más",
+        "Se pone rojo",
+        "Sale volando"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué hace el sol con el hielo?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 180,
+      "story": "En una colina ventosa, un molino gira y gira. Sus grandes aspas atrapan el viento y mueven las piedras de dentro. El molinero hace harina con el trigo. ¿Qué mueve el molino?",
+      "options": [
+        "La lluvia",
+        "El sol",
+        "El viento",
+        "El río"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué sopla en la colina?",
+      "icon": "celebration"
+    }
+  ]
+}

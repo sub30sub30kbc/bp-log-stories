@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "jokes": [
+    {
+      "id": 1,
+      "joke": "Mon chat s'est assis sur mon ordinateur et a écrit un long courriel. Je l'ai envoyé quand même. Mon patron a répondu : \"C'est le meilleur rapport que tu aies jamais écrit.\""
+    },
+    {
+      "id": 2,
+      "joke": "J'ai dit à mon chien que nous allions nous promener. Il m'a apporté sa laisse, mes chaussures et le chien du voisin."
+    },
+    {
+      "id": 3,
+      "joke": "Ma grand-mère a essayé de m'appeler en vidéo. Elle a appelé le grille-pain par erreur. Le pain grillé était très content de la voir."
+    },
+    {
+      "id": 4,
+      "joke": "J'ai acheté une plante pour que ma maison ait l'air vivante. La plante est morte. Maintenant, ma maison a l'air honnête."
+    },
+    {
+      "id": 5,
+      "joke": "Mon coq chante à cinq heures du matin chaque jour. Je lui ai demandé pourquoi. Il a dit qu'il aime commencer la journée avant le réveil."
+    },
+    {
+      "id": 6,
+      "joke": "J'ai caché du chocolat sur la plus haute étagère pour que les enfants ne le trouvent pas. Maintenant, je ne peux plus l'atteindre non plus. Le chocolat a gagné."
+    },
+    {
+      "id": 7,
+      "joke": "Notre perroquet a appris à dire \"bonjour\". Maintenant, il le dit au facteur, au chat et au réfrigérateur."
+    },
+    {
+      "id": 8,
+      "joke": "Mon poisson me regarde toute la journée. Je crois qu'il attend que je fasse quelque chose d'intéressant. Il va attendre longtemps."
+    },
+    {
+      "id": 9,
+      "joke": "J'ai dit à mon fils de ranger sa chambre. Il a tout mis sous le lit. Il appelle cela \"ranger avec un toit\"."
+    },
+    {
+      "id": 10,
+      "joke": "Le pain du boulanger était si frais que toute la rue sentait le petit-déjeuner. Même les chats sont venus en acheter."
+    }
+  ]
+}

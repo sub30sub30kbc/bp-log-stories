@@ -1,0 +1,135 @@
+{
+  "language": "en",
+  "stories": [
+    {
+      "id": 21,
+      "story": "My uncle waters the garden every evening. He talks to the tomatoes while he waters them. The tomatoes grow very big. Why do the tomatoes grow so big?",
+      "options": [
+        "They enjoy the stories",
+        "They drink a lot",
+        "They like the water",
+        "They like the sun"
+      ],
+      "answerIndex": 0,
+      "hint": "What does my uncle do while he waters them?",
+      "icon": "grass"
+    },
+    {
+      "id": 22,
+      "story": "The school bell rang, and the children ran out like a river. One boy walked slowly. His teacher asked why. What did the boy say?",
+      "options": [
+        "He is tired",
+        "He lost his shoes",
+        "He likes walking",
+        "He is saving his running for the walk home"
+      ],
+      "answerIndex": 3,
+      "hint": "When does he want to run?",
+      "icon": "school"
+    },
+    {
+      "id": 23,
+      "story": "On the night train, an old man shared his bread with a stranger. The stranger shared his tea. They talked until morning. What did the two men share?",
+      "options": [
+        "Money",
+        "Bread and tea",
+        "Tickets",
+        "Seats"
+      ],
+      "answerIndex": 1,
+      "hint": "What did each man give the other?",
+      "icon": "train"
+    },
+    {
+      "id": 24,
+      "story": "The frog sat on the same stone every day. The children called him the king of the pond. One day a second frog arrived and sat on the same stone. How many kings does the pond have now?",
+      "options": [
+        "Two",
+        "One",
+        "Three",
+        "None"
+      ],
+      "answerIndex": 0,
+      "hint": "Count the frogs on the stone.",
+      "icon": "water"
+    },
+    {
+      "id": 25,
+      "story": "In winter, my mother knits a coat for the dog. The dog wears it proudly. The neighbours laugh, but the dog does not care. Why does the dog not care?",
+      "options": [
+        "He likes the colour",
+        "He likes the neighbours",
+        "He is warm",
+        "He is sleeping"
+      ],
+      "answerIndex": 2,
+      "hint": "What does the coat do for him?",
+      "icon": "ac_unit"
+    },
+    {
+      "id": 26,
+      "story": "The clock in the kitchen stopped at half past three. My father never fixed it. He says it is right twice a day. When is the stopped clock right?",
+      "options": [
+        "Never",
+        "Twice a day",
+        "Once a week",
+        "Only in the morning"
+      ],
+      "answerIndex": 1,
+      "hint": "How many times do the hands point at the right time?",
+      "icon": "schedule"
+    },
+    {
+      "id": 27,
+      "story": "Two children opened a lemonade stand on our street. They sold one glass in the whole morning. They drank the rest themselves. What happened to the lemonade?",
+      "options": [
+        "They drank it",
+        "They sold it all",
+        "They gave it away",
+        "It fell over"
+      ],
+      "answerIndex": 0,
+      "hint": "Who drank the rest?",
+      "icon": "store"
+    },
+    {
+      "id": 28,
+      "story": "A pigeon sits on the statue in the square every day. The statue never moves. The pigeon thinks the statue is its best friend. What does the pigeon think the statue is?",
+      "options": [
+        "His dinner",
+        "His nest",
+        "His enemy",
+        "His best friend"
+      ],
+      "answerIndex": 3,
+      "hint": "Who never leaves the square?",
+      "icon": "account_balance"
+    },
+    {
+      "id": 29,
+      "story": "My little brother hides his socks under his bed every night. This morning one sock is missing. The dog is sleeping on the bed, and a sock is sticking out from under his paw. Where is the missing sock?",
+      "options": [
+        "In the washing machine",
+        "Under the dog's paw",
+        "In the garden",
+        "In the drawer"
+      ],
+      "answerIndex": 1,
+      "hint": "Look where the dog is sleeping.",
+      "icon": "bed"
+    },
+    {
+      "id": 30,
+      "story": "The farmer's goat escaped into the garden and ate all the lettuce. The farmer laughed. The next day the goat came back, looking at the carrot patch. What did the goat come back for?",
+      "options": [
+        "The lettuce",
+        "The carrots",
+        "The farmer",
+        "The fence"
+      ],
+      "answerIndex": 1,
+      "hint": "What was the goat looking at?",
+      "icon": "park"
+    }
+  ]
+}

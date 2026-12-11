@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "jokes": [
+    {
+      "id": 121,
+      "joke": "The teacher asked who broke the window. Everyone looked at the football. The football said nothing."
+    },
+    {
+      "id": 122,
+      "joke": "My son's school bag is so heavy that it needs its own seat on the bus."
+    },
+    {
+      "id": 123,
+      "joke": "I took my work papers home. They flew out of the window, and the wind finished my report."
+    },
+    {
+      "id": 124,
+      "joke": "The office printer jammed again. We all stand around it like doctors around a patient."
+    },
+    {
+      "id": 125,
+      "joke": "My colleague brings lunch in a tiny box every day. One day he opened it, and it was empty. He had eaten his lunch on the way."
+    },
+    {
+      "id": 126,
+      "joke": "My daughter says the school bell is the happiest sound in the world, because it means lunch."
+    },
+    {
+      "id": 127,
+      "joke": "I forgot my pen at the meeting. I borrowed one, then another, then another. Now I own three borrowed pens."
+    },
+    {
+      "id": 128,
+      "joke": "The teacher gave us homework on Friday. My son says Friday homework is the hardest kind, because it waits all weekend."
+    },
+    {
+      "id": 129,
+      "joke": "My daughter drew our house bigger than her school, because home is more important."
+    },
+    {
+      "id": 130,
+      "joke": "I went to the post office. The queue was so long that I made a new friend, learned his whole life story, and we exchanged phone numbers."
+    }
+  ]
+}

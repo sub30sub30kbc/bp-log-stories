@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "jokes": [
+    {
+      "id": 41,
+      "joke": "I tried to water the garden with a small cup. The flowers did not look impressed. Now I use a bucket, and the flowers respect me."
+    },
+    {
+      "id": 42,
+      "joke": "Our rabbit escaped from the garden. We found him at the neighbour's house, eating their carrots. He had a better lunch than we did."
+    },
+    {
+      "id": 43,
+      "joke": "My grandfather says the television is too loud. He turns the sound down, then asks why everyone on the screen is whispering."
+    },
+    {
+      "id": 44,
+      "joke": "I made a sandwich so big it did not fit in the box. I ate half for lunch and half for dinner. The sandwich was a two-day plan."
+    },
+    {
+      "id": 45,
+      "joke": "The school bus was late today. The driver said the bus was tired. All the children believed him."
+    },
+    {
+      "id": 46,
+      "joke": "My sister sings while she washes the dishes. The plates come out clean, but the neighbours close their windows."
+    },
+    {
+      "id": 47,
+      "joke": "I tried to learn to dance. My feet learned faster than my brain. Now my feet dance, and I just watch them."
+    },
+    {
+      "id": 48,
+      "joke": "The shopkeeper gave me too much change. I gave it back. He said: \"You are the first honest customer today.\" I felt like a hero for five minutes."
+    },
+    {
+      "id": 49,
+      "joke": "My dog thinks the vacuum cleaner is a monster. He hides under the bed every time I clean the house. The bed is the safest place in the world."
+    },
+    {
+      "id": 50,
+      "joke": "I forgot my lunch at home. My friend shared his sandwich with me. It was the best sandwich of my life, because I did not make it."
+    }
+  ]
+}

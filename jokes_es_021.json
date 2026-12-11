@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "jokes": [
+    {
+      "id": 201,
+      "joke": "El marinero saludó con la mano desde su barco. Lleva veinte años saludando, y el mar todavía le devuelve el saludo."
+    },
+    {
+      "id": 202,
+      "joke": "El farero enciende la luz todas las noches. Los barcos dan las gracias con sus bocinas."
+    },
+    {
+      "id": 203,
+      "joke": "Subimos una montaña. Desde arriba, podíamos ver tres pueblos y un coche muy pequeño. La montaña hacía que todo pareciera diminuto."
+    },
+    {
+      "id": 204,
+      "joke": "Montamos una tienda de campaña en el jardín. Se cayó dos veces, pero la tercera vez se quedó en pie. A la tienda también le gusta dormir fuera."
+    },
+    {
+      "id": 205,
+      "joke": "Nos sentamos alrededor de la fogata y contamos historias. El fuego escuchó cada historia y aplaudió con sus chispas."
+    },
+    {
+      "id": 206,
+      "joke": "Extendimos nuestra manta de pícnic bajo un árbol grande. El árbol dejó caer una hoja sobre nuestros sándwiches, como un regalito."
+    },
+    {
+      "id": 207,
+      "joke": "Mi padre encendió la barbacoa, y el humo fue directo al jardín de al lado. Nuestros amigos vinieron con platos, y ahora la barbacoa también es suya."
+    },
+    {
+      "id": 208,
+      "joke": "Encendí la manguera del jardín, y me roció a mí en lugar de a las flores. Creo que las flores se rieron."
+    },
+    {
+      "id": 209,
+      "joke": "El jardinero recorta el seto con forma de una bola grande. Los vecinos creen que tenemos un globo verde en el jardín."
+    },
+    {
+      "id": 210,
+      "joke": "El apicultor lleva un sombrero grande con una red. Las abejas intentan encontrar su cara, pero la red siempre gana."
+    }
+  ]
+}

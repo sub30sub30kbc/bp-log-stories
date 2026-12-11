@@ -1,0 +1,135 @@
+{
+  "language": "en",
+  "stories": [
+    {
+      "id": 371,
+      "story": "A boy beats his big drum in the garden. Boom, boom, boom! The sound is loud and happy. His little sister laughs and claps her hands to the beat. What is the boy beating?",
+      "options": [
+        "A table",
+        "A box",
+        "A drum",
+        "A pot"
+      ],
+      "answerIndex": 2,
+      "hint": "What makes a boom, boom sound?",
+      "icon": "grass"
+    },
+    {
+      "id": 372,
+      "story": "A girl chews a piece of pink bubble gum. She blows gently, and a big pink bubble grows and grows. Pop! The bubble bursts all over her nose, and she laughs. What pops on her nose?",
+      "options": [
+        "A bubble gum bubble",
+        "A soap bubble",
+        "A balloon",
+        "A raindrop"
+      ],
+      "answerIndex": 0,
+      "hint": "What grows big and pink when she blows?",
+      "icon": "celebration"
+    },
+    {
+      "id": 373,
+      "story": "In winter, the pond freezes hard and smooth. A girl puts on her skates and glides across the ice, round and round. Her cheeks are pink, and she laughs as she spins. What does the girl wear to glide on the ice?",
+      "options": [
+        "Ice skates",
+        "Boots",
+        "Sandals",
+        "Socks"
+      ],
+      "answerIndex": 0,
+      "hint": "What glides on the ice?",
+      "icon": "ac_unit"
+    },
+    {
+      "id": 374,
+      "story": "A girl draws squares on the pavement with her coloured chalks. She throws a small stone onto the first square, then hops on one foot from square to square. She must not step on the lines. What game is the girl playing?",
+      "options": [
+        "Hide and seek",
+        "Tag",
+        "Hopscotch",
+        "Skipping"
+      ],
+      "answerIndex": 2,
+      "hint": "Count the squares on the pavement.",
+      "icon": "celebration"
+    },
+    {
+      "id": 375,
+      "story": "Two friends sit on a long board in the park. When one goes up, the other goes down. Up, down, up, down, they laugh as they ride. What are the friends riding in the park?",
+      "options": [
+        "A swing",
+        "A seesaw",
+        "A slide",
+        "A roundabout"
+      ],
+      "answerIndex": 1,
+      "hint": "When one goes up, what goes down?",
+      "icon": "park"
+    },
+    {
+      "id": 376,
+      "story": "A girl sits on a swing in the park and pushes with her feet. Higher and higher she goes, and the wind blows through her hair. She feels like she can touch the sky. What is the girl swinging on?",
+      "options": [
+        "A rope",
+        "A branch",
+        "A ladder",
+        "A swing"
+      ],
+      "answerIndex": 3,
+      "hint": "What goes higher and higher?",
+      "icon": "park"
+    },
+    {
+      "id": 377,
+      "story": "On a hot day, Mother fills a small pool with cool water in the garden. The children splash and kick in the water, laughing loudly. Their clothes get wet, but they do not care. Where do the children splash on a hot day?",
+      "options": [
+        "In the pond",
+        "In the bath",
+        "In a paddling pool",
+        "In the river"
+      ],
+      "answerIndex": 2,
+      "hint": "Where is the cool water?",
+      "icon": "grass"
+    },
+    {
+      "id": 378,
+      "story": "A boy fills his water pistol at the tap and runs into the garden. He aims at his friend and squeezes. A jet of water splashes his friend, and they both laugh. What does the boy squirt water with?",
+      "options": [
+        "A water pistol",
+        "A hose",
+        "A bucket",
+        "A cup"
+      ],
+      "answerIndex": 0,
+      "hint": "What do you fill at the tap?",
+      "icon": "grass"
+    },
+    {
+      "id": 379,
+      "story": "A girl makes lunch in the kitchen. She puts cheese and tomato between two slices of bread and cuts it in half. She puts it on a plate and takes it to the garden. What did the girl make for lunch?",
+      "options": [
+        "A cake",
+        "A sandwich",
+        "A soup",
+        "A pie"
+      ],
+      "answerIndex": 1,
+      "hint": "What goes between two slices of bread?",
+      "icon": "grass"
+    },
+    {
+      "id": 380,
+      "story": "A boy peels a big orange at breakfast. The sweet juice runs down his chin, and the smell fills the kitchen. He eats it piece by piece and smiles. What does the boy peel and eat?",
+      "options": [
+        "An apple",
+        "A banana",
+        "A lemon",
+        "An orange"
+      ],
+      "answerIndex": 3,
+      "hint": "What is sweet and smells lovely?",
+      "icon": "kitchen"
+    }
+  ]
+}

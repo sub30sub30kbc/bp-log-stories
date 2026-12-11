@@ -1,0 +1,135 @@
+{
+  "language": "en",
+  "stories": [
+    {
+      "id": 31,
+      "story": "Every morning, the rabbit from next door visits our garden. He never touches the flowers. He always stops at the cabbage bed and eats one cabbage leaf. What does the rabbit come for?",
+      "options": [
+        "The flowers",
+        "The grass",
+        "The cabbages",
+        "The fence"
+      ],
+      "answerIndex": 2,
+      "hint": "What does he eat every morning?",
+      "icon": "pets"
+    },
+    {
+      "id": 32,
+      "story": "Grandfather cannot find his glasses. He looked in the kitchen and in the garden. Then he opened his book and found them on the page he was reading. Where were his glasses?",
+      "options": [
+        "On his book",
+        "In the kitchen",
+        "In the garden",
+        "In his pocket"
+      ],
+      "answerIndex": 0,
+      "hint": "Where was he reading?",
+      "icon": "visibility"
+    },
+    {
+      "id": 33,
+      "story": "Tom flew his kite in the park. The wind stopped and the kite fell into a tall tree. His father climbed the tree and brought the kite down. What held the kite in the tree?",
+      "options": [
+        "The wind",
+        "The clouds",
+        "The birds",
+        "The branches"
+      ],
+      "answerIndex": 3,
+      "hint": "What do trees hold things with?",
+      "icon": "air"
+    },
+    {
+      "id": 34,
+      "story": "Mother hung white shirts on the washing line. The wind blew one shirt onto the grass. The dog ran over it with muddy paws. What colour are the paw prints on the shirt?",
+      "options": [
+        "White",
+        "Brown",
+        "Blue",
+        "Green"
+      ],
+      "answerIndex": 1,
+      "hint": "What is on the dog's paws?",
+      "icon": "checkroom"
+    },
+    {
+      "id": 35,
+      "story": "In the morning, the birds sing in the garden. In the afternoon, they sit quietly in the shade of the big tree. Why do the birds sit in the shade?",
+      "options": [
+        "It is cold",
+        "It is raining",
+        "It is hot",
+        "It is dark"
+      ],
+      "answerIndex": 2,
+      "hint": "When do we look for shade?",
+      "icon": "music_note"
+    },
+    {
+      "id": 36,
+      "story": "The farmer counts his chickens every night. One night he counted nine, but he has ten chickens. In the morning, the tenth chicken was sitting on the eggs in the nest. Where was the tenth chicken?",
+      "options": [
+        "On the eggs in the nest",
+        "In the field",
+        "On the roof",
+        "In the river"
+      ],
+      "answerIndex": 0,
+      "hint": "Where do hens sit at night?",
+      "icon": "agriculture"
+    },
+    {
+      "id": 37,
+      "story": "My sister paints pictures of the sea. She uses blue paint for the water and yellow paint for the sand. Today she painted a red sun in the sky. What colour is the sun in her picture?",
+      "options": [
+        "Blue",
+        "Red",
+        "Yellow",
+        "Green"
+      ],
+      "answerIndex": 1,
+      "hint": "What colour did she paint the sun?",
+      "icon": "palette"
+    },
+    {
+      "id": 38,
+      "story": "The old clock in the hall chimes every hour. At noon it chimes twelve times. My little sister counts the chimes and then says it is time for lunch. How does she know it is lunch time?",
+      "options": [
+        "The clock shows the time",
+        "Her stomach is empty",
+        "The sun is high",
+        "The clock chimes twelve times"
+      ],
+      "answerIndex": 3,
+      "hint": "How many times does it chime at noon?",
+      "icon": "alarm"
+    },
+    {
+      "id": 39,
+      "story": "A snail crossed the garden path. Behind him, the path was shiny. The children laughed and said the snail left a silver road. What did the snail leave behind?",
+      "options": [
+        "A stone",
+        "A leaf",
+        "A shiny trail",
+        "A flower"
+      ],
+      "answerIndex": 2,
+      "hint": "What was shiny behind him?",
+      "icon": "route"
+    },
+    {
+      "id": 40,
+      "story": "Every winter, the pond freezes. The ducks walk on the ice. The fish stay under the ice. Where are the fish in winter?",
+      "options": [
+        "Under the ice",
+        "On the roof",
+        "In the trees",
+        "In the barn"
+      ],
+      "answerIndex": 0,
+      "hint": "Where is the water?",
+      "icon": "waves"
+    }
+  ]
+}

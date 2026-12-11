@@ -1,0 +1,135 @@
+{
+  "language": "fr",
+  "stories": [
+    {
+      "id": 41,
+      "story": "Ma mère plante des graines au printemps. Elle les arrose tous les jours. En été, le jardin est plein de fleurs rouges. Que sont devenues les graines ?",
+      "options": [
+        "Des arbres",
+        "Des mauvaises herbes",
+        "Des pierres",
+        "Des fleurs rouges"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce qui pousse dans le jardin en été ?",
+      "icon": "spa"
+    },
+    {
+      "id": 42,
+      "story": "Le chat attrape une souris chaque semaine. Il l'apporte à la porte et nous la montre. Nous lui donnons un bol de lait. Pourquoi lui donnons-nous le lait ?",
+      "options": [
+        "Il a soif",
+        "Pour le remercier",
+        "Il a sommeil",
+        "Il a froid"
+      ],
+      "answerIndex": 1,
+      "hint": "À quoi sert le lait ?",
+      "icon": "home"
+    },
+    {
+      "id": 43,
+      "story": "Tom a perdu son ballon rouge dans le parc. Il a cherché sous le banc et derrière l'arbre. Puis il l'a vu flotter sur l'étang. Où était le ballon ?",
+      "options": [
+        "Sur l'étang",
+        "Sous le banc",
+        "Derrière l'arbre",
+        "Sur le toit"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'est-ce qui flottait sur l'eau ?",
+      "icon": "sports_soccer"
+    },
+    {
+      "id": 44,
+      "story": "La maîtresse a écrit les noms des enfants au tableau. Il manquait un nom. Le garçon qui était en vacances avec sa famille n'est pas venu ce jour-là. De qui était le nom manquant ?",
+      "options": [
+        "La maîtresse",
+        "La nouvelle fille",
+        "Le garçon en vacances",
+        "Le directeur"
+      ],
+      "answerIndex": 2,
+      "hint": "Qui n'était pas à l'école ce jour-là ?",
+      "icon": "edit"
+    },
+    {
+      "id": 45,
+      "story": "Une araignée a tissé une toile dans le coin de la fenêtre. Chaque matin, une mouche s'y prend. L'araignée mange bien. Qu'est-ce que l'araignée attrape dans sa toile ?",
+      "options": [
+        "Des oiseaux",
+        "Des abeilles",
+        "Des papillons",
+        "Des mouches"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce qui se prend chaque matin ?",
+      "icon": "window"
+    },
+    {
+      "id": 46,
+      "story": "Mon père met ses clés dans le même bol chaque soir. Un soir, le bol était vide. Les clés étaient dans la poche de son manteau. Où avait-il laissé ses clés ?",
+      "options": [
+        "Dans le bol",
+        "Dans la poche de son manteau",
+        "Sur la table",
+        "Dans la voiture"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce qu'il portait ?",
+      "icon": "key"
+    },
+    {
+      "id": 47,
+      "story": "Quand le soleil se couche, les lampadaires s'allument un par un. Les enfants arrêtent de jouer et rentrent à la maison. Qu'est-ce qui s'allume le soir ?",
+      "options": [
+        "Les lampadaires",
+        "Le soleil",
+        "La lune",
+        "Les magasins"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'est-ce qui éclaire la rue la nuit ?",
+      "icon": "nights_stay"
+    },
+    {
+      "id": 48,
+      "story": "Une souris vit dans le mur de la boulangerie. Chaque nuit, elle mange les miettes sous le four. Le boulanger laisse les miettes pour elle. Qui laisse les miettes pour la souris ?",
+      "options": [
+        "Le chat",
+        "Les clients",
+        "Le boulanger",
+        "Le chien"
+      ],
+      "answerIndex": 2,
+      "hint": "Qui laisse les miettes sous le four chaque soir ?",
+      "icon": "bakery_dining"
+    },
+    {
+      "id": 49,
+      "story": "En automne, les feuilles tombent des arbres. Les enfants les rassemblent avec un râteau en un grand tas. Puis ils sautent dans le tas en riant. Dans quoi les enfants sautent-ils ?",
+      "options": [
+        "La rivière",
+        "L'étang",
+        "La neige",
+        "Le tas de feuilles"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'ont-ils rassemblé avec le râteau ?",
+      "icon": "park"
+    },
+    {
+      "id": 50,
+      "story": "Le chien aboie à la lune chaque nuit. Le voisin dit que le chien chante pour la lune. Le chien s'arrête quand les nuages cachent la lune. Pourquoi le chien s'arrête-t-il ?",
+      "options": [
+        "Il est fatigué",
+        "Il ne peut pas voir la lune",
+        "Il a faim",
+        "Il a froid"
+      ],
+      "answerIndex": 1,
+      "hint": "Que cachent les nuages ?",
+      "icon": "pets"
+    }
+  ]
+}

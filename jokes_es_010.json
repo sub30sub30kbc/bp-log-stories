@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "jokes": [
+    {
+      "id": 91,
+      "joke": "No podía abrir un frasco de pepinillos. Mi vecino lo abrió en un segundo y dijo: \"El frasco me quiere más a mí.\""
+    },
+    {
+      "id": 92,
+      "joke": "Eché primero la leche, luego los cereales y luego más leche. Mi hija dice que preparo el desayuno al revés."
+    },
+    {
+      "id": 93,
+      "joke": "Intenté llevar una sandía grande a casa. Rodó colina abajo, y los niños la persiguieron como si fuera una pelota."
+    },
+    {
+      "id": 94,
+      "joke": "Compré plátanos y se pusieron marrones en dos días. Los marrones fueron a parar a un pastel, así que no se desperdició nada, salvo mi plan."
+    },
+    {
+      "id": 95,
+      "joke": "El vendedor del mercado me regaló un limón. Hice limonada, pero me olvidé del azúcar. Era una limonada muy honesta."
+    },
+    {
+      "id": 96,
+      "joke": "Horneé galletas. La primera tanda se quemó y la segunda desapareció antes de enfriarse. Mi familia se comió las pruebas."
+    },
+    {
+      "id": 97,
+      "joke": "El frasco de miel se quedó pegado al estante. Tiré de él y la miel fue a parar a todas partes. La cocina olió a dulce durante una semana."
+    },
+    {
+      "id": 98,
+      "joke": "Mi hija hizo una ensalada. Puso primero el aliño en el plato y luego la ensalada encima. La llama \"ensalada con manta\"."
+    },
+    {
+      "id": 99,
+      "joke": "Cambié la bombilla de la cocina. Ahora la habitación está iluminada y puedo ver todo el polvo que estaba ignorando."
+    },
+    {
+      "id": 100,
+      "joke": "Mi lavadora baila por todo el suelo cuando centrifuga. La llamé la máquina bailarina."
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "language": "pt",
+  "stories": [
+    {
+      "id": 361,
+      "story": "Todas as manhãs, um menino coloca uma moedinha no seu cofrinho rosa. Ele o balança e ouve um som alegre. Depois de um mês, o cofrinho está pesado na sua mão. Ele sorri, porque as suas poupanças crescem. O que há dentro do cofrinho?",
+      "options": [
+        "Brinquedos",
+        "Doces",
+        "Moedas",
+        "Pedras"
+      ],
+      "answerIndex": 2,
+      "hint": "O que é que ele coloca lá todas as manhãs?",
+      "icon": "celebration"
+    },
+    {
+      "id": 362,
+      "story": "Uma menina deixa um copo de água na mesa do jardim numa noite fria. De manhã, a água está dura e clara como vidro. Ela bate com uma colher e a água não se mexe nada. O que aconteceu à água na noite fria?",
+      "options": [
+        "Congelou",
+        "Ferveu",
+        "Fugiu",
+        "Virou leite"
+      ],
+      "answerIndex": 0,
+      "hint": "O que faz a noite fria com a água?",
+      "icon": "celebration"
+    },
+    {
+      "id": 363,
+      "story": "Uma menina dobra um quadrado de papel branco várias vezes. Corta figurinhas das bordas com a tesoura. Depois abre o papel devagar e aparece um desenho bonito. O que fez a menina com o papel?",
+      "options": [
+        "Um barco de papel",
+        "Um chapéu de papel",
+        "Um avião de papel",
+        "Um floco de neve de papel"
+      ],
+      "answerIndex": 3,
+      "hint": "O que cai do céu no inverno?",
+      "icon": "celebration"
+    },
+    {
+      "id": 364,
+      "story": "Uma menina colhe bagas escuras do arbusto grande junto à cerca. As bagas são doces e os seus dedos ficam roxos enquanto as colhe. Ela enche o cesto e leva-as para casa para fazer uma tarte. O que colheu a menina?",
+      "options": [
+        "Morangos",
+        "Amoras",
+        "Cerejas",
+        "Uvas"
+      ],
+      "answerIndex": 1,
+      "hint": "De que cor estão os dedos dela agora?",
+      "icon": "celebration"
+    },
+    {
+      "id": 365,
+      "story": "Um menino levanta o tapete da porta da frente e encontra uma pequena chave de prata por baixo. Ele experimenta a chave no barracão do jardim e a fechadura abre com um clique. Agora ele pode tirar a sua bola do barracão. O que estava escondido debaixo do tapete?",
+      "options": [
+        "Uma moeda",
+        "Uma chave",
+        "Uma pedra",
+        "Uma folha"
+      ],
+      "answerIndex": 1,
+      "hint": "O que abre o barracão?",
+      "icon": "celebration"
+    },
+    {
+      "id": 366,
+      "story": "Uma menina coloca a sua boneca favorita numa caminha no canto do seu quarto. Cobre a boneca com um cobertorzinho rosa e canta-lhe uma canção suave. A boneca dorme a noite toda na sua caminha. Quem dorme na caminha?",
+      "options": [
+        "O gato",
+        "O irmão dela",
+        "O cão",
+        "A boneca dela"
+      ],
+      "answerIndex": 3,
+      "hint": "Quem usa o cobertorzinho rosa?",
+      "icon": "celebration"
+    },
+    {
+      "id": 367,
+      "story": "Um menino coloca o seu carrinho de brincar vermelho no topo de uma rampa comprida no jardim. Ele solta-o, e o carrinho desce a rampa a grande velocidade e atravessa a relva. Para junto à cerca e o menino corre para o buscar. O que desce a rampa a grande velocidade?",
+      "options": [
+        "Um carrinho de brincar",
+        "Uma bola",
+        "Um papagaio de papel",
+        "Uma pedra"
+      ],
+      "answerIndex": 0,
+      "hint": "O que é que ele colocou no topo da rampa?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 368,
+      "story": "Todas as noites, um menino olha para a lua da sua janela. Numa noite, ela é um fino sorriso de prata. Uma semana depois, é grande, redonda e brilhante. O menino vê-a crescer todas as noites. O que cresce no céu?",
+      "options": [
+        "O sol",
+        "Uma estrela",
+        "A lua",
+        "Uma nuvem"
+      ],
+      "answerIndex": 2,
+      "hint": "O que muda de forma no céu à noite?",
+      "icon": "celebration"
+    },
+    {
+      "id": 369,
+      "story": "Um menino encontra uma pena branca e macia no caminho do jardim. É leve como o ar e flutua quando ele sopra sobre ela. Ele coloca a pena no chapéu e vai para casa orgulhoso. O que encontrou o menino no caminho?",
+      "options": [
+        "Uma folha",
+        "Uma pedra",
+        "Uma flor",
+        "Uma pena"
+      ],
+      "answerIndex": 3,
+      "hint": "O que é leve como o ar?",
+      "icon": "celebration"
+    },
+    {
+      "id": 370,
+      "story": "Uma menina caminha na praia quando o mar baixa. Ela levanta uma pedra plana numa pequena poça de água e encontra um caranguejinho escondido por baixo. O caranguejinho mexe as suas pinças e foge depressa. O que se esconde debaixo da pedra na poça?",
+      "options": [
+        "Um peixe",
+        "Um caranguejinho",
+        "Uma estrela-do-mar",
+        "Uma concha"
+      ],
+      "answerIndex": 1,
+      "hint": "O que mexe as suas pinças?",
+      "icon": "directions_car"
+    }
+  ]
+}

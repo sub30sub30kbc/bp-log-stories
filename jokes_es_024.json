@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "jokes": [
+    {
+      "id": 231,
+      "joke": "Mi hijo lee cómics bajo su manta con una linterna. Dice que las historias son mejores en la oscuridad."
+    },
+    {
+      "id": 232,
+      "joke": "El repartidor de periódicos tira el periódico por encima de la valla todas las mañanas. Un día cayó en el jardín, y las flores leyeron las noticias primero."
+    },
+    {
+      "id": 233,
+      "joke": "Escribí una carta a mi amigo. Tardó tres días en llegar, y él me respondió en un día. Su carta fue más rápida que la mía."
+    },
+    {
+      "id": 234,
+      "joke": "Mi abuelo todavía usa un teléfono con cable. Dice que el cable impide que el teléfono se escape."
+    },
+    {
+      "id": 235,
+      "joke": "Mi ordenador es tan lento que puedo preparar té mientras se enciende. Cuando está listo, el té también está listo."
+    },
+    {
+      "id": 236,
+      "joke": "Escucho la radio mientras cocino. La radio canta, yo canto, y la sopa escucha."
+    },
+    {
+      "id": 237,
+      "joke": "Mi padre hace fotos de todo. Nuestro álbum de familia es tan grande que necesita su propia estantería."
+    },
+    {
+      "id": 238,
+      "joke": "La tienda de relojes tiene cien relojes, y todos hacen tictac a un ritmo diferente. El tendero dice que es la tienda silenciosa más ruidosa de la ciudad."
+    },
+    {
+      "id": 239,
+      "joke": "La juguetería tiene un tren que da la vuelta a toda la tienda. Los niños lo siguen como si fuera un tren de verdad."
+    },
+    {
+      "id": 240,
+      "joke": "La zapatería tiene zapatos de todos los colores. Me probé diez pares, y mis pies no pudieron decidir cuáles quedarse."
+    }
+  ]
+}

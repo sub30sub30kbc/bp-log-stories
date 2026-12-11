@@ -1,0 +1,135 @@
+{
+  "language": "pt",
+  "stories": [
+    {
+      "id": 291,
+      "story": "A mamãe dobra a roupa limpa e a põe numa pilha arrumada sobre a cama. A gata pula e se enrola em cima das roupas quentes. Ela ronrona baixinho e adormece. Onde a gata dorme?",
+      "options": [
+        "No jardim",
+        "No telhado",
+        "Sobre a roupa limpa",
+        "Debaixo da mesa"
+      ],
+      "answerIndex": 2,
+      "hint": "O que está quente e macio depois da lavagem?",
+      "icon": "celebration"
+    },
+    {
+      "id": 292,
+      "story": "À noite, uma menina olha pela janela para o jardim escuro. Ela vê duas luzinhas verdes brilhando no escuro. É a gata, olhando para ela da grama. O que brilha verde no jardim escuro?",
+      "options": [
+        "A lua",
+        "A lâmpada",
+        "As estrelas",
+        "Os olhos da gata"
+      ],
+      "answerIndex": 3,
+      "hint": "O que brilha quando a gata olha para você?",
+      "icon": "celebration"
+    },
+    {
+      "id": 293,
+      "story": "No início da primavera, flores amarelas se abrem no jardim. Elas crescem de bulbos que dormiram na terra o inverno todo. O jardim está cheio de trombetas amarelas. As crianças colhem algumas para a mamãe. Que flores amarelas florescem na primavera?",
+      "options": [
+        "Narcisos",
+        "Rosas",
+        "Tulipas",
+        "Girassóis"
+      ],
+      "answerIndex": 0,
+      "hint": "Que flores amarelas chegam primeiro na primavera?",
+      "icon": "celebration"
+    },
+    {
+      "id": 294,
+      "story": "A mamãe cultiva uma planta verde num vaso no parapeito da cozinha. Ela colhe suas folhas e as põe no chá. O chá cheira fresco e frio. A planta faz a cozinha toda cheirar bem. Que planta a mamãe cultiva?",
+      "options": [
+        "Rosas",
+        "Hortelã",
+        "Lavanda",
+        "Grama"
+      ],
+      "answerIndex": 1,
+      "hint": "O que cheira fresco na cozinha?",
+      "icon": "celebration"
+    },
+    {
+      "id": 295,
+      "story": "Um menino passeia com seu cachorro no parque. O cachorro vê um esquilo e corre atrás dele. A coleira se enrola e enrola ao redor de uma árvore, e o cachorro não pode correr mais. O menino desenrola a coleira e eles voltam para casa. O que impediu o cachorro de correr?",
+      "options": [
+        "A cerca",
+        "A chuva",
+        "A coleira enrolada na árvore",
+        "O portão"
+      ],
+      "answerIndex": 2,
+      "hint": "O que se enrolou ao redor da árvore?",
+      "icon": "celebration"
+    },
+    {
+      "id": 296,
+      "story": "A mamãe pendura um quadro novo na parede. Ela dá um passo para trás para olhá-lo. Um lado está mais alto que o outro. Ela o move um pouco até ficar certo. Como o quadro está pendurado no início?",
+      "options": [
+        "Direito",
+        "Grande demais",
+        "De cabeça para baixo",
+        "Torto"
+      ],
+      "answerIndex": 3,
+      "hint": "Qual lado está mais alto?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 297,
+      "story": "Começa a chover na fazenda. As galinhas do quintal correm rápido para debaixo do telhado do celeiro. Elas ficam lá, secas e seguras, até a chuva parar. Depois saem de novo. Para onde vão as galinhas quando chove?",
+      "options": [
+        "Correm para debaixo do telhado do celeiro",
+        "Nadam na lagoa",
+        "Voam para longe",
+        "Cantam na chuva"
+      ],
+      "answerIndex": 0,
+      "hint": "Onde há um lugar seco na chuva?",
+      "icon": "celebration"
+    },
+    {
+      "id": 298,
+      "story": "Um menininho bebe seu leite com um canudo. Ele sopra no canudo em vez de beber. Bolhas sobem no leite, e o leite derrama por cima do copo. Sua mãe ri. O que sobe no leite?",
+      "options": [
+        "Cubos de gelo",
+        "Bolhas",
+        "Açúcar",
+        "Pedras"
+      ],
+      "answerIndex": 1,
+      "hint": "O que sai do canudo?",
+      "icon": "celebration"
+    },
+    {
+      "id": 299,
+      "story": "Um cachorro vê outro cachorro no grande espelho da parede. Ele late para o outro cachorro, e o outro cachorro late de volta para ele. Ele abana o rabo, e o outro cachorro abana o rabo também. Quem é o outro cachorro no espelho?",
+      "options": [
+        "Um gato",
+        "Um pássaro",
+        "Seu próprio reflexo",
+        "O carteiro"
+      ],
+      "answerIndex": 2,
+      "hint": "Quem está no espelho?",
+      "icon": "celebration"
+    },
+    {
+      "id": 300,
+      "story": "A mamãe faz uma salada de frutas numa tigela grande. Ela põe maçãs, bananas, laranjas e uvas. As crianças comem primeiro todas as uvinhas redondas, porque gostam mais delas. O que as crianças comem primeiro?",
+      "options": [
+        "As maçãs",
+        "As bananas",
+        "As laranjas",
+        "As uvas"
+      ],
+      "answerIndex": 3,
+      "hint": "Que frutinha redonda elas escolhem primeiro?",
+      "icon": "celebration"
+    }
+  ]
+}

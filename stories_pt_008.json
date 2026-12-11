@@ -1,0 +1,135 @@
+{
+  "language": "pt",
+  "stories": [
+    {
+      "id": 71,
+      "story": "O padeiro mistura farinha e água e faz uma massa macia. Ele deixa a massa num lugar quente. A massa cresce e cresce até encher a tigela. O que acontece com a massa no lugar quente?",
+      "options": [
+        "Ela congela",
+        "Ela derrete",
+        "Ela dorme",
+        "Ela cresce"
+      ],
+      "answerIndex": 3,
+      "hint": "O que a massa faz com o calor?",
+      "icon": "celebration"
+    },
+    {
+      "id": 72,
+      "story": "Um ratinho mora no armário da cozinha. Toda noite, ele mordisca o queijo amarelo e deixa buraquinhos nele. De manhã, a mãe vê os buracos e sorri. O que o ratinho come?",
+      "options": [
+        "Pão",
+        "Queijo",
+        "Maçãs",
+        "Arroz"
+      ],
+      "answerIndex": 1,
+      "hint": "O que tem buraquinhos?",
+      "icon": "celebration"
+    },
+    {
+      "id": 73,
+      "story": "Um menino morde uma maçã vermelha. O dente mole dele balança e sai na maçã. A mãe dele guarda o dentinho numa caixinha para não se perder. Onde o dente saiu?",
+      "options": [
+        "Na sopa",
+        "Na cama",
+        "Na maçã",
+        "No bolso dele"
+      ],
+      "answerIndex": 2,
+      "hint": "O que ele estava mordendo?",
+      "icon": "celebration"
+    },
+    {
+      "id": 74,
+      "story": "A chuva cai a noite toda. Um balde sob o telhado se enche de água da chuva. No dia seguinte, o jardineiro usa essa água para as plantas com sede. O que encheu o balde?",
+      "options": [
+        "A chuva",
+        "A mangueira",
+        "O rio",
+        "A torneira"
+      ],
+      "answerIndex": 0,
+      "hint": "O que caiu a noite toda?",
+      "icon": "celebration"
+    },
+    {
+      "id": 75,
+      "story": "O cachorro ganha um osso grande do dono. Ele cava um buraco no jardim com as patas, põe o osso dentro e cobre com terra. Onde o cachorro escondeu o osso?",
+      "options": [
+        "Em casa",
+        "No lago",
+        "Na árvore",
+        "Na terra"
+      ],
+      "answerIndex": 3,
+      "hint": "O que o cachorro cavou?",
+      "icon": "celebration"
+    },
+    {
+      "id": 76,
+      "story": "A gata persegue uma borboleta amarela pelo jardim. A borboleta voa por cima da cerca para o jardim ao lado. A gata para na cerca e vê ela ir embora. Para onde a borboleta foi?",
+      "options": [
+        "Para dentro de casa",
+        "Por cima da cerca",
+        "Para debaixo da mesa",
+        "Para o lago"
+      ],
+      "answerIndex": 1,
+      "hint": "Por cima do que a borboleta voou?",
+      "icon": "celebration"
+    },
+    {
+      "id": 77,
+      "story": "Um menino anda de bicicleta pela rua e toca a campainha. As pessoas no caminho ouvem a campainha e saem da frente. O menino passa em segurança e acena. O que faz as pessoas saírem da frente?",
+      "options": [
+        "O vento",
+        "O cachorro",
+        "A campainha da bicicleta",
+        "A chuva"
+      ],
+      "answerIndex": 2,
+      "hint": "O que o menino tocou?",
+      "icon": "celebration"
+    },
+    {
+      "id": 78,
+      "story": "Uma menina lê o livro dela debaixo da árvore grande. O sol quente dá sono nela, e ela dorme. O livro descansa no peito dela enquanto ela sonha. Onde o livro descansou enquanto ela dormia?",
+      "options": [
+        "No peito dela",
+        "Na grama",
+        "Na bolsa dela",
+        "Num galho"
+      ],
+      "answerIndex": 0,
+      "hint": "Onde ele descansou enquanto ela dormia?",
+      "icon": "celebration"
+    },
+    {
+      "id": 79,
+      "story": "A mangueira do jardineiro tem um furinho. A água vaza a manhã toda e forma uma poça na grama. Dois patos com sede vêm e bebem da poça. O que fez a poça?",
+      "options": [
+        "A chuva",
+        "O rio",
+        "O banho",
+        "A mangueira vazando"
+      ],
+      "answerIndex": 3,
+      "hint": "O que tem um furo?",
+      "icon": "celebration"
+    },
+    {
+      "id": 80,
+      "story": "A mãe faz torradas para o café da manhã, mas a torrada fica preta e sai fumaça dela. A mãe abre bem a janela. Por que ela abre a janela?",
+      "options": [
+        "Para o gato entrar",
+        "Para a fumaça sair",
+        "Para ouvir os pássaros",
+        "Para esfriar a sopa"
+      ],
+      "answerIndex": 1,
+      "hint": "O que sai da torrada queimada?",
+      "icon": "celebration"
+    }
+  ]
+}

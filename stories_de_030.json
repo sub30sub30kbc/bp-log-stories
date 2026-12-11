@@ -1,0 +1,135 @@
+{
+  "language": "de",
+  "stories": [
+    {
+      "id": 291,
+      "story": "Mama faltet die saubere Wäsche und legt sie in einem ordentlichen Stapel aufs Bett. Die Katze springt hoch und rollt sich auf den warmen Kleidern zusammen. Sie schnurrt leise und schläft ein. Wo schläft die Katze?",
+      "options": [
+        "Im Garten",
+        "Auf dem Dach",
+        "Auf der sauberen Wäsche",
+        "Unter dem Tisch"
+      ],
+      "answerIndex": 2,
+      "hint": "Was ist nach dem Waschen warm und weich?",
+      "icon": "celebration"
+    },
+    {
+      "id": 292,
+      "story": "Nachts schaut ein Mädchen aus dem Fenster in den dunklen Garten. Sie sieht zwei kleine grüne Lichter im Dunkeln leuchten. Es ist die Katze, die sie vom Gras aus beobachtet. Was leuchtet grün im dunklen Garten?",
+      "options": [
+        "Der Mond",
+        "Die Lampe",
+        "Die Sterne",
+        "Die Augen der Katze"
+      ],
+      "answerIndex": 3,
+      "hint": "Was leuchtet, wenn die Katze dich ansieht?",
+      "icon": "celebration"
+    },
+    {
+      "id": 293,
+      "story": "Im frühen Frühling öffnen sich gelbe Blumen im Garten. Sie wachsen aus Zwiebeln, die den ganzen Winter in der Erde geschlafen haben. Der Garten ist voller gelber Trompeten. Die Kinder pflücken einige für Mama. Welche gelben Blumen blühen im Frühling?",
+      "options": [
+        "Narzissen",
+        "Rosen",
+        "Tulpen",
+        "Sonnenblumen"
+      ],
+      "answerIndex": 0,
+      "hint": "Welche gelben Blumen kommen im Frühling zuerst?",
+      "icon": "ac_unit"
+    },
+    {
+      "id": 294,
+      "story": "Mama züchtet eine grüne Pflanze in einem Topf auf dem Küchenfensterbrett. Sie pflückt ihre Blätter und gibt sie in den Tee. Der Tee duftet frisch und kühl. Die Pflanze lässt die ganze Küche gut riechen. Welche Pflanze züchtet Mama?",
+      "options": [
+        "Rosen",
+        "Minze",
+        "Lavendel",
+        "Gras"
+      ],
+      "answerIndex": 1,
+      "hint": "Was duftet frisch in der Küche?",
+      "icon": "celebration"
+    },
+    {
+      "id": 295,
+      "story": "Ein Junge geht mit seinem Hund im Park spazieren. Der Hund sieht ein Eichhörnchen und läuft ihm nach. Die Leine wickelt sich immer wieder um einen Baum, und der Hund kann nicht weiterlaufen. Der Junge wickelt die Leine ab und sie gehen nach Hause. Was hat den Hund am Laufen gehindert?",
+      "options": [
+        "Der Zaun",
+        "Der Regen",
+        "Die Leine, die sich um den Baum gewickelt hat",
+        "Das Tor"
+      ],
+      "answerIndex": 2,
+      "hint": "Was hat sich um den Baum gewickelt?",
+      "icon": "park"
+    },
+    {
+      "id": 296,
+      "story": "Mama hängt ein neues Bild an die Wand. Sie tritt zurück, um es anzusehen. Eine Seite ist höher als die andere. Sie rückt es ein wenig, bis es richtig aussieht. Wie hängt das Bild zuerst?",
+      "options": [
+        "Gerade",
+        "Zu groß",
+        "Auf dem Kopf",
+        "Schief"
+      ],
+      "answerIndex": 3,
+      "hint": "Welche Seite ist höher?",
+      "icon": "celebration"
+    },
+    {
+      "id": 297,
+      "story": "Es beginnt auf dem Bauernhof zu regnen. Die Hühner im Hof laufen schnell unter das Dach der Scheune. Sie bleiben dort, trocken und sicher, bis der Regen aufhört. Dann kommen sie wieder heraus. Wohin gehen die Hühner, wenn es regnet?",
+      "options": [
+        "Sie laufen unter das Scheunendach",
+        "Sie schwimmen im Teich",
+        "Sie fliegen weg",
+        "Sie singen im Regen"
+      ],
+      "answerIndex": 0,
+      "hint": "Wo ist es im Regen trocken?",
+      "icon": "celebration"
+    },
+    {
+      "id": 298,
+      "story": "Ein kleiner Junge trinkt seine Milch mit einem Strohhalm. Er pustet in den Strohhalm, statt zu trinken. Blasen steigen in der Milch auf, und die Milch läuft über den Rand des Glases. Seine Mutter lacht. Was steigt in der Milch auf?",
+      "options": [
+        "Eiswürfel",
+        "Blasen",
+        "Zucker",
+        "Steine"
+      ],
+      "answerIndex": 1,
+      "hint": "Was kommt aus dem Strohhalm?",
+      "icon": "celebration"
+    },
+    {
+      "id": 299,
+      "story": "Ein Hund sieht einen anderen Hund im großen Spiegel an der Wand. Er bellt den anderen Hund an, und der andere Hund bellt zurück. Er wedelt mit dem Schwanz, und der andere Hund wedelt auch mit dem Schwanz. Wer ist der andere Hund im Spiegel?",
+      "options": [
+        "Eine Katze",
+        "Ein Vogel",
+        "Sein eigenes Spiegelbild",
+        "Der Postbote"
+      ],
+      "answerIndex": 2,
+      "hint": "Wer ist im Spiegel?",
+      "icon": "celebration"
+    },
+    {
+      "id": 300,
+      "story": "Mama macht einen Obstsalat in einer großen Schüssel. Sie gibt Äpfel, Bananen, Orangen und Trauben hinein. Die Kinder essen zuerst alle kleinen runden Trauben, weil sie sie am liebsten mögen. Was essen die Kinder zuerst?",
+      "options": [
+        "Die Äpfel",
+        "Die Bananen",
+        "Die Orangen",
+        "Die Trauben"
+      ],
+      "answerIndex": 3,
+      "hint": "Welche kleine runde Frucht wählen sie zuerst?",
+      "icon": "celebration"
+    }
+  ]
+}

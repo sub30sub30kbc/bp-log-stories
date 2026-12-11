@@ -1,0 +1,68 @@
+{
+  "series_id": "S061",
+  "language": "es",
+  "title": "El violín perdido",
+  "type": "mystery",
+  "episodes": [
+    {
+      "episode": 1,
+      "id": "S061E01",
+      "title": "La caja vacía",
+      "text": "El lunes por la mañana, la señora Lane abrió la escuela de música como siempre. Abrió la puerta con llave, abrió las ventanas y puso su bolso sobre el escritorio. Luego fue hasta el estante y abrió la vieja caja del violín. Dentro no había nada. ¡El violín había desaparecido! Era el violín de su abuela, viejo y hermoso, de un color marrón cálido y con un sonido dulce. La señora Lane sintió frío por todo el cuerpo. Miró debajo del escritorio, detrás de la puerta y dentro del armario, pero el violín no estaba allí. En ese momento, Emma, su alumna, entró con su libro de música. «Señora Lane, ¿qué pasa?», preguntó. La señora Lane señaló la caja vacía. «Mi violín se ha ido», dijo. Emma miró la ventana. Estaba abierta, y en el suelo había una pequeña huella de barro."
+    },
+    {
+      "episode": 2,
+      "id": "S061E02",
+      "title": "Una cinta roja",
+      "text": "Emma miró el suelo con atención. Cerca de la ventana abierta había un trozo pequeño de cinta roja. «Señora Lane, mire esto», dijo. «Alguien estuvo aquí y dejó esto atrás». La señora Lane recogió la cinta. «No conozco esta cinta», dijo. «No es mía». Miraron por toda la habitación. El piano estaba cerrado, las sillas estaban en su lugar y no faltaba nada más. Solo había desaparecido el violín. Emma fue hasta la ventana y miró el jardín de la escuela. «La ventana estaba cerrada el viernes», dijo la señora Lane. «Estoy segura». Emma pensó un momento. «Entonces alguien la abrió durante el fin de semana», dijo. «¿Pero quién? ¿Y por qué llevarse solo el violín?»"
+    },
+    {
+      "episode": 3,
+      "id": "S061E03",
+      "title": "El hombre de la puerta",
+      "text": "Emma recordó algo. «El viernes por la tarde vi a un hombre en la puerta de la escuela», dijo. «Llevaba una bufanda roja al cuello y miraba la escuela». La señora Lane movió la cabeza. «Yo no lo vi», dijo. «Pero vamos a mirar en el jardín. Quizá encontremos algo». Salieron juntas al jardín. La hierba estaba mojada y las flores brillaban con el sol de la mañana. Cerca del árbol grande, Emma se detuvo. «¡Mire, señora Lane! ¡Una cuerda de violín!», gritó. Era una cuerda fina de color plata, tirada en la hierba. La señora Lane la recogió con cuidado. «Esta es de mi violín», dijo en voz baja. «La persona fue por aquí, hacia el viejo cobertizo»."
+    },
+    {
+      "episode": 4,
+      "id": "S061E04",
+      "title": "Música en el cobertizo",
+      "text": "Emma y la señora Lane caminaron despacio hacia el viejo cobertizo al final del jardín. La puerta estaba entreabierta. Dentro hacía oscuro y silencio, y olía a madera vieja. Sobre una mesita había un libro viejo de música, abierto por una canción que la señora Lane conocía muy bien. Era la canción que su abuela solía tocar. «Alguien ha estado aquí», susurró Emma. «Alguien ha estado tocando música aquí». La señora Lane miró a su alrededor. En un rincón había una silla y, sobre la silla, una taza. La tocó. «El té todavía está caliente», dijo. «Alguien estuvo aquí hace muy poco». Emma sintió que su corazón latía rápido. «Señora Lane», susurró, «¿cree que esa persona volverá?»"
+    },
+    {
+      "episode": 5,
+      "id": "S061E05",
+      "title": "El niño del cobertizo",
+      "text": "A la hora del almuerzo, Emma volvió sola al jardín de la escuela. Se sentó detrás del árbol grande y esperó. Esperó mucho tiempo, y entonces lo oyó: una música suave y dulce que venía del viejo cobertizo. Caminó hasta la puerta muy despacio y miró dentro. Un niño estaba sentado en la silla, tocando el violín. Tocaba la canción del libro de música, despacio y con mucho cuidado. Tenía los ojos cerrados y no vio a Emma. «Es mi violín», pensó Emma. «¡Él tiene el violín de mi maestra!». Pero el niño no parecía un ladrón. Parecía joven y asustado. Emma respiró hondo. «Hola», dijo en voz baja. El niño abrió los ojos, se levantó de un salto y salió corriendo del cobertizo."
+    },
+    {
+      "episode": 6,
+      "id": "S061E06",
+      "title": "La historia de Tom",
+      "text": "Emma corrió detrás del niño y lo alcanzó junto a la puerta del jardín. «Por favor, no corras», dijo. «Solo quiero hablar». El niño se detuvo. Se llamaba Tom y tenía doce años. «Lo siento», dijo, y su voz temblaba. «Me llevé el violín el viernes. Lo vi por la ventana y quería tocarlo muchísimo». Le contó a Emma que le encantaba la música, pero que su familia no tenía dinero para las clases. Había mirado la escuela de música durante semanas. «Solo quería tocarlo una vez», dijo. «Pero luego no pude parar. Lo siento, Emma. Lo devolveré». Emma miró su cara triste. «Ven conmigo», dijo. «La señora Lane debe escuchar esta historia»."
+    },
+    {
+      "episode": 7,
+      "id": "S061E07",
+      "title": "El arañazo",
+      "text": "La señora Lane escuchó la historia de Tom sin decir una palabra. Luego miró el violín que tenía en las manos. Había un pequeño arañazo en un lado, y Tom bajó la mirada al suelo. «Siento lo del arañazo», dijo. «Se me cayó una vez, en el cobertizo». La señora Lane estuvo callada un momento. Luego sonrió un poco. «Un arañazo se puede arreglar», dijo. «Pero primero dime una cosa. ¿De verdad te encanta el violín?». Tom asintió. «Más que nada», dijo. «Cuando toco, me olvido de todo lo demás». La señora Lane tomó el violín y lo sostuvo con cuidado. «Entonces debemos arreglarlo», dijo. «El señor Hart conoce a un fabricante de violines en el pueblo. Se llama señor Bell. Iremos a verlo mañana»."
+    },
+    {
+      "episode": 8,
+      "id": "S061E08",
+      "title": "Una nota dentro",
+      "text": "A la mañana siguiente, la señora Lane, Emma y Tom llevaron el violín a la pequeña tienda del señor Bell. El señor Bell era un hombre mayor, de ojos amables y manos cuidadosas. Miró el arañazo y sonrió. «Esto es fácil de arreglar», dijo. «Pero este violín es muy viejo y muy especial». Abrió el violín con mucho cuidado y miró dentro. «Miren aquí», dijo. «Hay una nota dentro». La señora Lane tomó el papelito con las manos temblorosas. Lo había escrito su abuela hacía muchos años. Decía: «La música es para compartir. Toca este violín para los demás, y siempre cantará». La señora Lane leyó las palabras dos veces, y las lágrimas llegaron a sus ojos."
+    },
+    {
+      "episode": 9,
+      "id": "S061E09",
+      "title": "El concierto",
+      "text": "La señora Lane miró a Tom y sonrió. «Mi abuela tiene razón», dijo. «La música es para compartir. Tom, puedes venir a mi clase y no pagarás nada. Aprenderás como es debido, con la ayuda de Emma». Tom no podía creer lo que oía. «¿De verdad?», preguntó. «De verdad», dijo la señora Lane. Toda la semana, Tom practicó cada día, y Emma lo ayudó con las partes difíciles. El viernes por la noche, la escuela de música celebró un pequeño concierto. La sala estaba llena de familias y amigos. Tom estaba detrás del telón con el violín en las manos. Le temblaban un poco las manos. «Tú puedes», susurró Emma. Entonces se abrió el telón y Tom salió a la luz cálida."
+    },
+    {
+      "episode": 10,
+      "id": "S061E10",
+      "title": "La canción de la abuela",
+      "text": "Tom se puso en el centro del escenario y levantó el violín hasta su barbilla. La sala estaba en completo silencio. Entonces empezó a tocar la canción del viejo libro de música, la canción de su abuela, la canción que la abuela de la señora Lane solía tocar. Las notas eran dulces y claras, y llenaron toda la sala. La señora Lane cerró los ojos y sonrió. Cuando Tom terminó, hubo un momento de silencio. Luego todos aplaudieron y vitorearon. Tom hizo una reverencia y su cara brilló de alegría. Después del concierto, la señora Lane puso el violín en su caja y le dio la llave a Tom. «Ahora está a salvo», dijo. «Y ha encontrado un nuevo amigo». Tom sonrió. «Lo cuidaré muy bien», dijo. «Para siempre»."
+    }
+  ]
+}

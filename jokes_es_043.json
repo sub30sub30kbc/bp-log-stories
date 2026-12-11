@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "jokes": [
+    {
+      "id": 421,
+      "joke": "Mi esposa compró un vestido nuevo sin bolsillos. Ahora lleva las llaves, el teléfono y la lista de la compra en las manos."
+    },
+    {
+      "id": 422,
+      "joke": "Aparqué mi coche perfectamente entre otros dos coches. Luego no pude abrir mi puerta. El aparcamiento perfecto tenía un pequeño problema."
+    },
+    {
+      "id": 423,
+      "joke": "Mi hija mira las gotas de lluvia correr por la ventana. Anima a una gota, y las demás gotas se ponen celosas."
+    },
+    {
+      "id": 424,
+      "joke": "Mi hijo puso una moneda en la fuente y pidió más monedas. Ahora revisa la fuente todos los días para ver si su deseo llegó."
+    },
+    {
+      "id": 425,
+      "joke": "Me hice una foto con la estatua de la plaza. Yo sonreí, y la estatua no me devolvió la sonrisa. Creo que es tímida."
+    },
+    {
+      "id": 426,
+      "joke": "Mi hijo preguntó por qué el mar es salado. Le dije que los peces le ponen sal para que el agua sepa mejor."
+    },
+    {
+      "id": 427,
+      "joke": "El bebé tira su comida al suelo. El suelo es ahora su plato favorito, y lo usa todos los días."
+    },
+    {
+      "id": 428,
+      "joke": "Jugamos a un juego de mesa en familia. Mi abuelo ganó todas las veces. Dice que practica en sus sueños."
+    },
+    {
+      "id": 429,
+      "joke": "Mi esposa compró un bolso con doce bolsillos. Todavía no encuentra sus llaves. Las llaves se esconden en el bolsillo número trece."
+    },
+    {
+      "id": 430,
+      "joke": "Compré un reloj que suena cada hora. Despertó al bebé, así que ahora el reloj duerme en el armario."
+    }
+  ]
+}

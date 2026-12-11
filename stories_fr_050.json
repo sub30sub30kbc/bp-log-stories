@@ -1,0 +1,135 @@
+{
+  "language": "fr",
+  "stories": [
+    {
+      "id": 491,
+      "story": "À la fête, un garçon tient une fine ficelle. Au bout de la ficelle flotte une grosse boule ronde pleine d'air. Elle monte et descend, et le garçon doit la tenir fort, ou elle s'envolera. Qu'est-ce qui flotte au bout de la ficelle ?",
+      "options": [
+        "Le cerf-volant",
+        "Le drapeau",
+        "Le ballon",
+        "La balle"
+      ],
+      "answerIndex": 2,
+      "hint": "Il est plein d'air et flotte vers le haut.",
+      "icon": "sports_soccer"
+    },
+    {
+      "id": 492,
+      "story": "Sur le lit se trouve un ours doux et brun avec des oreilles rondes et un ruban rouge. Une petite fille le serre dans ses bras chaque soir avant de dormir. Quand elle est triste, elle le serre fort, et elle se sent mieux. Qu'est-ce que la fille serre dans ses bras chaque soir ?",
+      "options": [
+        "La poupée",
+        "L'oreiller",
+        "La couverture",
+        "L'ours en peluche"
+      ],
+      "answerIndex": 3,
+      "hint": "Il est doux et brun, avec des oreilles rondes.",
+      "icon": "celebration"
+    },
+    {
+      "id": 493,
+      "story": "Dans le coin de la pièce se tient une petite maison avec de petites pièces. Dedans, il y a de petites chaises, une petite table et un petit lit. Une fille déplace ses petites poupées de pièce en pièce et invente des histoires. Qu'est-ce que la petite maison ?",
+      "options": [
+        "La maison de poupée",
+        "Le magasin de jouets",
+        "La boîte",
+        "L'armoire"
+      ],
+      "answerIndex": 0,
+      "hint": "Elle a de petites pièces avec de petites chaises et un petit lit.",
+      "icon": "celebration"
+    },
+    {
+      "id": 494,
+      "story": "Par terre, un garçon construit une longue voie avec des pièces courbes. Une petite locomotive avec trois wagons roule sur la voie, en fumant et en sifflant. Le garçon la regarde tourner en rond. Qu'est-ce qui roule sur la voie ?",
+      "options": [
+        "La voiture",
+        "Le train jouet",
+        "Le bus",
+        "Le vélo"
+      ],
+      "answerIndex": 1,
+      "hint": "C'est une petite locomotive avec trois wagons.",
+      "icon": "train"
+    },
+    {
+      "id": 495,
+      "story": "Sur l'étagère se tient un petit bonhomme en métal avec des lumières qui clignotent. Quand le garçon appuie sur un bouton, le bonhomme avance et dit bonjour d'une voix drôle. Le garçon rit et appuie encore sur le bouton. Qu'est-ce qui marche et parle quand tu appuies sur son bouton ?",
+      "options": [
+        "La poupée",
+        "La voiture",
+        "Le robot jouet",
+        "Le téléphone"
+      ],
+      "answerIndex": 2,
+      "hint": "C'est un petit bonhomme en métal avec des lumières qui clignotent.",
+      "icon": "celebration"
+    },
+    {
+      "id": 496,
+      "story": "Un garçon tient un jouet rond sur une ficelle. Il le lance vers le bas, et il tourne au bout de la ficelle. D'un geste du poignet, il revient dans sa main. Il recommence encore et encore. Qu'est-ce qui tourne au bout de la ficelle ?",
+      "options": [
+        "La balle",
+        "La toupie",
+        "Le cerf-volant",
+        "Le yo-yo"
+      ],
+      "answerIndex": 3,
+      "hint": "Tu le lances vers le bas, et il revient dans ta main.",
+      "icon": "celebration"
+    },
+    {
+      "id": 497,
+      "story": "Dans le jardin, une fille trempe un petit anneau sur un bâton dans de l'eau savonneuse. Elle souffle doucement dans l'anneau, et de grosses bulles brillantes flottent dans l'air. Les bulles brillent de toutes les couleurs de l'arc-en-ciel. Qu'est-ce qui fait les bulles brillantes ?",
+      "options": [
+        "La baguette à bulles",
+        "La paille",
+        "Le savon",
+        "Le ballon"
+      ],
+      "answerIndex": 0,
+      "hint": "Tu trempes son anneau dans de l'eau savonneuse et tu souffles.",
+      "icon": "celebration"
+    },
+    {
+      "id": 498,
+      "story": "Dans le jardin, les fleurs sont sèches et assoiffées. Une fille porte un arrosoir en métal avec un long bec et verse doucement de l'eau sur les fleurs. Les fleurs boivent l'eau, et leurs feuilles brillent. Qu'est-ce qui verse de l'eau sur les fleurs ?",
+      "options": [
+        "Le tuyau",
+        "L'arrosoir",
+        "Le seau",
+        "Le robinet"
+      ],
+      "answerIndex": 1,
+      "hint": "Il a un long bec pour verser l'eau doucement.",
+      "icon": "celebration"
+    },
+    {
+      "id": 499,
+      "story": "Dans le jardin, papa charge des feuilles sèches dans un bac profond en métal avec une roue et deux poignées. Il le pousse jusqu'au fond du jardin et renverse les feuilles. Qu'est-ce qui porte les feuilles jusqu'au fond du jardin ?",
+      "options": [
+        "Le chariot",
+        "Le panier",
+        "La brouette",
+        "La boîte"
+      ],
+      "answerIndex": 2,
+      "hint": "Elle a une roue et deux poignées.",
+      "icon": "celebration"
+    },
+    {
+      "id": 500,
+      "story": "Dans le jardin est accrochée une petite maison en bois pleine de graines. Les petits oiseaux y volent chaque matin et picorent les graines. La fille la remplit à nouveau quand elle est vide, et les oiseaux chantent une joyeuse chanson. Qu'est-ce qui tient les graines pour les oiseaux ?",
+      "options": [
+        "Le nid",
+        "La cage",
+        "Le bol",
+        "La mangeoire à oiseaux"
+      ],
+      "answerIndex": 3,
+      "hint": "Les petits oiseaux y volent chaque matin pour des graines.",
+      "icon": "umbrella"
+    }
+  ]
+}

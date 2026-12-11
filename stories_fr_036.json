@@ -1,0 +1,135 @@
+{
+  "language": "fr",
+  "stories": [
+    {
+      "id": 351,
+      "story": "Un garçon dessine un grand soleil et une maison sur le trottoir avec des craies de couleur. Son dessin est brillant et joyeux. Puis la pluie commence à tomber et efface le dessin. Qu'est-ce qui efface le dessin à la craie ?",
+      "options": [
+        "La pluie",
+        "Le vent",
+        "Le chien",
+        "Le soleil"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'est-ce qui tombe du ciel ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 352,
+      "story": "Chaque matin, le chien attend près du portail. Quand le facteur arrive, le chien prend le journal dans sa gueule et le porte dans la maison. Son maître le caresse et dit : « Bon chien ! ». Qu'est-ce que le chien porte dans la maison ?",
+      "options": [
+        "Un bâton",
+        "Le journal",
+        "Une chaussure",
+        "Un os"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce que le facteur apporte ?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 353,
+      "story": "Une dent du garçon tombe, et il la met sous son oreiller avant de dormir. Le matin, la dent a disparu, et une pièce brillante est sous son oreiller. Qui laisse une pièce sous l'oreiller ?",
+      "options": [
+        "Sa mère",
+        "Son père",
+        "La petite souris",
+        "Le facteur"
+      ],
+      "answerIndex": 2,
+      "hint": "Que se passe-t-il pendant que le garçon dort ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 354,
+      "story": "Un garçon ne peut pas s'endormir, alors il ferme les yeux et compte les moutons qui sautent par-dessus une clôture. Un, deux, trois, quatre, cinq, six, sept. À sept, ses yeux se ferment et il s'endort. Combien de moutons compte-t-il avant de s'endormir ?",
+      "options": [
+        "Trois",
+        "Cinq",
+        "Sept",
+        "Dix"
+      ],
+      "answerIndex": 2,
+      "hint": "Compte les moutons avec lui.",
+      "icon": "celebration"
+    },
+    {
+      "id": 355,
+      "story": "À midi, le soleil est haut dans le ciel. Une fille regarde en bas et voit son ombre cachée juste sous ses pieds. Elle est courte et petite, pas longue comme le soir. Quand l'ombre de la fille est-elle courte et petite ?",
+      "options": [
+        "À midi",
+        "À minuit",
+        "Le soir",
+        "Le matin"
+      ],
+      "answerIndex": 0,
+      "hint": "Quand le soleil est-il haut dans le ciel ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 356,
+      "story": "Une petite coccinelle rouge se pose sur une feuille verte. Une fille regarde de près et compte les points noirs sur son dos : un, deux, trois, quatre, cinq, six, sept. Combien de points la coccinelle a-t-elle ?",
+      "options": [
+        "Cinq",
+        "Sept",
+        "Trois",
+        "Neuf"
+      ],
+      "answerIndex": 1,
+      "hint": "Compte les points noirs avec la fille.",
+      "icon": "celebration"
+    },
+    {
+      "id": 357,
+      "story": "Une abeille affairée se pose sur une fleur jaune brillante. Elle boit le jus sucré et marche dans la fleur. Quand elle s'envole, ses petites pattes sont couvertes de poussière jaune. Qu'est-ce qui couvre les petites pattes de l'abeille ?",
+      "options": [
+        "De l'eau",
+        "De la pluie",
+        "Du pollen",
+        "De la boue"
+      ],
+      "answerIndex": 2,
+      "hint": "Quelle poussière jaune y a-t-il dans la fleur ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 358,
+      "story": "La pluie tombe doucement du ciel gris. Une petite fille ouvre grand la bouche et attrape les gouttes de pluie avec sa langue. Elle rit et en attrape encore. Qu'est-ce que la fille attrape avec sa langue ?",
+      "options": [
+        "Des flocons de neige",
+        "Des feuilles",
+        "Des pierres",
+        "Des gouttes de pluie"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce qui tombe doucement du ciel ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 359,
+      "story": "Un garçon creuse un trou profond dans le sable de la plage. Il creuse et creuse jusqu'à ce que le trou soit très profond. Puis la mer arrive, et l'eau remplit le trou jusqu'en haut. Qu'est-ce qui remplit le trou d'eau ?",
+      "options": [
+        "La mer",
+        "La pluie",
+        "La rivière",
+        "Le robinet"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'est-ce qui arrive sur la plage ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 360,
+      "story": "Une fille attrape un beau papillon avec son filet dans le jardin. Elle regarde ses ailes brillantes un moment. Puis elle ouvre le filet et le laisse s'envoler vers les fleurs. Que fait la fille avec le papillon ?",
+      "options": [
+        "Elle le garde",
+        "Elle le libère",
+        "Elle le nourrit",
+        "Elle le peint"
+      ],
+      "answerIndex": 1,
+      "hint": "Que se passe-t-il quand elle ouvre le filet ?",
+      "icon": "celebration"
+    }
+  ]
+}

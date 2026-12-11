@@ -1,0 +1,135 @@
+{
+  "language": "de",
+  "stories": [
+    {
+      "id": 341,
+      "story": "Ein kleiner Wecker steht auf dem Nachttisch des Jungen. Um sieben Uhr morgens klingelt er laut, kling, kling, kling! Der Junge wacht auf, reibt sich die Augen und steigt aus dem Bett. Was weckt den Jungen?",
+      "options": [
+        "Die Sonne",
+        "Der Hund",
+        "Der Wecker",
+        "Der Hahn"
+      ],
+      "answerIndex": 2,
+      "hint": "Was klingelt um sieben Uhr?",
+      "icon": "celebration"
+    },
+    {
+      "id": 342,
+      "story": "Papa hebt im Garten seine Kamera hoch. «Lächeln!», sagt er. Die ganze Familie lächelt, und Papa macht ein Foto von allen. Das Bild zeigt alle beim Lachen. Womit macht Papa das Foto?",
+      "options": [
+        "Der Spiegel",
+        "Der Fernseher",
+        "Das Radio",
+        "Die Kamera"
+      ],
+      "answerIndex": 3,
+      "hint": "Was hebt Papa hoch?",
+      "icon": "celebration"
+    },
+    {
+      "id": 343,
+      "story": "Ein Junge geht die Treppe zu seinem Schlafzimmer hinauf. Er zählt, während er geht: eins, zwei, drei, bis zwölf. Oben öffnet er seine Schlafzimmertür. Wie viele Stufen zählt der Junge?",
+      "options": [
+        "Zwölf Stufen",
+        "Zehn Stufen",
+        "Acht Stufen",
+        "Fünf Stufen"
+      ],
+      "answerIndex": 0,
+      "hint": "Zähle die Stufen mit ihm.",
+      "icon": "celebration"
+    },
+    {
+      "id": 344,
+      "story": "Ein alter Mann sitzt auf einer Bank im Park mit einer Tüte Krümel. Die Tauben flattern herab und picken die Krümel vom Boden. Sie gurren leise und laufen um seine Füße herum. Wer pickt die Krümel im Park?",
+      "options": [
+        "Die Enten",
+        "Die Tauben",
+        "Die Hühner",
+        "Die Krähen"
+      ],
+      "answerIndex": 1,
+      "hint": "Wer flattert vom Himmel herab?",
+      "icon": "park"
+    },
+    {
+      "id": 345,
+      "story": "An einem kalten Abend kringelt sich Rauch aus dem Schornstein des kleinen Hauses. Drinnen brennt ein warmes Feuer im Kamin, und die Familie sitzt darum herum. Das Haus ist warm und gemütlich. Woher kommt der Rauch?",
+      "options": [
+        "Das Fenster",
+        "Die Tür",
+        "Der Schornstein",
+        "Das Dach"
+      ],
+      "answerIndex": 2,
+      "hint": "Was ragt hoch über dem Dach auf?",
+      "icon": "celebration"
+    },
+    {
+      "id": 346,
+      "story": "Ein Mädchen füllt einen langen Kasten auf ihrer Fensterbank mit Erde. Sie pflanzt kleine Blumen in die Erde und gießt sie jeden Tag. Bald blühen die Blumen in leuchtenden Farben am Fenster. Wo züchtet das Mädchen ihre Blumen?",
+      "options": [
+        "Im Garten",
+        "Im Park",
+        "In einem Topf",
+        "Im Blumenkasten"
+      ],
+      "answerIndex": 3,
+      "hint": "Was steht auf ihrer Fensterbank?",
+      "icon": "celebration"
+    },
+    {
+      "id": 347,
+      "story": "Ein weißes Kaninchen lebt in einem kleinen Stall im Garten. Am Morgen öffnet das Mädchen den Stall und gibt dem Kaninchen eine frische Karotte. Das Kaninchen knabbert sie fröhlich mit seinen kleinen Zähnen. Was gibt das Mädchen dem Kaninchen?",
+      "options": [
+        "Eine Karotte",
+        "Einen Apfel",
+        "Einen Keks",
+        "Eine Blume"
+      ],
+      "answerIndex": 0,
+      "hint": "Was ist lang und orange?",
+      "icon": "celebration"
+    },
+    {
+      "id": 348,
+      "story": "Am Morgen singt ein kleiner gelber Kanarienvogel lieblich in seinem Käfig am Fenster. Sein Gesang weckt das ganze Haus, und alle lächeln. Der Kanarienvogel singt immer wieder. Wer singt morgens am Fenster?",
+      "options": [
+        "Der Papagei",
+        "Der Kanarienvogel",
+        "Die Krähe",
+        "Die Eule"
+      ],
+      "answerIndex": 1,
+      "hint": "Welcher kleine gelbe Vogel singt?",
+      "icon": "music_note"
+    },
+    {
+      "id": 349,
+      "story": "Die Katze will nach draußen, also stößt sie mit der Nase die kleine Tür in der Hintertür auf. Die kleine Tür schwingt auf, und die Katze schlüpft in den Garten. Was stößt die Katze auf?",
+      "options": [
+        "Das Fenster",
+        "Das Tor",
+        "Die Katzenklappe",
+        "Der Zaun"
+      ],
+      "answerIndex": 2,
+      "hint": "Welche kleine Tür ist in der Hintertür?",
+      "icon": "celebration"
+    },
+    {
+      "id": 350,
+      "story": "Der Postbote schiebt die Briefe durch den kleinen Schlitz in der Haustür. Die Briefe fallen mit einem leisen Geräusch auf die Fußmatte. Der Hund hört das Geräusch und bellt laut. Wodurch fallen die Briefe?",
+      "options": [
+        "Das Fenster",
+        "Der Schornstein",
+        "Das Tor",
+        "Der Briefkasten"
+      ],
+      "answerIndex": 3,
+      "hint": "Welcher kleine Schlitz ist in der Haustür?",
+      "icon": "celebration"
+    }
+  ]
+}

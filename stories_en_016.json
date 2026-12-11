@@ -1,0 +1,135 @@
+{
+  "language": "en",
+  "stories": [
+    {
+      "id": 151,
+      "story": "A girl plants a seed in a cup on the windowsill. She waters it every day. A tiny green shoot grows up and bends towards the light. Where does the shoot grow?",
+      "options": [
+        "Towards the dark",
+        "Under the table",
+        "Into the fridge",
+        "Towards the light"
+      ],
+      "answerIndex": 3,
+      "hint": "What do plants grow towards?",
+      "icon": "window"
+    },
+    {
+      "id": 152,
+      "story": "A boy wears strong boots on a rainy day. He splashes in the puddles, and the water flies up high. His feet stay dry inside his boots. What keeps his feet dry in the puddles?",
+      "options": [
+        "His socks",
+        "His boots",
+        "His hat",
+        "His gloves"
+      ],
+      "answerIndex": 1,
+      "hint": "What covers his feet?",
+      "icon": "umbrella"
+    },
+    {
+      "id": 153,
+      "story": "Mother sews a loose button back onto Father's shirt. She winds the thread round and round, and the button stays firm and strong. What does Mother sew back on?",
+      "options": [
+        "A pocket",
+        "A collar",
+        "A button",
+        "A zip"
+      ],
+      "answerIndex": 2,
+      "hint": "What was loose?",
+      "icon": "celebration"
+    },
+    {
+      "id": 154,
+      "story": "Father builds a small wooden birdhouse with his tools. He hangs it on a branch of the big tree. The next day, little birds come to visit it. What does Father hang on the tree?",
+      "options": [
+        "A birdhouse",
+        "A lantern",
+        "A swing",
+        "A kite"
+      ],
+      "answerIndex": 0,
+      "hint": "What did he build from wood?",
+      "icon": "pets"
+    },
+    {
+      "id": 155,
+      "story": "A girl sings a soft lullaby to her baby brother. The baby closes his eyes and falls asleep with a smile. The room is quiet and warm. What helps the baby fall asleep?",
+      "options": [
+        "The loud bell",
+        "The bright light",
+        "The cold wind",
+        "The soft lullaby"
+      ],
+      "answerIndex": 3,
+      "hint": "What did the girl sing?",
+      "icon": "music_note"
+    },
+    {
+      "id": 156,
+      "story": "A boy shares his crayons with his friend at school. His friend draws a big red car with them. Both boys smile at the bright picture. What does the boy share?",
+      "options": [
+        "His shoes",
+        "His crayons",
+        "His lunch",
+        "His hat"
+      ],
+      "answerIndex": 1,
+      "hint": "What does his friend draw with?",
+      "icon": "school"
+    },
+    {
+      "id": 157,
+      "story": "Our neighbour bakes fresh bread at home. She knocks on our door and brings us a warm loaf. We eat it with butter for supper, and it tastes wonderful. Who brought the bread?",
+      "options": [
+        "The postman",
+        "The teacher",
+        "The neighbour",
+        "The farmer"
+      ],
+      "answerIndex": 2,
+      "hint": "Who knocked with a loaf?",
+      "icon": "bakery_dining"
+    },
+    {
+      "id": 158,
+      "story": "A boy throws a stick far across the park. His dog runs fast, picks up the stick, and brings it back to him. The boy throws it again, and the dog runs again. What does the dog bring back?",
+      "options": [
+        "The stick",
+        "The ball",
+        "The shoe",
+        "The leaf"
+      ],
+      "answerIndex": 0,
+      "hint": "What did the boy throw?",
+      "icon": "park"
+    },
+    {
+      "id": 159,
+      "story": "A girl shines a small red light on the wall. The cat sees the red dot and chases it, jumping and pouncing. The girl moves the light, and the cat follows it. What does the cat chase?",
+      "options": [
+        "A mouse",
+        "A butterfly",
+        "A ball",
+        "The red dot of light"
+      ],
+      "answerIndex": 3,
+      "hint": "What shines on the wall?",
+      "icon": "pets"
+    },
+    {
+      "id": 160,
+      "story": "At night, the children count the little lights in the garden. Ten tiny fireflies glow softly and fly slowly among the flowers. The children watch them in wonder. What glows at night in the garden?",
+      "options": [
+        "The moon",
+        "Fireflies",
+        "The lamps",
+        "The candles"
+      ],
+      "answerIndex": 1,
+      "hint": "What small lights fly?",
+      "icon": "grass"
+    }
+  ]
+}

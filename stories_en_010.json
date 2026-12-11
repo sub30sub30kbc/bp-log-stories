@@ -1,0 +1,135 @@
+{
+  "language": "en",
+  "stories": [
+    {
+      "id": 91,
+      "story": "The children play hide and seek in the house. A girl hides behind the long curtain, but her shoes stick out below it. Her friends see the shoes and find her, laughing. How did her friends find her?",
+      "options": [
+        "They heard the dog",
+        "They saw the cat",
+        "They looked in the garden",
+        "They saw her shoes"
+      ],
+      "answerIndex": 3,
+      "hint": "What stuck out below the curtain?",
+      "icon": "celebration"
+    },
+    {
+      "id": 92,
+      "story": "Thunder rumbles in the sky and rain begins to fall. The dog runs inside the house and hides under the table. He stays there until the storm passes. Where does the dog hide?",
+      "options": [
+        "On the roof",
+        "Under the table",
+        "In the garden",
+        "In the bath"
+      ],
+      "answerIndex": 1,
+      "hint": "Where is it safe inside?",
+      "icon": "umbrella"
+    },
+    {
+      "id": 93,
+      "story": "A girl strokes the cat softly on her lap. The cat closes her eyes and purrs loudly, happy and warm. She stays on the girl's lap all afternoon. What does the cat do when she is stroked?",
+      "options": [
+        "It barks",
+        "It runs away",
+        "It purrs",
+        "It sleeps in the garden"
+      ],
+      "answerIndex": 2,
+      "hint": "What sound does a happy cat make?",
+      "icon": "pets"
+    },
+    {
+      "id": 94,
+      "story": "A boy counts the stars in the night sky. Suddenly, a bright star shoots across the sky and is gone. The boy closes his eyes and makes a wish. What did the boy see?",
+      "options": [
+        "A shooting star",
+        "An aeroplane",
+        "The moon",
+        "A firefly"
+      ],
+      "answerIndex": 0,
+      "hint": "What shoots across the sky?",
+      "icon": "nights_stay"
+    },
+    {
+      "id": 95,
+      "story": "The neighbour lends the boy a long ladder. The boy climbs up and picks red cherries from the highest branch. He fills his small basket with sweet cherries. How did the boy reach the high cherries?",
+      "options": [
+        "With a chair",
+        "With a rope",
+        "By jumping",
+        "With the ladder"
+      ],
+      "answerIndex": 3,
+      "hint": "What did the neighbour lend?",
+      "icon": "celebration"
+    },
+    {
+      "id": 96,
+      "story": "Mother bakes a pizza in the oven. The cheese melts and turns golden. The boy lifts a slice, and the cheese stretches in long, soft strings. What stretches when the boy lifts a slice?",
+      "options": [
+        "The bread",
+        "The melted cheese",
+        "The tomato",
+        "The plate"
+      ],
+      "answerIndex": 1,
+      "hint": "What melts on the pizza?",
+      "icon": "local_drink"
+    },
+    {
+      "id": 97,
+      "story": "Father fixes the flat tyre on the boy's bicycle. He uses a pump, and the tyre slowly fills up with air. Soon the boy can ride his bicycle again. What fills the tyre?",
+      "options": [
+        "Water",
+        "Sand",
+        "Air",
+        "Milk"
+      ],
+      "answerIndex": 2,
+      "hint": "What does the pump push in?",
+      "icon": "directions_bike"
+    },
+    {
+      "id": 98,
+      "story": "A girl throws bread crumbs into the pond. The ducks swim to her quickly and eat the crumbs one by one. They quack happily and wait for more. What do the ducks swim to?",
+      "options": [
+        "The bread crumbs",
+        "The stones",
+        "The leaves",
+        "The flowers"
+      ],
+      "answerIndex": 0,
+      "hint": "What did the girl throw?",
+      "icon": "water"
+    },
+    {
+      "id": 99,
+      "story": "A boy builds a tall tower from wooden blocks. The tower wobbles and falls down with a crash. The boy laughs and starts to build it again, even taller. What happens to the tall tower?",
+      "options": [
+        "It flies away",
+        "It melts",
+        "It walks away",
+        "It falls down"
+      ],
+      "answerIndex": 3,
+      "hint": "What does a wobbling tower do?",
+      "icon": "celebration"
+    },
+    {
+      "id": 100,
+      "story": "Father works on his laptop at the table. The cat jumps up and sits on the warm keyboard. Father laughs and lifts the cat gently onto a cushion. Where does the cat sit?",
+      "options": [
+        "On the floor",
+        "On the keyboard",
+        "In the garden",
+        "On the roof"
+      ],
+      "answerIndex": 1,
+      "hint": "What is warm under Father's hands?",
+      "icon": "pets"
+    }
+  ]
+}

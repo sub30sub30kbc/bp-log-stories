@@ -1,0 +1,135 @@
+{
+  "language": "en",
+  "stories": [
+    {
+      "id": 481,
+      "story": "Across the road are wide white stripes painted on the ground. When children want to cross, the cars stop, and the children walk over the stripes safely. Mother holds their hands. What do the children walk over to cross safely?",
+      "options": [
+        "The zebra crossing",
+        "The bridge",
+        "The pavement",
+        "The path"
+      ],
+      "answerIndex": 0,
+      "hint": "It is wide white stripes painted on the road.",
+      "icon": "music_note"
+    },
+    {
+      "id": 482,
+      "story": "A boy stands on a flat board with four small wheels. He pushes with one foot, and the board rolls down the path. He jumps, and the board jumps with him. What rolls down the path under his feet?",
+      "options": [
+        "The bicycle",
+        "The skateboard",
+        "The scooter",
+        "The roller skates"
+      ],
+      "answerIndex": 1,
+      "hint": "It is a flat board with four small wheels.",
+      "icon": "celebration"
+    },
+    {
+      "id": 483,
+      "story": "A girl puts on boots with four wheels on each foot. She pushes off and glides round the park, fast and smooth. She wears a helmet, and she laughs as she goes. What has four wheels on each foot?",
+      "options": [
+        "The shoes",
+        "The boots",
+        "The roller skates",
+        "The bicycle"
+      ],
+      "answerIndex": 2,
+      "hint": "You wear them on your feet to glide fast.",
+      "icon": "park"
+    },
+    {
+      "id": 484,
+      "story": "In the playground, a girl holds a long rope with a handle at each end. She swings the rope over her head and jumps over it, again and again. One, two, three, she counts as she jumps. What does she jump over?",
+      "options": [
+        "The swing",
+        "The ball",
+        "The hoop",
+        "The skipping rope"
+      ],
+      "answerIndex": 3,
+      "hint": "You swing it over your head and jump over it.",
+      "icon": "celebration"
+    },
+    {
+      "id": 485,
+      "story": "A girl holds a big round ring around her waist. She swings her hips, and the ring spins round and round without falling. Her friends clap and count how long she can keep it up. What spins round her waist?",
+      "options": [
+        "The hula hoop",
+        "The rope",
+        "The belt",
+        "The ball"
+      ],
+      "answerIndex": 0,
+      "hint": "It is a big round ring that spins round your waist.",
+      "icon": "celebration"
+    },
+    {
+      "id": 486,
+      "story": "On the playground, two boys play with small glass balls. One boy rolls his ball, and it hits the other boy's ball. The balls click together and roll away. The boy who hits the most balls wins. What are the small glass balls?",
+      "options": [
+        "The stones",
+        "The marbles",
+        "The beads",
+        "The buttons"
+      ],
+      "answerIndex": 1,
+      "hint": "They are small glass balls that click together.",
+      "icon": "sports_soccer"
+    },
+    {
+      "id": 487,
+      "story": "On the table, a boy lines up small black rectangles with white spots. He pushes the first one, and they all fall down, one after another, click, click, click. What fell down one after another?",
+      "options": [
+        "The cards",
+        "The blocks",
+        "The dominoes",
+        "The books"
+      ],
+      "answerIndex": 2,
+      "hint": "They are small black rectangles with white spots.",
+      "icon": "celebration"
+    },
+    {
+      "id": 488,
+      "story": "Four friends sit at a table with a pack of thin paper cards. Each card has a number or a picture: a king, a queen, or a jack. They take turns putting cards down, and the one with the most points wins. What are they playing with?",
+      "options": [
+        "The board",
+        "The dice",
+        "The coins",
+        "The playing cards"
+      ],
+      "answerIndex": 3,
+      "hint": "Each one has a number or a picture on it.",
+      "icon": "directions_car"
+    },
+    {
+      "id": 489,
+      "story": "On a table sits a square board with black and white squares. Two players move small pieces: a king, a queen, and little horses. The player who takes the other king wins the game. What has black and white squares?",
+      "options": [
+        "The chess board",
+        "The table",
+        "The book",
+        "The floor"
+      ],
+      "answerIndex": 0,
+      "hint": "Its pieces are a king, a queen, and little horses.",
+      "icon": "celebration"
+    },
+    {
+      "id": 490,
+      "story": "On the table lie hundreds of small oddly shaped pieces. A girl turns them over, one by one, and fits them together. Slowly, a picture of a castle appears. What is she putting together?",
+      "options": [
+        "A painting",
+        "The jigsaw puzzle",
+        "A poster",
+        "A book"
+      ],
+      "answerIndex": 1,
+      "hint": "It has hundreds of small pieces that fit together.",
+      "icon": "celebration"
+    }
+  ]
+}

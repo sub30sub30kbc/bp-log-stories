@@ -1,0 +1,135 @@
+{
+  "language": "es",
+  "stories": [
+    {
+      "id": 311,
+      "story": "Una araña teje una tela en la puerta trasera durante la noche. Por la mañana, papá abre la puerta y entra directo en la tela pegajosa. Se ríe y se la quita de la cara. ¿Con qué se topa papá?",
+      "options": [
+        "Una cortina",
+        "Una cuerda",
+        "La tela de araña",
+        "Una toalla"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué tejió la araña en la noche?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 312,
+      "story": "Una niña se pone sus zapatos nuevos para pasear por el parque. Después de unos pasos, le empiezan a doler los pies. Los zapatos nuevos le aprietan demasiado, así que vuelve a casa y se pone sus zapatos viejos. ¿Por qué le duelen los pies a la niña?",
+      "options": [
+        "Sus zapatos nuevos le aprietan",
+        "Sus calcetines están mojados",
+        "La calle está caliente",
+        "Sus pies tienen frío"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué se puso para el paseo?",
+      "icon": "waves"
+    },
+    {
+      "id": 313,
+      "story": "Una rana verde se sienta quieta sobre una hoja grande junto al estanque. Una mosca zumba cerca de su nariz. Rápida como un rayo, la rana saca su larga lengua y atrapa la mosca. ¿Con qué atrapa la rana a la mosca?",
+      "options": [
+        "Con las patas",
+        "Con la lengua",
+        "Con la cola",
+        "Con una red"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué sale disparado de la boca de la rana?",
+      "icon": "celebration"
+    },
+    {
+      "id": 314,
+      "story": "En un día caluroso, mamá llena el bebedero de piedra con agua fresca. Pronto, los pajaritos bajan volando y chapotean en el agua. Sacuden las plumas y cantan contentos. ¿Dónde chapotean y se bañan los pájaros?",
+      "options": [
+        "En el estanque",
+        "En el río",
+        "En el cubo",
+        "En el bebedero"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué llenó mamá con agua?",
+      "icon": "bed"
+    },
+    {
+      "id": 315,
+      "story": "Mamá pone un plato de sopa caliente sobre la mesa. El niño tiene hambre, pero la sopa está demasiado caliente para comerla. Sopla la sopa una y otra vez hasta que se enfría. Luego se la come toda. ¿Cómo enfría el niño su sopa?",
+      "options": [
+        "Espera todo el día",
+        "Sopla sobre ella",
+        "Añade agua fría",
+        "La pone en la nevera"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué hace con la boca?",
+      "icon": "celebration"
+    },
+    {
+      "id": 316,
+      "story": "Un caracolito empieza a subir el muro del jardín por la mañana. Se mueve muy, muy despacio, pero nunca se detiene. A la mañana siguiente, está sentado en lo más alto del muro. ¿Dónde está el caracol a la mañana siguiente?",
+      "options": [
+        "En lo alto del muro",
+        "Debajo del muro",
+        "En el estanque",
+        "En el tejado"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Hasta dónde subió el lento caracol?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 317,
+      "story": "Después de la lluvia, un gusano gordo yace en el camino del jardín. El niño sabe que el sol caliente lo secará, así que lo recoge con cuidado y lo pone sobre la hierba blanda. El gusano se aleja retorciéndose, a salvo. ¿Por qué mueve el niño al gusano?",
+      "options": [
+        "Para dárselo a los pájaros",
+        "Para jugar con él",
+        "Para esconderlo",
+        "Para mantenerlo a salvo"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué le haría el sol caliente al gusano?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 318,
+      "story": "De noche, un tejón sale del bosque oscuro y entra en el jardín. No toca las flores ni las verduras. Come las manzanas dulces que cayeron del árbol. ¿Qué come el tejón?",
+      "options": [
+        "Las flores",
+        "Las manzanas caídas",
+        "Las verduras",
+        "El pan"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué cayó del árbol?",
+      "icon": "celebration"
+    },
+    {
+      "id": 319,
+      "story": "Un pavo grande camina por el corral con las plumas infladas. Gluglutea fuerte, glu, glu, glu, y las gallinas salen corriendo. El granjero se ríe del ave ruidosa. ¿Qué sonido hace el pavo?",
+      "options": [
+        "Un rugido",
+        "Una canción",
+        "Un glugluteo",
+        "Un ladrido"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué dice el pavo?",
+      "icon": "celebration"
+    },
+    {
+      "id": 320,
+      "story": "Muy por encima de las colinas, un águila grande vuela en amplios círculos. Sus alas no se mueven en absoluto mientras cabalga el viento. Muy abajo, ve un conejito en la hierba. ¿Qué vuela muy por encima de las colinas?",
+      "options": [
+        "El águila",
+        "El cuervo",
+        "El avión",
+        "La cometa"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué cabalga el viento sin mover las alas?",
+      "icon": "celebration"
+    }
+  ]
+}

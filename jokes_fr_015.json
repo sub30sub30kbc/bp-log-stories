@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "jokes": [
+    {
+      "id": 141,
+      "joke": "Ma tante fait un gâteau tous les dimanches. Toute la rue sait que c'est dimanche, parce que l'odeur sort par les fenêtres."
+    },
+    {
+      "id": 142,
+      "joke": "Mon oncle s'endort après le déjeuner tous les jours. Il appelle cela sa réunion de l'après-midi avec ses rêves."
+    },
+    {
+      "id": 143,
+      "joke": "Mon voisin m'a prêté son échelle. Je la lui ai rendue après un mois. Il a dit : \"Je croyais que tu étais parti avec.\""
+    },
+    {
+      "id": 144,
+      "joke": "Les enfants du voisin jouent au football dans le jardin. Le ballon atterrit toujours dans mon jardin. J'ai maintenant une boîte de ballons. C'est ma collection."
+    },
+    {
+      "id": 145,
+      "joke": "Mon fils s'est caché dans l'armoire en jouant à cache-cache, et il s'est endormi. Nous l'avons trouvé deux heures plus tard, toujours caché, toujours endormi."
+    },
+    {
+      "id": 146,
+      "joke": "Il a plu le jour de la lessive. Les vêtements ont été lavés deux fois, une fois par moi et une fois par le ciel."
+    },
+    {
+      "id": 147,
+      "joke": "Le vent a emporté mon chapeau. Il a volé dans la rue et s'est posé sur une statue. La statue avait l'air très élégante."
+    },
+    {
+      "id": 148,
+      "joke": "L'été est si chaud ici que la glace fond avant que le magasin vous la donne. Le vendeur vous tend un gobelet et une paille."
+    },
+    {
+      "id": 149,
+      "joke": "En hiver, mes gants sont dans une poche et mon écharpe dans une autre. Mon chapeau est sur ma tête. Celui-là, je ne le perds jamais."
+    },
+    {
+      "id": 150,
+      "joke": "Mon fils collectionne les feuilles d'automne comme un trésor. Notre maison est pleine de feuilles. Ma femme dit que le jardin a déménagé à l'intérieur."
+    }
+  ]
+}

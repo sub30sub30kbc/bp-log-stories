@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "jokes": [
+    {
+      "id": 81,
+      "joke": "Las palomas de nuestro tejado arrullan todas las mañanas. Suenan como un pequeño coro calentando la voz para un concierto."
+    },
+    {
+      "id": 82,
+      "joke": "Intenté hacer sopa. La cuchara se quedó de pie sola dentro de ella. Comimos pan en su lugar."
+    },
+    {
+      "id": 83,
+      "joke": "Mi pastel se hundió por el centro en el horno. Llenamos el agujero con crema y lo llamamos pastel piscina."
+    },
+    {
+      "id": 84,
+      "joke": "Intenté comer los espaguetis con cuidado. Terminaron en mi camisa. Mi camisa también cenó."
+    },
+    {
+      "id": 85,
+      "joke": "Mi helado se derritió antes de que lo terminara. Me bebí el resto y lo llamé batido."
+    },
+    {
+      "id": 86,
+      "joke": "Se me cayó toda la caja de palomitas en el cine. La gente de detrás me dio las gracias por compartir."
+    },
+    {
+      "id": 87,
+      "joke": "Hice té y me olvidé de él durante tres horas. Le puse hielo y lo llamé té helado."
+    },
+    {
+      "id": 88,
+      "joke": "Apreté una naranja en el mercado para probarla. El zumo me manchó toda la camisa. El vendedor dijo que la naranja pasó la prueba."
+    },
+    {
+      "id": 89,
+      "joke": "Mi hijo pone kétchup en todo, incluso en el helado. Dice que el kétchup es un grupo de alimentos."
+    },
+    {
+      "id": 90,
+      "joke": "La pizza llegó tan rápido que todavía estaba caliente. Le pregunté al repartidor si tenía un cohete. Sonrió y dijo: \"Solo una bicicleta.\""
+    }
+  ]
+}

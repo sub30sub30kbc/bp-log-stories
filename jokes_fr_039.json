@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "jokes": [
+    {
+      "id": 381,
+      "joke": "Une chenille mange une feuille par jour. À ce rythme, tout l'arbre lui prendra un an. Elle n'est pas pressée."
+    },
+    {
+      "id": 382,
+      "joke": "La chauve-souris dort la tête en bas toute la journée. La nuit, elle s'envole comme une petite ombre avec des ailes."
+    },
+    {
+      "id": 383,
+      "joke": "Le paresseux bouge si lentement que les feuilles poussent autour de lui. Il n'est jamais en retard, parce qu'il ne se presse jamais."
+    },
+    {
+      "id": 384,
+      "joke": "Le dauphin saute hors de l'eau et replonge. Il le fait encore et encore, juste parce que c'est amusant."
+    },
+    {
+      "id": 385,
+      "joke": "Le caméléon change de couleur pour ressembler à la feuille. Aujourd'hui il est vert, demain il sera marron. C'est un arc-en-ciel qui marche au ralenti."
+    },
+    {
+      "id": 386,
+      "joke": "Le gecko marche au plafond. Il me regarde d'en haut, et je le regarde d'en bas. Nous sommes voisins de mondes différents."
+    },
+    {
+      "id": 387,
+      "joke": "Le colibri bat des ailes si vite que je ne peux pas les voir. Il reste en l'air comme un petit hélicoptère et boit dans les fleurs."
+    },
+    {
+      "id": 388,
+      "joke": "L'autruche court si vite que le vent ne peut pas la rattraper. Ses pattes sont longues, et son cou est encore plus long."
+    },
+    {
+      "id": 389,
+      "joke": "Le crocodile reste immobile toute la journée au soleil. Il ressemble à un tronc, et les oiseaux s'assoient sur lui comme sur un banc."
+    },
+    {
+      "id": 390,
+      "joke": "Ma théière verse le thé si lentement que la tasse se remplit comme une petite rivière. Le thé est meilleur quand il prend son temps."
+    }
+  ]
+}

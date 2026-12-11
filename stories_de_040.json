@@ -1,0 +1,135 @@
+{
+  "language": "de",
+  "stories": [
+    {
+      "id": 391,
+      "story": "Im Morgengrauen sitzt eine Amsel auf dem höchsten Ast des Baumes. Sie singt ein süßes, klares Lied, das den ganzen Garten weckt. Der Junge hört von seinem Fenster aus zu und lächelt. Welcher Vogel singt im Morgengrauen?",
+      "options": [
+        "Eine Eule",
+        "Eine Krähe",
+        "Eine Ente",
+        "Eine Amsel"
+      ],
+      "answerIndex": 3,
+      "hint": "Wer singt, wenn die Sonne aufgeht?",
+      "icon": "music_note"
+    },
+    {
+      "id": 392,
+      "story": "Eine Elster hüpft auf den Gartentisch und sieht einen glänzenden Löffel. Sie nimmt den Löffel in ihren Schnabel und fliegt zu ihrem Nest. Die Elster liebt helle, glänzende Dinge. Was nimmt die Elster vom Tisch mit?",
+      "options": [
+        "Ein Stück Brot",
+        "Eine Blume",
+        "Ein glänzender Löffel",
+        "Ein Stein"
+      ],
+      "answerIndex": 2,
+      "hint": "Was hat sie in ihrem Schnabel mitgenommen?",
+      "icon": "celebration"
+    },
+    {
+      "id": 393,
+      "story": "Eine Henne sitzt viele Tage lang auf ihren Eiern im Nest. Eines Morgens erscheint ein winziger Riss in einem Ei. Klopf, klopf! Ein kleines gelbes Küken pickt sich heraus und piepst. Was schlüpft aus dem Ei?",
+      "options": [
+        "Ein Entlein",
+        "Ein Frosch",
+        "Ein Küken",
+        "Ein Fisch"
+      ],
+      "answerIndex": 2,
+      "hint": "Was pickt sich aus der Schale heraus?",
+      "icon": "celebration"
+    },
+    {
+      "id": 394,
+      "story": "Ein kleines Kalb steht im Stall neben seiner Mutter. Der Bauer bringt einen Eimer warme Milch, und das Kalb trinkt alles mit fröhlichem Schlürfen aus. Seine Beine sind lang und wackelig. Wer trinkt die warme Milch aus dem Eimer?",
+      "options": [
+        "Ein Kalb",
+        "Ein Lamm",
+        "Ein Welpe",
+        "Ein Fohlen"
+      ],
+      "answerIndex": 0,
+      "hint": "Wer trinkt aus dem Eimer?",
+      "icon": "celebration"
+    },
+    {
+      "id": 395,
+      "story": "Ein Baby-Pferd steht auf langen, wackeligen Beinen auf der Wiese. Es macht ein paar kleine Schritte und fällt dann weich ins Gras. Seine Mutter stupst es an, und es versucht es wieder. Welches Baby-Tier steht auf wackeligen Beinen?",
+      "options": [
+        "Ein Kalb",
+        "Ein Lamm",
+        "Ein Welpe",
+        "Ein Fohlen"
+      ],
+      "answerIndex": 3,
+      "hint": "Wessen Beine sind lang und wackelig?",
+      "icon": "celebration"
+    },
+    {
+      "id": 396,
+      "story": "Ein Junge dreht seinen kleinen Kreisel auf dem Boden. Der Kreisel wirbelt rundherum und summt ein leises Lied. Seine Farben verschwimmen, während er sich dreht. Schließlich wackelt er und fällt um. Was dreht sich und summt auf dem Boden?",
+      "options": [
+        "Ein Ball",
+        "Ein Kreisel",
+        "Eine Münze",
+        "Ein Rad"
+      ],
+      "answerIndex": 1,
+      "hint": "Was wirbelt und summt?",
+      "icon": "celebration"
+    },
+    {
+      "id": 397,
+      "story": "Ein Junge geht am Strand spazieren und findet einen glatten grauen Kiesel mit einem weißen Streifen. Er passt genau in seine Hand. Er steckt ihn in seine Tasche und nimmt ihn als Schatz mit nach Hause. Was behält der Junge in seiner Tasche?",
+      "options": [
+        "Eine Muschel",
+        "Ein Kiesel",
+        "Eine Münze",
+        "Ein Knopf"
+      ],
+      "answerIndex": 1,
+      "hint": "Was passt genau in seine Hand?",
+      "icon": "celebration"
+    },
+    {
+      "id": 398,
+      "story": "Im frühen Frühling öffnen sich kleine weiße Blumen im Garten. Sie hängen wie kleine weiße Glöckchen an dünnen grünen Stielen. Sie sind die ersten Blumen, die nach dem Winter aufwachen. Welche weißen Blumen blühen im Frühling zuerst?",
+      "options": [
+        "Narzissen",
+        "Rosen",
+        "Schneeglöckchen",
+        "Tulpen"
+      ],
+      "answerIndex": 2,
+      "hint": "Was hängt wie kleine weiße Glöckchen?",
+      "icon": "ac_unit"
+    },
+    {
+      "id": 399,
+      "story": "Im Frühling ist der Wald voller blauer Blumen. Sie wachsen wie ein weicher blauer Teppich unter den Bäumen, und ihr süßer Duft erfüllt die Luft. Die Kinder gehen leise zwischen ihnen. Welche blauen Blumen bedecken den Wald?",
+      "options": [
+        "Blauglöckchen",
+        "Gänseblümchen",
+        "Rosen",
+        "Sonnenblumen"
+      ],
+      "answerIndex": 0,
+      "hint": "Was bildet einen blauen Teppich im Wald?",
+      "icon": "bed"
+    },
+    {
+      "id": 400,
+      "story": "Im Herbst findet ein Junge glänzende braune Nüsse unter dem großen Baum im Park. Sie sind glatt und rund und passen wie kleine Bälle in seine Hand. Er füllt seine Taschen damit. Was sammelt der Junge unter dem Baum?",
+      "options": [
+        "Eicheln",
+        "Steine",
+        "Äpfel",
+        "Kastanien"
+      ],
+      "answerIndex": 3,
+      "hint": "Was ist glänzend, braun und rund?",
+      "icon": "park"
+    }
+  ]
+}

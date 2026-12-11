@@ -1,0 +1,135 @@
+{
+  "language": "es",
+  "stories": [
+    {
+      "id": 121,
+      "story": "En el mercado, el vendedor pone naranjas en su balanza. La balanza se inclina por su peso. Añade una naranja más y la balanza se equilibra. ¿Qué pesa el vendedor?",
+      "options": [
+        "Manzanas",
+        "Pan",
+        "Naranjas",
+        "Flores"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué hay en la balanza?",
+      "icon": "celebration"
+    },
+    {
+      "id": 122,
+      "story": "El panadero vende su última barra de pan a un cliente sonriente. La tienda queda vacía. Dice, vuelve mañana por pan fresco. ¿Qué vendió el panadero?",
+      "options": [
+        "La última barra",
+        "Un pastel",
+        "Una tarta",
+        "Un bollo"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué era lo último de la tienda?",
+      "icon": "celebration"
+    },
+    {
+      "id": 123,
+      "story": "La florista riega sus tulipanes por la mañana. El sol brilla caliente sobre ellos y los tulipanes se abren con colores vivos. Todos se paran a mirarlos. ¿Qué abre los tulipanes?",
+      "options": [
+        "La lluvia",
+        "La nieve",
+        "El viento",
+        "El sol"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué brilla sobre ellos?",
+      "icon": "celebration"
+    },
+    {
+      "id": 124,
+      "story": "La bibliotecaria sella el libro del niño con una fecha. El niño se lleva el libro a casa para leerlo. Debe devolverlo a la biblioteca en una semana. ¿Cuándo debe devolver el niño el libro?",
+      "options": [
+        "Mañana",
+        "En una semana",
+        "En un mes",
+        "En un año"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué dijo la bibliotecaria?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 125,
+      "story": "El autobús para en la esquina. El conductor abre la puerta y los niños suben uno a uno. Se sientan y el autobús los lleva al colegio. ¿Cómo suben los niños al autobús?",
+      "options": [
+        "Por la ventana",
+        "Por el tejado",
+        "Por la puerta abierta",
+        "Por detrás"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué abrió el conductor?",
+      "icon": "celebration"
+    },
+    {
+      "id": 126,
+      "story": "El revisor camina por el tren y perfora cada billete. Un agujerito redondo aparece en cada billete. El pasajero guarda el billete en su bolsillo. ¿Qué aparece en el billete?",
+      "options": [
+        "Un agujerito",
+        "Un dibujo",
+        "Un nombre",
+        "Una moneda"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué hace un perforador?",
+      "icon": "celebration"
+    },
+    {
+      "id": 127,
+      "story": "El marinero sube la vela blanca de su barco. El viento llena la vela y el barco se mueve suave por el lago. El marinero sonríe al agua azul. ¿Qué mueve el barco?",
+      "options": [
+        "La lluvia",
+        "El sol",
+        "El pez",
+        "El viento"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué llena la vela?",
+      "icon": "celebration"
+    },
+    {
+      "id": 128,
+      "story": "El jardinero saca patatas de la tierra. Encuentra una patata grande con forma de corazón. Se la enseña a los niños y todos se ríen. ¿Qué forma tiene la patata grande?",
+      "options": [
+        "Una estrella",
+        "Un corazón",
+        "Un círculo",
+        "Un cuadrado"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué forma encontró el jardinero?",
+      "icon": "celebration"
+    },
+    {
+      "id": 129,
+      "story": "La cocinera pela patatas para la sopa. Las cáscaras caen en el cubo de basura y las patatas limpias van a la olla. Pronto la sopa huele de maravilla. ¿Adónde van las cáscaras de patata?",
+      "options": [
+        "A la olla",
+        "Al jardín",
+        "Al cubo de basura",
+        "A la nevera"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué es para la basura?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 130,
+      "story": "Una niña come un helado en un día caluroso. El helado se derrite rápido y gotea en su mano. Lo lame rápido y se ríe. ¿Qué se derrite con el sol caliente?",
+      "options": [
+        "El helado",
+        "El pastel",
+        "El pan",
+        "La manzana"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué gotea en su mano?",
+      "icon": "celebration"
+    }
+  ]
+}

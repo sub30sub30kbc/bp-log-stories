@@ -1,0 +1,68 @@
+{
+  "series_id": "S028",
+  "language": "de",
+  "title": "Das Segelboot und die Insel",
+  "type": "adventure",
+  "episodes": [
+    {
+      "episode": 1,
+      "id": "S028E01",
+      "title": "Das kleine blaue Boot",
+      "text": "Jeden Samstagmorgen fuhren Anna und Ben mit ihrem kleinen blauen Segelboot zu der Insel in der Nähe ihrer Stadt. Ihr Großvater hatte ihnen das Boot letzten Sommer geschenkt, und sie liebten die kurze Fahrt über das ruhige Wasser. Anna hielt das Seil, und Ben sah den weißen Vögeln zu, wie sie über die Wellen flogen. An diesem Samstag war der Wind sanft und die Sonne warm. Als sie den Sandstrand erreichten, sah Ben etwas Glänzendes in der Nähe des Wassers. Es war eine alte grüne Flasche. In der Flasche war ein gefaltetes Stück Papier. Anna öffnete es mit großer Sorgfalt. Es war eine Karte der Insel, mit einem roten Kreuz in der Nähe der hohen Kiefern. Was konnte das rote Kreuz bedeuten?"
+    },
+    {
+      "episode": 2,
+      "id": "S028E02",
+      "title": "Der Karte folgen",
+      "text": "Am nächsten Samstag segelten Anna und Ben wieder zur Insel, mit der alten Karte in Annas Tasche. Sie gingen am Strand entlang und dann den kleinen Hügel hinauf zu den hohen Kiefern. Ben trug eine kleine Tasche mit Wasser, Brot und einem Seil. Die Karte zeigte einen Weg zwischen zwei großen grauen Felsen. Sie fanden die Felsen nach einem kurzen Spaziergang. Hinter den Felsen war der Boden weich und voller Blätter. Anna sah sich die Karte noch einmal an. Das rote Kreuz war jetzt ganz nah. Dann blieb Ben stehen und zeigte auf den Boden. Etwas Braunes und Viereckiges lag halb versteckt unter den Blättern. Konnte es eine Kiste sein?"
+    },
+    {
+      "episode": 3,
+      "id": "S028E03",
+      "title": "Die verschlossene Truhe",
+      "text": "Anna und Ben schoben die Blätter mit den Händen weg. Unter den Blättern lag eine alte Holzkiste mit dunklen Metallecken. Sie war schwer, und das Holz war nass von vielen Jahren Regen. Ben versuchte, den Deckel zu heben, aber er bewegte sich nicht. Vorne war ein kleines Schloss, und das Schloss war fest geschlossen. Anna suchte in der Nähe nach einem Schlüssel, aber sie sah nur Blätter und Steine. Sie setzten sich neben die Truhe und aßen ihr Brot. Die Truhe musste etwas Besonderes verbergen, da waren sie sich sicher. Aber wie konnten sie sie ohne Schlüssel öffnen? Sie beschlossen, am nächsten Samstag mit Werkzeug von zu Hause zurückzukommen."
+    },
+    {
+      "episode": 4,
+      "id": "S028E04",
+      "title": "Der Schlüssel unter dem Stein",
+      "text": "Am Samstag kamen Anna und Ben mit einer kleinen Tasche Werkzeug zurück zur Insel. Sie gingen direkt zu den hohen Kiefern und der alten Truhe. Anna probierte einen kleinen Schlüssel von zu Hause, aber er passte nicht in das Schloss. Ben sah unter die großen grauen Felsen in der Nähe der Truhe. Unter einem flachen Stein fand er einen kleinen rostigen Schlüssel. Seine Hände zitterten ein wenig, als er ihn aufhob. Anna steckte den Schlüssel in das Schloss und drehte ihn langsam. Klick! Das Schloss öffnete sich. Sie sahen sich mit großen Lächeln an. Ben hob den Deckel ganz langsam. In der Truhe, unter einem alten Tuch, lag etwas, das in der Sonne glänzte. Was war es?"
+    },
+    {
+      "episode": 5,
+      "id": "S028E05",
+      "title": "Der Messingkompass",
+      "text": "In der Truhe, unter dem alten Tuch, lag ein schöner Messingkompass und ein Bündel alter Briefe, gebunden mit einem blauen Band. Der Kompass war rund und schwer, und seine Nadel bewegte sich noch. Anna hielt ihn in der Hand, und die Nadel zeigte nach Norden, ruhig und sicher. Ben öffnete einen Brief mit Sorgfalt. Die Schrift war alt, aber sie konnten sie lesen. Die Briefe waren von einem Seemann, der vor langer Zeit auf der Insel gelebt hatte. Er schrieb über eine hohe Kiefer und eine kleine Blechdose, die unter ihren Wurzeln versteckt war. Der Kompass, so stand in dem Brief, würde den Weg zeigen. Anna und Ben sahen sich an. Das Abenteuer war noch nicht vorbei."
+    },
+    {
+      "episode": 6,
+      "id": "S028E06",
+      "title": "Die hohe Kiefer",
+      "text": "Am nächsten Samstag folgten Anna und Ben dem Messingkompass über die Insel. Die Nadel führte sie am Strand vorbei, am kleinen Hügel vorbei und in einen ruhigen Wald. Dort, in der Mitte des Waldes, stand eine Kiefer, höher als alle anderen. Ihre Wurzeln waren dick und breiteten sich weit über den Boden aus. Ben legte seine Hand auf die raue Rinde und sah hinauf zur grünen Spitze. Anna las den alten Brief noch einmal. Darin stand, dass die Blechdose unter den Wurzeln auf der Ostseite des Baumes lag. Sie begannen, mit den Händen und einem kleinen Spaten zu graben. Der Boden war hart, aber sie hörten nicht auf. Dann stieß Bens Spaten auf etwas aus Metall."
+    },
+    {
+      "episode": 7,
+      "id": "S028E07",
+      "title": "Die Blechdose",
+      "text": "Anna und Ben gruben vorsichtig um das Metallding herum, bis sie es herausheben konnten. Es war eine kleine Blechdose, grün vom Alter, und mit einem einfachen Deckel verschlossen. Anna öffnete sie langsam. Darin waren kleine Papiertüten, jede voller Samen. Auf jeder Tüte hatte jemand mit alter Handschrift einen Namen geschrieben: Sonnenblumen, Bohnen und Duftwicken. Ben las den letzten Brief noch einmal. Der Seemann hatte geschrieben, dass diese Samen aus seiner fernen Heimat kamen, und er wollte, dass sie eines Tages auf der Insel wachsen. Anna lächelte. Sie hatten einen echten Schatz gefunden, aber es war ein Schatz, der wachsen konnte. Was sollten sie mit den Samen tun?"
+    },
+    {
+      "episode": 8,
+      "id": "S028E08",
+      "title": "Die Samen pflanzen",
+      "text": "Am Samstag brachten Anna und Ben die Samentüten, Wasser und kleine Werkzeuge zur Insel. In der Nähe der hohen Kiefer fanden sie ein sonniges Stück weichen Bodens. Anna machte mit den Fingern kleine Löcher, und Ben legte die Samen einen nach dem anderen hinein. Sie bedeckten die Samen mit Erde und gaben ihnen Wasser aus ihrer Flasche. Sie arbeiteten den ganzen Morgen, und mittags war der kleine Garten fertig. Anna stellte kleine Stöcke neben jede Reihe, damit sie sich erinnerten, wo jeder Samen lag. Dann kamen dunkle Wolken über das Meer, und der Wind wurde stark. Ein Sturm kam schnell, und ihr kleines Boot lag noch am Strand. Würde der Sturm alles zerstören?"
+    },
+    {
+      "episode": 9,
+      "id": "S028E09",
+      "title": "Der Sturm",
+      "text": "Der Sturm kam schnell über das Meer. Der Regen fiel stark, und der Wind trieb die Wellen hoch auf den Strand. Anna und Ben rannten zu ihrem kleinen blauen Boot und zogen es hoch auf den Sand. Sie banden es mit ihrem Seil an einen starken Baum, damit es nicht wegtrieb. Dann rannten sie zu einer kleinen Höhle in den Felsen und warteten. Der Regen trommelte auf die Steine, und der Donner rollte über die Insel. Ben hielt den Messingkompass fest in der Hand. Nach einer langen Stunde hörte der Regen auf und die Sonne kam wieder heraus. Sie rannten zum Garten. Die Samen waren sicher unter der nassen Erde. Der Sturm war vorbei, und ihr Schatz war noch da."
+    },
+    {
+      "episode": 10,
+      "id": "S028E10",
+      "title": "Der Garten auf der Insel",
+      "text": "Woche für Woche segelten Anna und Ben zur Insel und pflegten ihren kleinen Garten. Zuerst kamen kleine grüne Triebe, dann Blätter, und bald standen die Sonnenblumen hoch in der Sonne. Die Bohnen kletterten an ihren Stöcken hoch, und die Duftwicken füllten die Luft mit einem sanften Duft. An einem sonnigen Samstag kam ihr Großvater mit ihnen im Boot. Er sah den Garten an und lächelte ein langsames, glückliches Lächeln. Er erzählte ihnen, dass der alte Seemann sein eigener Großvater gewesen war und dass der Kompass einmal ihm gehört hatte. Jetzt gehörte der Garten Anna und Ben. Sie saßen unter der hohen Kiefer, glücklich und stolz, und planten ihre nächste Fahrt zur Insel."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "language": "pt",
+  "jokes": [
+    {
+      "id": 411,
+      "joke": "Comprei um mapa para me orientar na cidade nova. Dobrei errado, e agora a cidade inteira está de cabeça para baixo."
+    },
+    {
+      "id": 412,
+      "joke": "Meu filho colocou o controle remoto na geladeira. Ele disse que o controle estava quente e precisava esfriar."
+    },
+    {
+      "id": 413,
+      "joke": "Ouvi uma música no rádio e a cantarolei o dia todo. Esqueci a letra, então cantarolei mais alto."
+    },
+    {
+      "id": 414,
+      "joke": "Meu filho tentou pegar a própria sombra. Ele correu em círculos a tarde toda, e a sombra correu com ele."
+    },
+    {
+      "id": 415,
+      "joke": "Meu filho conta ovelhas para dormir. Ontem à noite as ovelhas o contaram de volta, e agora os dois estão acordados."
+    },
+    {
+      "id": 416,
+      "joke": "Comprei um ingresso para ver um filme. Dormi nos primeiros cinco minutos e sonhei o filme inteiro sozinho."
+    },
+    {
+      "id": 417,
+      "joke": "Empurrei uma porta por cinco minutos antes de ver a placa. A placa dizia \"Puxe\". A porta foi muito paciente comigo."
+    },
+    {
+      "id": 418,
+      "joke": "Minha filha desenhou um quadro na parede da sala. Ela disse que não é bagunça, é papel de parede com uma história."
+    },
+    {
+      "id": 419,
+      "joke": "Comprei um cinto comprido demais. Agora eu o enrolo duas vezes, e minhas calças acham que têm dois cintos."
+    },
+    {
+      "id": 420,
+      "joke": "Meu filho esconde os legumes embaixo do prato. Ele diz que o prato os comeu, e o prato nunca discute."
+    }
+  ]
+}

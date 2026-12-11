@@ -1,0 +1,135 @@
+{
+  "language": "de",
+  "stories": [
+    {
+      "id": 211,
+      "story": "Der Bauer stellt einen Strohmann auf sein Feld, um die Vögel zu verscheuchen. Aber die Krähen haben gar keine Angst. Sie sitzen auf dem Hut des Strohmanns und plaudern den ganzen Tag. Wer sitzt auf dem Hut der Vogelscheuche?",
+      "options": [
+        "Die Krähen",
+        "Der Bauer",
+        "Die Kaninchen",
+        "Die Bienen"
+      ],
+      "answerIndex": 0,
+      "hint": "Wer hat keine Angst vor dem Strohmann?",
+      "icon": "celebration"
+    },
+    {
+      "id": 212,
+      "story": "Ein Junge faltet ein Papierboot und setzt es in den kleinen Bach. Das Boot schwimmt um die Kurve und unter der kleinen Brücke durch. Der Junge läuft am Ufer entlang und winkt seinem Boot. Was schwimmt den Bach hinunter?",
+      "options": [
+        "Ein Blatt",
+        "Das Papierboot",
+        "Ein Stein",
+        "Ein Fisch"
+      ],
+      "answerIndex": 1,
+      "hint": "Was hat der Junge ins Wasser gesetzt?",
+      "icon": "celebration"
+    },
+    {
+      "id": 213,
+      "story": "Ein Junge pflanzt einen Kürbiskern in den Garten. Er gießt ihn jeden Tag. Der Kürbis wird so groß, dass er ihn allein nicht heben kann. Sein Vater bringt eine Schubkarre, um ihn nach Hause zu tragen. Was wird zu groß zum Heben?",
+      "options": [
+        "Eine Karotte",
+        "Eine Tomate",
+        "Ein Kürbis",
+        "Ein Apfel"
+      ],
+      "answerIndex": 2,
+      "hint": "Welchen Kern hat der Junge gepflanzt?",
+      "icon": "celebration"
+    },
+    {
+      "id": 214,
+      "story": "Ein Mädchen sucht ein Glückskleeblatt im Gras. Sie findet eines mit drei Blättern, dann eines mit zwei Blättern. Endlich findet sie eines mit vier Blättern und lächelt. Wie viele Blätter hat das Glückskleeblatt?",
+      "options": [
+        "Zwei",
+        "Drei",
+        "Fünf",
+        "Vier"
+      ],
+      "answerIndex": 3,
+      "hint": "Zähle die Blätter am Glückskleeblatt.",
+      "icon": "celebration"
+    },
+    {
+      "id": 215,
+      "story": "Nachts fliegt eine kleine braune Motte immer wieder um die helle Lampe. Sie stößt wieder und wieder gegen die Lampe. Sie fliegt nie weg in den dunklen Garten. Um was fliegt die Motte herum?",
+      "options": [
+        "Den Mond",
+        "Den Baum",
+        "Das Fenster",
+        "Die Lampe"
+      ],
+      "answerIndex": 3,
+      "hint": "Was leuchtet in der Nacht?",
+      "icon": "celebration"
+    },
+    {
+      "id": 216,
+      "story": "In einer warmen Sommernacht singt eine Grille im Gras. Zirpe, zirpe, zirpe, die ganze Nacht. Der Junge hört von seinem Fenster aus zu und schläft ein. Was singt nachts im Gras?",
+      "options": [
+        "Ein Vogel",
+        "Ein Frosch",
+        "Eine Grille",
+        "Eine Biene"
+      ],
+      "answerIndex": 2,
+      "hint": "Was macht das Geräusch zirpe, zirpe?",
+      "icon": "music_note"
+    },
+    {
+      "id": 217,
+      "story": "Eine grüne Heuschrecke sitzt auf einem Grashalm. Ein Junge streckt die Hand aus, um sie zu berühren. Hops! Die Heuschrecke springt hoch in die Luft und landet weit weg. Wie entkommt die Heuschrecke?",
+      "options": [
+        "Sie fliegt",
+        "Sie springt",
+        "Sie schwimmt",
+        "Sie versteckt sich unter einem Stein"
+      ],
+      "answerIndex": 1,
+      "hint": "Was machen ihre starken Beine?",
+      "icon": "celebration"
+    },
+    {
+      "id": 218,
+      "story": "Eine blaue Libelle fliegt mit glänzenden Flügeln über den Teich. Sie bleibt in der Luft stehen und schießt dann davon wie ein kleines Flugzeug. Der Junge schaut ihr den ganzen Nachmittag zu. Was fliegt über den Teich?",
+      "options": [
+        "Eine Libelle",
+        "Ein Schmetterling",
+        "Eine Biene",
+        "Ein Vogel"
+      ],
+      "answerIndex": 0,
+      "hint": "Was hat glänzende Flügel und bleibt in der Luft stehen?",
+      "icon": "celebration"
+    },
+    {
+      "id": 219,
+      "story": "Zwei Schnecken machen ein Rennen auf dem Gartenweg. Die große Schnecke bleibt stehen, um ein grünes Blatt zu fressen. Die kleine Schnecke geht langsam weiter, langsam, und kommt als Erste am Blumentopf an. Wer gewinnt das Rennen?",
+      "options": [
+        "Die kleine Schnecke",
+        "Die große Schnecke",
+        "Die Ameise",
+        "Der Wurm"
+      ],
+      "answerIndex": 0,
+      "hint": "Wer ist ohne Pause weitergegangen?",
+      "icon": "celebration"
+    },
+    {
+      "id": 220,
+      "story": "Nach dem Regen ist das Gras nass und weich. Ein dicker Wurm kriecht aus der Erde. Ein Rotkehlchen hüpft herunter, zieht den Wurm heraus und fliegt mit ihm davon. Wer nimmt den Wurm mit?",
+      "options": [
+        "Die Katze",
+        "Das Rotkehlchen",
+        "Der Frosch",
+        "Die Krähe"
+      ],
+      "answerIndex": 1,
+      "hint": "Wer hüpft vom Baum herunter?",
+      "icon": "celebration"
+    }
+  ]
+}

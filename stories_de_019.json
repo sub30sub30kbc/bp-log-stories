@@ -1,0 +1,135 @@
+{
+  "language": "de",
+  "stories": [
+    {
+      "id": 181,
+      "story": "Der Müller schüttet goldenen Weizen in die Mühle. Die großen Steine mahlen den Weizen zu weichem weißem Pulver. Der Bäcker nimmt das Pulver, um Brot zu backen. Wozu wird der Weizen in der Mühle?",
+      "options": [
+        "Reis",
+        "Zucker",
+        "Salz",
+        "Mehl"
+      ],
+      "answerIndex": 3,
+      "hint": "Was benutzt der Bäcker für Brot?",
+      "icon": "celebration"
+    },
+    {
+      "id": 182,
+      "story": "Ein Töpfer legt weichen Ton auf eine sich drehende Scheibe. Seine Hände formen den Ton zu einem runden Topf. Der Topf trocknet in der Sonne und wird hart. Was formt der Töpfer?",
+      "options": [
+        "Holz",
+        "Ton",
+        "Stein",
+        "Glas"
+      ],
+      "answerIndex": 1,
+      "hint": "Was ist weich auf der Scheibe?",
+      "icon": "celebration"
+    },
+    {
+      "id": 183,
+      "story": "Ein Mädchen mischt blaue Farbe und gelbe Farbe auf ihrer Palette. Sie rührt sie zusammen, und eine neue Farbe erscheint. Sie malt damit das Gras. Welche Farbe macht sie?",
+      "options": [
+        "Grün",
+        "Rot",
+        "Lila",
+        "Orange"
+      ],
+      "answerIndex": 0,
+      "hint": "Welche Farbe hat das Gras?",
+      "icon": "celebration"
+    },
+    {
+      "id": 184,
+      "story": "Ein Junge gibt einen Tropfen rote Farbe zu weißer Farbe. Er rührt langsam, und die Farbe wird zu einer weichen hellen Farbe. Er malt damit eine Blume. Welche Farbe macht er?",
+      "options": [
+        "Blau",
+        "Braun",
+        "Rosa",
+        "Schwarz"
+      ],
+      "answerIndex": 2,
+      "hint": "Welche Farbe hat eine zarte Blume?",
+      "icon": "celebration"
+    },
+    {
+      "id": 185,
+      "story": "Ein Junge pustet durch einen Ring und macht eine große Seifenblase. Die Blase schwebt nach oben und glänzt in allen Farben des Regenbogens. Dann platzt sie mit einem winzigen Geräusch. Was pustet der Junge?",
+      "options": [
+        "Einen Luftballon",
+        "Ein Papierflugzeug",
+        "Eine Pfeife",
+        "Eine Seifenblase"
+      ],
+      "answerIndex": 3,
+      "hint": "Was schwebt und glänzt?",
+      "icon": "celebration"
+    },
+    {
+      "id": 186,
+      "story": "Nachts hält ein Junge seine Hände vor eine Lampe. Der Schatten an der Wand sieht aus wie ein Hund mit Schlappohren. Seine Schwester lacht und klatscht. Wie sieht der Schatten an der Wand aus?",
+      "options": [
+        "Eine Katze",
+        "Ein Hund",
+        "Ein Vogel",
+        "Ein Fisch"
+      ],
+      "answerIndex": 1,
+      "hint": "Was hat Schlappohren?",
+      "icon": "celebration"
+    },
+    {
+      "id": 187,
+      "story": "Ein Junge ruft \"Hallo!\" in den Bergen. Einen Moment später hört er \"Hallo!\" wieder, aber niemand ist da. Die Berge schicken seine Stimme zu ihm zurück. Was schickt die Stimme des Jungen zurück?",
+      "options": [
+        "Der Fluss",
+        "Der Wind",
+        "Das Echo",
+        "Die Vögel"
+      ],
+      "answerIndex": 2,
+      "hint": "Was wiederholt seine Worte?",
+      "icon": "celebration"
+    },
+    {
+      "id": 188,
+      "story": "Ein Junge hält einen Magneten in die Nähe einiger Nägel auf dem Tisch. Die Nägel springen hoch und bleiben am Magneten haften. Die Holzklötze bleiben auf dem Tisch. Was bleibt am Magneten haften?",
+      "options": [
+        "Die Holzklötze",
+        "Das Papier",
+        "Das Wasser",
+        "Die Nägel"
+      ],
+      "answerIndex": 3,
+      "hint": "Was ist aus Metall?",
+      "icon": "celebration"
+    },
+    {
+      "id": 189,
+      "story": "Ein Mädchen hält einen Kompass in der Hand. Die kleine Nadel schwingt und bleibt stehen, immer in die gleiche Richtung zeigend. Ihr Vater sagt, sie zeigt nach Norden. Wohin zeigt die Nadel?",
+      "options": [
+        "Norden",
+        "Süden",
+        "Osten",
+        "Westen"
+      ],
+      "answerIndex": 0,
+      "hint": "Was sagt der Vater?",
+      "icon": "celebration"
+    },
+    {
+      "id": 190,
+      "story": "Mutter stellt den Wasserkessel auf den Herd. Bald kocht das Wasser, und Dampf strömt mit einem lauten Pfeifen aus dem Ausguss. Mutter macht Tee. Was sagt Mutter, dass das Wasser fertig ist?",
+      "options": [
+        "Die Glocke",
+        "Die Uhr",
+        "Das Pfeifen",
+        "Die Katze"
+      ],
+      "answerIndex": 2,
+      "hint": "Welches Geräusch macht der Kessel?",
+      "icon": "celebration"
+    }
+  ]
+}

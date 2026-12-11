@@ -1,0 +1,135 @@
+{
+  "language": "en",
+  "stories": [
+    {
+      "id": 11,
+      "story": "A bee flew into our kitchen and could not find the window. My son opened the door and said: \"This way, please.\" The bee flew out. How did the bee leave the house?",
+      "options": [
+        "Through the window",
+        "Through the door",
+        "Through the chimney",
+        "Through the wall"
+      ],
+      "answerIndex": 1,
+      "hint": "What did my son open?",
+      "icon": "kitchen"
+    },
+    {
+      "id": 12,
+      "story": "Every evening, my father lines up his shoes by the door. This morning one shoe was missing. The dog was sleeping in the corner. What happened to the shoe?",
+      "options": [
+        "The dog is sleeping on it",
+        "The cat took it",
+        "It fell in the river",
+        "It walked away"
+      ],
+      "answerIndex": 0,
+      "hint": "Look under the sleeping dog.",
+      "icon": "meeting_room"
+    },
+    {
+      "id": 13,
+      "story": "The hen laid her eggs in the flowerpot. The farmer moved them to the nest. The next day she laid them in the flowerpot again. Where does the hen like to lay her eggs?",
+      "options": [
+        "In the barn",
+        "On the roof",
+        "In the flowerpot",
+        "In the nest"
+      ],
+      "answerIndex": 2,
+      "hint": "Where did she lay them twice?",
+      "icon": "agriculture"
+    },
+    {
+      "id": 14,
+      "story": "Every night, a little boy waves at the moon from his window. One night the clouds covered the moon. The boy waved anyway. Who was the boy waving at?",
+      "options": [
+        "The clouds",
+        "The moon",
+        "The stars",
+        "His friend"
+      ],
+      "answerIndex": 1,
+      "hint": "What was behind the clouds?",
+      "icon": "cloud"
+    },
+    {
+      "id": 15,
+      "story": "The tailor's cat sleeps on the fabric all day. The tailor says if the cat sleeps on it, the fabric is good. Today the cat is sleeping on the blue fabric. What does the tailor think about the blue fabric?",
+      "options": [
+        "It is good",
+        "It is bad",
+        "It is too soft",
+        "It is too old"
+      ],
+      "answerIndex": 0,
+      "hint": "What does the cat sleeping on it mean?",
+      "icon": "content_cut"
+    },
+    {
+      "id": 16,
+      "story": "It rained all night. In the morning there was water on the flat roof. A duck landed in the water and looked very pleased. What did the duck find on the roof?",
+      "options": [
+        "A nest",
+        "Some bread",
+        "A friend",
+        "A small pond"
+      ],
+      "answerIndex": 3,
+      "hint": "What does rain leave behind?",
+      "icon": "roofing"
+    },
+    {
+      "id": 17,
+      "story": "The cook added salt to the soup twice by mistake. He tasted it and smiled. Everyone ate it with extra bread. What did the cook do to the soup?",
+      "options": [
+        "He added sugar",
+        "He forgot the salt",
+        "He added salt twice",
+        "He burned it"
+      ],
+      "answerIndex": 2,
+      "hint": "What did he add by mistake?",
+      "icon": "soup_kitchen"
+    },
+    {
+      "id": 18,
+      "story": "The donkey stopped in the middle of the bridge and refused to move. The farmer waited. Then the farmer carried the carrots across the bridge. The donkey followed. What made the donkey move?",
+      "options": [
+        "The carrots",
+        "The farmer's voice",
+        "The rain",
+        "The wind"
+      ],
+      "answerIndex": 0,
+      "hint": "What did the farmer carry across?",
+      "icon": "landscape"
+    },
+    {
+      "id": 19,
+      "story": "A small bird tapped on our window every morning. My daughter put seeds on the windowsill. Now the bird comes every morning and sings. What does the bird pay with?",
+      "options": [
+        "Seeds",
+        "Songs",
+        "Feathers",
+        "Money"
+      ],
+      "answerIndex": 1,
+      "hint": "What does the bird do every morning?",
+      "icon": "eco"
+    },
+    {
+      "id": 20,
+      "story": "The barber's chair is very old. It squeaks when you sit down. The barber says the squeak is the chair saying hello. What does the chair say when you sit down?",
+      "options": [
+        "Goodbye",
+        "Be quiet",
+        "Hello",
+        "Sit still"
+      ],
+      "answerIndex": 2,
+      "hint": "What does the barber say the squeak means?",
+      "icon": "chair"
+    }
+  ]
+}

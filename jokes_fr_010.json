@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "jokes": [
+    {
+      "id": 91,
+      "joke": "Je n'arrivais pas à ouvrir un pot de cornichons. Mon voisin l'a ouvert en une seconde et a dit : \"Le pot m'aime plus que toi.\""
+    },
+    {
+      "id": 92,
+      "joke": "J'ai versé le lait d'abord, puis les céréales, puis encore du lait. Ma fille dit que je prépare le petit-déjeuner à l'envers."
+    },
+    {
+      "id": 93,
+      "joke": "J'ai essayé de porter une grosse pastèque jusqu'à la maison. Elle a roulé le long de la colline, et les enfants l'ont poursuivie comme un ballon."
+    },
+    {
+      "id": 94,
+      "joke": "J'ai acheté des bananes, et elles sont devenues brunes en deux jours. Les brunes sont allées dans un gâteau, donc rien n'a été gaspillé, sauf mon plan."
+    },
+    {
+      "id": 95,
+      "joke": "Le vendeur du marché m'a donné un citron gratuit. J'ai fait de la limonade, mais j'ai oublié le sucre. C'était une limonade très honnête."
+    },
+    {
+      "id": 96,
+      "joke": "J'ai fait des biscuits. La première fournée a brûlé, et la deuxième a disparu avant de refroidir. Ma famille a mangé les preuves."
+    },
+    {
+      "id": 97,
+      "joke": "Le pot de miel est resté collé à l'étagère. Je l'ai tiré, et le miel est allé partout. La cuisine a senti le sucré pendant une semaine."
+    },
+    {
+      "id": 98,
+      "joke": "Ma fille a fait une salade. Elle a mis la sauce dans l'assiette d'abord, puis la salade par-dessus. Elle appelle cela \"la salade avec une couverture\"."
+    },
+    {
+      "id": 99,
+      "joke": "J'ai changé l'ampoule de la cuisine. Maintenant, la pièce est lumineuse, et je peux voir toute la poussière que j'ignorais."
+    },
+    {
+      "id": 100,
+      "joke": "Ma machine à laver danse sur le sol quand elle essore. Je l'ai appelée la machine dansante."
+    }
+  ]
+}

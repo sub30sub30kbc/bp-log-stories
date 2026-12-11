@@ -1,0 +1,45 @@
+{
+  "language": "de",
+  "jokes": [
+    {
+      "id": 291,
+      "joke": "Meine Spülmaschine spült die Teller sauber, aber sie lässt auf jedem Glas einen Fleck. Das ist ihre Unterschrift."
+    },
+    {
+      "id": 292,
+      "joke": "Mein Küchenschwamm ist alt und flach. Er hat tausend Teller gewaschen und nichts dafür verlangt."
+    },
+    {
+      "id": 293,
+      "joke": "Mein Besen steht den ganzen Tag in der Ecke. Er arbeitet nur, wenn ich seine Hand halte."
+    },
+    {
+      "id": 294,
+      "joke": "Ich habe den Boden gewischt. Er war fünf Minuten lang sauber, und dann lief der Hund mit schlammigen Pfoten darüber."
+    },
+    {
+      "id": 295,
+      "joke": "Meine Schnürsenkel gehen jeden Tag von selbst auf. Ich glaube, sie planen zu fliehen."
+    },
+    {
+      "id": 296,
+      "joke": "Mein Portemonnaie ist so leer, dass die Münzen darin ein Echo machen."
+    },
+    {
+      "id": 297,
+      "joke": "Mein Schlüsselbund hat zwölf Schlüssel. Ich weiß nur, was zwei davon öffnen."
+    },
+    {
+      "id": 298,
+      "joke": "Mein Handyladekabel ist so kurz, dass ich mich auf den Boden setzen muss, um mein Handy zu laden. Der Boden ist jetzt mein Büro."
+    },
+    {
+      "id": 299,
+      "joke": "Mein WLAN ist in der Küche langsam. Das Signal bleibt an der Tür stehen, als hätte es Angst vor dem Kochen."
+    },
+    {
+      "id": 300,
+      "joke": "Eine Taste auf meiner Tastatur funktioniert nicht mehr. Es ist die Leertaste, also kleben jetzt alle meine Wörter zusammen."
+    }
+  ]
+}

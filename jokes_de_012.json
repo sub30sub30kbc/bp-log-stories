@@ -1,0 +1,45 @@
+{
+  "language": "de",
+  "jokes": [
+    {
+      "id": 111,
+      "joke": "Ich pflanzte Karotten im Garten. Sie wuchsen in seltsamen Formen. Eine sieht aus wie ein tanzender Mann. Wir behalten sie als Star des Gartens."
+    },
+    {
+      "id": 112,
+      "joke": "Die Äpfel fielen von unserem Baum. Wir machten Apfelkuchen, Apfelsaft und Apfelmarmelade. Der Baum gab uns ein ganzes Menü."
+    },
+    {
+      "id": 113,
+      "joke": "Meine Rosen haben Dornen. Ich trage Handschuhe, aber die Rosen gewinnen manchmal trotzdem."
+    },
+    {
+      "id": 114,
+      "joke": "Die Bienen besuchen jeden Morgen meine Blumen. Ich glaube, sie haben einen Stundenplan, und mein Garten ist ihre erste Station."
+    },
+    {
+      "id": 115,
+      "joke": "Ich pflanzte Minze im Garten. Jetzt wächst Minze überall. Der Garten riecht gut, und die Minze besitzt den Garten."
+    },
+    {
+      "id": 116,
+      "joke": "Unser Kürbis wurde so groß, dass ich ihn nicht tragen konnte. Wir rollten ihn wie ein Rad nach Hause."
+    },
+    {
+      "id": 117,
+      "joke": "Mein Sohn pflanzte einen Samen und gießt ihn jeden Tag. Jeden Morgen fragt er ihn: „Bist du schon ein Baum?\""
+    },
+    {
+      "id": 118,
+      "joke": "Der Regen füllte meine Gießkanne. Die Natur goss den Garten für mich, und ich nahm die Anerkennung dafür."
+    },
+    {
+      "id": 119,
+      "joke": "Wir pflanzten Blumen für die Schmetterlinge. Die Schmetterlinge kamen, und jetzt ist mein Garten ein Schmetterlingshotel."
+    },
+    {
+      "id": 120,
+      "joke": "Ich machte eine Vogelscheuche für den Garten. Die Vögel sitzen auf ihren Schultern und benutzen sie als Bushaltestelle."
+    }
+  ]
+}

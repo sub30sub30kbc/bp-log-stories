@@ -1,0 +1,135 @@
+{
+  "language": "de",
+  "stories": [
+    {
+      "id": 21,
+      "story": "Mein Onkel gießt jeden Abend den Garten. Er spricht mit den Tomaten, während er sie gießt. Die Tomaten werden sehr groß. Warum werden die Tomaten so groß?",
+      "options": [
+        "Sie mögen die Geschichten",
+        "Sie trinken viel",
+        "Sie mögen das Wasser",
+        "Sie mögen die Sonne"
+      ],
+      "answerIndex": 0,
+      "hint": "Was macht mein Onkel, während er sie gießt?",
+      "icon": "grass"
+    },
+    {
+      "id": 22,
+      "story": "Die Schulglocke läutete und die Kinder liefen hinaus wie ein Fluss. Ein Junge ging langsam. Seine Lehrerin fragte warum. Was sagte der Junge?",
+      "options": [
+        "Er ist müde",
+        "Er hat seine Schuhe verloren",
+        "Er geht gern langsam",
+        "Er spart sein Laufen für den Heimweg auf"
+      ],
+      "answerIndex": 3,
+      "hint": "Wann will er laufen?",
+      "icon": "school"
+    },
+    {
+      "id": 23,
+      "story": "Im Nachtzug teilte ein alter Mann sein Brot mit einem Fremden. Der Fremde teilte seinen Tee. Sie redeten bis zum Morgen. Was haben die beiden Männer geteilt?",
+      "options": [
+        "Geld",
+        "Brot und Tee",
+        "Fahrkarten",
+        "Sitze"
+      ],
+      "answerIndex": 1,
+      "hint": "Was gab jeder Mann dem anderen?",
+      "icon": "train"
+    },
+    {
+      "id": 24,
+      "story": "Der Frosch saß jeden Tag auf demselben Stein. Die Kinder nannten ihn den König des Teichs. Eines Tages kam ein zweiter Frosch und setzte sich auf denselben Stein. Wie viele Könige hat der Teich jetzt?",
+      "options": [
+        "Zwei",
+        "Einen",
+        "Drei",
+        "Keinen"
+      ],
+      "answerIndex": 0,
+      "hint": "Zähl die Frösche auf dem Stein.",
+      "icon": "water"
+    },
+    {
+      "id": 25,
+      "story": "Im Winter strickt meine Mutter dem Hund einen Mantel. Der Hund trägt ihn stolz. Die Nachbarn lachen, aber dem Hund ist es egal. Warum ist es dem Hund egal?",
+      "options": [
+        "Er mag die Farbe",
+        "Er mag die Nachbarn",
+        "Ihm ist warm",
+        "Er schläft"
+      ],
+      "answerIndex": 2,
+      "hint": "Was macht der Mantel für ihn?",
+      "icon": "ac_unit"
+    },
+    {
+      "id": 26,
+      "story": "Die Uhr in der Küche blieb um halb vier stehen. Mein Vater hat sie nie repariert. Er sagt, sie geht zweimal am Tag richtig. Wann geht die stehen gebliebene Uhr richtig?",
+      "options": [
+        "Nie",
+        "Zweimal am Tag",
+        "Einmal pro Woche",
+        "Nur morgens"
+      ],
+      "answerIndex": 1,
+      "hint": "Wie oft zeigen die Zeiger die richtige Zeit?",
+      "icon": "schedule"
+    },
+    {
+      "id": 27,
+      "story": "Zwei Kinder eröffneten einen Limonadenstand in unserer Straße. Sie verkauften den ganzen Morgen lang ein Glas. Den Rest tranken sie selbst. Was ist mit der Limonade passiert?",
+      "options": [
+        "Sie haben sie getrunken",
+        "Sie haben alles verkauft",
+        "Sie haben sie verschenkt",
+        "Sie ist umgefallen"
+      ],
+      "answerIndex": 0,
+      "hint": "Wer hat den Rest getrunken?",
+      "icon": "store"
+    },
+    {
+      "id": 28,
+      "story": "Eine Taube sitzt jeden Tag auf der Statue auf dem Platz. Die Statue bewegt sich nie. Die Taube denkt, die Statue ist ihr bester Freund. Was denkt die Taube, was die Statue ist?",
+      "options": [
+        "Ihr Essen",
+        "Ihr Nest",
+        "Ihr Feind",
+        "Ihr bester Freund"
+      ],
+      "answerIndex": 3,
+      "hint": "Wer verlässt den Platz nie?",
+      "icon": "account_balance"
+    },
+    {
+      "id": 29,
+      "story": "Mein kleiner Bruder versteckt jeden Abend seine Socken unter seinem Bett. Heute Morgen fehlt eine Socke. Der Hund schläft auf dem Bett und eine Socke schaut unter seiner Pfote hervor. Wo ist die fehlende Socke?",
+      "options": [
+        "In der Waschmaschine",
+        "Unter der Pfote des Hundes",
+        "Im Garten",
+        "In der Schublade"
+      ],
+      "answerIndex": 1,
+      "hint": "Schau, wo der Hund schläft.",
+      "icon": "bed"
+    },
+    {
+      "id": 30,
+      "story": "Die Ziege des Bauern entkam in den Garten und fraß den ganzen Salat. Der Bauer lachte. Am nächsten Tag kam die Ziege zurück und schaute zum Karottenbeet. Warum ist die Ziege zurückgekommen?",
+      "options": [
+        "Wegen des Salats",
+        "Wegen der Karotten",
+        "Wegen des Bauern",
+        "Wegen des Zauns"
+      ],
+      "answerIndex": 1,
+      "hint": "Worauf hat die Ziege geschaut?",
+      "icon": "park"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "jokes": [
+    {
+      "id": 281,
+      "joke": "Le zèbre a des rayures noires et blanches. Personne ne sait si c'est un cheval blanc à rayures noires ou un cheval noir à rayures blanches. Le zèbre le sait, mais il ne le dit pas."
+    },
+    {
+      "id": 282,
+      "joke": "Le kangourou saute partout. Il ne marche jamais et ne court jamais. Sauter est sa seule façon de se déplacer, et ça lui plaît."
+    },
+    {
+      "id": 283,
+      "joke": "Le panda mange du bambou toute la journée. Il s'assoit, il mange, il se retourne et il mange encore. C'est le travail le plus calme du zoo."
+    },
+    {
+      "id": 284,
+      "joke": "La pieuvre a huit bras. Elle peut ouvrir des bocaux, tenir des tasses et saluer tout le monde en même temps."
+    },
+    {
+      "id": 285,
+      "joke": "L'étoile de mer reste allongée sur le sable toute la journée. Elle a cinq bras et aucun souci."
+    },
+    {
+      "id": 286,
+      "joke": "L'hippocampe nage debout. C'est le seul poisson qui a l'air de faire la queue."
+    },
+    {
+      "id": 287,
+      "joke": "Mon grille-pain brûle un côté de chaque tranche. Il pense que le pain devrait être bronzé."
+    },
+    {
+      "id": 288,
+      "joke": "Ma bouilloire siffle quand l'eau est prête. On dirait un petit train qui sort de la cuisine."
+    },
+    {
+      "id": 289,
+      "joke": "Mon micro-ondes sonne quand le repas est prêt, et sonne encore si je l'ignore. C'est le seul de la maison à me le rappeler deux fois."
+    },
+    {
+      "id": 290,
+      "joke": "Mon mixeur fait tellement de bruit que les voisins croient que je perce un trou dans la cuisine."
+    }
+  ]
+}

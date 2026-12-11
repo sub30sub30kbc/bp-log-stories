@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "jokes": [
+    {
+      "id": 61,
+      "joke": "My hamster runs on his wheel all night. I think he is training for a race that never happens."
+    },
+    {
+      "id": 62,
+      "joke": "The frog in our pond croaks so loudly every night that the neighbours think we have a concert in the garden."
+    },
+    {
+      "id": 63,
+      "joke": "I waved at the monkey at the zoo. He waved back. Now we wave at each other every time I visit."
+    },
+    {
+      "id": 64,
+      "joke": "A bee landed on my sandwich at the picnic. I gave him the whole sandwich. He came back with five friends."
+    },
+    {
+      "id": 65,
+      "joke": "I said good morning to the snail on the garden path. He answered at lunch time."
+    },
+    {
+      "id": 66,
+      "joke": "The ducks at the park follow me everywhere. I gave them bread once, and now they think I work there."
+    },
+    {
+      "id": 67,
+      "joke": "The horse at the farm neighs every time I sing. I think he likes my songs. The farmer thinks he is asking me to stop."
+    },
+    {
+      "id": 68,
+      "joke": "The elephant at the zoo sprayed water on us on a hot day. The children laughed, I got wet, and the elephant looked very proud."
+    },
+    {
+      "id": 69,
+      "joke": "A mouse stole a piece of cheese from my kitchen. He left a trail of crumbs behind him, like a little map."
+    },
+    {
+      "id": 70,
+      "joke": "A spider built a web in the corner of my room. I told the children it is our new decoration, and it was free."
+    }
+  ]
+}

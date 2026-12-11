@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "jokes": [
+    {
+      "id": 261,
+      "joke": "My son rides the escalator up and down ten times. He says it is the only mountain in the mall."
+    },
+    {
+      "id": 262,
+      "joke": "I put a coin in the vending machine. It ate the coin and gave me nothing. The machine is on a diet, I think."
+    },
+    {
+      "id": 263,
+      "joke": "The traffic light turned green, but the car in front did not move. The driver was still deciding what green means."
+    },
+    {
+      "id": 264,
+      "joke": "The ferry is so slow that the ducks overtake it. The ducks wave as they pass, and the ferry waves back with its horn."
+    },
+    {
+      "id": 265,
+      "joke": "The flamingo stands on one leg all day. I tried it for one minute and fell over. The flamingo wins."
+    },
+    {
+      "id": 266,
+      "joke": "The peacock at the park opened his tail. It looked like a hundred eyes were watching me, and they all liked my hat."
+    },
+    {
+      "id": 267,
+      "joke": "The woodpecker knocks on the tree every morning. I think he is asking if anyone is home. Nobody ever answers."
+    },
+    {
+      "id": 268,
+      "joke": "The seagull stole my chips at the beach. He flew away with my lunch and left me the empty paper."
+    },
+    {
+      "id": 269,
+      "joke": "The swans on the lake glide slowly. Under the water, their feet are working very hard. They never show it."
+    },
+    {
+      "id": 270,
+      "joke": "The donkey at the farm carries heavy bags all day. He never complains, but he stops walking when he wants a rest."
+    }
+  ]
+}

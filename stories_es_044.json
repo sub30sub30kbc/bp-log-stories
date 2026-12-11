@@ -1,0 +1,135 @@
+{
+  "language": "es",
+  "stories": [
+    {
+      "id": 431,
+      "story": "Después del baño, un niño está todo mojado. Coge un paño grande y suave del gancho y se frota los brazos y las piernas hasta quedar seco. Luego cuelga el paño otra vez en el gancho, y ahora el paño está mojado en lugar de él. ¿Qué secó al niño?",
+      "options": [
+        "La toalla",
+        "El jabón",
+        "La esponja",
+        "La camisa"
+      ],
+      "answerIndex": 0,
+      "hint": "La cuelgas en un gancho después del baño.",
+      "icon": "celebration"
+    },
+    {
+      "id": 432,
+      "story": "Cada mañana, una niña coge un cepillo plano de su cajón. Lo pasa por su pelo largo una y otra vez hasta que su pelo queda liso y ordenado. El cepillo está lleno de pelos sueltos, y lo limpia con los dedos. ¿Qué deja su pelo liso?",
+      "options": [
+        "El peine",
+        "El cepillo",
+        "El espejo",
+        "La toalla"
+      ],
+      "answerIndex": 1,
+      "hint": "Lo pasas por tu pelo.",
+      "icon": "celebration"
+    },
+    {
+      "id": 433,
+      "story": "En el fregadero de la cocina, hay un bloque amarillo y suave lleno de agujeritos. Cuando la niña lo aprieta bajo el grifo, se llena de agua. Cuando lo aprieta sobre un plato, el agua sale y el plato queda limpio. ¿Qué absorbe el agua?",
+      "options": [
+        "El paño",
+        "La toalla",
+        "La esponja",
+        "El jabón"
+      ],
+      "answerIndex": 2,
+      "hint": "Está lleno de agujeritos y absorbe el agua.",
+      "icon": "celebration"
+    },
+    {
+      "id": 434,
+      "story": "El suelo de la cocina está sucio después del almuerzo. Mamá llena un cubo con agua caliente y coge un palo largo con tiras suaves en la punta. Lo mete en el cubo y limpia el suelo hasta que brilla. ¿Qué limpió el suelo?",
+      "options": [
+        "La escoba",
+        "El paño",
+        "El cepillo",
+        "La fregona"
+      ],
+      "answerIndex": 3,
+      "hint": "Tiene tiras suaves y va dentro de un cubo.",
+      "icon": "celebration"
+    },
+    {
+      "id": 435,
+      "story": "Un niño sube corriendo a su dormitorio cada noche. Cuenta los escalones al subir: uno, dos, tres, hasta doce. De noche, los escalones crujen bajo sus pies, y su madre lo oye desde abajo. ¿Qué sube para llegar a su dormitorio?",
+      "options": [
+        "Las escaleras",
+        "La escalera de mano",
+        "El ascensor",
+        "La colina"
+      ],
+      "answerIndex": 0,
+      "hint": "Cuentas sus escalones al subir.",
+      "icon": "celebration"
+    },
+    {
+      "id": 436,
+      "story": "De noche, la habitación está oscura. Una niña busca un cuadradito blanco en la pared junto a la puerta. Lo pulsa con un dedo, y la habitación se llena de luz brillante. Lo pulsa otra vez, y la habitación queda oscura de nuevo. ¿Qué enciende y apaga la luz?",
+      "options": [
+        "La lámpara",
+        "El interruptor",
+        "La bombilla",
+        "La vela"
+      ],
+      "answerIndex": 1,
+      "hint": "Es un cuadradito en la pared junto a la puerta.",
+      "icon": "celebration"
+    },
+    {
+      "id": 437,
+      "story": "Sobre el escritorio hay una luz alta con una pantalla redonda. Por la noche, papá la enciende para leer su libro. Su luz suave cae sobre las páginas, y las palabras se ven bien. Cuando termina, la apaga y la habitación queda oscura. ¿Qué ilumina las páginas del libro?",
+      "options": [
+        "La vela",
+        "El sol",
+        "La lámpara",
+        "La linterna"
+      ],
+      "answerIndex": 2,
+      "hint": "Está sobre el escritorio con una pantalla redonda.",
+      "icon": "celebration"
+    },
+    {
+      "id": 438,
+      "story": "En el salón, una tela suave con dibujos está sobre el suelo. Un día, mamá la enrolla y la lleva fuera. Debajo, el suelo tiene polvo, y ella lo barre. Luego desenrolla la tela otra vez, y la habitación parece nueva. ¿Qué está sobre el suelo del salón?",
+      "options": [
+        "La cortina",
+        "La manta",
+        "La toalla",
+        "La alfombra"
+      ],
+      "answerIndex": 3,
+      "hint": "La enrollas para limpiar el suelo de debajo.",
+      "icon": "celebration"
+    },
+    {
+      "id": 439,
+      "story": "En el sofá hay una bolsa cuadrada y suave llena de plumas. Un niño la coge y la pone detrás de su espalda para sentarse cómodo. Más tarde, cae al suelo, y el perro duerme sobre ella toda la tarde. ¿Qué hace cómodo sentarse en el sofá?",
+      "options": [
+        "El cojín",
+        "La manta",
+        "La almohada",
+        "La silla"
+      ],
+      "answerIndex": 0,
+      "hint": "Es suave, cuadrado, y está lleno de plumas.",
+      "icon": "celebration"
+    },
+    {
+      "id": 440,
+      "story": "Contra la pared hay un marco alto de madera con tablas largas y planas. Mamá guarda sus libros en las tablas en filas ordenadas. Un día, el niño saca un libro, y tres libros más caen al suelo. ¿Qué guarda los libros en filas ordenadas?",
+      "options": [
+        "La mesa",
+        "La estantería",
+        "La caja",
+        "El cajón"
+      ],
+      "answerIndex": 1,
+      "hint": "Tiene tablas largas y planas para los libros.",
+      "icon": "celebration"
+    }
+  ]
+}

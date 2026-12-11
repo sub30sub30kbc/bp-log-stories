@@ -1,0 +1,135 @@
+{
+  "language": "de",
+  "stories": [
+    {
+      "id": 1,
+      "story": "Jeden Morgen sitzt meine Katze am Fenster und beobachtet die Straße. Wenn das blaue Auto vorbeifährt, bleibt sie schlafen. Wenn das rote Auto vorbeifährt, läuft sie zur Tür. Worauf wartet die Katze?",
+      "options": [
+        "Ihren Besitzer",
+        "Den Postboten",
+        "Ihr Frühstück",
+        "Die Sonne"
+      ],
+      "answerIndex": 0,
+      "hint": "Wer kommt mit dem roten Auto nach Hause?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 2,
+      "story": "Morgens ist die Milch weg und es liegen Krümel auf dem Boden. Der Hund hat die ganze Nacht geschlafen. Die Katze hat die ganze Nacht geschlafen. Der kleine Junge hat Milch am Kinn. Wer hat die Milch getrunken?",
+      "options": [
+        "Der Kühlschrank",
+        "Die Katze",
+        "Der kleine Junge",
+        "Der Hund"
+      ],
+      "answerIndex": 2,
+      "hint": "Schau auf die Milch an jemandes Kinn.",
+      "icon": "local_drink"
+    },
+    {
+      "id": 3,
+      "story": "Ein Schuh steht an der Tür. Der andere Schuh liegt im Garten. Der Hund schläft neben dem Schuh im Garten. Was ist mit dem Schuh passiert?",
+      "options": [
+        "Der Wind hat ihn weggetragen",
+        "Der Hund hat ihn genommen",
+        "Er ist weggegangen",
+        "Die Katze hat ihn versteckt"
+      ],
+      "answerIndex": 1,
+      "hint": "Wer schläft neben dem Schuh?",
+      "icon": "meeting_room"
+    },
+    {
+      "id": 4,
+      "story": "Die Großmutter stellte zwölf Kekse auf einen Teller und ging nach draußen. Die Kinder spielten im Garten. Der Großvater las ein Buch in der Küche. Eine Stunde später waren nur noch vier Kekse da. Wer hat die Kekse gegessen?",
+      "options": [
+        "Der Großvater",
+        "Die Kinder",
+        "Die Katze",
+        "Der Hund"
+      ],
+      "answerIndex": 0,
+      "hint": "Wer war die ganze Zeit in der Küche?",
+      "icon": "cookie"
+    },
+    {
+      "id": 5,
+      "story": "Heute hat es nicht geregnet. Der Vater hat den Garten mit dem Schlauch gegossen. Der Hund ist durch das Wasser gelaufen. Der Regenschirm stand im Garten. Jetzt ist der Regenschirm nass. Was hat ihn nass gemacht?",
+      "options": [
+        "Der Regen",
+        "Der Fluss",
+        "Das Bad",
+        "Das Schlauchwasser"
+      ],
+      "answerIndex": 3,
+      "hint": "Wer hat den Garten gegossen?",
+      "icon": "umbrella"
+    },
+    {
+      "id": 6,
+      "story": "Die Türklingel hat heute fünfmal geklingelt, aber niemand war an der Tür. Der Postbote kam nicht. Die Nachbarn kamen nicht. Unser Papagei saß an der Tür und sah sehr zufrieden aus. Wer hat geklingelt?",
+      "options": [
+        "Der Papagei",
+        "Der Postbote",
+        "Der Nachbar",
+        "Der Wind"
+      ],
+      "answerIndex": 0,
+      "hint": "Wer hat den Klang der Türklingel gelernt?",
+      "icon": "doorbell"
+    },
+    {
+      "id": 7,
+      "story": "Ich stellte einen kleinen Spiegel neben das Aquarium. Der Fisch schwimmt jeden Tag zum Spiegel und schaut ihn lange an. Was schaut der Fisch an?",
+      "options": [
+        "Das Futter",
+        "Den Spiegel",
+        "Sich selbst",
+        "Einen anderen Fisch"
+      ],
+      "answerIndex": 2,
+      "hint": "Es gibt nur einen Fisch im Aquarium.",
+      "icon": "water_drop"
+    },
+    {
+      "id": 8,
+      "story": "Im Zug zählte ein kleiner Junge etwas auf den Feldern. Er zählte dreiundvierzig. Am Ende sagte er: „Sie gewinnen!\" Was hat er gezählt?",
+      "options": [
+        "Wolken",
+        "Kühe",
+        "Autos",
+        "Vögel"
+      ],
+      "answerIndex": 1,
+      "hint": "Sie stehen auf den Feldern und fressen Gras.",
+      "icon": "train"
+    },
+    {
+      "id": 9,
+      "story": "Jeden Morgen um vier Uhr riecht die ganze Straße nach warmem Brot. Der Laden ist noch geschlossen. Der Bäcker arbeitet schon drinnen. Wer weckt die Straße mit dem Geruch auf?",
+      "options": [
+        "Der Bäcker",
+        "Der Milchmann",
+        "Die Sonne",
+        "Der Hahn"
+      ],
+      "answerIndex": 0,
+      "hint": "Wer arbeitet, bevor die Sonne aufgeht?",
+      "icon": "bakery_dining"
+    },
+    {
+      "id": 10,
+      "story": "Ich kaufte meiner Katze ein weiches Bett. Sie schläft nie darin. Jede Nacht schläft sie in dem Karton, in dem das Bett geliefert wurde. Wo schläft die Katze?",
+      "options": [
+        "Im Bett",
+        "Auf dem Stuhl",
+        "Unter dem Tisch",
+        "Im Karton"
+      ],
+      "answerIndex": 3,
+      "hint": "Worin wurde das Bett geliefert?",
+      "icon": "pets"
+    }
+  ]
+}

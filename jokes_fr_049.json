@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "jokes": [
+    {
+      "id": 481,
+      "joke": "La planche à repasser bouge quand je repasse. Ma chemise glisse, et je repasse plus la planche que la chemise."
+    },
+    {
+      "id": 482,
+      "joke": "Je balaie la poussière dans la pelle, et la poussière s'envole à nouveau. Nous faisons la même danse tous les jours, la poussière et moi."
+    },
+    {
+      "id": 483,
+      "joke": "J'ai étendu le linge sur le fil. Le vent a emporté une chaussette, et maintenant la chaussette vole quelque part au-dessus de la ville."
+    },
+    {
+      "id": 484,
+      "joke": "Le radiateur est chaud d'un côté et froid de l'autre. Il n'arrive pas à décider si c'est l'été ou l'hiver."
+    },
+    {
+      "id": 485,
+      "joke": "Je monte le thermostat, et la pièce est trop chaude. Je le baisse, et la pièce est trop froide. Le thermostat et moi ne sommes jamais d'accord."
+    },
+    {
+      "id": 486,
+      "joke": "Les stores de ma chambre sont bloqués à mi-hauteur. Je tire sur le cordon, ils montent. Je tire à nouveau, ils descendent. Ils ne restent jamais où je veux."
+    },
+    {
+      "id": 487,
+      "joke": "Je tonds la pelouse chaque samedi, et elle repousse avant vendredi. La pelouse et moi avons un rendez-vous hebdomadaire, et la pelouse gagne toujours."
+    },
+    {
+      "id": 488,
+      "joke": "Je ratisse les feuilles en un tas. Le vent les renvoie dans tout le jardin. Le vent et moi ratissons les mêmes feuilles toute la journée."
+    },
+    {
+      "id": 489,
+      "joke": "Ma brouette a une roue, et elle vacille. Je la pousse droit, et elle va à gauche. Nous n'allons jamais où je veux."
+    },
+    {
+      "id": 490,
+      "joke": "J'ai construit un nichoir dans le jardin. Aucun oiseau n'y a emménagé pendant un an. Puis un oiseau est venu, a regardé à l'intérieur et s'est envolé."
+    }
+  ]
+}

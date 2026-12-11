@@ -1,0 +1,135 @@
+{
+  "language": "fr",
+  "stories": [
+    {
+      "id": 281,
+      "story": "Un garçon laisse tomber une pomme rouge et ronde sur la colline. La pomme roule en bas de la colline, de plus en plus vite, jusqu'à s'arrêter en bas près de la clôture. Le garçon court après elle et la ramasse. Que fait la pomme sur la colline ?",
+      "options": [
+        "Elle roule en bas de la colline",
+        "Elle s'envole",
+        "Elle flotte",
+        "Elle se cache"
+      ],
+      "answerIndex": 0,
+      "hint": "Que font les choses rondes sur une colline ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 282,
+      "story": "Maman plante des graines de carottes dans le jardin. Elle les arrose tous les jours. Les feuilles vertes poussent au-dessus du sol, mais les carottes poussent cachées en dessous. Quand elle en arrache une, elle est longue et orange. Où poussent les carottes ?",
+      "options": [
+        "Sur l'arbre",
+        "Sous la terre",
+        "Dans l'air",
+        "Sur le toit"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce qui est caché sous le sol ?",
+      "icon": "umbrella"
+    },
+    {
+      "id": 283,
+      "story": "Au printemps, le fermier tond la laine épaisse de ses moutons. Grand-mère lave la laine et tricote un pull chaud avec. Le garçon porte le pull en hiver et reste au chaud. En quoi est fait le pull ?",
+      "options": [
+        "En coton",
+        "En soie",
+        "En laine",
+        "En paille"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce qui vient du mouton ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 284,
+      "story": "Une fille cueille des pâquerettes blanches dans le pré. Elle joint les tiges une par une, faisant une longue chaîne de fleurs. Elle met la chaîne autour de son cou comme un collier. Que fait la fille avec les pâquerettes ?",
+      "options": [
+        "Une grappe de raisin",
+        "Une couronne de feuilles",
+        "Un bracelet",
+        "Une chaîne de pâquerettes"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce qu'elle joint ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 285,
+      "story": "Un chat est assis sur le tapis et voit quelque chose bouger derrière lui. Il tourne en rond, le poursuivant. Il ne peut jamais l'attraper, car c'est toujours derrière lui. Que poursuit le chat ?",
+      "options": [
+        "Sa propre queue",
+        "Une souris",
+        "Une balle",
+        "Un oiseau"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'est-ce qui est toujours derrière le chat ?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 286,
+      "story": "Un garçon dort dans une tente dans le jardin. Il fait très noir dans la tente. Il allume sa lampe de poche, et une lumière vive éclaire les parois de la tente. Maintenant il peut lire son livre. Qu'est-ce qui éclaire la tente ?",
+      "options": [
+        "La lune",
+        "Une lampe de poche",
+        "Une bougie",
+        "Le soleil"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce qu'il a allumé ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 287,
+      "story": "La nuit, un renard s'approche doucement de la basse-cour et regarde le poulailler. Le chien de la ferme entend le renard et aboie fort. Le renard s'enfuit dans le champ sombre. Les poules sont en sécurité. Qui fait fuir le renard ?",
+      "options": [
+        "Le chat",
+        "Le fermier",
+        "Le chien",
+        "Le coq"
+      ],
+      "answerIndex": 2,
+      "hint": "Qui garde les poules la nuit ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 288,
+      "story": "Maman accroche une petite mangeoire pour oiseaux dans l'arbre. Elle la remplit de graines chaque matin. Bientôt, les petits oiseaux visitent l'arbre tous les jours pour manger les graines. Ils chantent joyeusement dans les branches. Qui visite la mangeoire tous les jours ?",
+      "options": [
+        "Les chats",
+        "Les chiens",
+        "Les abeilles",
+        "Les oiseaux"
+      ],
+      "answerIndex": 3,
+      "hint": "Qui mange des graines dans une mangeoire ?",
+      "icon": "umbrella"
+    },
+    {
+      "id": 289,
+      "story": "Une fille accroche son écharpe rouge sur le fil à linge. Le vent souffle fort et soulève l'écharpe du fil. Elle vole dans l'air et tombe sur le grand buisson du jardin. Où l'écharpe est-elle tombée ?",
+      "options": [
+        "Sur le buisson",
+        "Dans l'étang",
+        "Sur le toit",
+        "Dans la maison"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'y a-t-il à côté du fil à linge ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 290,
+      "story": "Un garçon se tient sous le pommier avec un panier. Il se tend et secoue une branche basse. Les pommes tombent dans l'herbe, et il remplit son panier. Comment le garçon fait-il tomber les pommes ?",
+      "options": [
+        "Il grimpe à l'arbre",
+        "Il secoue la branche",
+        "Il attend la pluie",
+        "Il les cueille une par une"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce qui fait tomber les pommes ?",
+      "icon": "celebration"
+    }
+  ]
+}

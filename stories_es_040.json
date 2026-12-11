@@ -1,0 +1,135 @@
+{
+  "language": "es",
+  "stories": [
+    {
+      "id": 391,
+      "story": "Al amanecer, un mirlo se sienta en la rama más alta del árbol. Canta una canción dulce y clara que despierta todo el jardín. El niño escucha desde su ventana y sonríe. ¿Qué pájaro canta al amanecer?",
+      "options": [
+        "Un búho",
+        "Un cuervo",
+        "Un pato",
+        "Un mirlo"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Quién canta cuando sale el sol?",
+      "icon": "celebration"
+    },
+    {
+      "id": 392,
+      "story": "Una urraca salta a la mesa del jardín y ve una cuchara brillante. Recoge la cuchara con el pico y vuela a su nido. A la urraca le encantan las cosas brillantes. ¿Qué se lleva la urraca de la mesa?",
+      "options": [
+        "Un trozo de pan",
+        "Una flor",
+        "Una cuchara brillante",
+        "Una piedra"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué se llevó en el pico?",
+      "icon": "celebration"
+    },
+    {
+      "id": 393,
+      "story": "Una gallina se sienta sobre sus huevos en el nido durante muchos días. Una mañana aparece una grieta diminuta en un huevo. ¡Toc, toc! Un pollito amarillo sale picoteando y pía. ¿Qué nace del huevo?",
+      "options": [
+        "Un patito",
+        "Una rana",
+        "Un pollito",
+        "Un pez"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué sale picoteando del cascarón?",
+      "icon": "celebration"
+    },
+    {
+      "id": 394,
+      "story": "Un ternerito está en el establo junto a su madre. El granjero trae un cubo de leche tibia y el ternerito se la bebe toda con sorbos alegres. Sus patas son largas y temblorosas. ¿Quién bebe la leche tibia del cubo?",
+      "options": [
+        "Un ternerito",
+        "Un corderito",
+        "Un cachorro",
+        "Un potro"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Quién bebe del cubo?",
+      "icon": "celebration"
+    },
+    {
+      "id": 395,
+      "story": "Un caballito bebé está en el campo sobre patas largas y temblorosas. Da unos pasitos y luego cae suavemente sobre la hierba. Su madre lo acaricia con el hocico y lo intenta de nuevo. ¿Qué animal bebé está sobre patas temblorosas?",
+      "options": [
+        "Un ternero",
+        "Un cordero",
+        "Un cachorro",
+        "Un potro"
+      ],
+      "answerIndex": 3,
+      "hint": "¿De quién son las patas largas y temblorosas?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 396,
+      "story": "Un niño hace girar su peonza en el suelo. La peonza da vueltas y vueltas, tarareando una canción suave. Sus colores se mezclan mientras gira. Por fin, se tambalea y cae. ¿Qué gira y tararea en el suelo?",
+      "options": [
+        "Una pelota",
+        "Una peonza",
+        "Una moneda",
+        "Una rueda"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué da vueltas y tararea?",
+      "icon": "celebration"
+    },
+    {
+      "id": 397,
+      "story": "Un niño camina por la playa y encuentra un guijarro gris y liso con una raya blanca. Le cabe justo en la mano. Se lo mete en el bolsillo y lo lleva a casa como un tesoro. ¿Qué guarda el niño en el bolsillo?",
+      "options": [
+        "Una concha",
+        "Un guijarro",
+        "Una moneda",
+        "Un botón"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué le cabe justo en la mano?",
+      "icon": "celebration"
+    },
+    {
+      "id": 398,
+      "story": "A principios de primavera, florecen florecillas blancas en el jardín. Cuelgan como campanitas blancas de tallos verdes y finos. Son las primeras flores que despiertan tras el invierno. ¿Qué flores blancas florecen primero en primavera?",
+      "options": [
+        "Narcisos",
+        "Rosas",
+        "Campanillas de invierno",
+        "Tulipanes"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué cuelga como campanitas blancas?",
+      "icon": "celebration"
+    },
+    {
+      "id": 399,
+      "story": "En primavera, el bosque está lleno de flores azules. Crecen como una alfombra azul y suave bajo los árboles, y su dulce aroma llena el aire. Los niños caminan despacio entre ellas. ¿Qué flores azules alfombran el bosque?",
+      "options": [
+        "Campanillas azules",
+        "Margaritas",
+        "Rosas",
+        "Girasoles"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué forma una alfombra azul en el bosque?",
+      "icon": "celebration"
+    },
+    {
+      "id": 400,
+      "story": "En otoño, un niño encuentra nueces marrones y brillantes bajo el árbol grande del parque. Son lisas y redondas, y le caben en la mano como bolitas. Se llena los bolsillos con ellas. ¿Qué recoge el niño bajo el árbol?",
+      "options": [
+        "Bellotas",
+        "Piedras",
+        "Manzanas",
+        "Castañas de Indias"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué es brillante, marrón y redondo?",
+      "icon": "celebration"
+    }
+  ]
+}

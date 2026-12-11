@@ -1,0 +1,135 @@
+{
+  "language": "es",
+  "stories": [
+    {
+      "id": 41,
+      "story": "Mi madre planta semillas en primavera. Las riega todos los días. En verano, el jardín está lleno de flores rojas. ¿En qué se convirtieron las semillas?",
+      "options": [
+        "Árboles",
+        "Malas hierbas",
+        "Piedras",
+        "Flores rojas"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué crece en el jardín en verano?",
+      "icon": "spa"
+    },
+    {
+      "id": 42,
+      "story": "La gata caza un ratón cada semana. Lo trae a la puerta y nos lo enseña. Le damos un cuenco de leche. ¿Por qué le damos la leche?",
+      "options": [
+        "Tiene sed",
+        "Para darle las gracias",
+        "Tiene sueño",
+        "Tiene frío"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Para qué es la leche?",
+      "icon": "home"
+    },
+    {
+      "id": 43,
+      "story": "Tom perdió su pelota roja en el parque. Buscó debajo del banco y detrás del árbol. Luego la vio flotando en el estanque. ¿Dónde estaba la pelota?",
+      "options": [
+        "En el estanque",
+        "Debajo del banco",
+        "Detrás del árbol",
+        "En el tejado"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué flotaba en el agua?",
+      "icon": "sports_soccer"
+    },
+    {
+      "id": 44,
+      "story": "La profesora escribió los nombres de los niños en la pizarra. Faltaba un nombre. El niño que estaba de vacaciones con su familia no vino ese día. ¿De quién era el nombre que faltaba?",
+      "options": [
+        "La profesora",
+        "La niña nueva",
+        "El niño de vacaciones",
+        "El director"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Quién no estaba en el colegio ese día?",
+      "icon": "edit"
+    },
+    {
+      "id": 45,
+      "story": "Una araña tejió una telaraña en la esquina de la ventana. Cada mañana, una mosca queda atrapada en ella. La araña come bien. ¿Qué atrapa la araña en la telaraña?",
+      "options": [
+        "Pájaros",
+        "Abejas",
+        "Mariposas",
+        "Moscas"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué queda atrapado cada mañana?",
+      "icon": "window"
+    },
+    {
+      "id": 46,
+      "story": "Mi padre deja las llaves en el mismo cuenco cada tarde. Una tarde el cuenco estaba vacío. Las llaves estaban en el bolsillo de su abrigo. ¿Dónde había dejado las llaves?",
+      "options": [
+        "En el cuenco",
+        "En el bolsillo de su abrigo",
+        "En la mesa",
+        "En el coche"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué llevaba puesto?",
+      "icon": "key"
+    },
+    {
+      "id": 47,
+      "story": "Cuando se pone el sol, las farolas se encienden una por una. Los niños dejan de jugar y se van a casa. ¿Qué se enciende por la tarde?",
+      "options": [
+        "Las farolas",
+        "El sol",
+        "La luna",
+        "Las tiendas"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué ilumina la calle por la noche?",
+      "icon": "nights_stay"
+    },
+    {
+      "id": 48,
+      "story": "Un ratón vive en la pared de la panadería. Cada noche, come las migas bajo el horno. El panadero deja las migas para él. ¿Quién deja las migas para el ratón?",
+      "options": [
+        "El gato",
+        "Los clientes",
+        "El panadero",
+        "El perro"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Quién deja las migas bajo el horno cada noche?",
+      "icon": "bakery_dining"
+    },
+    {
+      "id": 49,
+      "story": "En otoño, las hojas caen de los árboles. Los niños las juntan con el rastrillo en un montón grande. Luego saltan en el montón y se ríen. ¿En qué saltan los niños?",
+      "options": [
+        "El río",
+        "El estanque",
+        "La nieve",
+        "El montón de hojas"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué juntaron con el rastrillo?",
+      "icon": "park"
+    },
+    {
+      "id": 50,
+      "story": "El perro ladra a la luna cada noche. El vecino dice que el perro le canta a la luna. El perro para cuando las nubes tapan la luna. ¿Por qué para el perro?",
+      "options": [
+        "Está cansado",
+        "No puede ver la luna",
+        "Tiene hambre",
+        "Tiene frío"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué esconden las nubes?",
+      "icon": "pets"
+    }
+  ]
+}

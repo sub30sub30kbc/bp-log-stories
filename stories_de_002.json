@@ -1,0 +1,135 @@
+{
+  "language": "de",
+  "stories": [
+    {
+      "id": 11,
+      "story": "Eine Biene flog in unsere Küche und fand das Fenster nicht. Mein Sohn öffnete die Tür und sagte: „Bitte hier entlang.\" Die Biene flog hinaus. Wie hat die Biene das Haus verlassen?",
+      "options": [
+        "Durch das Fenster",
+        "Durch die Tür",
+        "Durch den Schornstein",
+        "Durch die Wand"
+      ],
+      "answerIndex": 1,
+      "hint": "Was hat mein Sohn geöffnet?",
+      "icon": "kitchen"
+    },
+    {
+      "id": 12,
+      "story": "Jeden Abend stellt mein Vater seine Schuhe an der Tür auf. Heute Morgen fehlte ein Schuh. Der Hund schlief in der Ecke. Was ist mit dem Schuh passiert?",
+      "options": [
+        "Der Hund schläft darauf",
+        "Die Katze hat ihn genommen",
+        "Er ist in den Fluss gefallen",
+        "Er ist weggegangen"
+      ],
+      "answerIndex": 0,
+      "hint": "Schau unter den schlafenden Hund.",
+      "icon": "meeting_room"
+    },
+    {
+      "id": 13,
+      "story": "Die Henne legte ihre Eier in den Blumentopf. Der Bauer legte sie ins Nest. Am nächsten Tag legte sie sie wieder in den Blumentopf. Wo legt die Henne ihre Eier gern?",
+      "options": [
+        "In der Scheune",
+        "Auf dem Dach",
+        "In den Blumentopf",
+        "Ins Nest"
+      ],
+      "answerIndex": 2,
+      "hint": "Wo hat sie sie zweimal gelegt?",
+      "icon": "agriculture"
+    },
+    {
+      "id": 14,
+      "story": "Jede Nacht winkt ein kleiner Junge dem Mond von seinem Fenster aus zu. Eines Nachts verdeckten die Wolken den Mond. Der Junge winkte trotzdem. Wem hat der Junge gewinkt?",
+      "options": [
+        "Den Wolken",
+        "Dem Mond",
+        "Den Sternen",
+        "Seinem Freund"
+      ],
+      "answerIndex": 1,
+      "hint": "Was war hinter den Wolken?",
+      "icon": "cloud"
+    },
+    {
+      "id": 15,
+      "story": "Die Katze des Schneiders schläft den ganzen Tag auf dem Stoff. Der Schneider sagt: Wenn die Katze darauf schläft, ist der Stoff gut. Heute schläft die Katze auf dem blauen Stoff. Was denkt der Schneider über den blauen Stoff?",
+      "options": [
+        "Er ist gut",
+        "Er ist schlecht",
+        "Er ist zu weich",
+        "Er ist zu alt"
+      ],
+      "answerIndex": 0,
+      "hint": "Was bedeutet es, wenn die Katze darauf schläft?",
+      "icon": "content_cut"
+    },
+    {
+      "id": 16,
+      "story": "Es regnete die ganze Nacht. Morgens war Wasser auf dem flachen Dach. Eine Ente landete im Wasser und sah sehr zufrieden aus. Was hat die Ente auf dem Dach gefunden?",
+      "options": [
+        "Ein Nest",
+        "Etwas Brot",
+        "Einen Freund",
+        "Einen kleinen Teich"
+      ],
+      "answerIndex": 3,
+      "hint": "Was hinterlässt der Regen?",
+      "icon": "roofing"
+    },
+    {
+      "id": 17,
+      "story": "Der Koch gab aus Versehen zweimal Salz in die Suppe. Er probierte sie und lächelte. Alle aßen sie mit extra Brot. Was hat der Koch mit der Suppe gemacht?",
+      "options": [
+        "Er gab Zucker dazu",
+        "Er vergaß das Salz",
+        "Er gab zweimal Salz dazu",
+        "Er verbrannte sie"
+      ],
+      "answerIndex": 2,
+      "hint": "Was gab er aus Versehen dazu?",
+      "icon": "soup_kitchen"
+    },
+    {
+      "id": 18,
+      "story": "Der Esel blieb mitten auf der Brücke stehen und wollte nicht weitergehen. Der Bauer wartete. Dann trug der Bauer die Karotten über die Brücke. Der Esel folgte ihm. Was hat den Esel in Bewegung gebracht?",
+      "options": [
+        "Die Karotten",
+        "Die Stimme des Bauern",
+        "Der Regen",
+        "Der Wind"
+      ],
+      "answerIndex": 0,
+      "hint": "Was trug der Bauer hinüber?",
+      "icon": "landscape"
+    },
+    {
+      "id": 19,
+      "story": "Ein kleiner Vogel klopfte jeden Morgen an unser Fenster. Meine Tochter legte Samen auf das Fensterbrett. Jetzt kommt der Vogel jeden Morgen und singt. Womit bezahlt der Vogel?",
+      "options": [
+        "Samen",
+        "Lieder",
+        "Federn",
+        "Geld"
+      ],
+      "answerIndex": 1,
+      "hint": "Was macht der Vogel jeden Morgen?",
+      "icon": "eco"
+    },
+    {
+      "id": 20,
+      "story": "Der Stuhl des Friseurs ist sehr alt. Er quietscht, wenn man sich hinsetzt. Der Friseur sagt, das Quietschen ist der Stuhl, der Hallo sagt. Was sagt der Stuhl, wenn man sich hinsetzt?",
+      "options": [
+        "Auf Wiedersehen",
+        "Sei still",
+        "Hallo",
+        "Sitz still"
+      ],
+      "answerIndex": 2,
+      "hint": "Was sagt der Friseur, was das Quietschen bedeutet?",
+      "icon": "chair"
+    }
+  ]
+}

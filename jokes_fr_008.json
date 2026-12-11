@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "jokes": [
+    {
+      "id": 71,
+      "joke": "Un papillon s'est posé sur mon nez pendant le petit-déjeuner. Je suis resté immobile dix minutes pour ne pas effrayer ma nouvelle amie."
+    },
+    {
+      "id": 72,
+      "joke": "Les moutons du champ tournent tous la tête quand le fermier les appelle. Ils ressemblent à des élèves quand le professeur dit le mot devoir."
+    },
+    {
+      "id": 73,
+      "joke": "Un crabe, à la plage, a marché de côté jusqu'à entrer dans mon seau. Il a emménagé sans demander."
+    },
+    {
+      "id": 74,
+      "joke": "L'écureuil a enterré des noix dans tout mon jardin. Maintenant, un arbre pousse au mauvais endroit, et l'écureuil a oublié où il a mis le reste."
+    },
+    {
+      "id": 75,
+      "joke": "J'ai trouvé un hérisson dans le jardin la nuit. Ma lampe l'a effrayé, et il s'est roulé en boule. J'ai dit pardon à une boule."
+    },
+    {
+      "id": 76,
+      "joke": "L'oie de la ferme m'a poursuivi dans la cour. J'ai couru plus vite que je n'avais couru depuis des années. Maintenant, l'oie croit que je suis son partenaire d'entraînement."
+    },
+    {
+      "id": 77,
+      "joke": "Un corbeau a volé mon sandwich sur la table du pique-nique pendant que je regardais les nuages."
+    },
+    {
+      "id": 78,
+      "joke": "J'ai cherché mes chaussures ce matin et j'ai trouvé un chaton qui dormait dans l'une d'elles. Le chaton a trouvé les chaussures le premier."
+    },
+    {
+      "id": 79,
+      "joke": "Mon chiot a mâché mes pantoufles. Maintenant, j'ai une pantoufle pour deux pieds, et le chiot a l'air très fier de son travail."
+    },
+    {
+      "id": 80,
+      "joke": "Le hibou dans l'arbre cligne des yeux si lentement que je crois qu'il me prend en photo chaque nuit."
+    }
+  ]
+}

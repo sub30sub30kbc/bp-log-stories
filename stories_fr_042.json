@@ -1,0 +1,135 @@
+{
+  "language": "fr",
+  "stories": [
+    {
+      "id": 411,
+      "story": "Chaque soir, grand-mère allume une grande bougie blanche sur la table. Sa petite flamme danse et donne une lumière chaude. Quand le vent entre par la fenêtre, la flamme s'éteint. Un mince filet de fumée monte dans l'air. Qu'est-ce qui donne la lumière chaude ?",
+      "options": [
+        "La bougie",
+        "La lampe",
+        "Le soleil",
+        "La torche"
+      ],
+      "answerIndex": 0,
+      "hint": "Elle fond un peu chaque fois qu'elle brûle.",
+      "icon": "celebration"
+    },
+    {
+      "id": 412,
+      "story": "Maman remplit d'eau une casserole en métal et la met sur le feu. Bientôt l'eau commence à bouillonner et à chanter. Un sifflement fin sort par le bec, et la vapeur monte dans l'air. Maman éteint le feu et verse l'eau chaude. Qu'est-ce qui chante quand l'eau bout ?",
+      "options": [
+        "La théière",
+        "La bouilloire",
+        "La poêle",
+        "La tasse"
+      ],
+      "answerIndex": 1,
+      "hint": "Elle a un bec et un sifflement.",
+      "icon": "celebration"
+    },
+    {
+      "id": 413,
+      "story": "Par une chaude journée, une fille verse du jus d'orange dans un grand verre. Elle met trois cubes transparents dans le jus. Les cubes rendent le jus froid, mais peu à peu ils deviennent de plus en plus petits. Enfin, ils disparaissent, et le jus est froid. Qu'est-ce qui a rendu le jus froid ?",
+      "options": [
+        "Le verre",
+        "La cuillère",
+        "La glace",
+        "L'orange"
+      ],
+      "answerIndex": 2,
+      "hint": "Elle fond dans une boisson chaude.",
+      "icon": "celebration"
+    },
+    {
+      "id": 414,
+      "story": "Maman met les chemises sales dans une grande boîte blanche de la cuisine. Elle ajoute du savon et appuie sur un bouton. La boîte ronronne et tourne sans arrêt. Une heure plus tard, les chemises sortent propres et mouillées. Qu'est-ce qui a lavé les chemises ?",
+      "options": [
+        "L'évier",
+        "Le panier",
+        "Le robinet",
+        "La machine à laver"
+      ],
+      "answerIndex": 3,
+      "hint": "Elle fait tourner les vêtements sans arrêt.",
+      "icon": "celebration"
+    },
+    {
+      "id": 415,
+      "story": "Après une douche chaude, le garçon regarde le miroir de la salle de bain. Le miroir est tout embué, et il ne peut pas voir son visage. Il l'essuie avec la main, et une partie nette apparaît. Bientôt la buée revient. Qu'est-ce qui est embué après la douche chaude ?",
+      "options": [
+        "Le miroir",
+        "La fenêtre",
+        "Le tableau",
+        "La porte"
+      ],
+      "answerIndex": 0,
+      "hint": "Tu te regardes dedans pour voir ton visage.",
+      "icon": "celebration"
+    },
+    {
+      "id": 416,
+      "story": "Grand-mère verse de l'eau chaude dans un pot rond avec un bec. Elle ajoute des feuilles de thé et attend un peu. Puis elle sert le thé brun dans de petites tasses pour tout le monde. Le pot est vide à la fin, et tout le monde est réchauffé. Qu'est-ce qui contient le thé ?",
+      "options": [
+        "La bouilloire",
+        "La théière",
+        "La tasse",
+        "Le pichet"
+      ],
+      "answerIndex": 1,
+      "hint": "Elle a un bec et un petit couvercle.",
+      "icon": "celebration"
+    },
+    {
+      "id": 417,
+      "story": "En automne, les feuilles sèches couvrent le chemin du jardin. Papa prend un long bâton avec des poils durs au bout. Il balaie les feuilles en un grand tas près de la clôture. Le chemin est propre à nouveau en dix minutes. Qu'est-ce qui a nettoyé le chemin ?",
+      "options": [
+        "Le râteau",
+        "La pelle",
+        "Le balai",
+        "Le tuyau"
+      ],
+      "answerIndex": 2,
+      "hint": "Il a des poils durs au bout d'un long bâton.",
+      "icon": "celebration"
+    },
+    {
+      "id": 418,
+      "story": "Chaque lundi matin, la grande poubelle verte près du portail est pleine de sacs. Un camion bruyant s'arrête chez nous, et deux hommes soulèvent la poubelle et la vident dans le camion. La poubelle revient vide, prête pour une nouvelle semaine. Qu'est-ce qui garde les ordures toute la semaine ?",
+      "options": [
+        "La boîte",
+        "Le sac",
+        "Le panier",
+        "La poubelle"
+      ],
+      "answerIndex": 3,
+      "hint": "Elle est près du portail et le camion la vide.",
+      "icon": "celebration"
+    },
+    {
+      "id": 419,
+      "story": "Le facteur s'arrête à notre portail et ouvre la petite boîte en métal sur le mur. Il met une enveloppe blanche dedans et continue vers la maison suivante. Maman ouvre la boîte et sourit en voyant la lettre de sa sœur. Qu'est-ce que le facteur a apporté ?",
+      "options": [
+        "La lettre",
+        "Le colis",
+        "Le journal",
+        "La clé"
+      ],
+      "answerIndex": 0,
+      "hint": "Elle vient dans une enveloppe blanche.",
+      "icon": "celebration"
+    },
+    {
+      "id": 420,
+      "story": "Le jour de son anniversaire, une fille trouve une boîte carrée sur la table. Elle est enveloppée dans du papier brillant avec un ruban rouge dessus. Elle tire le ruban, ouvre la boîte et trouve un ours en peluche doux dedans. Elle le serre dans ses bras toute la journée. Qu'y avait-il dans le papier brillant ?",
+      "options": [
+        "Un gâteau",
+        "Un cadeau",
+        "Un livre",
+        "Un chapeau"
+      ],
+      "answerIndex": 1,
+      "hint": "Tu l'ouvres le jour de ton anniversaire.",
+      "icon": "directions_car"
+    }
+  ]
+}

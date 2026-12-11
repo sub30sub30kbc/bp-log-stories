@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "jokes": [
+    {
+      "id": 351,
+      "joke": "Mon fils a mis son sandwich dans son cartable. À l'heure du déjeuner, le sandwich était plat comme du papier. Il l'a mangé quand même et l'a appelé sandwich-crêpe."
+    },
+    {
+      "id": 352,
+      "joke": "J'ai essayé de siffler. Le son est sorti comme une petite bouilloire. La bouilloire de la cuisine a répondu."
+    },
+    {
+      "id": 353,
+      "joke": "Le feu rouge près de chez moi met tellement de temps à changer que j'ai le temps de finir une chanson entière. Les conducteurs chantent avec moi."
+    },
+    {
+      "id": 354,
+      "joke": "L'escalier mécanique du centre commercial s'est arrêté. Tout le monde a monté les marches comme si c'était une ascension en montagne. L'escalier mécanique nous a regardés et n'a rien fait."
+    },
+    {
+      "id": 355,
+      "joke": "J'ai acheté une plante qui n'a pas besoin d'eau. Je l'arrose quand même, parce que je ne lui fais pas confiance. La plante est confuse."
+    },
+    {
+      "id": 356,
+      "joke": "Ma fille a dessiné un soleil avec un visage. Le soleil sourit toute la journée, même quand il pleut."
+    },
+    {
+      "id": 357,
+      "joke": "J'ai essayé de faire un gâteau dans une tasse. Le gâteau est monté, puis il est retombé, puis il est remonté. Il ne pouvait pas se décider."
+    },
+    {
+      "id": 358,
+      "joke": "La petite voiture de mon fils a perdu une roue. Il la pousse d'une main et dit que c'est une voiture de course à trois roues."
+    },
+    {
+      "id": 359,
+      "joke": "J'ai mis mon téléphone en silencieux. Il a vibré dans ma poche tout l'après-midi. Ma poche a fait une fête sans moi."
+    },
+    {
+      "id": 360,
+      "joke": "Ma tante tricote des écharpes pour toute la famille. Les écharpes sont si longues qu'on trébuche dessus. L'hiver est chaud, mais marcher est difficile."
+    }
+  ]
+}

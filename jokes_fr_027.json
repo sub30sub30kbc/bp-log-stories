@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "jokes": [
+    {
+      "id": 261,
+      "joke": "Mon fils monte et descend l'escalier mécanique dix fois. Il dit que c'est la seule montagne du centre commercial."
+    },
+    {
+      "id": 262,
+      "joke": "J'ai mis une pièce dans le distributeur automatique. Il a avalé la pièce et ne m'a rien donné. Je crois que la machine est au régime."
+    },
+    {
+      "id": 263,
+      "joke": "Le feu est passé au vert, mais la voiture devant n'a pas bougé. Le conducteur réfléchissait encore à ce que le vert veut dire."
+    },
+    {
+      "id": 264,
+      "joke": "Le ferry est si lent que les canards le dépassent. Les canards saluent en passant, et le ferry répond avec sa corne de brume."
+    },
+    {
+      "id": 265,
+      "joke": "Le flamant rose tient sur une patte toute la journée. J'ai essayé pendant une minute et je suis tombé. Le flamant gagne."
+    },
+    {
+      "id": 266,
+      "joke": "Le paon du parc a déployé sa queue. On aurait dit que cent yeux me regardaient, et ils aimaient tous mon chapeau."
+    },
+    {
+      "id": 267,
+      "joke": "Le pic frappe l'arbre tous les matins. Je crois qu'il demande si quelqu'un est à la maison. Personne ne répond jamais."
+    },
+    {
+      "id": 268,
+      "joke": "La mouette m'a volé mes frites à la plage. Elle s'est envolée avec mon déjeuner et m'a laissé le papier vide."
+    },
+    {
+      "id": 269,
+      "joke": "Les cygnes du lac glissent lentement. Sous l'eau, leurs pattes travaillent très dur. Ils ne le montrent jamais."
+    },
+    {
+      "id": 270,
+      "joke": "L'âne de la ferme porte des sacs lourds toute la journée. Il ne se plaint jamais, mais il s'arrête de marcher quand il veut se reposer."
+    }
+  ]
+}

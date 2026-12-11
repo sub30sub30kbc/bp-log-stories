@@ -1,0 +1,135 @@
+{
+  "language": "pt",
+  "stories": [
+    {
+      "id": 11,
+      "story": "Uma abelha entrou na nossa cozinha e não achava a janela. Meu filho abriu a porta e disse: \"Por aqui, por favor.\" A abelha saiu voando. Como a abelha saiu de casa?",
+      "options": [
+        "Pela janela",
+        "Pela porta",
+        "Pela chaminé",
+        "Pela parede"
+      ],
+      "answerIndex": 1,
+      "hint": "O que meu filho abriu?",
+      "icon": "kitchen"
+    },
+    {
+      "id": 12,
+      "story": "Toda noite, meu pai alinha os sapatos perto da porta. Hoje de manhã, um sapato sumiu. O cachorro estava dormindo no canto. O que aconteceu com o sapato?",
+      "options": [
+        "O cachorro está dormindo em cima dele",
+        "A gata levou",
+        "Ele caiu no rio",
+        "Ele saiu andando"
+      ],
+      "answerIndex": 0,
+      "hint": "Olhe debaixo do cachorro dormindo.",
+      "icon": "meeting_room"
+    },
+    {
+      "id": 13,
+      "story": "A galinha botou os ovos no vaso de flores. O fazendeiro os levou para o ninho. No dia seguinte, ela botou os ovos no vaso de flores de novo. Onde a galinha gosta de botar os ovos?",
+      "options": [
+        "No celeiro",
+        "No telhado",
+        "No vaso de flores",
+        "No ninho"
+      ],
+      "answerIndex": 2,
+      "hint": "Onde ela botou duas vezes?",
+      "icon": "agriculture"
+    },
+    {
+      "id": 14,
+      "story": "Toda noite, um menino acena para a lua da janela dele. Uma noite, as nuvens cobriram a lua. O menino acenou mesmo assim. Para quem o menino estava acenando?",
+      "options": [
+        "Para as nuvens",
+        "Para a lua",
+        "Para as estrelas",
+        "Para o amigo dele"
+      ],
+      "answerIndex": 1,
+      "hint": "O que estava atrás das nuvens?",
+      "icon": "cloud"
+    },
+    {
+      "id": 15,
+      "story": "A gata do alfaiate dorme sobre o tecido o dia todo. O alfaiate diz que, se a gata dorme nele, o tecido é bom. Hoje a gata está dormindo sobre o tecido azul. O que o alfaiate pensa do tecido azul?",
+      "options": [
+        "É bom",
+        "É ruim",
+        "É macio demais",
+        "É velho demais"
+      ],
+      "answerIndex": 0,
+      "hint": "O que significa a gata dormir nele?",
+      "icon": "content_cut"
+    },
+    {
+      "id": 16,
+      "story": "Choveu a noite toda. De manhã, havia água no telhado plano. Um pato pousou na água e pareceu muito feliz. O que o pato encontrou no telhado?",
+      "options": [
+        "Um ninho",
+        "Um pouco de pão",
+        "Um amigo",
+        "Uma poçinha"
+      ],
+      "answerIndex": 3,
+      "hint": "O que a chuva deixa para trás?",
+      "icon": "roofing"
+    },
+    {
+      "id": 17,
+      "story": "O cozinheiro colocou sal na sopa duas vezes por engano. Ele provou e sorriu. Todo mundo comeu com bastante pão. O que o cozinheiro fez com a sopa?",
+      "options": [
+        "Ele colocou açúcar",
+        "Ele esqueceu o sal",
+        "Ele colocou sal duas vezes",
+        "Ele queimou a sopa"
+      ],
+      "answerIndex": 2,
+      "hint": "O que ele colocou por engano?",
+      "icon": "soup_kitchen"
+    },
+    {
+      "id": 18,
+      "story": "O burro parou no meio da ponte e não quis andar. O fazendeiro esperou. Depois, o fazendeiro levou as cenouras para o outro lado da ponte. O burro foi atrás. O que fez o burro andar?",
+      "options": [
+        "As cenouras",
+        "A voz do fazendeiro",
+        "A chuva",
+        "O vento"
+      ],
+      "answerIndex": 0,
+      "hint": "O que o fazendeiro levou para o outro lado?",
+      "icon": "landscape"
+    },
+    {
+      "id": 19,
+      "story": "Um passarinho bicava nossa janela toda manhã. Minha filha colocou sementes no parapeito. Agora o passarinho vem toda manhã e canta. Com o que o passarinho paga?",
+      "options": [
+        "Sementes",
+        "Canções",
+        "Penas",
+        "Dinheiro"
+      ],
+      "answerIndex": 1,
+      "hint": "O que o passarinho faz toda manhã?",
+      "icon": "eco"
+    },
+    {
+      "id": 20,
+      "story": "A cadeira do barbeiro é muito velha. Ela range quando a gente senta. O barbeiro diz que o rangido é a cadeira dizendo olá. O que a cadeira diz quando a gente senta?",
+      "options": [
+        "Adeus",
+        "Fique quieto",
+        "Olá",
+        "Fique parado"
+      ],
+      "answerIndex": 2,
+      "hint": "O que o barbeiro diz que o rangido significa?",
+      "icon": "chair"
+    }
+  ]
+}

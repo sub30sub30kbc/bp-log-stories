@@ -1,0 +1,135 @@
+{
+  "language": "pt",
+  "stories": [
+    {
+      "id": 341,
+      "story": "Um despertadorzinho está na mesa de cabeceira do menino. Às sete da manhã, ele toca alto, trim, trim, trim! O menino acorda, esfrega os olhos e sai da cama. O que acorda o menino?",
+      "options": [
+        "O sol",
+        "O cachorro",
+        "O despertador",
+        "O galo"
+      ],
+      "answerIndex": 2,
+      "hint": "O que toca às sete?",
+      "icon": "celebration"
+    },
+    {
+      "id": 342,
+      "story": "O papai levanta sua câmera no jardim. «Sorriam!», diz ele. Toda a família sorri, e o papai tira uma foto de todos. A foto mostra todos rindo. Com o que o papai tira a foto?",
+      "options": [
+        "O espelho",
+        "A televisão",
+        "O rádio",
+        "A câmera"
+      ],
+      "answerIndex": 3,
+      "hint": "O que o papai levanta?",
+      "icon": "celebration"
+    },
+    {
+      "id": 343,
+      "story": "Um menino sobe as escadas até o seu quarto. Ele conta enquanto sobe: um, dois, três, até doze. No topo, ele abre a porta do quarto. Quantos degraus o menino conta?",
+      "options": [
+        "Doze degraus",
+        "Dez degraus",
+        "Oito degraus",
+        "Cinco degraus"
+      ],
+      "answerIndex": 0,
+      "hint": "Conte os degraus com ele.",
+      "icon": "celebration"
+    },
+    {
+      "id": 344,
+      "story": "Um velhinho senta num banco do parque com um saco de migalhas. Os pombos descem voando e bicam as migalhas do chão. Eles arrulham baixinho e andam ao redor dos seus pés. Quem bica as migalhas no parque?",
+      "options": [
+        "Os patos",
+        "Os pombos",
+        "As galinhas",
+        "Os corvos"
+      ],
+      "answerIndex": 1,
+      "hint": "Quem desce voando do céu?",
+      "icon": "celebration"
+    },
+    {
+      "id": 345,
+      "story": "Numa tarde fria, a fumaça sobe em espiral da chaminé da casinha. Lá dentro, um fogo quente arde na lareira, e a família senta ao redor dele. A casa é quente e aconchegante. De onde sai a fumaça?",
+      "options": [
+        "A janela",
+        "A porta",
+        "A chaminé",
+        "O telhado"
+      ],
+      "answerIndex": 2,
+      "hint": "O que se ergue alto sobre o telhado?",
+      "icon": "celebration"
+    },
+    {
+      "id": 346,
+      "story": "Uma menina enche uma caixa comprida no parapeito da janela com terra. Ela planta florzinhas na terra e as rega todos os dias. Logo as flores florescem com cores vivas junto à janela. Onde a menina cultiva suas flores?",
+      "options": [
+        "No jardim",
+        "No parque",
+        "Num vaso",
+        "Na floreira da janela"
+      ],
+      "answerIndex": 3,
+      "hint": "O que fica no parapeito da janela dela?",
+      "icon": "celebration"
+    },
+    {
+      "id": 347,
+      "story": "Um coelho branco vive numa casinha no jardim. De manhã, a menina abre a casinha e dá ao coelho uma cenoura fresca. O coelho a mordisca feliz com seus dentinhos. O que a menina dá ao coelho?",
+      "options": [
+        "Uma cenoura",
+        "Uma maçã",
+        "Um biscoito",
+        "Uma flor"
+      ],
+      "answerIndex": 0,
+      "hint": "O que é comprido e laranja?",
+      "icon": "celebration"
+    },
+    {
+      "id": 348,
+      "story": "De manhã, um canarinho amarelo canta docemente na sua gaiola junto à janela. Seu canto acorda toda a casa, e todos sorriem. O canarinho canta sem parar. Quem canta junto à janela de manhã?",
+      "options": [
+        "O papagaio",
+        "O canário",
+        "O corvo",
+        "A coruja"
+      ],
+      "answerIndex": 1,
+      "hint": "Que passarinho amarelo canta?",
+      "icon": "celebration"
+    },
+    {
+      "id": 349,
+      "story": "A gata quer sair, então ela empurra com o nariz a portinha na porta dos fundos. A portinha se abre, e a gata sai para o jardim. O que a gata empurra para abrir?",
+      "options": [
+        "A janela",
+        "O portão",
+        "A portinhola para gatos",
+        "A cerca"
+      ],
+      "answerIndex": 2,
+      "hint": "Que portinha há na porta dos fundos?",
+      "icon": "celebration"
+    },
+    {
+      "id": 350,
+      "story": "O carteiro empurra as cartas pela frestinha da porta da frente. As cartas caem no tapete com um barulhinho suave. O cachorro ouve o som e late alto. Por onde as cartas caem?",
+      "options": [
+        "A janela",
+        "A chaminé",
+        "O portão",
+        "A caixa de correio"
+      ],
+      "answerIndex": 3,
+      "hint": "Que frestinha há na porta da frente?",
+      "icon": "directions_car"
+    }
+  ]
+}

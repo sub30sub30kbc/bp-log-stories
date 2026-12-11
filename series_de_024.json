@@ -1,0 +1,68 @@
+{
+  "series_id": "S024",
+  "language": "de",
+  "title": "Der Alte Dampfzug zum Meer",
+  "type": "travel",
+  "episodes": [
+    {
+      "episode": 1,
+      "id": "S024E01",
+      "title": "Alle Einsteigen in den Seestern",
+      "text": "Am ersten Morgen des Sommers stand der alte Dampfzug namens Seestern am Bahnhof Willow. Er war schwarz und glänzend, mit einem hohen Schornstein und einer lauten Pfeife. Herr Cole, der Lokführer, prüfte den Motor. Annie, die junge Ingenieurin, prüfte die Räder. 'Alle einsteigen!', rief Herr Cole. 'Nächste Haltestelle, das Meer!' Die Fahrgäste stiegen ein: Frau Hart mit ihrem großen Korb, die Familie Miller mit ihren Strandbällen, und Jack, ein Junge von zehn Jahren, mit seinem Eimer und seiner Schaufel. Die Pfeife des Zuges pfiff, tut-tut, und der Seestern fuhr aus dem Bahnhof. Die Felder flogen an den Fenstern vorbei, grün und golden. 'Ich kann das Meer schon riechen!', sagte Jack. Aber auf halbem Weg zum Meer wurde der Zug langsamer."
+    },
+    {
+      "episode": 2,
+      "id": "S024E02",
+      "title": "Der Motor Hustet",
+      "text": "Auf halbem Weg zum Meer begann der alte Zug zu husten. Tschuk-tschuk-hust! Tschuk-tschuk-hust! Weißer Rauch kam aus dem Schornstein, dann schwarzer Rauch, und dann gar kein Rauch mehr. Der Zug wurde langsamer, immer langsamer, bis er mitten auf einem grünen Feld stehen blieb. 'Oh je', sagte Herr Cole. Er stieg aus und sah sich den Motor an. Annie sah auch hin. 'Der Motor ist zu heiß', sagte sie. 'Und der Wassertank ist fast leer. Wir brauchen Wasser, sonst kann der Zug nicht weiterfahren.' Die Fahrgäste sahen aus den Fenstern auf das leere Feld. 'Sitzen wir fest?', fragte Jack. 'Erst einmal', sagte Herr Cole. 'Aber keine Sorge. Wir finden einen Weg.' Er sah sich auf dem Feld um. In der Ferne konnte er ein kleines Bauernhaus sehen."
+    },
+    {
+      "episode": 3,
+      "id": "S024E03",
+      "title": "Hilfe vom Bauernhof",
+      "text": "Herr Cole und Annie gingen über das Feld zum kleinen Bauernhaus. Ein freundlicher Bauer namens Herr Dale öffnete die Tür. 'Unser Zug ist stehen geblieben', sagte Herr Cole. 'Der Motor braucht Wasser. Dürfen wir Ihren Brunnen benutzen?' Herr Dale lächelte. 'Natürlich', sagte er. 'Nehmt so viel Wasser, wie ihr braucht. Und mein Sohn kann euch helfen, es zu tragen.' Bald trugen Herr Dale, sein Sohn, Herr Cole und Annie Eimer mit Wasser über das Feld zum Zug. Die Fahrgäste sahen aus den Fenstern und jubelten. 'Danke!', rief Frau Hart. Als der Wassertank voll war, startete Annie den Motor. Tschuk-tschuk-tschuk! Der Zug bewegte sich ein wenig, und dann blieb er wieder stehen. 'Oh nein', sagte Annie. 'Das Wasser war nicht das einzige Problem. Etwas anderes ist kaputt.'"
+    },
+    {
+      "episode": 4,
+      "id": "S024E04",
+      "title": "Ein Kaputtes Teil",
+      "text": "Annie kletterte mit ihrer Lampe unter den Motor und sah sich die Rohre und Räder an. Nach zehn Minuten kam sie mit einem schmutzigen Gesicht und einem kleinen kaputten Teil in der Hand heraus. 'Das ist das Problem', sagte sie. 'Dieses kleine Rad ist kaputt, und ohne es kann der Zug nicht fahren.' Herr Cole sah das Teil an und schüttelte den Kopf. 'Wir haben kein anderes', sagte er. 'Die nächste Stadt ist zehn Meilen entfernt.' Die Fahrgäste saßen im Zug und warteten. Frau Hart öffnete ihren großen Korb. 'Ich habe Sandwiches und Kuchen', sagte sie. 'Machen wir ein Picknick auf dem Feld, während wir warten.' Die Familie Miller breitete ein Tuch auf dem Gras aus, und alle setzten sich zum Essen hin. Aber Jack hatte eine Idee. 'Herr Dale ist Bauer', sagte er. 'Vielleicht hat er alte Zugteile in seiner Scheune?'"
+    },
+    {
+      "episode": 5,
+      "id": "S024E05",
+      "title": "Die Alte Scheune",
+      "text": "Jack rannte mit Herrn Cole zurück zum Bauernhof. Herr Dale öffnete die große Scheunentür, und drinnen waren alte Werkzeuge, alte Räder und Kisten voller Metallteile. 'Mein Vater hat vor langer Zeit bei der Eisenbahn gearbeitet', sagte Herr Dale. 'Er hat alles aufgehoben.' Sie suchten eine Stunde lang in den Kisten. Jack fand eine alte Lampe. Herr Cole fand ein großes Rad. Aber niemand fand das kleine kaputte Teil. 'Es tut mir leid', sagte Herr Dale. 'Ich habe dieses Teil nicht.' Die Sonne war heiß, und der Zug stand immer noch auf dem Feld. Zurück beim Picknick gab Frau Hart allen mehr Kuchen. 'Keine Sorge', sagte sie. 'Das Meer wird auf uns warten.' Aber Annie wollte nicht aufgeben. Sie sah das kaputte Teil wieder an, und sie hatte eine neue Idee. 'Vielleicht können wir es reparieren', sagte sie. 'Wenn wir einen Schmied hätten.'"
+    },
+    {
+      "episode": 6,
+      "id": "S024E06",
+      "title": "Der Schmied des Dorfes",
+      "text": "Annie hatte eine Idee. 'Wenn wir einen Schmied finden, kann er ein neues Teil machen', sagte sie. Herr Dale lächelte. 'Es gibt einen Schmied im nächsten Dorf', sagte er. 'Es ist zwei Meilen die Straße hinunter. Mein Sohn kann dich mit seinem Wagen dorthin bringen.' Also fuhren Annie und Herrn Dales Sohn mit einem Pferdewagen ins Dorf. Der Schmied, Herr Stone, war ein großer Mann mit starken Armen. Er sah das kaputte Teil an. 'Ich kann das machen', sagte er. 'Es dauert zwei Stunden. Wartet hier.' Annie wartete und sah das Feuer in der Schmiede glühen. Funken flogen, und der Hammer klang. Endlich hielt Herr Stone ein neues Teil hoch, glänzend und stark. 'Hier ist es', sagte er. 'Bringt es zurück zu eurem Zug.' Annie dankte ihm und eilte zurück zum Feld. Aber die Sonne ging unter."
+    },
+    {
+      "episode": 7,
+      "id": "S024E07",
+      "title": "Zurück zum Zug",
+      "text": "Annie eilte mit dem neuen Teil zurück zum Feld, und die Sonne stand tief am Himmel. Die Fahrgäste waren noch auf dem Feld, und sie jubelten, als sie sie sahen. 'Annie ist zurück!', rief Jack. Annie kletterte unter den Motor und setzte das neue Teil ein. Sie drehte das Rad, und es bewegte sich glatt. 'Jetzt', sagte sie, 'versuchen wir den Motor.' Herr Cole startete den Motor. Tschuk-tschuk-tschuk! Der Zug schüttelte sich, und dann fuhr er vorwärts, erst langsam und dann schneller. Alle jubelten und klatschten. 'Es funktioniert!', rief Frau Hart. 'Wir fahren zum Meer!' Die Fahrgäste stiegen wieder in den Zug, und der Seestern fuhr aus dem Feld. Aber die Sonne war fast weg, und das Meer war noch weit entfernt."
+    },
+    {
+      "episode": 8,
+      "id": "S024E08",
+      "title": "Der Zug in der Dunkelheit",
+      "text": "Der Seestern fuhr durch die dunklen Felder, und die Sterne kamen am Himmel heraus. Die Lampen des Zuges leuchteten warm und gelb, und die Fahrgäste sahen aus den Fenstern. 'Es ist spät', sagte Frau Miller. 'Werden wir das Meer heute Nacht noch sehen?' Herr Cole lächelte. 'Wir werden ankommen', sagte er. 'Der Zug ist jetzt stark.' Jack saß am Fenster und sah die dunklen Bäume vorbeiziehen. Er war müde, aber er wollte nicht schlafen. Er wollte das Meer sehen. Dann sah er in der Ferne ein kleines Licht. 'Schaut!', rief er. 'Ein Licht! Ist das das Meer?' Annie sah hinaus. 'Das ist der Leuchtturm', sagte sie. 'Wo es einen Leuchtturm gibt, ist das Meer nah.' Die Pfeife des Zuges pfiff, tut-tut, und der Zug fuhr schneller."
+    },
+    {
+      "episode": 9,
+      "id": "S024E09",
+      "title": "Der Leuchtturm",
+      "text": "Das Licht des Leuchtturms drehte sich rund und rund in der Dunkelheit, und der Seestern fuhr immer näher ans Meer. Die Fahrgäste konnten jetzt die Wellen hören, sanft und langsam, und sie konnten das Salz in der Luft riechen. 'Ich kann das Meer hören!', rief Jack. 'Ich kann es hören!' Der Zug wurde langsamer, als er in den kleinen Bahnhof am Meer einfuhr. Die Lampen des Bahnhofs waren warm, und ein paar Menschen warteten auf dem Bahnsteig. Herr Cole hielt den Zug mit einem sanften Ruck an. 'Wir sind da', sagte er. 'Willkommen am Meer!' Die Fahrgäste stiegen aus dem Zug, müde aber glücklich. Das Meer war dunkel, aber sie konnten es hören, und sie konnten den kühlen Wind fühlen. 'Morgen früh', sagte Frau Hart, 'werden wir das Meer in der Sonne sehen.' Aber Jack konnte nicht bis morgen warten."
+    },
+    {
+      "episode": 10,
+      "id": "S024E10",
+      "title": "Morgen am Meer",
+      "text": "Am nächsten Morgen wachte Jack früh auf und rannte mit seinem Eimer und seiner Schaufel zum Strand. Die Sonne schien hell, der Himmel war blau, und das Meer erstreckte sich, weit und glitzernd, so weit er sehen konnte. 'Das Meer!', rief er. 'Wir haben es geschafft!' Bald kamen alle Fahrgäste zum Strand. Frau Hart breitete ihr Tuch auf dem Sand aus, die Familie Miller spielte mit ihren Strandbällen, und Herr Cole und Annie standen beim alten Zug und lächelten. 'Danke, Seestern', sagte Annie. 'Du hast uns den ganzen Weg gebracht.' An diesem Tag schwammen alle, bauten Sandburgen und aßen Eis am Strand. Am Abend winkten sie dem Zug zum Abschied. 'Nächsten Sommer', sagte Jack, 'fahren wir wieder mit dem Seestern.' Und der alte Zug pfiff, tut-tut, als ob er zustimmte."
+    }
+  ]
+}

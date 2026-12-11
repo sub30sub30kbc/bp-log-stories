@@ -1,0 +1,135 @@
+{
+  "language": "en",
+  "stories": [
+    {
+      "id": 421,
+      "story": "On the wall hangs a picture in a wooden frame. It shows a young girl with long hair standing by a big tree. Grandmother points at the picture and says the girl in it is her, sixty years ago. The picture has not changed at all. What shows Grandmother as a young girl?",
+      "options": [
+        "A painting",
+        "A mirror",
+        "A photograph",
+        "A book"
+      ],
+      "answerIndex": 2,
+      "hint": "It was taken with a camera long ago.",
+      "icon": "park"
+    },
+    {
+      "id": 422,
+      "story": "On the shelf sits a round glass ball on a small base. Inside the ball stands a tiny house with a snowy roof. When the boy shakes the ball, white flakes float down over the little house like snow. What makes snow inside the house?",
+      "options": [
+        "A toy house",
+        "A glass ball",
+        "A snowman",
+        "The snow globe"
+      ],
+      "answerIndex": 3,
+      "hint": "Shake it and white flakes fall.",
+      "icon": "ac_unit"
+    },
+    {
+      "id": 423,
+      "story": "A boy walks in the woods with a small round box in his hand. Inside the box, a thin red needle moves and then stops. It always points to the north, so the boy knows which way to walk home. What always points to the north?",
+      "options": [
+        "The compass",
+        "The clock",
+        "The map",
+        "The torch"
+      ],
+      "answerIndex": 0,
+      "hint": "Its needle always finds the north.",
+      "icon": "celebration"
+    },
+    {
+      "id": 424,
+      "story": "Father opens a big folded paper on the table. It shows roads, rivers, and towns in thin lines and colours. He puts his finger on one town and says we are here, and the lake is there. Then he folds the paper again. What shows the roads and towns?",
+      "options": [
+        "A book",
+        "A map",
+        "A letter",
+        "A picture"
+      ],
+      "answerIndex": 1,
+      "hint": "You fold it up and carry it on a trip.",
+      "icon": "water"
+    },
+    {
+      "id": 425,
+      "story": "At night, the lights go out in the house. A boy takes a small metal tube from the drawer and presses a button. A bright beam shines on the dark stairs, and he can walk safely. In the morning, the beam is weak, and the light dies. What lit the dark stairs?",
+      "options": [
+        "A candle",
+        "A lamp",
+        "The torch",
+        "The sun"
+      ],
+      "answerIndex": 2,
+      "hint": "It needs new batteries when the light dies.",
+      "icon": "nights_stay"
+    },
+    {
+      "id": 426,
+      "story": "Mother holds a tiny silver pin with a small hole at one end. She pushes a long thread through the hole and ties a knot. Then she sews the loose button back onto Father's shirt with quick little stitches. What sews the button back on?",
+      "options": [
+        "The thread",
+        "The scissors",
+        "The pin",
+        "The needle"
+      ],
+      "answerIndex": 3,
+      "hint": "It has a tiny hole for the thread.",
+      "icon": "celebration"
+    },
+    {
+      "id": 427,
+      "story": "A boy's shirt has a small round thing missing at the front. His shirt will not stay closed, and the wind blows it open. Mother finds the round thing on the floor and sews it back on. Now the shirt stays closed. What holds the shirt closed?",
+      "options": [
+        "The button",
+        "The zip",
+        "The pocket",
+        "The collar"
+      ],
+      "answerIndex": 0,
+      "hint": "It is small, round, and goes through a little hole.",
+      "icon": "music_note"
+    },
+    {
+      "id": 428,
+      "story": "A girl puts on her warm jacket on a cold morning. She pulls a small metal tag up from the bottom to the top. The two sides of the jacket join together, and she is warm. But one day the tag sticks halfway, and the jacket stays open. What joins the two sides of the jacket?",
+      "options": [
+        "A button",
+        "The zipper",
+        "A ribbon",
+        "A belt"
+      ],
+      "answerIndex": 1,
+      "hint": "You pull its little tag up and down.",
+      "icon": "celebration"
+    },
+    {
+      "id": 429,
+      "story": "Every morning and night, a boy takes a small stick with soft hairs from the bathroom shelf. He puts white paste on the hairs and brushes his teeth up and down. His teeth feel clean, and his breath smells fresh. What cleans his teeth?",
+      "options": [
+        "The soap",
+        "The towel",
+        "The toothbrush",
+        "The comb"
+      ],
+      "answerIndex": 2,
+      "hint": "You put white paste on it.",
+      "icon": "nights_stay"
+    },
+    {
+      "id": 430,
+      "story": "In the bath, a girl rubs a smooth white bar in her hands. It makes soft bubbles and smells like flowers. Each week the bar gets a little smaller, and one day it is so small she cannot hold it. What makes the bubbles in the bath?",
+      "options": [
+        "The towel",
+        "The water",
+        "The sponge",
+        "The soap"
+      ],
+      "answerIndex": 3,
+      "hint": "It gets smaller every time you use it.",
+      "icon": "spa"
+    }
+  ]
+}

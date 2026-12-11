@@ -1,0 +1,135 @@
+{
+  "language": "fr",
+  "stories": [
+    {
+      "id": 71,
+      "story": "Le boulanger mélange la farine et l'eau pour faire une pâte douce. Il laisse la pâte dans un endroit chaud. La pâte grandit de plus en plus jusqu'à remplir le bol. Qu'arrive-t-il à la pâte dans l'endroit chaud ?",
+      "options": [
+        "Elle gèle",
+        "Elle fond",
+        "Elle s'endort",
+        "Elle grandit"
+      ],
+      "answerIndex": 3,
+      "hint": "Que fait la pâte avec la chaleur ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 72,
+      "story": "Une petite souris vit dans le placard de la cuisine. Chaque nuit, elle grignote le fromage jaune et y laisse de petits trous. Le matin, Maman voit les trous et sourit. Que mange la souris ?",
+      "options": [
+        "Du pain",
+        "Du fromage",
+        "Des pommes",
+        "Du riz"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce qui a de petits trous ?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 73,
+      "story": "Un garçon mord dans une pomme rouge. Sa dent qui bouge remue et sort dans la pomme. Sa mère met la petite dent dans une petite boîte pour la garder. Où la dent est-elle sortie ?",
+      "options": [
+        "Dans la soupe",
+        "Dans le lit",
+        "Dans la pomme",
+        "Dans sa poche"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce qu'il mordait ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 74,
+      "story": "La pluie tombe toute la nuit. Un seau sous le toit se remplit d'eau de pluie. Le lendemain, le jardinier utilise cette eau pour les plantes qui ont soif. Qu'est-ce qui a rempli le seau ?",
+      "options": [
+        "La pluie",
+        "Le tuyau",
+        "La rivière",
+        "Le robinet"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'est-ce qui est tombé toute la nuit ?",
+      "icon": "waves"
+    },
+    {
+      "id": 75,
+      "story": "Le chien reçoit un gros os de son maître. Il creuse un trou dans le jardin avec ses pattes, met l'os dedans et le recouvre de terre. Où le chien a-t-il caché son os ?",
+      "options": [
+        "Dans la maison",
+        "Dans l'étang",
+        "Dans l'arbre",
+        "Dans la terre"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce que le chien a creusé ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 76,
+      "story": "Le chat poursuit un papillon jaune dans le jardin. Le papillon vole par-dessus la clôture dans le jardin d'à côté. Le chat s'arrête à la clôture et le regarde partir. Où le papillon est-il allé ?",
+      "options": [
+        "Dans la maison",
+        "Par-dessus la clôture",
+        "Sous la table",
+        "Dans l'étang"
+      ],
+      "answerIndex": 1,
+      "hint": "Par-dessus quoi le papillon a-t-il volé ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 77,
+      "story": "Un garçon fait du vélo dans la rue et sonne sa sonnette. Les gens sur le chemin entendent la sonnette et s'écartent. Le garçon passe sans danger et fait signe. Qu'est-ce qui fait s'écarter les gens ?",
+      "options": [
+        "Le vent",
+        "Le chien",
+        "La sonnette du vélo",
+        "La pluie"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce que le garçon a sonné ?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 78,
+      "story": "Une fille lit son livre sous le grand arbre. Le soleil chaud lui donne sommeil, et elle s'endort. Le livre repose sur sa poitrine pendant qu'elle rêve. Où le livre reposait-il pendant qu'elle dormait ?",
+      "options": [
+        "Sur sa poitrine",
+        "Sur l'herbe",
+        "Dans son sac",
+        "Sur une branche"
+      ],
+      "answerIndex": 0,
+      "hint": "Où reposait-il pendant qu'elle dormait ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 79,
+      "story": "Le tuyau du jardinier a un petit trou. L'eau fuit toute la matinée et forme une flaque sur l'herbe. Deux canards qui ont soif viennent boire dans la flaque. Qu'est-ce qui a fait la flaque ?",
+      "options": [
+        "La pluie",
+        "La rivière",
+        "Le bain",
+        "Le tuyau qui fuit"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce qui a un trou ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 80,
+      "story": "Maman fait des tartines pour le petit-déjeuner, mais la tartine devient noire et de la fumée en sort. Maman ouvre la fenêtre en grand. Pourquoi ouvre-t-elle la fenêtre ?",
+      "options": [
+        "Pour laisser entrer le chat",
+        "Pour laisser sortir la fumée",
+        "Pour entendre les oiseaux",
+        "Pour refroidir la soupe"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce qui sort de la tartine brûlée ?",
+      "icon": "celebration"
+    }
+  ]
+}

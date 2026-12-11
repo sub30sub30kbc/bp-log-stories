@@ -1,0 +1,135 @@
+{
+  "language": "fr",
+  "stories": [
+    {
+      "id": 401,
+      "story": "Une fille ramasse une pomme de pin brune dans la forêt. Elle est bien fermée. Elle la rapporte chez elle, et dans la pièce chaude, elle s'ouvre lentement comme une fleur. Qu'est-ce qui s'ouvre dans la pièce chaude ?",
+      "options": [
+        "Une fleur",
+        "Une noix",
+        "Une feuille",
+        "Une pomme de pin"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce qui s'ouvre comme une fleur ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 402,
+      "story": "Un garçon marche dans les bois et voit un champignon rouge à pois blancs sous un arbre. Il se tient sur une fine tige blanche comme un petit parapluie. Il le regarde, mais ne le touche pas. Qu'est-ce que le garçon trouve sous l'arbre ?",
+      "options": [
+        "Une fleur",
+        "Un champignon",
+        "Une pomme",
+        "Une pierre"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce qui se tient comme un petit parapluie ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 403,
+      "story": "Une fille cueille une petite fleur jaune dans l'herbe. Elle la tient sous son menton, et son menton brille de jaune à la lumière. Ses amies rient et se relaient. Quelle fleur jaune brille sous son menton ?",
+      "options": [
+        "Une marguerite",
+        "Un tournesol",
+        "Un bouton d'or",
+        "Une tulipe"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce qui fait briller son menton de jaune ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 404,
+      "story": "La nuit, une fille porte une lanterne le long du chemin sombre du jardin. La lumière chaude brille sur les pierres et les fleurs. Elle voit le chemin jusqu'à la porte et n'a pas peur. Qu'est-ce qui éclaire son chemin dans le noir ?",
+      "options": [
+        "Une lanterne",
+        "Une bougie",
+        "Une torche",
+        "La lune"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'est-ce qui brille sur le chemin sombre ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 405,
+      "story": "Un garçon regarde à travers un long tube le ciel de nuit. La lune paraît grande et proche, et il peut voir les cratères ronds sur son visage. Il regarde longtemps, émerveillé. À travers quoi le garçon regarde-t-il pour voir la lune ?",
+      "options": [
+        "Un télescope",
+        "Un miroir",
+        "Une fenêtre",
+        "Un appareil photo"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'est-ce qui fait paraître la lune grande et proche ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 406,
+      "story": "Une fille tient deux petits tubes devant ses yeux dans le parc. Au loin, un oiseau sur une branche paraît grand et net. Elle voit sa poitrine rouge et son petit bec. Que tient la fille devant ses yeux ?",
+      "options": [
+        "Des lunettes",
+        "Un miroir",
+        "Un appareil photo",
+        "Des jumelles"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce qui fait paraître les choses lointaines proches ?",
+      "icon": "waves"
+    },
+    {
+      "id": 407,
+      "story": "Un garçon tient un verre rond au-dessus d'une feuille verte. À travers le verre, la feuille paraît énorme, et il voit chaque petite ligne dessus. Le verre fait paraître les petites choses grandes. Qu'est-ce qui fait paraître la feuille énorme ?",
+      "options": [
+        "Un miroir",
+        "Une loupe",
+        "Une fenêtre",
+        "Une torche"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce qui fait paraître les petites choses grandes ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 408,
+      "story": "Un garçon souffle dans un petit sifflet dans le parc. Tweet ! Le chien entend le son et revient en courant vite sur l'herbe. Le garçon caresse le chien et lui donne une friandise. Quel son rappelle le chien ?",
+      "options": [
+        "Une cloche",
+        "Un tambour",
+        "Un sifflet",
+        "Une chanson"
+      ],
+      "answerIndex": 2,
+      "hint": "Quel son le garçon souffle-t-il ?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 409,
+      "story": "Une fille joue d'un long tuyau en bois à l'école. Elle bouche les petits trous avec ses doigts et souffle doucement. Une douce mélodie en sort, et ses amis écoutent en silence. De quel instrument la fille joue-t-elle ?",
+      "options": [
+        "Un tambour",
+        "Une flûte",
+        "Un piano",
+        "Une guitare"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce qui a des petits trous pour les doigts ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 410,
+      "story": "Un garçon s'assoit devant un grand piano noir et appuie sur les touches blanches. Des notes claires résonnent, l'une après l'autre, et bientôt il joue un petit air. Sa mère écoute et sourit. De quoi le garçon joue-t-il ?",
+      "options": [
+        "Un piano",
+        "Un tambour",
+        "Une flûte",
+        "Une guitare"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'est-ce qui a des touches blanches et noires ?",
+      "icon": "celebration"
+    }
+  ]
+}

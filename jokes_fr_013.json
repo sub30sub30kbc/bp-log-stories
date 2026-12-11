@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "jokes": [
+    {
+      "id": 121,
+      "joke": "La maîtresse a demandé qui avait cassé la fenêtre. Tout le monde a regardé le ballon. Le ballon n'a rien dit."
+    },
+    {
+      "id": 122,
+      "joke": "Le cartable de mon fils est si lourd qu'il lui faut son propre siège dans le bus."
+    },
+    {
+      "id": 123,
+      "joke": "J'ai emporté mes papiers de travail à la maison. Ils se sont envolés par la fenêtre, et le vent a terminé mon rapport."
+    },
+    {
+      "id": 124,
+      "joke": "L'imprimante du bureau s'est encore bloquée. Nous restons tous autour d'elle comme des médecins autour d'un patient."
+    },
+    {
+      "id": 125,
+      "joke": "Mon collègue apporte son déjeuner dans une petite boîte chaque jour. Un jour, il l'a ouverte, et elle était vide. Il avait mangé son déjeuner en chemin."
+    },
+    {
+      "id": 126,
+      "joke": "Ma fille dit que la cloche de l'école est le son le plus joyeux du monde, parce qu'elle annonce le déjeuner."
+    },
+    {
+      "id": 127,
+      "joke": "J'ai oublié mon stylo à la réunion. J'en ai emprunté un, puis un autre, puis un autre. Maintenant, j'ai trois stylos empruntés."
+    },
+    {
+      "id": 128,
+      "joke": "La maîtresse nous a donné des devoirs un vendredi. Mon fils dit que les devoirs du vendredi sont les plus durs, parce qu'ils attendent tout le week-end."
+    },
+    {
+      "id": 129,
+      "joke": "Ma fille a dessiné notre maison plus grande que son école, parce que la maison est plus importante."
+    },
+    {
+      "id": 130,
+      "joke": "Je suis allé à la poste. La file d'attente était si longue que je me suis fait un nouvel ami, j'ai appris toute sa vie, et nous avons échangé nos numéros de téléphone."
+    }
+  ]
+}

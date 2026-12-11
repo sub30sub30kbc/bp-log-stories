@@ -1,0 +1,135 @@
+{
+  "language": "pt",
+  "stories": [
+    {
+      "id": 281,
+      "story": "Um menino deixa cair uma maçã vermelha e redonda na ladeira. A maçã rola ladeira abaixo, cada vez mais rápido, até parar embaixo junto à cerca. O menino corre atrás dela e a pega. O que a maçã faz na ladeira?",
+      "options": [
+        "Rola ladeira abaixo",
+        "Voa para longe",
+        "Flutua",
+        "Se esconde"
+      ],
+      "answerIndex": 0,
+      "hint": "O que as coisas redondas fazem numa ladeira?",
+      "icon": "celebration"
+    },
+    {
+      "id": 282,
+      "story": "A mamãe planta sementes de cenoura no jardim. Ela as rega todos os dias. As folhas verdes crescem acima da terra, mas as cenouras crescem escondidas embaixo. Quando ela puxa uma, é comprida e laranja. Onde as cenouras crescem?",
+      "options": [
+        "Na árvore",
+        "Debaixo da terra",
+        "No ar",
+        "No telhado"
+      ],
+      "answerIndex": 1,
+      "hint": "O que está escondido embaixo do solo?",
+      "icon": "celebration"
+    },
+    {
+      "id": 283,
+      "story": "Na primavera, o fazendeiro corta a lã grossa de suas ovelhas. A avó lava a lã e tricota um suéter quentinho com ela. O menino usa o suéter no inverno e fica quentinho. De que é feito o suéter?",
+      "options": [
+        "Algodão",
+        "Seda",
+        "Lã",
+        "Palha"
+      ],
+      "answerIndex": 2,
+      "hint": "O que vem da ovelha?",
+      "icon": "celebration"
+    },
+    {
+      "id": 284,
+      "story": "Uma menina colhe margaridas brancas no prado. Ela junta os caules um por um, fazendo uma longa corrente de flores. Ela põe a corrente ao redor do pescoço como um colar. O que a menina faz com as margaridas?",
+      "options": [
+        "Um cacho de uvas",
+        "Uma coroa de folhas",
+        "Uma pulseira",
+        "Uma corrente de margaridas"
+      ],
+      "answerIndex": 3,
+      "hint": "O que ela junta?",
+      "icon": "celebration"
+    },
+    {
+      "id": 285,
+      "story": "Um gato está sentado no tapete e vê algo se mexendo atrás dele. Ele gira e gira, perseguindo aquilo. Ele nunca consegue pegá-lo, porque está sempre atrás dele. O que o gato está perseguindo?",
+      "options": [
+        "O próprio rabo",
+        "Um rato",
+        "Uma bola",
+        "Um pássaro"
+      ],
+      "answerIndex": 0,
+      "hint": "O que está sempre atrás do gato?",
+      "icon": "celebration"
+    },
+    {
+      "id": 286,
+      "story": "Um menino dorme numa barraca no jardim. Está muito escuro dentro da barraca. Ele acende sua lanterna, e uma luz brilhante ilumina as paredes da barraca. Agora ele pode ler seu livro. O que ilumina a barraca?",
+      "options": [
+        "A lua",
+        "Uma lanterna",
+        "Uma vela",
+        "O sol"
+      ],
+      "answerIndex": 1,
+      "hint": "O que ele acendeu?",
+      "icon": "celebration"
+    },
+    {
+      "id": 287,
+      "story": "À noite, uma raposa se aproxima sorrateira do quintal e olha para o galinheiro. O cachorro da fazenda ouve a raposa e late alto. A raposa foge para o campo escuro. As galinhas estão seguras. Quem assusta a raposa?",
+      "options": [
+        "O gato",
+        "O fazendeiro",
+        "O cachorro",
+        "O galo"
+      ],
+      "answerIndex": 2,
+      "hint": "Quem guarda as galinhas à noite?",
+      "icon": "celebration"
+    },
+    {
+      "id": 288,
+      "story": "A mamãe pendura um comedouro de pássaros na árvore. Ela o enche de sementes todas as manhãs. Logo, os passarinhos visitam a árvore todos os dias para comer as sementes. Eles cantam felizes nos galhos. Quem visita o comedouro todos os dias?",
+      "options": [
+        "Os gatos",
+        "Os cachorros",
+        "As abelhas",
+        "Os pássaros"
+      ],
+      "answerIndex": 3,
+      "hint": "Quem come sementes de um comedouro?",
+      "icon": "celebration"
+    },
+    {
+      "id": 289,
+      "story": "Uma menina pendura seu cachecol vermelho no varal. O vento sopra forte e levanta o cachecol do varal. Ele voa pelo ar e cai sobre o arbusto grande do jardim. Onde o cachecol caiu?",
+      "options": [
+        "No arbusto",
+        "Na lagoa",
+        "No telhado",
+        "Na casa"
+      ],
+      "answerIndex": 0,
+      "hint": "O que há ao lado do varal?",
+      "icon": "celebration"
+    },
+    {
+      "id": 290,
+      "story": "Um menino está embaixo da macieira com uma cesta. Ele se estica e sacode um galho baixo. As maçãs caem na grama, e ele enche sua cesta com elas. Como o menino derruba as maçãs?",
+      "options": [
+        "Sobe na árvore",
+        "Sacode o galho",
+        "Espera a chuva",
+        "Colhe uma por uma"
+      ],
+      "answerIndex": 1,
+      "hint": "O que faz as maçãs caírem?",
+      "icon": "celebration"
+    }
+  ]
+}

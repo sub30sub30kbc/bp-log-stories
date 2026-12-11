@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "jokes": [
+    {
+      "id": 1,
+      "joke": "My cat sat on my laptop and typed a long email. I sent it anyway. My boss replied: \"Best report you ever wrote.\""
+    },
+    {
+      "id": 2,
+      "joke": "I told my dog we were going for a walk. He brought me his leash, my shoes, and the neighbour's dog."
+    },
+    {
+      "id": 3,
+      "joke": "My grandmother tried to video-call me. She called the toaster by mistake. The toast was very happy to see her."
+    },
+    {
+      "id": 4,
+      "joke": "I bought a plant to make my home look alive. The plant died. Now my home looks honest."
+    },
+    {
+      "id": 5,
+      "joke": "My rooster crows at 5 AM every day. I asked him why. He said he likes to start the day before the alarm clock does."
+    },
+    {
+      "id": 6,
+      "joke": "I hid chocolate on the top shelf so the children would not find it. Now I cannot reach it either. The chocolate won."
+    },
+    {
+      "id": 7,
+      "joke": "Our parrot learned to say \"hello\". Now he says it to the postman, the cat, and the fridge."
+    },
+    {
+      "id": 8,
+      "joke": "My fish just stares at me all day. I think he is waiting for me to do something interesting. He will wait a long time."
+    },
+    {
+      "id": 9,
+      "joke": "I told my son to clean his room. He moved everything under the bed. He calls it \"cleaning with a roof\"."
+    },
+    {
+      "id": 10,
+      "joke": "The baker's bread was so fresh that the whole street smelled like breakfast. Even the cats came to buy some."
+    }
+  ]
+}

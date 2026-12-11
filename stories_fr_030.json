@@ -1,0 +1,135 @@
+{
+  "language": "fr",
+  "stories": [
+    {
+      "id": 291,
+      "story": "Maman plie le linge propre et le met en une pile bien rangée sur le lit. Le chat saute et se blottit en boule sur les vêtements chauds. Il ronronne doucement et s'endort. Où le chat dort-il ?",
+      "options": [
+        "Dans le jardin",
+        "Sur le toit",
+        "Sur le linge propre",
+        "Sous la table"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce qui est chaud et doux après le lavage ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 292,
+      "story": "La nuit, une fille regarde par la fenêtre le jardin sombre. Elle voit deux petites lumières vertes qui brillent dans le noir. C'est le chat, qui la regarde depuis l'herbe. Qu'est-ce qui brille en vert dans le jardin sombre ?",
+      "options": [
+        "La lune",
+        "La lampe",
+        "Les étoiles",
+        "Les yeux du chat"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce qui brille quand le chat te regarde ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 293,
+      "story": "Au début du printemps, des fleurs jaunes s'ouvrent dans le jardin. Elles poussent à partir de bulbes qui ont dormi dans la terre tout l'hiver. Le jardin est plein de trompettes jaunes. Les enfants en cueillent pour Maman. Quelles fleurs jaunes fleurissent au printemps ?",
+      "options": [
+        "Des jonquilles",
+        "Des roses",
+        "Des tulipes",
+        "Des tournesols"
+      ],
+      "answerIndex": 0,
+      "hint": "Quelles fleurs jaunes arrivent les premières au printemps ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 294,
+      "story": "Maman fait pousser une plante verte dans un pot sur le rebord de la fenêtre de la cuisine. Elle cueille ses feuilles et les met dans le thé. Le thé sent frais et doux. La plante parfume toute la cuisine. Quelle plante Maman fait-elle pousser ?",
+      "options": [
+        "Des roses",
+        "De la menthe",
+        "De la lavande",
+        "De l'herbe"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce qui sent frais dans la cuisine ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 295,
+      "story": "Un garçon promène son chien dans le parc. Le chien voit un écureuil et court après lui. La laisse s'enroule encore et encore autour d'un arbre, et le chien ne peut plus courir. Le garçon démêle la laisse et ils rentrent à la maison. Qu'est-ce qui a empêché le chien de courir ?",
+      "options": [
+        "La clôture",
+        "La pluie",
+        "La laisse enroulée autour de l'arbre",
+        "La porte"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce qui s'est enroulé autour de l'arbre ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 296,
+      "story": "Maman accroche un nouveau tableau au mur. Elle recule pour le regarder. Un côté est plus haut que l'autre. Elle le déplace un peu jusqu'à ce qu'il soit bien. Comment le tableau est-il accroché au début ?",
+      "options": [
+        "Droit",
+        "Trop grand",
+        "À l'envers",
+        "De travers"
+      ],
+      "answerIndex": 3,
+      "hint": "Quel côté est le plus haut ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 297,
+      "story": "La pluie commence à tomber sur la ferme. Les poules de la cour courent vite sous le toit de la grange. Elles restent là, au sec et en sécurité, jusqu'à ce que la pluie s'arrête. Puis elles ressortent. Où vont les poules quand il pleut ?",
+      "options": [
+        "Elles courent sous le toit de la grange",
+        "Elles nagent dans l'étang",
+        "Elles s'envolent",
+        "Elles chantent sous la pluie"
+      ],
+      "answerIndex": 0,
+      "hint": "Où y a-t-il un endroit sec sous la pluie ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 298,
+      "story": "Un petit garçon boit son lait avec une paille. Il souffle dans la paille au lieu de boire. Des bulles montent dans le lait, et le lait déborde du verre. Sa mère rit. Qu'est-ce qui monte dans le lait ?",
+      "options": [
+        "Des glaçons",
+        "Des bulles",
+        "Du sucre",
+        "Des pierres"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce qui sort de la paille ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 299,
+      "story": "Un chien voit un autre chien dans le grand miroir du mur. Il aboie après l'autre chien, et l'autre chien aboie aussi. Il remue la queue, et l'autre chien remue la queue aussi. Qui est l'autre chien dans le miroir ?",
+      "options": [
+        "Un chat",
+        "Un oiseau",
+        "Son propre reflet",
+        "Le facteur"
+      ],
+      "answerIndex": 2,
+      "hint": "Qui est dans le miroir ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 300,
+      "story": "Maman fait une salade de fruits dans un grand bol. Elle y met des pommes, des bananes, des oranges et des raisins. Les enfants mangent d'abord tous les petits raisins ronds, parce qu'ils les préfèrent. Que mangent les enfants en premier ?",
+      "options": [
+        "Les pommes",
+        "Les bananes",
+        "Les oranges",
+        "Les raisins"
+      ],
+      "answerIndex": 3,
+      "hint": "Quel petit fruit rond choisissent-ils en premier ?",
+      "icon": "celebration"
+    }
+  ]
+}

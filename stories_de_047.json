@@ -1,0 +1,135 @@
+{
+  "language": "de",
+  "stories": [
+    {
+      "id": 461,
+      "story": "An Regentagen tropfen nasse Regenschirme auf den Flurboden. Papa stellt einen hohen runden Topf neben die Tür. Jetzt stecken alle ihren nassen Regenschirm in den Topf, und der Boden bleibt trocken. Was hält den Flurboden trocken?",
+      "options": [
+        "Der Schirmständer",
+        "Die Garderobe",
+        "Die Fußmatte",
+        "Das Schuhregal"
+      ],
+      "answerIndex": 0,
+      "hint": "Nasse Regenschirme stehen darin neben der Tür.",
+      "icon": "celebration"
+    },
+    {
+      "id": 462,
+      "story": "Neben der Tür steht eine hohe Stange mit kleinen Haken. Wenn Gäste kommen, hängen sie ihre Mäntel an die Haken. Im Winter ist die Stange voller dicker Mäntel und Hüte. Was hält die Mäntel der Gäste?",
+      "options": [
+        "Der Stuhl",
+        "Die Garderobe",
+        "Das Regal",
+        "Die Tür"
+      ],
+      "answerIndex": 1,
+      "hint": "Sie hat kleine Haken für Mäntel und Hüte.",
+      "icon": "ac_unit"
+    },
+    {
+      "id": 463,
+      "story": "Neben der Tür steht ein niedriger Holzrahmen mit flachen Regalen. Jeden Abend stellt die Familie ihre Schuhe in ordentlichen Paaren auf die Regale. Am Morgen findet jeder seine Schuhe sofort. Was hält die Schuhe in ordentlichen Paaren?",
+      "options": [
+        "Die Kiste",
+        "Der Korb",
+        "Das Schuhregal",
+        "Der Schrank"
+      ],
+      "answerIndex": 2,
+      "hint": "Es hat flache Regale für Schuhe neben der Tür.",
+      "icon": "celebration"
+    },
+    {
+      "id": 464,
+      "story": "Vor der Tür liegt eine raue braune Matte. Wenn Leute aus dem Garten hereinkommen, reiben sie ihre Schuhe an der Matte. Der Schlamm bleibt auf der Matte, und der saubere Boden bleibt sauber. Was fängt den Schlamm von den Schuhen auf?",
+      "options": [
+        "Der Teppich",
+        "Der Teppichboden",
+        "Das Handtuch",
+        "Die Fußmatte"
+      ],
+      "answerIndex": 3,
+      "hint": "Du reibst deine Schuhe daran, bevor du hereinkommst.",
+      "icon": "celebration"
+    },
+    {
+      "id": 465,
+      "story": "Ein Lieferfahrer fährt langsam unsere Straße entlang. Er schaut an jede Tür, aber er findet das richtige Haus nicht. Dann sieht er zwei große schwarze Zahlen an unserer Tür: 24. Er lächelt und bringt uns die Kiste. Was hat ihm gesagt, dass dies das richtige Haus war?",
+      "options": [
+        "Die Hausnummer",
+        "Der Briefkasten",
+        "Die Türklingel",
+        "Das Tor"
+      ],
+      "answerIndex": 0,
+      "hint": "Es sind zwei große schwarze Zahlen an der Tür.",
+      "icon": "celebration"
+    },
+    {
+      "id": 466,
+      "story": "Am Morgen scheint die Sonne direkt durch das Fenster, und es ist zu hell zum Lesen. Mama zieht an einer Schnur, und lange flache Streifen bedecken das Fenster. Das Zimmer ist jetzt kühl und weich. Was hat das Fenster bedeckt?",
+      "options": [
+        "Der Vorhang",
+        "Die Jalousien",
+        "Das Glas",
+        "Die Tür"
+      ],
+      "answerIndex": 1,
+      "hint": "Du ziehst an einer Schnur, und lange flache Streifen schließen sich.",
+      "icon": "bed"
+    },
+    {
+      "id": 467,
+      "story": "An einem heißen Tag ist die Luft im Zimmer still und warm. Papa zieht an einer Schnur an der Decke, und drei lange Flügel beginnen sich zu drehen. Eine kühle Brise weht über alle, und das Zimmer fühlt sich frisch an. Was hat die kühle Brise gemacht?",
+      "options": [
+        "Das Fenster",
+        "Die Lampe",
+        "Der Deckenventilator",
+        "Die Tür"
+      ],
+      "answerIndex": 2,
+      "hint": "Seine drei langen Flügel drehen sich an der Decke.",
+      "icon": "celebration"
+    },
+    {
+      "id": 468,
+      "story": "Im Winter ist das Zimmer morgens kalt. Unter dem Fenster steht eine weiße Metallkiste mit heißem Wasser darin. Sie gibt den ganzen Tag warme Hitze ab, und das Zimmer ist warm. Was wärmt das Zimmer im Winter?",
+      "options": [
+        "Das Feuer",
+        "Die Decke",
+        "Die Lampe",
+        "Der Heizkörper"
+      ],
+      "answerIndex": 3,
+      "hint": "Es ist eine weiße Metallkiste unter dem Fenster.",
+      "icon": "ac_unit"
+    },
+    {
+      "id": 469,
+      "story": "An der Wand hängt eine kleine runde Dose mit Zahlen. Papa dreht einen kleinen Knopf bis 20, und das Haus wird warm. Wenn das Haus warm genug ist, schaltet sich die Heizung von selbst ab. Was sagt der Heizung, wann sie stoppen soll?",
+      "options": [
+        "Das Thermostat",
+        "Die Uhr",
+        "Der Schalter",
+        "Der Wasserhahn"
+      ],
+      "answerIndex": 0,
+      "hint": "Du drehst seinen kleinen Knopf, um die Wärme zu wählen.",
+      "icon": "celebration"
+    },
+    {
+      "id": 470,
+      "story": "An der Küchendecke hängt eine kleine weiße Scheibe. Eines Tages beginnt sie laut zu piepen, immer wieder. Papa wedelt mit einem Handtuch darunter, und das Piepen hört auf. Es war der Rauch vom Toast. Was hat wegen des Rauchs gepiept?",
+      "options": [
+        "Die Uhr",
+        "Der Rauchmelder",
+        "Der Wasserkocher",
+        "Das Telefon"
+      ],
+      "answerIndex": 1,
+      "hint": "Er hängt an der Decke und piept wegen Rauch.",
+      "icon": "celebration"
+    }
+  ]
+}

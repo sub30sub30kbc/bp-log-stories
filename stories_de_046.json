@@ -1,0 +1,135 @@
+{
+  "language": "de",
+  "stories": [
+    {
+      "id": 451,
+      "story": "Papa stellt eine flache runde Pfanne auf den Herd und gibt ein wenig Öl dazu. Er schlägt zwei Eier in die Pfanne, und sie brutzeln und werden weiß. Der Geruch füllt die Küche, und bald ist das Frühstück fertig. Was hat die Eier gekocht?",
+      "options": [
+        "Die Bratpfanne",
+        "Der Topf",
+        "Der Teller",
+        "Der Ofen"
+      ],
+      "answerIndex": 0,
+      "hint": "Sie ist flach und rund, und die Eier brutzeln darin.",
+      "icon": "celebration"
+    },
+    {
+      "id": 452,
+      "story": "Mama rührt die Suppe in einem großen Topf. Sie benutzt einen langen Löffel aus Holz, und er wird in ihrer Hand nicht heiß. Sie kostet die Suppe, gibt ein wenig Salz dazu und rührt wieder. Was rührt die Suppe?",
+      "options": [
+        "Die Gabel",
+        "Der Holzlöffel",
+        "Das Messer",
+        "Die Schöpfkelle"
+      ],
+      "answerIndex": 1,
+      "hint": "Er ist aus Holz und wird nicht heiß.",
+      "icon": "celebration"
+    },
+    {
+      "id": 453,
+      "story": "Ein Mädchen trinkt Tee aus einer kleinen Tasse mit einem kleinen Henkel. Eines Tages sieht sie einen winzigen Riss am Rand der Tasse. Ihre Mutter sagt, die Tasse sei noch gut, aber sie müsse vorsichtig damit sein. Was hat einen winzigen Riss an seinem Rand?",
+      "options": [
+        "Der Teller",
+        "Das Glas",
+        "Die Teetasse",
+        "Die Schüssel"
+      ],
+      "answerIndex": 2,
+      "hint": "Sie ist klein, mit einem kleinen Henkel für Tee.",
+      "icon": "celebration"
+    },
+    {
+      "id": 454,
+      "story": "Ein Junge trägt einen runden flachen Teller zum Tisch. Er rutscht ihm aus der Hand und fällt auf den Boden. Er zerbricht in fünf Stücke, und Mama fegt sie zusammen. Der Junge ist traurig, aber Mama sagt, Unfälle passieren. Was ist in fünf Stücke zerbrochen?",
+      "options": [
+        "Die Tasse",
+        "Die Schüssel",
+        "Das Glas",
+        "Der Teller"
+      ],
+      "answerIndex": 3,
+      "hint": "Er ist rund und flach, und du isst davon.",
+      "icon": "celebration"
+    },
+    {
+      "id": 455,
+      "story": "Mama deckt den Tisch vor dem Mittagessen mit einem großen weißen Tuch. Ein Junge verschüttet seinen roten Saft, und ein roter Fleck bleibt auf dem Tuch. Mama nimmt das Tuch ab und wäscht es, und der Fleck ist weg. Was hatte einen roten Fleck vom Saft?",
+      "options": [
+        "Die Tischdecke",
+        "Die Serviette",
+        "Das Handtuch",
+        "Der Vorhang"
+      ],
+      "answerIndex": 0,
+      "hint": "Sie bedeckt den ganzen Tisch vor dem Mittagessen.",
+      "icon": "celebration"
+    },
+    {
+      "id": 456,
+      "story": "Beim Mittagessen schüttelt Papa einen kleinen Topf über seine Suppe. Winzige schwarze Stückchen fallen in die Suppe, und die Suppe schmeckt warm und würzig. Papa atmet ein und niest laut, und alle lachen. Was hat Papa zum Niesen gebracht?",
+      "options": [
+        "Das Salz",
+        "Der Pfeffer",
+        "Der Zucker",
+        "Die Suppe"
+      ],
+      "answerIndex": 1,
+      "hint": "Winzige schwarze Stückchen bringen dich zum Niesen.",
+      "icon": "celebration"
+    },
+    {
+      "id": 457,
+      "story": "Im Küchenschrank steht eine kleine Schüssel mit weißen Körnern. Ameisen haben die Schüssel gefunden, und jetzt marschieren sie in einer langen Reihe, um die süßen Körner wegzutragen. Mama stellt die Schüssel auf ein hohes Regal. Was tragen die Ameisen weg?",
+      "options": [
+        "Das Salz",
+        "Der Reis",
+        "Der Zucker",
+        "Das Mehl"
+      ],
+      "answerIndex": 2,
+      "hint": "Es ist süß und weiß, und Ameisen lieben es.",
+      "icon": "celebration"
+    },
+    {
+      "id": 458,
+      "story": "Im Schrank steht ein Glas mit goldener Süße. Der Deckel sitzt fest, und Papa kann ihn nicht öffnen. Er hält das Glas unter heißes Wasser, und endlich dreht sich der Deckel. Der Toast schmeckt süß und golden. Was war in dem Glas fest?",
+      "options": [
+        "Die Marmelade",
+        "Die Butter",
+        "Der Sirup",
+        "Der Honig"
+      ],
+      "answerIndex": 3,
+      "hint": "Er ist golden und süß, und Bienen machen ihn.",
+      "icon": "celebration"
+    },
+    {
+      "id": 459,
+      "story": "Mama öffnet ein dickes Buch, um einen Kuchen zu backen. Die Seiten sind klebrig, und zwei Seiten kleben zusammen. Sie zieht sie vorsichtig auseinander und findet das Kuchenrezept mit den Notizen ihrer Großmutter am Rand. Was hat das Kuchenrezept darin?",
+      "options": [
+        "Das Kochbuch",
+        "Das Notizbuch",
+        "Der Brief",
+        "Die Speisekarte"
+      ],
+      "answerIndex": 0,
+      "hint": "Es ist voller Rezepte, mit Notizen am Rand.",
+      "icon": "celebration"
+    },
+    {
+      "id": 460,
+      "story": "Bevor sie backt, bindet Mama ein Tuch um ihre Taille und ihren Hals. Es bedeckt ihr Kleid, damit das Mehl es nicht weiß macht. Nach dem Backen ist das Tuch weiß vom Mehl, aber ihr Kleid ist sauber. Was hat ihr Kleid sauber gehalten?",
+      "options": [
+        "Das Handtuch",
+        "Die Schürze",
+        "Das Hemd",
+        "Die Handschuhe"
+      ],
+      "answerIndex": 1,
+      "hint": "Du bindest es vor dem Kochen um deine Taille.",
+      "icon": "bed"
+    }
+  ]
+}

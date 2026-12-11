@@ -1,0 +1,135 @@
+{
+  "language": "es",
+  "stories": [
+    {
+      "id": 161,
+      "story": "Una pequeña oruga verde come hojas de una col en toda la semana. Una mañana cuelga de una hoja dentro de una cajita. Una semana después, una hermosa mariposa sale volando. ¿En qué se convirtió la oruga?",
+      "options": [
+        "Una abeja",
+        "Un pájaro",
+        "Una mariquita",
+        "Una mariposa"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué sale volando de la cajita?",
+      "icon": "celebration"
+    },
+    {
+      "id": 162,
+      "story": "Un pequeño renacuajo nada en el estanque. Cada día crece un poco. Pronto le salen dos patas, luego cuatro, y pierde la cola. ¿En qué se convierte el renacuajo?",
+      "options": [
+        "Un pez",
+        "Una rana",
+        "Un pato",
+        "Un caracol"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué salta en la orilla del estanque?",
+      "icon": "celebration"
+    },
+    {
+      "id": 163,
+      "story": "Un erizo encuentra comida en el jardín. Se acerca un perro, y el erizo se enrolla en una bola apretada. El perro lo huele y se va. ¿Qué hace el erizo cuando se acerca el perro?",
+      "options": [
+        "Se enrolla en una bola",
+        "Huye corriendo",
+        "Sube a un árbol",
+        "Se aleja nadando"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué forma toma?",
+      "icon": "celebration"
+    },
+    {
+      "id": 164,
+      "story": "Una ardilla recoge bellotas en otoño y las esconde bajo las hojas. En invierno, el suelo está blanco de nieve, pero la ardilla todavía encuentra comida. ¿Dónde escondió la ardilla su comida?",
+      "options": [
+        "En el río",
+        "En el cielo",
+        "Bajo las hojas",
+        "En el tejado"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué cubre el suelo en otoño?",
+      "icon": "celebration"
+    },
+    {
+      "id": 165,
+      "story": "Durante el día, un murciélago cuelga del tejado del viejo granero. Duerme con las alas plegadas, colgado de sus patas. Cuando llega la noche, se despierta y vuela. ¿Cómo duerme el murciélago?",
+      "options": [
+        "De pie",
+        "Tumbado en el suelo",
+        "Nadando en el estanque",
+        "Colgado boca abajo"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Cómo cuelga del tejado?",
+      "icon": "celebration"
+    },
+    {
+      "id": 166,
+      "story": "En otoño, un oso come mucho y engorda. Cuando llega la nieve, duerme en una cueva todo el invierno. En primavera, se despierta con hambre. ¿Cuándo duerme el oso todo el invierno?",
+      "options": [
+        "En verano",
+        "En invierno",
+        "En otoño",
+        "En primavera"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Cuándo hay nieve en la cueva?",
+      "icon": "celebration"
+    },
+    {
+      "id": 167,
+      "story": "Un cisne blanco se desliza por el lago. Su largo cuello se dobla, y come las plantas verdes bajo el agua. Los patitos lo siguen en fila. ¿De qué color es el cisne?",
+      "options": [
+        "Blanco",
+        "Negro",
+        "Marrón",
+        "Gris"
+      ],
+      "answerIndex": 0,
+      "hint": "¿De qué color es la nieve?",
+      "icon": "celebration"
+    },
+    {
+      "id": 168,
+      "story": "En el zoo, un pavo real abre su cola. La cola está llena de plumas brillantes azules y verdes con ojos dorados. Todos los visitantes se detienen a mirar. ¿Qué abre el pavo real?",
+      "options": [
+        "Su pico",
+        "Sus alas",
+        "Su cola",
+        "Su nido"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué está lleno de plumas brillantes?",
+      "icon": "celebration"
+    },
+    {
+      "id": 169,
+      "story": "Un cuervo sediento encuentra una jarra alta con un poco de agua en el fondo. Su pico no alcanza el agua. El cuervo deja caer piedritas en la jarra, y el agua sube. ¿Qué hace subir el agua?",
+      "options": [
+        "La lluvia",
+        "El sol",
+        "El viento",
+        "Las piedritas"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué dejó caer el cuervo?",
+      "icon": "celebration"
+    },
+    {
+      "id": 170,
+      "story": "Un cangrejito camina por la arena mojada. No camina recto como los otros animales. Camina de lado, clic-clac, hacia el mar. ¿Cómo camina el cangrejo?",
+      "options": [
+        "Hacia atrás",
+        "De lado",
+        "En círculos",
+        "Cabeza abajo"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Hacia dónde lo llevan sus patas?",
+      "icon": "celebration"
+    }
+  ]
+}

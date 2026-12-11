@@ -1,0 +1,135 @@
+{
+  "language": "es",
+  "stories": [
+    {
+      "id": 141,
+      "story": "Una niña ofrece una zanahoria en su mano. El caballo come la zanahoria con cuidado de su mano y le roza el hombro con cariño. La niña se ríe de alegría. ¿Qué come el caballo de la mano de la niña?",
+      "options": [
+        "Una manzana",
+        "Una galleta",
+        "Una zanahoria",
+        "Una flor"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué tenía la niña en la mano?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 142,
+      "story": "Un burro lleva dos jarras de agua por el camino polvoriento. Las jarras suenan suave mientras camina, pero el agua se queda dentro sin peligro. Por fin llega al pueblo. ¿Qué lleva el burro?",
+      "options": [
+        "Jarras de agua",
+        "Cestas de pan",
+        "Macetas",
+        "Cajas de juguetes"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué suena mientras camina?",
+      "icon": "celebration"
+    },
+    {
+      "id": 143,
+      "story": "Un niño visita el zoo con su familia. El elefante levanta su trompa larga y se echa agua fresca por el lomo. El niño se ríe y aplaude. ¿Con qué se echa agua el elefante?",
+      "options": [
+        "Con su cola",
+        "Con sus orejas",
+        "Con sus patas",
+        "Con su trompa"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué levanta el agua?",
+      "icon": "celebration"
+    },
+    {
+      "id": 144,
+      "story": "En el zoo, un mono pela un plátano amarillo con sus dedos hábiles. Se come el plátano despacio y los visitantes se ríen y miran. ¿Qué pela el mono?",
+      "options": [
+        "Una naranja",
+        "Un plátano",
+        "Una manzana",
+        "Una zanahoria"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué fruta es amarilla?",
+      "icon": "celebration"
+    },
+    {
+      "id": 145,
+      "story": "Un pingüino camina hasta el hielo del zoo. Se desliza sobre su barriga, rápido y suave. Los visitantes aplauden y el pingüino se desliza otra vez. ¿Cómo se mueve el pingüino sobre el hielo?",
+      "options": [
+        "Vuela",
+        "Corre",
+        "Se desliza sobre su barriga",
+        "Nada"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué hace sobre el hielo?",
+      "icon": "celebration"
+    },
+    {
+      "id": 146,
+      "story": "Un niño visita una granja y alimenta a un corderito con un biberón. El corderito bebe la leche caliente feliz y mueve su colita. ¿Qué bebe el corderito del biberón?",
+      "options": [
+        "Leche",
+        "Agua",
+        "Zumo",
+        "Té"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué hay en el biberón?",
+      "icon": "celebration"
+    },
+    {
+      "id": 147,
+      "story": "Una niña recoge huevos en una cesta del gallinero. Un huevo se siente caliente en su mano. La gallina acaba de ponerlo hace un momento. ¿Por qué está caliente un huevo?",
+      "options": [
+        "El sol lo calentó",
+        "La cesta lo calentó",
+        "La niña lo calentó",
+        "La gallina acaba de ponerlo"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Quién acaba de ponerlo?",
+      "icon": "celebration"
+    },
+    {
+      "id": 148,
+      "story": "Un niño ayuda a su padre a lavar el coche. Lo frota con una esponja y las burbujas de jabón cubren el coche. Después de enjuagarlo, el coche brilla fuerte al sol. ¿Qué hace brillar el coche?",
+      "options": [
+        "La lluvia",
+        "El jabón y el agua",
+        "El polvo",
+        "Las hojas"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Con qué frotó el niño?",
+      "icon": "celebration"
+    },
+    {
+      "id": 149,
+      "story": "El abuelo enseña al niño su viejo reloj de bolsillo. El reloj hace tic-tac suave y las manecillas se mueven despacio. El niño escucha el sonido suave. ¿Qué sonido hace el reloj?",
+      "options": [
+        "Un timbre",
+        "Un ladrido",
+        "Un tic-tac suave",
+        "Un zumbido"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué hacen los relojes?",
+      "icon": "celebration"
+    },
+    {
+      "id": 150,
+      "story": "Un niño dobla un papel y hace un avión de papel. Lo lanza suave y el avión vuela por la habitación. Aterriza suave en la estantería. ¿Qué vuela por la habitación?",
+      "options": [
+        "El avión de papel",
+        "El libro",
+        "La pelota",
+        "El pájaro"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué dobló el niño?",
+      "icon": "celebration"
+    }
+  ]
+}

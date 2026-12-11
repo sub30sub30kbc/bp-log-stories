@@ -1,0 +1,135 @@
+{
+  "language": "en",
+  "stories": [
+    {
+      "id": 361,
+      "story": "Every morning, a boy drops a small coin into his pink piggy bank. He shakes it and hears a happy rattle. After one month, the bank feels heavy in his hand. He smiles, because his savings are growing. What is inside the piggy bank?",
+      "options": [
+        "Toys",
+        "Sweets",
+        "Coins",
+        "Stones"
+      ],
+      "answerIndex": 2,
+      "hint": "What does he drop in every morning?",
+      "icon": "celebration"
+    },
+    {
+      "id": 362,
+      "story": "A girl leaves a glass of water on the garden table on a cold night. In the morning, the water is hard and clear like glass. She taps it with a spoon, and it does not move at all. What happened to the water in the cold night?",
+      "options": [
+        "It froze",
+        "It boiled",
+        "It ran away",
+        "It turned to milk"
+      ],
+      "answerIndex": 0,
+      "hint": "What does the cold night do to water?",
+      "icon": "grass"
+    },
+    {
+      "id": 363,
+      "story": "A girl folds a square of white paper again and again. She cuts little shapes from the edges with her scissors. Then she opens the paper slowly, and a pretty pattern appears. What did the girl make from the paper?",
+      "options": [
+        "A paper boat",
+        "A paper hat",
+        "A paper plane",
+        "A paper snowflake"
+      ],
+      "answerIndex": 3,
+      "hint": "What falls from the sky in winter?",
+      "icon": "ac_unit"
+    },
+    {
+      "id": 364,
+      "story": "A girl picks dark berries from the big bush by the fence. The berries are sweet, and her fingers turn purple as she picks them. She fills her basket and takes them home for a pie. What did the girl pick?",
+      "options": [
+        "Strawberries",
+        "Blackberries",
+        "Cherries",
+        "Grapes"
+      ],
+      "answerIndex": 1,
+      "hint": "What colour are her fingers now?",
+      "icon": "celebration"
+    },
+    {
+      "id": 365,
+      "story": "A boy lifts the doormat by the front door and finds a small silver key under it. He tries the key in the garden shed, and the lock clicks open. Now he can get his ball from the shed. What was hiding under the doormat?",
+      "options": [
+        "A coin",
+        "A key",
+        "A stone",
+        "A leaf"
+      ],
+      "answerIndex": 1,
+      "hint": "What opens the shed?",
+      "icon": "grass"
+    },
+    {
+      "id": 366,
+      "story": "A girl puts her favourite doll into a tiny bed in the corner of her room. She covers the doll with a small pink blanket and sings it a soft song. The doll sleeps all night in its little bed. Who sleeps in the tiny bed?",
+      "options": [
+        "The cat",
+        "Her brother",
+        "The dog",
+        "Her doll"
+      ],
+      "answerIndex": 3,
+      "hint": "Who wears the pink blanket?",
+      "icon": "nights_stay"
+    },
+    {
+      "id": 367,
+      "story": "A boy puts his red toy car at the top of a long ramp in the garden. He lets it go, and the car zooms down the ramp and across the grass. It stops by the fence, and the boy runs to get it. What zooms down the ramp?",
+      "options": [
+        "A toy car",
+        "A ball",
+        "A kite",
+        "A stone"
+      ],
+      "answerIndex": 0,
+      "hint": "What did he put at the top of the ramp?",
+      "icon": "grass"
+    },
+    {
+      "id": 368,
+      "story": "Every night, a boy looks at the moon from his window. One night it is a thin silver smile. A week later, it is big and round and bright. The boy watches it grow bigger each night. What is growing bigger in the sky?",
+      "options": [
+        "The sun",
+        "A star",
+        "The moon",
+        "A cloud"
+      ],
+      "answerIndex": 2,
+      "hint": "What changes shape in the night sky?",
+      "icon": "nights_stay"
+    },
+    {
+      "id": 369,
+      "story": "A boy finds a soft white feather on the garden path. It is light as air, and it floats when he blows on it. He puts the feather in his hat and walks home proudly. What did the boy find on the path?",
+      "options": [
+        "A leaf",
+        "A stone",
+        "A flower",
+        "A feather"
+      ],
+      "answerIndex": 3,
+      "hint": "What is light as air?",
+      "icon": "grass"
+    },
+    {
+      "id": 370,
+      "story": "A girl walks on the beach when the sea goes out. She lifts a flat stone in a little pool of water and finds a tiny crab hiding under it. The crab waves its little claws and scuttles away. What hides under the stone in the pool?",
+      "options": [
+        "A fish",
+        "A tiny crab",
+        "A starfish",
+        "A shell"
+      ],
+      "answerIndex": 1,
+      "hint": "What waves its little claws?",
+      "icon": "waves"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "language": "en",
+  "stories": [
+    {
+      "id": 381,
+      "story": "A girl opens green pods in the garden and finds rows of small round peas inside. The peas pop out one by one into her bowl. She eats one and it tastes sweet and fresh. What pops out of the green pods?",
+      "options": [
+        "Beans",
+        "Peas",
+        "Stones",
+        "Seeds"
+      ],
+      "answerIndex": 1,
+      "hint": "What is small, round and green?",
+      "icon": "grass"
+    },
+    {
+      "id": 382,
+      "story": "Father cooks corn on the cob for supper. The corn is yellow and sweet, and butter melts on it. The boy holds it with both hands and eats it round and round. What does the boy eat with both hands?",
+      "options": [
+        "A carrot",
+        "A sandwich",
+        "An apple",
+        "Corn on the cob"
+      ],
+      "answerIndex": 3,
+      "hint": "What is yellow and sweet?",
+      "icon": "celebration"
+    },
+    {
+      "id": 383,
+      "story": "Every morning, Father makes a hot drink in the kitchen. The steam rises from his cup, and the smell wakes the whole house. He sips it slowly and reads his paper. What hot drink does Father make each morning?",
+      "options": [
+        "Tea",
+        "Milk",
+        "Coffee",
+        "Juice"
+      ],
+      "answerIndex": 2,
+      "hint": "What smells and wakes the house?",
+      "icon": "kitchen"
+    },
+    {
+      "id": 384,
+      "story": "A boy picks fruit from the tree in the garden. The fruit is round and purple and sweet. He eats one, and the juice runs down his chin. His basket is soon full. What fruit does the boy pick?",
+      "options": [
+        "Plums",
+        "Apples",
+        "Oranges",
+        "Pears"
+      ],
+      "answerIndex": 0,
+      "hint": "What fruit is round and purple?",
+      "icon": "grass"
+    },
+    {
+      "id": 385,
+      "story": "A girl picks fruit from the old tree by the wall. The fruit is green and sweet, and it is soft when she squeezes it gently. She puts four in her basket for lunch. What fruit does the girl pick?",
+      "options": [
+        "Apples",
+        "Plums",
+        "Lemons",
+        "Pears"
+      ],
+      "answerIndex": 3,
+      "hint": "What fruit is green and soft?",
+      "icon": "park"
+    },
+    {
+      "id": 386,
+      "story": "Mother peels an onion in the kitchen to make soup. Her eyes begin to water, and soon tears run down her cheeks. She laughs and opens the window. What makes Mother's eyes water?",
+      "options": [
+        "The smoke",
+        "The soap",
+        "An onion",
+        "The pepper"
+      ],
+      "answerIndex": 2,
+      "hint": "What do we put in soup?",
+      "icon": "kitchen"
+    },
+    {
+      "id": 387,
+      "story": "A girl cuts a long green vegetable on the board. Inside, it is pale green and full of water. She eats a slice, and it is cool and fresh. What vegetable does the girl cut?",
+      "options": [
+        "A cucumber",
+        "A carrot",
+        "A potato",
+        "A cabbage"
+      ],
+      "answerIndex": 0,
+      "hint": "What is long, green and cool?",
+      "icon": "celebration"
+    },
+    {
+      "id": 388,
+      "story": "A girl keeps a small guinea pig in a hutch in the garden. When she brings fresh lettuce, the little animal squeaks with joy and nibbles it happily. It has soft brown fur and tiny feet. What squeaks for lettuce?",
+      "options": [
+        "A mouse",
+        "A guinea pig",
+        "A rabbit",
+        "A hamster"
+      ],
+      "answerIndex": 1,
+      "hint": "Who squeaks with joy?",
+      "icon": "grass"
+    },
+    {
+      "id": 389,
+      "story": "A little blue budgie lives in a cage by the window. Every morning, it sings a sweet song, and sometimes it says a clear word: 'Hello!' The whole family smiles when they hear it. What bird says 'Hello!'?",
+      "options": [
+        "A budgie",
+        "A canary",
+        "A robin",
+        "A parrot"
+      ],
+      "answerIndex": 0,
+      "hint": "Who says a clear word?",
+      "icon": "pets"
+    },
+    {
+      "id": 390,
+      "story": "A little brown sparrow hops along the garden path. It is small and quick, and it pecks at the crumbs the girl left on the step. Then it flies up into the tree and sings. What small brown bird hops on the path?",
+      "options": [
+        "A robin",
+        "A sparrow",
+        "A pigeon",
+        "A crow"
+      ],
+      "answerIndex": 1,
+      "hint": "What is small and brown?",
+      "icon": "grass"
+    }
+  ]
+}

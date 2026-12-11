@@ -1,0 +1,135 @@
+{
+  "language": "pt",
+  "stories": [
+    {
+      "id": 321,
+      "story": "Um polvinho nada entre as rochas no fundo do mar. Um peixe grande passa, e o polvo muda de cor para parecer com as rochas cinzentas. O peixe continua nadando sem vê-lo. Como o polvo se esconde?",
+      "options": [
+        "Ele nada rápido",
+        "Ele se esconde numa concha",
+        "Ele salta para fora da água",
+        "Ele muda de cor"
+      ],
+      "answerIndex": 3,
+      "hint": "O que ele faz para parecer com as rochas?",
+      "icon": "celebration"
+    },
+    {
+      "id": 322,
+      "story": "Uma tartaruga marinha grande nada devagar pelo mar quente. À noite, ela rasteja até a praia de areia. Ela cava um buraco na areia e põe seus ovos ali. Onde a tartaruga marinha põe seus ovos?",
+      "options": [
+        "No mar",
+        "Na praia de areia",
+        "Numa rocha",
+        "Num ninho numa árvore"
+      ],
+      "answerIndex": 1,
+      "hint": "Para onde ela rasteja à noite?",
+      "icon": "celebration"
+    },
+    {
+      "id": 323,
+      "story": "À noite, um sapo gordo pula devagar pelo jardim. Ele não come as flores nem as folhas. Ele come as lesminhas que mastigam a alface. O jardineiro fica feliz ao vê-lo. O que o sapo come?",
+      "options": [
+        "As flores",
+        "As folhas",
+        "As lesmas",
+        "As sementes"
+      ],
+      "answerIndex": 2,
+      "hint": "O que mastiga a alface?",
+      "icon": "celebration"
+    },
+    {
+      "id": 324,
+      "story": "No piquenique, uma vespa zumbe sem parar ao redor do pote aberto de geleia. Ela pousa na borda e prova a geleia doce. As crianças a espantam, mas ela volta logo. O que zumbe ao redor do pote de geleia?",
+      "options": [
+        "A vespa",
+        "A abelha",
+        "A borboleta",
+        "A mosca"
+      ],
+      "answerIndex": 0,
+      "hint": "Quem adora geleia doce?",
+      "icon": "celebration"
+    },
+    {
+      "id": 325,
+      "story": "No piquenique, o menino segura um sanduíche na mão. O sanduíche escorrega dos seus dedos e cai na grama. Rápido como um raio, o cachorro corre e o come. Quem come o sanduíche caído?",
+      "options": [
+        "O gato",
+        "O cachorro",
+        "O pássaro",
+        "O coelho"
+      ],
+      "answerIndex": 1,
+      "hint": "Quem corre num instante?",
+      "icon": "celebration"
+    },
+    {
+      "id": 326,
+      "story": "É o aniversário do menino, e a mamãe acende as velas do bolo. O menino as conta: uma, duas, três, quatro, cinco. Ele respira fundo e apaga todas de uma vez. Quantas velas há no bolo?",
+      "options": [
+        "Três",
+        "Quatro",
+        "Cinco",
+        "Seis"
+      ],
+      "answerIndex": 2,
+      "hint": "Conte as velas com o menino.",
+      "icon": "celebration"
+    },
+    {
+      "id": 327,
+      "story": "Uma menina encontra uma caixa grande de papelão no jardim. Ela corta uma portinha e uma janela, e a pinta de rosa com seus lápis de cor. Agora ela brinca dentro dela todos os dias. O que a menina faz com a caixa?",
+      "options": [
+        "Uma casinha",
+        "Um barco",
+        "Um carro",
+        "Um chapéu"
+      ],
+      "answerIndex": 0,
+      "hint": "Dentro do que ela brinca?",
+      "icon": "celebration"
+    },
+    {
+      "id": 328,
+      "story": "Um menino põe seu trenzinho de brinquedo nos trilhos. Ele aperta um botão, e o trem anda sem parar pelos trilhos. Ele solta fumaça e apita ao passar pelas casinhas. O que anda sem parar pelos trilhos?",
+      "options": [
+        "O ônibus",
+        "O trenzinho de brinquedo",
+        "O carro",
+        "O avião"
+      ],
+      "answerIndex": 1,
+      "hint": "O que anda e apita?",
+      "icon": "celebration"
+    },
+    {
+      "id": 329,
+      "story": "Uma menina segura um ioiô na mão e o joga para baixo. O ioiô gira até o fim da sua corda e depois volta a subir. Desce, sobe, desce, sobe, várias vezes. O que sobe e desce numa corda?",
+      "options": [
+        "Uma pipa",
+        "Um balão",
+        "O ioiô",
+        "Um balanço"
+      ],
+      "answerIndex": 2,
+      "hint": "O que gira no fim da sua corda?",
+      "icon": "celebration"
+    },
+    {
+      "id": 330,
+      "story": "Uma menina põe um bambolê grande na cintura e o gira. O bambolê gira sem parar e não cai. Ela ri e gira cada vez mais rápido. O que gira ao redor da cintura dela?",
+      "options": [
+        "Uma corda",
+        "Um cinto",
+        "Um cachecol",
+        "O bambolê"
+      ],
+      "answerIndex": 3,
+      "hint": "O que gira sem parar sem cair?",
+      "icon": "celebration"
+    }
+  ]
+}

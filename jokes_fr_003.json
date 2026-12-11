@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "jokes": [
+    {
+      "id": 21,
+      "joke": "La bibliothécaire m'a dit de me taire. J'ai murmuré : \"Pardon.\" Elle a murmuré en retour : \"C'est mieux. Maintenant, sois encore plus silencieux.\""
+    },
+    {
+      "id": 22,
+      "joke": "J'ai acheté des chaussures neuves pour courir. J'ai couru jusqu'au magasin, j'ai acheté les chaussures et je suis rentré à pied. Les chaussures étaient très rapides."
+    },
+    {
+      "id": 23,
+      "joke": "Mon chat a fait tomber ma tasse de la table. Puis il m'a regardé comme si la tasse avait sauté toute seule."
+    },
+    {
+      "id": 24,
+      "joke": "La vache du fermier a appris à ouvrir le portail. Maintenant, la vache rend visite aux voisins chaque matin pour le petit-déjeuner."
+    },
+    {
+      "id": 25,
+      "joke": "Mon ami a essayé de faire du pain. Le pain est sorti tout plat. Il a dit : \"Il n'est pas plat. C'est une crêpe avec de grands rêves.\""
+    },
+    {
+      "id": 26,
+      "joke": "Mon fils m'a demandé pourquoi la lune suit notre voiture. Je lui ai dit que la lune est simplement curieuse. Maintenant, il lui fait signe chaque soir."
+    },
+    {
+      "id": 27,
+      "joke": "Le canard est entré dans la boulangerie et a demandé du pain. Le boulanger lui a donné du pain. Le canard a payé avec une plume."
+    },
+    {
+      "id": 28,
+      "joke": "J'ai encore perdu mes clés. Je les ai retrouvées dans le réfrigérateur, à côté du lait. Même mes clés veulent un petit-déjeuner."
+    },
+    {
+      "id": 29,
+      "joke": "Ma tante parle à ses plantes chaque jour. Les plantes poussent très vite. Je crois qu'elles ont peur de ses histoires."
+    },
+    {
+      "id": 30,
+      "joke": "Le bus était plein de gens qui allaient au même mariage. Le chauffeur a dit : \"Plus de passagers !\" Tout le monde a ri."
+    }
+  ]
+}

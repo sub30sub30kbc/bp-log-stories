@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "jokes": [
+    {
+      "id": 51,
+      "joke": "The cat sleeps on the warm bread at the bakery. The bread stays warm, and the cat stays happy. Everyone wins."
+    },
+    {
+      "id": 52,
+      "joke": "I tried to take a photo of a rainbow. The rainbow moved away. I think it is shy."
+    },
+    {
+      "id": 53,
+      "joke": "My grandmother knits sweaters for everyone. Last winter she made one for the dog. The dog is warm, but he cannot run in it."
+    },
+    {
+      "id": 54,
+      "joke": "I asked my son to feed the fish. He gave the fish a biscuit. The fish looked at the biscuit, then at my son, then swam away."
+    },
+    {
+      "id": 55,
+      "joke": "The train stopped in the middle of a field. The driver said a cow was standing on the track. The cow looked at the train, the train looked at the cow, and we waited."
+    },
+    {
+      "id": 56,
+      "joke": "I wore two different shoes to work. My colleague noticed after lunch. He said: \"That is a new fashion.\" Now I do it on purpose."
+    },
+    {
+      "id": 57,
+      "joke": "My daughter drew a picture of our family. The dog is bigger than me in the picture. She says the dog is the boss of the house."
+    },
+    {
+      "id": 58,
+      "joke": "I tried to fix the leaking tap. Now the tap still leaks, but the floor is clean. I call it a free floor wash."
+    },
+    {
+      "id": 59,
+      "joke": "The neighbour's cat visits our house every day for lunch. She eats, says nothing, and leaves. She is the quietest guest we have."
+    },
+    {
+      "id": 60,
+      "joke": "I bought a puzzle with one thousand pieces. After one week, I found the first corner. At this speed, I will finish in three years."
+    }
+  ]
+}

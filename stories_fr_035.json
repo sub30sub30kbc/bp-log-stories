@@ -1,0 +1,135 @@
+{
+  "language": "fr",
+  "stories": [
+    {
+      "id": 341,
+      "story": "Un petit réveil est posé sur la table de chevet du garçon. À sept heures du matin, il sonne fort, dring, dring, dring ! Le garçon se réveille, se frotte les yeux et sort du lit. Qu'est-ce qui réveille le garçon ?",
+      "options": [
+        "Le soleil",
+        "Le chien",
+        "Le réveil",
+        "Le coq"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce qui sonne à sept heures ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 342,
+      "story": "Papa lève son appareil photo dans le jardin. « Souriez ! » dit-il. Toute la famille sourit, et papa prend une photo de tout le monde. La photo montre tout le monde en train de rire. Avec quoi papa prend-il la photo ?",
+      "options": [
+        "Le miroir",
+        "La télévision",
+        "La radio",
+        "L'appareil photo"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce que papa lève ?",
+      "icon": "train"
+    },
+    {
+      "id": 343,
+      "story": "Un garçon monte les escaliers jusqu'à sa chambre. Il compte en montant : un, deux, trois, jusqu'à douze. En haut, il ouvre la porte de sa chambre. Combien de marches le garçon compte-t-il ?",
+      "options": [
+        "Douze marches",
+        "Dix marches",
+        "Huit marches",
+        "Cinq marches"
+      ],
+      "answerIndex": 0,
+      "hint": "Compte les marches avec lui.",
+      "icon": "celebration"
+    },
+    {
+      "id": 344,
+      "story": "Un vieil homme s'assoit sur un banc du parc avec un sac de miettes. Les pigeons descendent en voletant et picorent les miettes sur le sol. Ils roucoulent doucement et marchent autour de ses pieds. Qui picore les miettes dans le parc ?",
+      "options": [
+        "Les canards",
+        "Les pigeons",
+        "Les poules",
+        "Les corbeaux"
+      ],
+      "answerIndex": 1,
+      "hint": "Qui descend du ciel en voletant ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 345,
+      "story": "Par une froide soirée, la fumée s'élève en spirale de la cheminée de la petite maison. À l'intérieur, un feu chaud brûle dans la cheminée, et la famille est assise autour. La maison est chaude et douillette. D'où vient la fumée ?",
+      "options": [
+        "La fenêtre",
+        "La porte",
+        "La cheminée",
+        "Le toit"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce qui s'élève haut sur le toit ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 346,
+      "story": "Une fille remplit une longue boîte sur son rebord de fenêtre avec de la terre. Elle y plante des petites fleurs et les arrose tous les jours. Bientôt, les fleurs fleurissent en couleurs vives près de la fenêtre. Où la fille cultive-t-elle ses fleurs ?",
+      "options": [
+        "Dans le jardin",
+        "Dans le parc",
+        "Dans un pot",
+        "Dans la jardinière"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce qui est sur son rebord de fenêtre ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 347,
+      "story": "Un lapin blanc vit dans un petit clapier dans le jardin. Le matin, la fille ouvre le clapier et donne au lapin une carotte fraîche. Le lapin la grignote joyeusement avec ses petites dents. Que donne la fille au lapin ?",
+      "options": [
+        "Une carotte",
+        "Une pomme",
+        "Un biscuit",
+        "Une fleur"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'est-ce qui est long et orange ?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 348,
+      "story": "Le matin, un petit canari jaune chante doucement dans sa cage près de la fenêtre. Son chant réveille toute la maison, et tout le monde sourit. Le canari chante encore et encore. Qui chante près de la fenêtre le matin ?",
+      "options": [
+        "Le perroquet",
+        "Le canari",
+        "Le corbeau",
+        "Le hibou"
+      ],
+      "answerIndex": 1,
+      "hint": "Quel petit oiseau jaune chante ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 349,
+      "story": "La chatte veut sortir, alors elle pousse avec son nez la petite porte dans la porte de derrière. La petite porte s'ouvre, et la chatte se glisse dans le jardin. Qu'est-ce que la chatte pousse pour ouvrir ?",
+      "options": [
+        "La fenêtre",
+        "Le portail",
+        "La chatière",
+        "La clôture"
+      ],
+      "answerIndex": 2,
+      "hint": "Quelle petite porte y a-t-il dans la porte de derrière ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 350,
+      "story": "Le facteur glisse les lettres par la petite fente de la porte d'entrée. Les lettres tombent sur le paillasson avec un petit bruit doux. Le chien entend le bruit et aboie fort. Par quoi les lettres tombent-elles ?",
+      "options": [
+        "La fenêtre",
+        "La cheminée",
+        "Le portail",
+        "La boîte aux lettres"
+      ],
+      "answerIndex": 3,
+      "hint": "Quelle petite fente y a-t-il dans la porte d'entrée ?",
+      "icon": "celebration"
+    }
+  ]
+}

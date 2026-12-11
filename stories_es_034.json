@@ -1,0 +1,135 @@
+{
+  "language": "es",
+  "stories": [
+    {
+      "id": 331,
+      "story": "Después de que cae la nieve, una niña se tumba de espaldas en la nieve blanda y blanca. Mueve los brazos arriba y abajo como alas. Cuando se levanta, un ángel de nieve queda en la nieve. ¿Qué hace la niña en la nieve?",
+      "options": [
+        "Un ángel de nieve",
+        "Un muñeco de nieve",
+        "Una bola de nieve",
+        "Una casa de nieve"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué forma deja detrás?",
+      "icon": "celebration"
+    },
+    {
+      "id": 332,
+      "story": "Un niño arrastra su trineo hasta lo alto de la colina nevada. Se sienta en él y se empuja. El trineo baja por la colina, rápido y suave, y el niño se ríe todo el camino. ¿Qué baja por la colina nevada?",
+      "options": [
+        "La bicicleta",
+        "El trineo",
+        "El carro",
+        "El barco"
+      ],
+      "answerIndex": 1,
+      "hint": "¿En qué se sienta el niño?",
+      "icon": "celebration"
+    },
+    {
+      "id": 333,
+      "story": "Un niño pone sus monedas en el bolsillo del abrigo. Mientras camina a la escuela, las monedas se caen una a una sobre el camino. En casa, mamá encuentra un agujerito en el bolsillo. ¿Qué hizo que se cayeran las monedas?",
+      "options": [
+        "El viento",
+        "La lluvia",
+        "El agujero del bolsillo",
+        "El perro"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué encontró mamá en el bolsillo?",
+      "icon": "celebration"
+    },
+    {
+      "id": 334,
+      "story": "Un niño coge naranjas maduras del árbol y las exprime en un exprimidor. El jugo dulce corre hasta un vaso. Lo bebe en el desayuno y sonríe. ¿Qué hace el niño con las naranjas?",
+      "options": [
+        "Leche",
+        "Té",
+        "Sopa",
+        "Zumo de naranja natural"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué hay dulce en el vaso?",
+      "icon": "celebration"
+    },
+    {
+      "id": 335,
+      "story": "El granjero ata una cuerda a un cubo y lo baja al pozo profundo. El cubo se llena de agua fría y clara. Tira de la cuerda, y el cubo sube lleno. ¿De dónde saca el granjero el agua?",
+      "options": [
+        "Del pozo",
+        "Del río",
+        "Del grifo",
+        "Del estanque"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué hay profundo en la tierra?",
+      "icon": "celebration"
+    },
+    {
+      "id": 336,
+      "story": "En el taller del herrero, el fuego arde fuerte y caliente. El herrero saca el hierro brillante del fuego y lo golpea con el martillo sobre el yunque. Saltan chispas brillantes en todas direcciones. ¿Quién golpea el hierro caliente?",
+      "options": [
+        "El granjero",
+        "El herrero",
+        "El panadero",
+        "El sastre"
+      ],
+      "answerIndex": 1,
+      "hint": "¿De quién es el taller?",
+      "icon": "celebration"
+    },
+    {
+      "id": 337,
+      "story": "Un camión de bomberos rojo corre por la calle con la sirena sonando. Los niños se detienen y le saludan con la mano mientras pasa a toda velocidad. Los bomberos les devuelven el saludo desde el camión. ¿Qué pasa corriendo con la sirena sonando?",
+      "options": [
+        "El autobús",
+        "El coche",
+        "El camión de bomberos",
+        "El tren"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué es rojo y tiene sirena?",
+      "icon": "celebration"
+    },
+    {
+      "id": 338,
+      "story": "Un niño pequeño está al borde de la calle con mucho tráfico. No sabe cómo cruzar. El policía le toma la mano y camina con él hasta el otro lado. ¿Quién ayuda al niño a cruzar la calle?",
+      "options": [
+        "El cartero",
+        "El granjero",
+        "El maestro",
+        "El policía"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Quién le toma la mano?",
+      "icon": "celebration"
+    },
+    {
+      "id": 339,
+      "story": "Un niño mira al cielo azul y ve un avión volando alto. Detrás del avión, una larga línea blanca se extiende por el cielo. El niño la mira hasta que desaparece. ¿Qué deja el avión en el cielo?",
+      "options": [
+        "Una estela blanca",
+        "Una nube negra",
+        "Un arcoíris",
+        "Una cinta roja"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué se extiende por el cielo?",
+      "icon": "celebration"
+    },
+    {
+      "id": 340,
+      "story": "Temprano por la mañana, un gran globo aerostático se eleva sobre los campos verdes. Sus colores brillantes brillan al sol. Las personas de la cesta saludan a los granjeros de abajo. ¿Qué flota sobre los campos?",
+      "options": [
+        "Una cometa",
+        "El globo aerostático",
+        "Un avión",
+        "Una nube"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué tiene una cesta debajo?",
+      "icon": "celebration"
+    }
+  ]
+}

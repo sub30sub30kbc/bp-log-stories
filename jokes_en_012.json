@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "jokes": [
+    {
+      "id": 111,
+      "joke": "I planted carrots in the garden. They grew in strange shapes. One looks like a dancing man. We keep him as the star of the garden."
+    },
+    {
+      "id": 112,
+      "joke": "The apples fell from our tree. We made apple pie, apple juice, and apple jam. The tree gave us a full menu."
+    },
+    {
+      "id": 113,
+      "joke": "My roses have thorns. I wear gloves, but the roses still win sometimes."
+    },
+    {
+      "id": 114,
+      "joke": "The bees visit my flowers every morning. I think they have a schedule, and my garden is their first stop."
+    },
+    {
+      "id": 115,
+      "joke": "I planted mint in the garden. Now mint grows everywhere. The garden smells nice, and the mint owns the garden."
+    },
+    {
+      "id": 116,
+      "joke": "Our pumpkin grew so big that I could not carry it. We rolled it home like a wheel."
+    },
+    {
+      "id": 117,
+      "joke": "My son planted a seed and waters it every day. Every morning he asks it: \"Are you a tree yet?\""
+    },
+    {
+      "id": 118,
+      "joke": "The rain filled my watering can. Nature watered the garden for me, and I took the credit."
+    },
+    {
+      "id": 119,
+      "joke": "We planted flowers for the butterflies. The butterflies came, and now my garden is a butterfly hotel."
+    },
+    {
+      "id": 120,
+      "joke": "I made a scarecrow for the garden. The birds sit on his shoulders and use him as a bus stop."
+    }
+  ]
+}

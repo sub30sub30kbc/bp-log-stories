@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "jokes": [
+    {
+      "id": 31,
+      "joke": "Mon voisin chante sous la douche tous les matins. Hier, il a chanté dans le jardin par erreur. Les fleurs avaient l'air très étonnées."
+    },
+    {
+      "id": 32,
+      "joke": "J'ai suivi la recette exactement. Le riz est quand même devenu dur comme des petites pierres. J'ai appelé le plat \"soupe de montagne\" et tout le monde l'a mangé."
+    },
+    {
+      "id": 33,
+      "joke": "Mon chien a appris à ouvrir le réfrigérateur. Maintenant, il m'apporte quelque chose à manger quand j'ai l'air triste. C'est un meilleur ami que la plupart des gens."
+    },
+    {
+      "id": 34,
+      "joke": "La maîtresse a demandé à ma fille ce qu'elle veut devenir quand elle sera grande. Elle a dit : \"Un chat, parce que les chats dorment toute la journée et tout le monde les aime.\""
+    },
+    {
+      "id": 35,
+      "joke": "J'ai planté un tournesol dans le jardin. Il a poussé si haut qu'il peut voir dans le jardin du voisin. Maintenant, le tournesol connaît tous les potins."
+    },
+    {
+      "id": 36,
+      "joke": "Mon parapluie s'est cassé sous la pluie. J'ai utilisé un journal à la place. Les nouvelles du jour étaient très mouillées."
+    },
+    {
+      "id": 37,
+      "joke": "J'ai acheté un nouveau réveil. Il sonne si fort que même les voisins se réveillent à l'heure maintenant."
+    },
+    {
+      "id": 38,
+      "joke": "Ma chatte regarde la télévision avec moi tous les soirs. Elle n'aime que les émissions sur les oiseaux. Elle change de chaîne avec sa patte."
+    },
+    {
+      "id": 39,
+      "joke": "Le bonhomme de neige de notre jardin a fondu au soleil. Il a laissé une carotte et un mot qui disait : \"À l'hiver prochain.\""
+    },
+    {
+      "id": 40,
+      "joke": "Mon petit frère a caché mon téléphone et a appelé cela une chasse au trésor. Je cherche encore le trésor."
+    }
+  ]
+}

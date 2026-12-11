@@ -1,0 +1,135 @@
+{
+  "language": "en",
+  "stories": [
+    {
+      "id": 141,
+      "story": "A girl holds out a carrot in her hand. The horse eats the carrot gently from her hand and nuzzles her shoulder softly. The girl laughs with joy. What does the horse eat from the girl's hand?",
+      "options": [
+        "An apple",
+        "A biscuit",
+        "A carrot",
+        "A flower"
+      ],
+      "answerIndex": 2,
+      "hint": "What did the girl hold?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 142,
+      "story": "A donkey carries two water jars along the dusty road. The jars clink softly as he walks, but the water stays safely inside. He reaches the village at last. What does the donkey carry?",
+      "options": [
+        "Water jars",
+        "Bread baskets",
+        "Flower pots",
+        "Toy boxes"
+      ],
+      "answerIndex": 0,
+      "hint": "What clinks as he walks?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 143,
+      "story": "A boy visits the zoo with his family. The elephant lifts its long trunk and sprays cool water over its back. The boy laughs and claps his hands. What does the elephant spray water with?",
+      "options": [
+        "Its tail",
+        "Its ears",
+        "Its feet",
+        "Its trunk"
+      ],
+      "answerIndex": 3,
+      "hint": "What lifts the water?",
+      "icon": "celebration"
+    },
+    {
+      "id": 144,
+      "story": "At the zoo, a monkey peels a yellow banana with his clever fingers. He eats the banana slowly, and the visitors laugh and watch. What does the monkey peel?",
+      "options": [
+        "An orange",
+        "A banana",
+        "An apple",
+        "A carrot"
+      ],
+      "answerIndex": 1,
+      "hint": "What is the yellow fruit?",
+      "icon": "key"
+    },
+    {
+      "id": 145,
+      "story": "A penguin waddles to the ice at the zoo. He slides along on his belly, fast and smooth. The visitors clap, and the penguin slides again. How does the penguin move on the ice?",
+      "options": [
+        "It flies",
+        "It runs",
+        "It slides on its belly",
+        "It swims"
+      ],
+      "answerIndex": 2,
+      "hint": "What does it do on the ice?",
+      "icon": "celebration"
+    },
+    {
+      "id": 146,
+      "story": "A child visits a farm and feeds a baby lamb with a bottle. The lamb drinks the warm milk happily and wags its little tail. What does the lamb drink from the bottle?",
+      "options": [
+        "Milk",
+        "Water",
+        "Juice",
+        "Tea"
+      ],
+      "answerIndex": 0,
+      "hint": "What is in the bottle?",
+      "icon": "local_drink"
+    },
+    {
+      "id": 147,
+      "story": "A girl collects eggs in a basket from the hen house. One egg feels warm in her hand. The hen has just laid it a moment ago. Why is one egg warm?",
+      "options": [
+        "The sun warmed it",
+        "The basket warmed it",
+        "The girl warmed it",
+        "The hen just laid it"
+      ],
+      "answerIndex": 3,
+      "hint": "Who just laid it?",
+      "icon": "celebration"
+    },
+    {
+      "id": 148,
+      "story": "A boy helps his father wash the car. He rubs it with a sponge, and soap bubbles cover the car. After a rinse, the car shines brightly in the sun. What makes the car shine?",
+      "options": [
+        "The rain",
+        "The soap and water",
+        "The dust",
+        "The leaves"
+      ],
+      "answerIndex": 1,
+      "hint": "What did the boy rub with?",
+      "icon": "wb_sunny"
+    },
+    {
+      "id": 149,
+      "story": "Grandfather shows the boy his old pocket watch. The watch ticks softly, and the little hands move slowly around the face. The boy listens to the gentle sound. What sound does the watch make?",
+      "options": [
+        "A ring",
+        "A bark",
+        "A soft tick",
+        "A buzz"
+      ],
+      "answerIndex": 2,
+      "hint": "What do watches do?",
+      "icon": "celebration"
+    },
+    {
+      "id": 150,
+      "story": "A boy folds a piece of paper into a paper plane. He throws it gently, and the plane flies across the room. It lands softly on the bookshelf. What flies across the room?",
+      "options": [
+        "The paper plane",
+        "The book",
+        "The ball",
+        "The bird"
+      ],
+      "answerIndex": 0,
+      "hint": "What did the boy fold?",
+      "icon": "menu_book"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "language": "de",
+  "stories": [
+    {
+      "id": 121,
+      "story": "Auf dem Markt legt der Verkäufer Orangen auf seine Waage. Die Waage kippt unter ihrem Gewicht nach unten. Er legt eine Orange dazu, und die Waage ist im Gleichgewicht. Was wiegt der Verkäufer?",
+      "options": [
+        "Äpfel",
+        "Brot",
+        "Orangen",
+        "Blumen"
+      ],
+      "answerIndex": 2,
+      "hint": "Was liegt auf der Waage?",
+      "icon": "celebration"
+    },
+    {
+      "id": 122,
+      "story": "Der Bäcker verkauft sein letztes Brot an einen lächelnden Kunden. Der Laden ist jetzt leer. Er sagt, kommen Sie morgen wieder für frisches Brot. Was hat der Bäcker verkauft?",
+      "options": [
+        "Das letzte Brot",
+        "Einen Kuchen",
+        "Eine Torte",
+        "Ein Brötchen"
+      ],
+      "answerIndex": 0,
+      "hint": "Was war das Letzte im Laden?",
+      "icon": "celebration"
+    },
+    {
+      "id": 123,
+      "story": "Die Floristin gießt morgens ihre Tulpen. Die Sonne scheint warm auf sie, und die Tulpen öffnen sich weit mit leuchtenden Farben. Alle bleiben stehen, um sie anzusehen. Was öffnet die Tulpen?",
+      "options": [
+        "Der Regen",
+        "Der Schnee",
+        "Der Wind",
+        "Der Sonnenschein"
+      ],
+      "answerIndex": 3,
+      "hint": "Was scheint auf sie?",
+      "icon": "celebration"
+    },
+    {
+      "id": 124,
+      "story": "Die Bibliothekarin stempelt das Buch des Jungen mit einem Datum. Der Junge nimmt das Buch mit nach Hause, um es zu lesen. Er muss es in einer Woche in die Bibliothek zurückbringen. Wann muss der Junge das Buch zurückbringen?",
+      "options": [
+        "Morgen",
+        "In einer Woche",
+        "In einem Monat",
+        "In einem Jahr"
+      ],
+      "answerIndex": 1,
+      "hint": "Was hat die Bibliothekarin gesagt?",
+      "icon": "celebration"
+    },
+    {
+      "id": 125,
+      "story": "Der Bus hält an der Ecke. Der Fahrer öffnet die Tür, und die Kinder steigen eines nach dem anderen ein. Sie setzen sich, und der Bus fährt sie zur Schule. Wie steigen die Kinder in den Bus?",
+      "options": [
+        "Durch das Fenster",
+        "Durch das Dach",
+        "Durch die offene Tür",
+        "Durch das Heck"
+      ],
+      "answerIndex": 2,
+      "hint": "Was hat der Fahrer geöffnet?",
+      "icon": "celebration"
+    },
+    {
+      "id": 126,
+      "story": "Der Schaffner geht durch den Zug und locht jede Fahrkarte. Ein kleines rundes Loch erscheint in jeder Fahrkarte. Der Fahrgast steckt die Fahrkarte in seine Tasche. Was erscheint in der Fahrkarte?",
+      "options": [
+        "Ein kleines Loch",
+        "Ein Bild",
+        "Ein Name",
+        "Eine Münze"
+      ],
+      "answerIndex": 0,
+      "hint": "Was macht ein Locher?",
+      "icon": "celebration"
+    },
+    {
+      "id": 127,
+      "story": "Der Segler hisst das weiße Segel an seinem Boot. Der Wind füllt das Segel, und das Boot fährt sanft über den See. Der Segler lächelt dem blauen Wasser zu. Was bewegt das Boot?",
+      "options": [
+        "Der Regen",
+        "Die Sonne",
+        "Der Fisch",
+        "Der Wind"
+      ],
+      "answerIndex": 3,
+      "hint": "Was füllt das Segel?",
+      "icon": "celebration"
+    },
+    {
+      "id": 128,
+      "story": "Der Gärtner gräbt Kartoffeln aus der Erde. Er findet eine große Kartoffel in Herzform. Er zeigt sie den Kindern, und alle lachen. Welche Form hat die große Kartoffel?",
+      "options": [
+        "Ein Stern",
+        "Ein Herz",
+        "Ein Kreis",
+        "Ein Quadrat"
+      ],
+      "answerIndex": 1,
+      "hint": "Welche Form hat der Gärtner gefunden?",
+      "icon": "celebration"
+    },
+    {
+      "id": 129,
+      "story": "Die Köchin schält Kartoffeln für die Suppe. Die Schalen fallen in den Mülleimer, und die sauberen Kartoffeln kommen in den Topf. Bald riecht die Suppe wunderbar. Wohin kommen die Kartoffelschalen?",
+      "options": [
+        "In den Topf",
+        "In den Garten",
+        "In den Mülleimer",
+        "In den Kühlschrank"
+      ],
+      "answerIndex": 2,
+      "hint": "Was ist für den Müll?",
+      "icon": "celebration"
+    },
+    {
+      "id": 130,
+      "story": "Ein Mädchen isst an einem heißen Tag ein Eis. Das Eis schmilzt schnell und tropft auf ihre Hand. Sie leckt es schnell ab und lacht. Was schmilzt in der heißen Sonne?",
+      "options": [
+        "Das Eis",
+        "Der Kuchen",
+        "Das Brot",
+        "Der Apfel"
+      ],
+      "answerIndex": 0,
+      "hint": "Was tropft auf ihre Hand?",
+      "icon": "celebration"
+    }
+  ]
+}

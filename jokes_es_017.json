@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "jokes": [
+    {
+      "id": 161,
+      "joke": "Me senté en la silla del dentista. Se movía hacia arriba, hacia abajo y hacia los lados. Me sentí como si estuviera en una atracción de la feria, pero sin la diversión."
+    },
+    {
+      "id": 162,
+      "joke": "Mi peluquera habla tanto que mi corte de pelo dura dos horas. Mi pelo vuelve a crecer antes de que termine."
+    },
+    {
+      "id": 163,
+      "joke": "El cartero trajo un paquete tan grande que no cabía por la puerta. Lo dejó fuera, y ahora el paquete vigila la casa."
+    },
+    {
+      "id": 164,
+      "joke": "Los pingüinos del zoológico caminan en fila, uno detrás de otro. Parece que van a la escuela y que nadie quiere llegar tarde."
+    },
+    {
+      "id": 165,
+      "joke": "Devolví un libro de la biblioteca con cinco años de retraso. La bibliotecaria dijo: \"Gracias. Pensábamos que el libro se había mudado.\""
+    },
+    {
+      "id": 166,
+      "joke": "Me quedé mucho tiempo mirando un cuadro. El guardia me preguntó si me gustaba. Le dije: \"Estoy esperando a que el hombre del cuadro termine de almorzar.\""
+    },
+    {
+      "id": 167,
+      "joke": "Corrí hacia el tren y llegué al andén justo cuando se cerraron las puertas. El tren me saludó con sus luces y se fue sin mí."
+    },
+    {
+      "id": 168,
+      "joke": "Fui a pescar y no pesqué nada en todo el día. De camino a casa, compré pescado en el mercado. Mi familia cree que soy un gran pescador."
+    },
+    {
+      "id": 169,
+      "joke": "El pastel de cumpleaños de mi abuela tenía tantas velas que necesitamos un segundo pastel solo para ponerlas todas."
+    },
+    {
+      "id": 170,
+      "joke": "En la boda, mi tío bailó tanto que sus zapatos se rindieron primero. Terminó el baile en calcetines."
+    }
+  ]
+}

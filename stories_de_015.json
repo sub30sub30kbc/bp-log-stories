@@ -1,0 +1,135 @@
+{
+  "language": "de",
+  "stories": [
+    {
+      "id": 141,
+      "story": "Ein Mädchen hält eine Karotte in ihrer Hand hin. Das Pferd frisst die Karotte vorsichtig aus ihrer Hand und stupst sanft ihre Schulter an. Das Mädchen lacht vor Freude. Was frisst das Pferd aus der Hand des Mädchens?",
+      "options": [
+        "Einen Apfel",
+        "Einen Keks",
+        "Eine Karotte",
+        "Eine Blume"
+      ],
+      "answerIndex": 2,
+      "hint": "Was hielt das Mädchen in der Hand?",
+      "icon": "celebration"
+    },
+    {
+      "id": 142,
+      "story": "Ein Esel trägt zwei Wasserkrüge die staubige Straße entlang. Die Krüge klirren leise, während er geht, aber das Wasser bleibt sicher drinnen. Endlich erreicht er das Dorf. Was trägt der Esel?",
+      "options": [
+        "Wasserkrüge",
+        "Brotkörbe",
+        "Blumentöpfe",
+        "Spielzeugkisten"
+      ],
+      "answerIndex": 0,
+      "hint": "Was klirrt, während er geht?",
+      "icon": "celebration"
+    },
+    {
+      "id": 143,
+      "story": "Ein Junge besucht mit seiner Familie den Zoo. Der Elefant hebt seinen langen Rüssel und spritzt kühles Wasser über seinen Rücken. Der Junge lacht und klatscht in die Hände. Womit spritzt der Elefant Wasser?",
+      "options": [
+        "Mit seinem Schwanz",
+        "Mit seinen Ohren",
+        "Mit seinen Füßen",
+        "Mit seinem Rüssel"
+      ],
+      "answerIndex": 3,
+      "hint": "Was hebt das Wasser?",
+      "icon": "celebration"
+    },
+    {
+      "id": 144,
+      "story": "Im Zoo schält ein Affe mit seinen geschickten Fingern eine gelbe Banane. Er isst die Banane langsam, und die Besucher lachen und schauen zu. Was schält der Affe?",
+      "options": [
+        "Eine Orange",
+        "Eine Banane",
+        "Einen Apfel",
+        "Eine Karotte"
+      ],
+      "answerIndex": 1,
+      "hint": "Welche Frucht ist gelb?",
+      "icon": "celebration"
+    },
+    {
+      "id": 145,
+      "story": "Ein Pinguin watschelt im Zoo zum Eis. Er rutscht schnell und sanft auf seinem Bauch entlang. Die Besucher klatschen, und der Pinguin rutscht wieder. Wie bewegt sich der Pinguin auf dem Eis?",
+      "options": [
+        "Er fliegt",
+        "Er rennt",
+        "Er rutscht auf seinem Bauch",
+        "Er schwimmt"
+      ],
+      "answerIndex": 2,
+      "hint": "Was macht er auf dem Eis?",
+      "icon": "celebration"
+    },
+    {
+      "id": 146,
+      "story": "Ein Kind besucht einen Bauernhof und füttert ein Baby-Lamm mit einer Flasche. Das Lamm trinkt die warme Milch fröhlich und wedelt mit seinem kleinen Schwanz. Was trinkt das Lamm aus der Flasche?",
+      "options": [
+        "Milch",
+        "Wasser",
+        "Saft",
+        "Tee"
+      ],
+      "answerIndex": 0,
+      "hint": "Was ist in der Flasche?",
+      "icon": "celebration"
+    },
+    {
+      "id": 147,
+      "story": "Ein Mädchen sammelt Eier in einem Korb aus dem Hühnerstall. Ein Ei fühlt sich warm in ihrer Hand an. Die Henne hat es gerade eben gelegt. Warum ist ein Ei warm?",
+      "options": [
+        "Die Sonne hat es gewärmt",
+        "Der Korb hat es gewärmt",
+        "Das Mädchen hat es gewärmt",
+        "Die Henne hat es gerade gelegt"
+      ],
+      "answerIndex": 3,
+      "hint": "Wer hat es gerade gelegt?",
+      "icon": "celebration"
+    },
+    {
+      "id": 148,
+      "story": "Ein Junge hilft seinem Vater, das Auto zu waschen. Er reibt es mit einem Schwamm, und Seifenblasen bedecken das Auto. Nach dem Abspülen glänzt das Auto hell in der Sonne. Was lässt das Auto glänzen?",
+      "options": [
+        "Der Regen",
+        "Die Seife und das Wasser",
+        "Der Staub",
+        "Die Blätter"
+      ],
+      "answerIndex": 1,
+      "hint": "Womit hat der Junge gerieben?",
+      "icon": "bed"
+    },
+    {
+      "id": 149,
+      "story": "Der Großvater zeigt dem Jungen seine alte Taschenuhr. Die Uhr tickt leise, und die kleinen Zeiger bewegen sich langsam. Der Junge hört dem sanften Klang zu. Welchen Klang macht die Uhr?",
+      "options": [
+        "Ein Klingeln",
+        "Ein Bellen",
+        "Ein leises Ticken",
+        "Ein Summen"
+      ],
+      "answerIndex": 2,
+      "hint": "Was machen Uhren?",
+      "icon": "celebration"
+    },
+    {
+      "id": 150,
+      "story": "Ein Junge faltet ein Stück Papier zu einem Papierflieger. Er wirft ihn vorsichtig, und der Flieger fliegt durch das Zimmer. Er landet sanft auf dem Bücherregal. Was fliegt durch das Zimmer?",
+      "options": [
+        "Der Papierflieger",
+        "Das Buch",
+        "Der Ball",
+        "Der Vogel"
+      ],
+      "answerIndex": 0,
+      "hint": "Was hat der Junge gefaltet?",
+      "icon": "celebration"
+    }
+  ]
+}

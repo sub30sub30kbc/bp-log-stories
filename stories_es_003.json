@@ -1,0 +1,135 @@
+{
+  "language": "es",
+  "stories": [
+    {
+      "id": 21,
+      "story": "Mi tío riega el jardín cada tarde. Mientras riega, habla con los tomates. Los tomates crecen muy grandes. ¿Por qué crecen tanto los tomates?",
+      "options": [
+        "Les gustan los cuentos",
+        "Beben mucho",
+        "Les gusta el agua",
+        "Les gusta el sol"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué hace mi tío mientras riega?",
+      "icon": "grass"
+    },
+    {
+      "id": 22,
+      "story": "Sonó la campana del colegio y los niños salieron corriendo como un río. Un niño caminaba despacio. Su profesora le preguntó por qué. ¿Qué dijo el niño?",
+      "options": [
+        "Está cansado",
+        "Perdió sus zapatos",
+        "Le gusta caminar",
+        "Corre solo camino a casa"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Cuándo quiere correr?",
+      "icon": "school"
+    },
+    {
+      "id": 23,
+      "story": "En el tren nocturno, un anciano compartió su pan con un desconocido. El desconocido compartió su té. Hablaron hasta la mañana. ¿Qué compartieron los dos hombres?",
+      "options": [
+        "Dinero",
+        "Pan y té",
+        "Billetes",
+        "Asientos"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué le dio cada hombre al otro?",
+      "icon": "train"
+    },
+    {
+      "id": 24,
+      "story": "La rana se sentaba en la misma piedra todos los días. Los niños la llamaban el rey del estanque. Un día llegó una segunda rana y se sentó en la misma piedra. ¿Cuántos reyes tiene ahora el estanque?",
+      "options": [
+        "Dos",
+        "Uno",
+        "Tres",
+        "Ninguno"
+      ],
+      "answerIndex": 0,
+      "hint": "Cuenta las ranas en la piedra.",
+      "icon": "water"
+    },
+    {
+      "id": 25,
+      "story": "En invierno, mi madre teje un abrigo para el perro. El perro lo lleva con orgullo. Los vecinos se ríen, pero al perro no le importa. ¿Por qué no le importa al perro?",
+      "options": [
+        "Le gusta el color",
+        "Le gustan los vecinos",
+        "Está calentito",
+        "Está durmiendo"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué hace el abrigo por él?",
+      "icon": "ac_unit"
+    },
+    {
+      "id": 26,
+      "story": "El reloj de la cocina se paró a las tres y media. Mi padre nunca lo arregló. Dice que da la hora bien dos veces al día. ¿Cuándo da bien la hora el reloj parado?",
+      "options": [
+        "Nunca",
+        "Dos veces al día",
+        "Una vez por semana",
+        "Solo por la mañana"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Cuántas veces marcan las agujas la hora correcta?",
+      "icon": "schedule"
+    },
+    {
+      "id": 27,
+      "story": "Dos niños abrieron un puesto de limonada en nuestra calle. Vendieron un vaso en toda la mañana. El resto se lo bebieron ellos. ¿Qué pasó con la limonada?",
+      "options": [
+        "Se la bebieron",
+        "La vendieron toda",
+        "La regalaron",
+        "Se cayó"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Quién se bebió el resto?",
+      "icon": "store"
+    },
+    {
+      "id": 28,
+      "story": "Una paloma se sienta en la estatua de la plaza todos los días. La estatua nunca se mueve. La paloma cree que la estatua es su mejor amiga. ¿Qué cree la paloma que es la estatua?",
+      "options": [
+        "Su cena",
+        "Su nido",
+        "Su enemigo",
+        "Su mejor amiga"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Quién nunca se va de la plaza?",
+      "icon": "account_balance"
+    },
+    {
+      "id": 29,
+      "story": "Mi hermanito esconde sus calcetines debajo de la cama cada noche. Esta mañana falta un calcetín. El perro está durmiendo en la cama y un calcetín asoma debajo de su pata. ¿Dónde está el calcetín perdido?",
+      "options": [
+        "En la lavadora",
+        "Debajo de la pata del perro",
+        "En el jardín",
+        "En el cajón"
+      ],
+      "answerIndex": 1,
+      "hint": "Mira dónde duerme el perro.",
+      "icon": "bed"
+    },
+    {
+      "id": 30,
+      "story": "La cabra del granjero se escapó al jardín y se comió toda la lechuga. El granjero se rio. Al día siguiente la cabra volvió, mirando el bancal de zanahorias. ¿Por qué volvió la cabra?",
+      "options": [
+        "La lechuga",
+        "Las zanahorias",
+        "El granjero",
+        "La valla"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué miraba la cabra?",
+      "icon": "park"
+    }
+  ]
+}

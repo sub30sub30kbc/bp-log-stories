@@ -1,0 +1,45 @@
+{
+  "language": "pt",
+  "jokes": [
+    {
+      "id": 271,
+      "joke": "O porco na lama parece muito feliz. Tem o melhor banho de toda a quinta, e é grátis."
+    },
+    {
+      "id": 272,
+      "joke": "O cordeirinho segue a mãe para todo o lado. É a sombra mais pequena do campo."
+    },
+    {
+      "id": 273,
+      "joke": "O bezerro do campo tentou saltar a vedação. Saltou, falhou e tentou outra vez. É um bezerro com muita esperança."
+    },
+    {
+      "id": 274,
+      "joke": "Os pintainhos seguem a galinha em fila. O último pintainho está sempre dois passos atrás, mas nunca desiste."
+    },
+    {
+      "id": 275,
+      "joke": "O meu porquinho-da-índia guincha quando ouve o frigorífico abrir. Conhece o som da comida a três divisões de distância."
+    },
+    {
+      "id": 276,
+      "joke": "O esquilo listrado enche as bochechas de nozes até não conseguir fechar a boca. Parece que está a sorrir de boca cheia."
+    },
+    {
+      "id": 277,
+      "joke": "A toupeira cava túneis debaixo do meu jardim. A relva parece cheia de altos, mas a toupeira acha que construiu um metro."
+    },
+    {
+      "id": 278,
+      "joke": "A raposa visita o nosso jardim à noite. Deixa pegadas pequenas de manhã, como uma carta que se esqueceu de enviar."
+    },
+    {
+      "id": 279,
+      "joke": "O veado da floresta come as folhas das árvores baixas. Olha para os ramos altos e suspira."
+    },
+    {
+      "id": 280,
+      "joke": "O leão do jardim zoológico ruge uma vez por dia. Todo o jardim zoológico ouve, e depois o leão volta a dormir."
+    }
+  ]
+}

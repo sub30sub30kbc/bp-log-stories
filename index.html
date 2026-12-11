@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My BP Log — Stories</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    max-width: 640px; margin: 0 auto; padding: 20px 18px 48px;
+    font-size: 19px; line-height: 1.65; }
+  h1 { font-size: 26px; margin: 8px 0 4px; }
+  h2 { font-size: 22px; margin: 4px 0 16px; }
+  .sub { color: #666; font-size: 16px; margin: 0 0 20px; }
+  .langs { display: flex; gap: 8px; flex-wrap: wrap; margin: 14px 0 22px; }
+  .langs button, .nav button, .eps button {
+    font-size: 18px; padding: 12px 18px; border-radius: 12px;
+    border: 2px solid #1a73e8; background: #fff; color: #1a73e8;
+    cursor: pointer; min-height: 48px; }
+  .langs button.active, .eps button.active {
+    background: #1a73e8; color: #fff; }
+  .nav { display: flex; justify-content: space-between; gap: 12px;
+    margin: 28px 0 18px; }
+  .nav button:disabled { opacity: .4; cursor: default; }
+  .eps { display: flex; gap: 8px; flex-wrap: wrap; margin: 10px 0 26px; }
+  .eps button { min-width: 48px; padding: 10px 12px; }
+  .install { margin-top: 34px; padding: 18px; border: 2px solid #1a73e8;
+    border-radius: 14px; text-align: center; }
+  .install a { font-size: 20px; font-weight: 700; color: #1a73e8; }
+  .install p { font-size: 16px; color: #666; margin: 8px 0 0; }
+  #error { color: #b3261e; }
+  @media (prefers-color-scheme: dark) {
+    .langs button, .nav button, .eps button { background: #222; }
+    .sub, .install p { color: #aaa; }
+  }
+</style>
+</head>
+<body>
+  <div class="langs" id="langs" role="group" aria-label="Language"></div>
+  <h1 id="seriesTitle"></h1>
+  <p class="sub" id="seriesMeta"></p>
+  <h2 id="epTitle"></h2>
+  <div id="epText"></div>
+  <p id="error"></p>
+  <div class="nav">
+    <button id="prevBtn" type="button">&larr; Previous</button>
+    <button id="nextBtn" type="button">Next &rarr;</button>
+  </div>
+  <div class="eps" id="eps" role="group" aria-label="Episodes"></div>
+  <div class="install">
+    <a href="https://play.google.com/store/apps/details?id=com.shabeer.bplog">Get the My BP Log app</a>
+    <p>Read a new story every day, play the riddle quiz, and log your blood pressure — free, offline, no account.</p>
+  </div>
+<script>
+(function () {
+  var LANGS = ["en", "es", "pt", "fr", "de"];
+  var LABELS = { en: "English", es: "Español", pt: "Português", fr: "Français", de: "Deutsch" };
+  var qs = new URLSearchParams(location.search);
+  var series = parseInt(qs.get("series") || "1", 10);
+  var episode = parseInt(qs.get("episode") || "1", 10);
+  var lang = (qs.get("lang") || "en").toLowerCase();
+  if (isNaN(series) || series < 1 || series > 100) series = 1;
+  if (isNaN(episode) || episode < 1 || episode > 10) episode = 1;
+  if (LANGS.indexOf(lang) < 0) lang = "en";
+
+  function pad(n) { return String(n).padStart(3, "0"); }
+  function url(s, e, l) {
+    return "?series=" + s + "&episode=" + e + "&lang=" + (l || lang);
+  }
+  function render(data) {
+    var ep = data.episodes[episode - 1];
+    document.getElementById("seriesTitle").textContent = data.title;
+    document.getElementById("seriesMeta").textContent =
+      "Series " + series + " · Episode " + episode + " of 10 · " + data.type;
+    document.getElementById("epTitle").textContent = ep.title;
+    document.getElementById("epText").textContent = ep.text;
+    document.title = ep.title + " — " + data.title + " | My BP Log Stories";
+    var prev = document.getElementById("prevBtn");
+    var next = document.getElementById("nextBtn");
+    prev.disabled = episode <= 1;
+    next.disabled = episode >= 10;
+    prev.onclick = function () { location.href = url(series, episode - 1); };
+    next.onclick = function () { location.href = url(series, episode + 1); };
+    var eps = document.getElementById("eps");
+    eps.innerHTML = "";
+    data.episodes.forEach(function (e, i) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.textContent = String(i + 1);
+      if (i + 1 === episode) b.className = "active";
+      b.setAttribute("aria-label", "Episode " + (i + 1) + ": " + e.title);
+      b.onclick = function () { location.href = url(series, i + 1); };
+      eps.appendChild(b);
+    });
+  }
+  var langsEl = document.getElementById("langs");
+  LANGS.forEach(function (l) {
+    var b = document.createElement("button");
+    b.type = "button";
+    b.textContent = LABELS[l];
+    if (l === lang) b.className = "active";
+    b.onclick = function () { location.href = url(series, episode, l); };
+    langsEl.appendChild(b);
+  });
+  fetch("series_" + lang + "_" + pad(series) + ".json")
+    .then(function (r) {
+      if (!r.ok) throw new Error("not found");
+      return r.json();
+    })
+    .then(render)
+    .catch(function () {
+      document.getElementById("error").textContent =
+        "Sorry, this story could not be loaded. Please try again later.";
+    });
+})();
+</script>
+</body>
+</html>

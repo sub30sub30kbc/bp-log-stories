@@ -1,0 +1,45 @@
+{
+  "language": "pt",
+  "jokes": [
+    {
+      "id": 221,
+      "joke": "Meu irmão toca violão na varanda. Os pássaros cantam junto, e às vezes cantam mais alto que ele."
+    },
+    {
+      "id": 222,
+      "joke": "Meu filho ganhou um tambor no aniversário dele. Agora nossa casa tem música o dia todo, e até as paredes seguem o ritmo."
+    },
+    {
+      "id": 223,
+      "joke": "O violino é tão pequeno que minha filha carrega ele como uma malinha. Ela diz que é a menor mala com a voz mais alta."
+    },
+    {
+      "id": 224,
+      "joke": "Nosso coral da cidade canta aos domingos. Quando cantam juntos, os pássaros das árvores param para escutar."
+    },
+    {
+      "id": 225,
+      "joke": "O mágico tirou um coelho da cartola. O coelho também parecia surpreso, porque estava dormindo há um minuto."
+    },
+    {
+      "id": 226,
+      "joke": "O palhaço da festa fez um cachorro de balão. O cachorro de balão latiu, e todas as crianças riram."
+    },
+    {
+      "id": 227,
+      "joke": "O teatro de fantoches fez as crianças rirem tanto que os fantoches se curvaram três vezes."
+    },
+    {
+      "id": 228,
+      "joke": "No cinema, o filme era tão engraçado que o homem na minha frente riu o filme inteiro. Eu olhei mais para ele do que para o filme."
+    },
+    {
+      "id": 229,
+      "joke": "No teatro, os atores eram tão altos que as pessoas da última fileira podiam ouvir cada palavra. As pessoas da primeira fileira podiam sentir cada palavra."
+    },
+    {
+      "id": 230,
+      "joke": "A livraria tem tantos livros que eu me perco lá dentro. Entro para comprar um livro e saio com cinco."
+    }
+  ]
+}

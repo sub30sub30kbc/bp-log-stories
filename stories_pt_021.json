@@ -1,0 +1,135 @@
+{
+  "language": "pt",
+  "stories": [
+    {
+      "id": 201,
+      "story": "Uma menina solta seu balão vermelho no parque. O balão sobe flutuando para o céu azul. Ela observa até ele virar um pontinho vermelho. Para onde o balão flutua?",
+      "options": [
+        "Para o céu",
+        "Para o lago",
+        "Debaixo da mesa",
+        "Para a casa"
+      ],
+      "answerIndex": 0,
+      "hint": "O que há acima do parque?",
+      "icon": "celebration"
+    },
+    {
+      "id": 202,
+      "story": "O vento tira o chapéu da cabeça de um menino. O chapéu rola pela rua, e o menino corre atrás dele. Por fim, ele o pega junto à cerca. O que leva o chapéu?",
+      "options": [
+        "A chuva",
+        "O cachorro",
+        "O sol",
+        "O vento"
+      ],
+      "answerIndex": 3,
+      "hint": "O que sopra num dia de tempestade?",
+      "icon": "celebration"
+    },
+    {
+      "id": 203,
+      "story": "A bola de lã da avó rola da cadeira. O gatinho pula sobre ela e a persegue pela sala. A lã se desenrola atrás do gatinho numa longa linha. O que o gatinho persegue?",
+      "options": [
+        "Um rato",
+        "Uma bola de lã",
+        "Uma borboleta",
+        "Um sapato"
+      ],
+      "answerIndex": 1,
+      "hint": "O que rolou da cadeira?",
+      "icon": "celebration"
+    },
+    {
+      "id": 204,
+      "story": "Um menino termina um quebra-cabeça grande. Falta uma peça, então ele olha debaixo do sofá. Lá está ela, com um pouco de poeira. Ele a coloca no lugar, e a imagem fica completa. Onde estava a peça que faltava?",
+      "options": [
+        "No jardim",
+        "Na geladeira",
+        "Debaixo do sofá",
+        "No telhado"
+      ],
+      "answerIndex": 2,
+      "hint": "Debaixo do que ele olhou?",
+      "icon": "celebration"
+    },
+    {
+      "id": 205,
+      "story": "Uma menina alinha peças de dominó numa longa fileira. Ela empurra a primeira, e elas caem uma após a outra com um som de clique. A fileira inteira cai. O que cai depois da primeira?",
+      "options": [
+        "As peças de dominó",
+        "Os livros",
+        "As cadeiras",
+        "As xícaras"
+      ],
+      "answerIndex": 0,
+      "hint": "O que ela alinhou?",
+      "icon": "celebration"
+    },
+    {
+      "id": 206,
+      "story": "Um menino rola uma bolinha de gude pelo chão. A bolinha rola por baixo da porta e entra na outra sala. Sua irmã a encontra debaixo da mesa. Por onde a bolinha rolou?",
+      "options": [
+        "Para o telhado",
+        "Para o lago",
+        "Para a árvore",
+        "Por baixo da porta"
+      ],
+      "answerIndex": 3,
+      "hint": "Por baixo do que ela rolou?",
+      "icon": "celebration"
+    },
+    {
+      "id": 207,
+      "story": "Um menino derruba um copo de leite no café da manhã. O leite se espalha pela mesa numa poça branca. O gato lambe tudo feliz da mesa. O que o gato lambe?",
+      "options": [
+        "O suco",
+        "O leite",
+        "A água",
+        "A sopa"
+      ],
+      "answerIndex": 1,
+      "hint": "O que é branco na poça?",
+      "icon": "celebration"
+    },
+    {
+      "id": 208,
+      "story": "A mãe levanta o bule e serve chá quente numa xícara. O vapor sobe da xícara, e o chá cheira morno e doce. Ela adiciona uma colher de açúcar. O que a mãe serve?",
+      "options": [
+        "Leite",
+        "Suco",
+        "Chá quente",
+        "Água"
+      ],
+      "answerIndex": 2,
+      "hint": "O que cheira morno na xícara?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 209,
+      "story": "Um menino deita na grama e olha para as nuvens. Uma nuvem parece um grande dragão, e outra parece um navio. As nuvens mudam de forma devagar. Com o que uma nuvem se parece?",
+      "options": [
+        "Um dragão",
+        "Um carro",
+        "Uma casa",
+        "Uma árvore"
+      ],
+      "answerIndex": 0,
+      "hint": "Que animal voa nos contos de fadas?",
+      "icon": "celebration"
+    },
+    {
+      "id": 210,
+      "story": "Nuvens escuras cobrem o céu. Um clarão brilhante ilumina todo o céu, e um trovão forte vem depois. As crianças contam até o trovão chegar. O que ilumina o céu?",
+      "options": [
+        "O sol",
+        "A lua",
+        "O relâmpago",
+        "As estrelas"
+      ],
+      "answerIndex": 2,
+      "hint": "O que brilha antes do trovão?",
+      "icon": "celebration"
+    }
+  ]
+}

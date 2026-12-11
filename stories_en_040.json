@@ -1,0 +1,135 @@
+{
+  "language": "en",
+  "stories": [
+    {
+      "id": 391,
+      "story": "At dawn, a blackbird sits on the highest branch of the tree. It sings a sweet, clear song that wakes the whole garden. The boy listens from his window and smiles. What bird sings at dawn?",
+      "options": [
+        "An owl",
+        "A crow",
+        "A duck",
+        "A blackbird"
+      ],
+      "answerIndex": 3,
+      "hint": "Who sings when the sun comes up?",
+      "icon": "grass"
+    },
+    {
+      "id": 392,
+      "story": "A magpie hops onto the garden table and sees a shiny spoon. It picks up the spoon in its beak and flies away to its nest. The magpie loves bright, shiny things. What does the magpie take from the table?",
+      "options": [
+        "A piece of bread",
+        "A flower",
+        "A shiny spoon",
+        "A stone"
+      ],
+      "answerIndex": 2,
+      "hint": "What did it carry away in its beak?",
+      "icon": "grass"
+    },
+    {
+      "id": 393,
+      "story": "A hen sits on her eggs in the nest for many days. One morning, a tiny crack appears in one egg. Tap, tap! A little yellow chick pecks its way out and chirps. What hatches from the egg?",
+      "options": [
+        "A duckling",
+        "A frog",
+        "A chick",
+        "A fish"
+      ],
+      "answerIndex": 2,
+      "hint": "What pecks its way out of the shell?",
+      "icon": "celebration"
+    },
+    {
+      "id": 394,
+      "story": "A little calf stands in the barn beside its mother. The farmer brings a bucket of warm milk, and the calf drinks it all up with happy slurps. Its legs are long and wobbly. What drinks the warm milk from the bucket?",
+      "options": [
+        "A calf",
+        "A lamb",
+        "A puppy",
+        "A foal"
+      ],
+      "answerIndex": 0,
+      "hint": "Who drinks from the bucket?",
+      "icon": "local_drink"
+    },
+    {
+      "id": 395,
+      "story": "A baby horse stands in the field on long, wobbly legs. It takes a few small steps, then falls over softly in the grass. Its mother nuzzles it, and it tries again. What baby animal stands on wobbly legs?",
+      "options": [
+        "A calf",
+        "A lamb",
+        "A puppy",
+        "A foal"
+      ],
+      "answerIndex": 3,
+      "hint": "Whose legs are long and wobbly?",
+      "icon": "celebration"
+    },
+    {
+      "id": 396,
+      "story": "A boy spins his little top on the floor. The top whirls round and round, humming a soft song. Its colours blur together as it spins. At last, it wobbles and falls over. What spins and hums on the floor?",
+      "options": [
+        "A ball",
+        "A spinning top",
+        "A coin",
+        "A wheel"
+      ],
+      "answerIndex": 1,
+      "hint": "What whirls and hums?",
+      "icon": "music_note"
+    },
+    {
+      "id": 397,
+      "story": "A boy walks on the beach and finds a smooth grey pebble with a white stripe. It fits just right in his hand. He puts it in his pocket and takes it home as a treasure. What does the boy keep in his pocket?",
+      "options": [
+        "A shell",
+        "A pebble",
+        "A coin",
+        "A button"
+      ],
+      "answerIndex": 1,
+      "hint": "What fits just right in his hand?",
+      "icon": "waves"
+    },
+    {
+      "id": 398,
+      "story": "In early spring, small white flowers open in the garden. They hang like little white bells from thin green stems. They are the first flowers to wake after winter. What white flowers bloom first in spring?",
+      "options": [
+        "Daffodils",
+        "Roses",
+        "Snowdrops",
+        "Tulips"
+      ],
+      "answerIndex": 2,
+      "hint": "What hangs like little white bells?",
+      "icon": "grass"
+    },
+    {
+      "id": 399,
+      "story": "In spring, the wood is full of blue flowers. They grow in a soft blue carpet under the trees, and their sweet smell fills the air. The children walk softly among them. What blue flowers carpet the wood?",
+      "options": [
+        "Bluebells",
+        "Daisies",
+        "Roses",
+        "Sunflowers"
+      ],
+      "answerIndex": 0,
+      "hint": "What makes a blue carpet in the wood?",
+      "icon": "spa"
+    },
+    {
+      "id": 400,
+      "story": "In autumn, a boy finds shiny brown nuts under the big tree in the park. They are smooth and round, and they fit in his hand like little balls. He fills his pockets with them. What does the boy collect under the tree?",
+      "options": [
+        "Acorns",
+        "Stones",
+        "Apples",
+        "Conkers"
+      ],
+      "answerIndex": 3,
+      "hint": "What is shiny, brown and round?",
+      "icon": "park"
+    }
+  ]
+}

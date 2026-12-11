@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "jokes": [
+    {
+      "id": 51,
+      "joke": "El gato duerme sobre el pan caliente de la panadería. El pan se mantiene caliente y el gato se queda contento. Todos ganan."
+    },
+    {
+      "id": 52,
+      "joke": "Intenté hacerle una foto a un arcoíris. El arcoíris se alejó. Creo que es tímido."
+    },
+    {
+      "id": 53,
+      "joke": "Mi abuela teje jerseys para todo el mundo. El invierno pasado hizo uno para el perro. El perro está calentito, pero no puede correr con él."
+    },
+    {
+      "id": 54,
+      "joke": "Pedí a mi hijo que diera de comer al pez. Le dio una galleta. El pez miró la galleta, luego a mi hijo y luego se alejó nadando."
+    },
+    {
+      "id": 55,
+      "joke": "El tren se detuvo en medio de un campo. El conductor dijo que había una vaca en la vía. La vaca miró al tren, el tren miró a la vaca y nosotros esperamos."
+    },
+    {
+      "id": 56,
+      "joke": "Me puse dos zapatos diferentes para ir al trabajo. Mi compañero lo notó después del almuerzo. Dijo: \"Eso es la nueva moda.\" Ahora lo hago a propósito."
+    },
+    {
+      "id": 57,
+      "joke": "Mi hija dibujó a nuestra familia. El perro es más grande que yo en el dibujo. Dice que el perro es el jefe de la casa."
+    },
+    {
+      "id": 58,
+      "joke": "Intenté arreglar el grifo que goteaba. Ahora el grifo sigue goteando, pero el suelo está limpio. Lo llamo un lavado de suelo gratis."
+    },
+    {
+      "id": 59,
+      "joke": "El gato del vecino viene a nuestra casa todos los días a almorzar. Come, no dice nada y se va. Es la visita más silenciosa que tenemos."
+    },
+    {
+      "id": 60,
+      "joke": "Compré un rompecabezas de mil piezas. Después de una semana, encontré la primera esquina. A este ritmo, terminaré en tres años."
+    }
+  ]
+}

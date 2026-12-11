@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "jokes": [
+    {
+      "id": 11,
+      "joke": "My neighbour's dog barks at the mailman every day. Yesterday the mailman barked back. The dog was very surprised."
+    },
+    {
+      "id": 12,
+      "joke": "I tried to take a photo of my cat sleeping. She opened one eye, as if to say: \"Pay me first.\""
+    },
+    {
+      "id": 13,
+      "joke": "My grandfather lost his glasses. He found them on his head. He said: \"They were hiding in the safest place.\""
+    },
+    {
+      "id": 14,
+      "joke": "The goat ate my homework. My teacher said: \"At least the goat is learning something.\""
+    },
+    {
+      "id": 15,
+      "joke": "I asked the waiter for a table for two. He gave me a table for one and a mirror."
+    },
+    {
+      "id": 16,
+      "joke": "My turtle is very slow. I bought him a small bicycle. Now he is slow, but stylish."
+    },
+    {
+      "id": 17,
+      "joke": "The chicken crossed the road to get to the other side. Halfway there, she forgot why and crossed back."
+    },
+    {
+      "id": 18,
+      "joke": "My mother called me at midnight to ask how to turn off her phone. I told her to press the red button. She pressed it. That was the end of the call."
+    },
+    {
+      "id": 19,
+      "joke": "I planted tomatoes in the garden. The birds ate them all. This year the birds are growing their own tomatoes, I think."
+    },
+    {
+      "id": 20,
+      "joke": "My dog hides his bones in the garden. Yesterday I found twelve bones and one sock. The sock is still a mystery."
+    }
+  ]
+}

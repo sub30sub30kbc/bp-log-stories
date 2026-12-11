@@ -1,0 +1,135 @@
+{
+  "language": "pt",
+  "stories": [
+    {
+      "id": 81,
+      "story": "As crianças fazem bolas de neve no jardim. Um menino segura a bola de neve dele, mas as mãos quentes dele a derretem. Gotas de água escorrem entre os dedos dele. O que aconteceu com a bola de neve nas mãos quentes dele?",
+      "options": [
+        "Ela cresceu",
+        "Ela congelou mais",
+        "Ela derreteu",
+        "Ela voou embora"
+      ],
+      "answerIndex": 2,
+      "hint": "O que o calor faz com a neve?",
+      "icon": "celebration"
+    },
+    {
+      "id": 82,
+      "story": "O jardineiro planta lavanda junto ao muro. O dia todo, as abelhas visitam as flores roxas e zumbem felizes de uma flor para outra. Que flores as abelhas visitam?",
+      "options": [
+        "A lavanda",
+        "Os girassóis",
+        "As tulipas",
+        "As margaridas"
+      ],
+      "answerIndex": 0,
+      "hint": "O que é roxo junto ao muro?",
+      "icon": "celebration"
+    },
+    {
+      "id": 83,
+      "story": "Uma joaninha vermelha pousa na mão de uma menina. A menina sopra nela bem de leve. A joaninha abre as asas e voa para o jardim. O que fez a joaninha voar embora?",
+      "options": [
+        "A chuva",
+        "O sino alto",
+        "O cachorro",
+        "O sopro suave"
+      ],
+      "answerIndex": 3,
+      "hint": "O que a menina fez com a boca?",
+      "icon": "celebration"
+    },
+    {
+      "id": 84,
+      "story": "Uma formiga encontra uma migalha grande no caminho do jardim. A migalha é maior que a formiga, mas a formiga levanta e carrega até o formigueiro. O que a formiga carrega para casa?",
+      "options": [
+        "Uma folha",
+        "Uma migalha",
+        "Uma pedra",
+        "Uma flor"
+      ],
+      "answerIndex": 1,
+      "hint": "O que a formiga encontrou no caminho?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 85,
+      "story": "A mãe pendura as camisas molhadas no varal. O sol brilha forte e o vento sopra suave. Ao meio-dia, todas as camisas estão secas. O que seca as camisas?",
+      "options": [
+        "A chuva",
+        "A neve",
+        "O sol e o vento",
+        "A geladeira"
+      ],
+      "answerIndex": 2,
+      "hint": "O que brilha e sopra?",
+      "icon": "celebration"
+    },
+    {
+      "id": 86,
+      "story": "O pai pinta a cerca do jardim de branco. O cachorro corre pela tinta fresca e deixa pegadas brancas pelo caminho todo. De que cor são as patas do cachorro agora?",
+      "options": [
+        "Brancas",
+        "Marrons",
+        "Pretas",
+        "Verdes"
+      ],
+      "answerIndex": 0,
+      "hint": "De que cor é a tinta?",
+      "icon": "celebration"
+    },
+    {
+      "id": 87,
+      "story": "Uma menina colhe maçãs vermelhas e enche a cesta. A mãe dela faz uma torta com as maçãs, e a cozinha cheira doce e quentinha. O que a mãe dela faz?",
+      "options": [
+        "Pão",
+        "Sopa",
+        "Arroz",
+        "Uma torta de maçã"
+      ],
+      "answerIndex": 3,
+      "hint": "O que a menina colheu?",
+      "icon": "celebration"
+    },
+    {
+      "id": 88,
+      "story": "Um menino vai pescar com o avô dele. Ele pega um peixinho bem pequeno. O avô dele diz que é pequeno demais, então o menino devolve o peixe ao rio com cuidado. O que o menino faz com o peixinho?",
+      "options": [
+        "Ele come",
+        "Ele devolve ao rio",
+        "Ele guarda",
+        "Ele dá para a gata"
+      ],
+      "answerIndex": 1,
+      "hint": "O que o avô dele disse?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 89,
+      "story": "O carteiro traz uma encomenda grande para nossa casa. O menino abre a caixa e encontra uma pipa novinha dentro, vermelha e amarela. Ele corre para o parque para soltar. O que há dentro da encomenda?",
+      "options": [
+        "Um sapato",
+        "Um livro",
+        "Uma pipa nova",
+        "Um bolo"
+      ],
+      "answerIndex": 2,
+      "hint": "O que o menino encontrou na caixa?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 90,
+      "story": "A professora escreve no quadro, e o giz dela quebra ao meio. Ela pega o pedaço curto e continua escrevendo. A escrita dela continua clara e fácil de ler. Com o que a professora escreve?",
+      "options": [
+        "O pedaço curto de giz",
+        "Uma caneta",
+        "Um lápis de cor",
+        "O dedo dela"
+      ],
+      "answerIndex": 0,
+      "hint": "O que quebrou ao meio?",
+      "icon": "celebration"
+    }
+  ]
+}

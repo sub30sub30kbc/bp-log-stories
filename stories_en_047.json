@@ -1,0 +1,135 @@
+{
+  "language": "en",
+  "stories": [
+    {
+      "id": 461,
+      "story": "On rainy days, wet umbrellas drip on the hall floor. Father puts a tall round pot by the front door. Now everyone puts their wet umbrella in the pot, and the floor stays dry. What keeps the hall floor dry?",
+      "options": [
+        "The umbrella stand",
+        "The coat rack",
+        "The doormat",
+        "The shoe rack"
+      ],
+      "answerIndex": 0,
+      "hint": "Wet umbrellas stand in it by the door.",
+      "icon": "umbrella"
+    },
+    {
+      "id": 462,
+      "story": "By the front door stands a tall pole with little hooks. When guests come in, they hang their coats on the hooks. In winter, the pole is full of heavy coats and hats. What holds the guests' coats?",
+      "options": [
+        "The chair",
+        "The coat rack",
+        "The shelf",
+        "The door"
+      ],
+      "answerIndex": 1,
+      "hint": "It has little hooks for coats and hats.",
+      "icon": "ac_unit"
+    },
+    {
+      "id": 463,
+      "story": "By the door stands a low wooden frame with flat shelves. Every evening, the family puts their shoes on the shelves in neat pairs. In the morning, everyone finds their own shoes at once. What holds the shoes in neat pairs?",
+      "options": [
+        "The box",
+        "The basket",
+        "The shoe rack",
+        "The cupboard"
+      ],
+      "answerIndex": 2,
+      "hint": "It has flat shelves for shoes by the door.",
+      "icon": "meeting_room"
+    },
+    {
+      "id": 464,
+      "story": "In front of the door lies a rough brown mat. When people come in from the garden, they rub their shoes on the mat. The mud stays on the mat, and the clean floor stays clean. What catches the mud from the shoes?",
+      "options": [
+        "The rug",
+        "The carpet",
+        "The towel",
+        "The doormat"
+      ],
+      "answerIndex": 3,
+      "hint": "You rub your shoes on it before you come in.",
+      "icon": "grass"
+    },
+    {
+      "id": 465,
+      "story": "A delivery man drives slowly down our street. He looks at every door, but he cannot find the right house. Then he sees two big black numbers on our door: 24. He smiles and brings the box to us. What told him this was the right house?",
+      "options": [
+        "The house number",
+        "The letterbox",
+        "The doorbell",
+        "The gate"
+      ],
+      "answerIndex": 0,
+      "hint": "It is two big black numbers on the door.",
+      "icon": "park"
+    },
+    {
+      "id": 466,
+      "story": "In the morning, the sun shines straight through the window, and it is too bright to read. Mother pulls a cord, and long flat strips close over the window. The room is cool and soft now. What closed over the window?",
+      "options": [
+        "The curtain",
+        "The blinds",
+        "The glass",
+        "The door"
+      ],
+      "answerIndex": 1,
+      "hint": "You pull a cord, and long flat strips close.",
+      "icon": "wb_sunny"
+    },
+    {
+      "id": 467,
+      "story": "On a hot day, the air in the room is still and warm. Father pulls a cord on the ceiling, and three long blades start to turn. A cool breeze blows down on everyone, and the room feels fresh. What made the cool breeze?",
+      "options": [
+        "The window",
+        "The lamp",
+        "The ceiling fan",
+        "The door"
+      ],
+      "answerIndex": 2,
+      "hint": "Its three long blades turn on the ceiling.",
+      "icon": "celebration"
+    },
+    {
+      "id": 468,
+      "story": "In winter, the room is cold in the morning. Under the window stands a white metal box with hot water inside. It gives out warm heat all day, and the room is warm. What warms the room in winter?",
+      "options": [
+        "The fire",
+        "The blanket",
+        "The lamp",
+        "The radiator"
+      ],
+      "answerIndex": 3,
+      "hint": "It is a white metal box under the window.",
+      "icon": "ac_unit"
+    },
+    {
+      "id": 469,
+      "story": "On the wall hangs a small round box with numbers. Father turns a little dial to 20, and the house warms up. When the house is warm enough, the heating stops by itself. What tells the heating when to stop?",
+      "options": [
+        "The thermostat",
+        "The clock",
+        "The switch",
+        "The tap"
+      ],
+      "answerIndex": 0,
+      "hint": "You turn its little dial to choose the heat.",
+      "icon": "celebration"
+    },
+    {
+      "id": 470,
+      "story": "On the ceiling of the kitchen, there is a small white disc. One day, it starts to beep loudly, again and again. Father waves a towel under it, and the beeping stops. It was the smoke from the toast. What beeped at the smoke?",
+      "options": [
+        "The clock",
+        "The smoke alarm",
+        "The kettle",
+        "The phone"
+      ],
+      "answerIndex": 1,
+      "hint": "It sits on the ceiling and beeps at smoke.",
+      "icon": "kitchen"
+    }
+  ]
+}

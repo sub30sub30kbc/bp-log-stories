@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "jokes": [
+    {
+      "id": 361,
+      "joke": "The street lamp outside my window blinks all night. I think it is sending me a message in light, but I do not know the code."
+    },
+    {
+      "id": 362,
+      "joke": "I open the fridge just to check if the light is still on. It always is. The fridge never sleeps."
+    },
+    {
+      "id": 363,
+      "joke": "We sat in traffic so long that the driver in front finished his lunch, read his newspaper, and waved goodbye to us."
+    },
+    {
+      "id": 364,
+      "joke": "The road sign says \"Slow down\". I slow down, and the sign still looks worried."
+    },
+    {
+      "id": 365,
+      "joke": "I found a parking space right in front of the shop. I was so happy that I sat in the car for five minutes just to enjoy it."
+    },
+    {
+      "id": 366,
+      "joke": "The milkman leaves milk at my door before sunrise. I have never seen him, but the milk is always there. He is a quiet friend."
+    },
+    {
+      "id": 367,
+      "joke": "The window cleaner washes windows on the tenth floor. He waves at the people inside, and they wave back like neighbours."
+    },
+    {
+      "id": 368,
+      "joke": "The chimney sweep went in clean and came out black. The chimney was happy, and the sweep was a new person."
+    },
+    {
+      "id": 369,
+      "joke": "The locksmith opened my door in ten seconds. He says every door has a secret, and he knows all of them."
+    },
+    {
+      "id": 370,
+      "joke": "The watchmaker fixed my old watch. It ticks again after ten years. The watch was only resting."
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "language": "fr",
+  "stories": [
+    {
+      "id": 391,
+      "story": "À l'aube, un merle se pose sur la plus haute branche de l'arbre. Il chante une douce chanson claire qui réveille tout le jardin. Le garçon écoute depuis sa fenêtre et sourit. Quel oiseau chante à l'aube ?",
+      "options": [
+        "Un hibou",
+        "Un corbeau",
+        "Un canard",
+        "Un merle"
+      ],
+      "answerIndex": 3,
+      "hint": "Qui chante quand le soleil se lève ?",
+      "icon": "waves"
+    },
+    {
+      "id": 392,
+      "story": "Une pie saute sur la table du jardin et voit une cuillère brillante. Elle prend la cuillère dans son bec et s'envole vers son nid. La pie adore les choses brillantes. Qu'est-ce que la pie prend sur la table ?",
+      "options": [
+        "Un morceau de pain",
+        "Une fleur",
+        "Une cuillère brillante",
+        "Une pierre"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'a-t-elle emporté dans son bec ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 393,
+      "story": "Une poule couve ses œufs dans le nid pendant de nombreux jours. Un matin, une petite fissure apparaît sur un œuf. Toc, toc ! Un petit poussin jaune sort en picorant et gazouille. Qu'est-ce qui sort de l'œuf ?",
+      "options": [
+        "Un caneton",
+        "Une grenouille",
+        "Un poussin",
+        "Un poisson"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce qui sort en picorant de la coquille ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 394,
+      "story": "Un petit veau se tient dans l'étable à côté de sa mère. Le fermier apporte un seau de lait tiède, et le veau boit tout avec des bruits joyeux. Ses pattes sont longues et tremblantes. Qui boit le lait tiède dans le seau ?",
+      "options": [
+        "Un petit veau",
+        "Un agneau",
+        "Un chiot",
+        "Un poulain"
+      ],
+      "answerIndex": 0,
+      "hint": "Qui boit dans le seau ?",
+      "icon": "waves"
+    },
+    {
+      "id": 395,
+      "story": "Un bébé cheval se tient dans le pré sur de longues pattes tremblantes. Il fait quelques petits pas, puis tombe doucement dans l'herbe. Sa mère le pousse du museau, et il essaie encore. Quel bébé animal se tient sur des pattes tremblantes ?",
+      "options": [
+        "Un veau",
+        "Un agneau",
+        "Un chiot",
+        "Un poulain"
+      ],
+      "answerIndex": 3,
+      "hint": "À qui sont les longues pattes tremblantes ?",
+      "icon": "waves"
+    },
+    {
+      "id": 396,
+      "story": "Un garçon fait tourner sa petite toupie sur le sol. La toupie tourne sans arrêt en fredonnant une douce chanson. Ses couleurs se mélangent pendant qu'elle tourne. Enfin, elle vacille et tombe. Qu'est-ce qui tourne et fredonne sur le sol ?",
+      "options": [
+        "Un ballon",
+        "Une toupie",
+        "Une pièce",
+        "Une roue"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce qui tourne et fredonne ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 397,
+      "story": "Un garçon marche sur la plage et trouve un galet gris et lisse avec une rayure blanche. Il tient juste bien dans sa main. Il le met dans sa poche et le rapporte chez lui comme un trésor. Qu'est-ce que le garçon garde dans sa poche ?",
+      "options": [
+        "Un coquillage",
+        "Un galet",
+        "Une pièce",
+        "Un bouton"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce qui tient juste bien dans sa main ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 398,
+      "story": "Au début du printemps, de petites fleurs blanches s'ouvrent dans le jardin. Elles pendent comme de petites cloches blanches sur de fines tiges vertes. Ce sont les premières fleurs à se réveiller après l'hiver. Quelles fleurs blanches fleurissent les premières au printemps ?",
+      "options": [
+        "Des jonquilles",
+        "Des roses",
+        "Des perce-neige",
+        "Des tulipes"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce qui pend comme de petites cloches blanches ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 399,
+      "story": "Au printemps, le bois est plein de fleurs bleues. Elles poussent comme un doux tapis bleu sous les arbres, et leur parfum sucré remplit l'air. Les enfants marchent doucement parmi elles. Quelles fleurs bleues tapissent le bois ?",
+      "options": [
+        "Des jacinthes des bois",
+        "Des marguerites",
+        "Des roses",
+        "Des tournesols"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'est-ce qui forme un tapis bleu dans le bois ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 400,
+      "story": "En automne, un garçon trouve des noix brunes et brillantes sous le grand arbre du parc. Elles sont lisses et rondes, et elles tiennent dans sa main comme de petites billes. Il remplit ses poches. Qu'est-ce que le garçon ramasse sous l'arbre ?",
+      "options": [
+        "Des glands",
+        "Des pierres",
+        "Des pommes",
+        "Des marrons"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce qui est brillant, brun et rond ?",
+      "icon": "celebration"
+    }
+  ]
+}

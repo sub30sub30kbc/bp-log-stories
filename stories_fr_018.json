@@ -1,0 +1,135 @@
+{
+  "language": "fr",
+  "stories": [
+    {
+      "id": 171,
+      "story": "Une fille trouve une étoile de mer sur la plage après le retrait de la marée. L'étoile a cinq bras et repose sur le sable. Elle la remet doucement dans la mer. Combien de bras l'étoile de mer a-t-elle?",
+      "options": [
+        "Trois",
+        "Quatre",
+        "Cinq",
+        "Six"
+      ],
+      "answerIndex": 2,
+      "hint": "Compte les bras.",
+      "icon": "celebration"
+    },
+    {
+      "id": 172,
+      "story": "Un garçon mange des frites sur la plage. Une mouette plonge et lui arrache une frite de la main. Le garçon rit et tient sa nourriture plus fort. Qu'est-ce que la mouette a pris?",
+      "options": [
+        "Une frite",
+        "Un chapeau",
+        "Une chaussure",
+        "Un ballon"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'est-ce que le garçon mangeait?",
+      "icon": "celebration"
+    },
+    {
+      "id": 173,
+      "story": "La nuit, une lumière brillante tourne encore et encore sur la haute tour près de la mer. Les bateaux voient la lumière et restent loin des rochers. À quoi la lumière aide-t-elle les bateaux?",
+      "options": [
+        "Trouver des poissons",
+        "Rester loin des rochers",
+        "Dormir la nuit",
+        "Aller plus vite"
+      ],
+      "answerIndex": 1,
+      "hint": "Quel danger y a-t-il près du rivage?",
+      "icon": "celebration"
+    },
+    {
+      "id": 174,
+      "story": "Une fille cueille un pissenlit blanc et duveteux. Elle souffle dessus, et les petites graines s'envolent dans le vent comme des petits parachutes. Où les graines s'envolent-elles?",
+      "options": [
+        "Dans l'étang",
+        "Sous la table",
+        "Dans le frigo",
+        "Dans le vent"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce qui porte les graines?",
+      "icon": "umbrella"
+    },
+    {
+      "id": 175,
+      "story": "Après l'arrêt de la pluie, le soleil sort. Une belle bande de couleurs s'arche dans le ciel. Les enfants comptent les couleurs et sourient. Quand l'arc-en-ciel apparaît-il?",
+      "options": [
+        "Après la pluie",
+        "À minuit",
+        "Dans la neige",
+        "Avant l'orage"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'est-ce qui s'arrête juste avant son apparition?",
+      "icon": "celebration"
+    },
+    {
+      "id": 176,
+      "story": "Après la pluie, un garçon regarde dans une flaque. Il voit le ciel bleu et les nuages blancs dans l'eau. Il sourit à son propre visage dans la flaque. Que voit le garçon dans la flaque?",
+      "options": [
+        "Les poissons",
+        "Les étoiles",
+        "Le ciel et les nuages",
+        "La lune"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce qui est au-dessus de lui?",
+      "icon": "celebration"
+    },
+    {
+      "id": 177,
+      "story": "Par un matin froid, la fenêtre est couverte de petits motifs blancs. L'enfant dessine une fleur sur le givre avec un doigt. Les motifs ressemblent à des feuilles d'argent. Qu'est-ce qui couvre la fenêtre?",
+      "options": [
+        "La pluie",
+        "La poussière",
+        "La peinture",
+        "Le givre"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce qui arrive par un matin froid?",
+      "icon": "celebration"
+    },
+    {
+      "id": 178,
+      "story": "Un flocon de neige tombe sur la main chaude d'une fille. Il est blanc et parfait un instant. Puis il se transforme en une petite goutte d'eau. En quoi le flocon de neige se transforme-t-il?",
+      "options": [
+        "Une pierre",
+        "Une goutte d'eau",
+        "Une fleur",
+        "Une feuille"
+      ],
+      "answerIndex": 1,
+      "hint": "Que font les mains chaudes à la neige?",
+      "icon": "celebration"
+    },
+    {
+      "id": 179,
+      "story": "Un long glaçon pend du toit. Le soleil brille dessus, et des gouttes d'eau tombent de sa pointe. Le soir, le glaçon est beaucoup plus court. Qu'arrive-t-il au glaçon au soleil?",
+      "options": [
+        "Il fond",
+        "Il grandit",
+        "Il devient rouge",
+        "Il s'envole"
+      ],
+      "answerIndex": 0,
+      "hint": "Que fait le soleil à la glace?",
+      "icon": "celebration"
+    },
+    {
+      "id": 180,
+      "story": "Sur une colline venteuse, un moulin tourne encore et encore. Ses grandes ailes attrapent le vent et font tourner les pierres à l'intérieur. Le meunier fait de la farine avec le blé. Qu'est-ce qui fait tourner le moulin?",
+      "options": [
+        "La pluie",
+        "Le soleil",
+        "Le vent",
+        "La rivière"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce qui souffle sur la colline?",
+      "icon": "celebration"
+    }
+  ]
+}

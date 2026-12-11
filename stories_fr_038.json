@@ -1,0 +1,135 @@
+{
+  "language": "fr",
+  "stories": [
+    {
+      "id": 371,
+      "story": "Un garçon tape sur son gros tambour dans le jardin. Boum, boum, boum ! Le son est fort et joyeux. Sa petite sœur rit et tape dans ses mains au rythme. Sur quoi tape le garçon ?",
+      "options": [
+        "Une table",
+        "Une boîte",
+        "Un tambour",
+        "Une casserole"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce qui fait boum, boum ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 372,
+      "story": "Une fille mâche un chewing-gum rose. Elle souffle doucement, et une grosse bulle rose grandit et grandit. Pop ! La bulle éclate sur son nez, et elle rit. Qu'est-ce qui éclate sur son nez ?",
+      "options": [
+        "Une bulle de chewing-gum",
+        "Une bulle de savon",
+        "Un ballon",
+        "Une goutte de pluie"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'est-ce qui devient grand et rose quand elle souffle ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 373,
+      "story": "En hiver, l'étang gèle dur et lisse. Une fille met ses patins et glisse sur la glace, en rond. Ses joues sont roses, et elle rit en tournant. Que porte la fille pour glisser sur la glace ?",
+      "options": [
+        "Des patins à glace",
+        "Des bottes",
+        "Des sandales",
+        "Des chaussettes"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'est-ce qui glisse sur la glace ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 374,
+      "story": "Une fille dessine des cases sur le trottoir avec ses craies de couleur. Elle lance un petit caillou sur la première case, puis elle saute à cloche-pied de case en case. Elle ne doit pas marcher sur les lignes. À quel jeu joue la fille ?",
+      "options": [
+        "Cache-cache",
+        "Le chat",
+        "La marelle",
+        "La corde à sauter"
+      ],
+      "answerIndex": 2,
+      "hint": "Compte les cases sur le trottoir.",
+      "icon": "celebration"
+    },
+    {
+      "id": 375,
+      "story": "Deux amis s'assoient sur une longue planche dans le parc. Quand l'un monte, l'autre descend. En haut, en bas, en haut, en bas, ils rient en jouant. Sur quoi jouent les amis dans le parc ?",
+      "options": [
+        "Une balançoire",
+        "Une balançoire à bascule",
+        "Un toboggan",
+        "Un manège"
+      ],
+      "answerIndex": 1,
+      "hint": "Quand l'un monte, qu'est-ce qui descend ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 376,
+      "story": "Une fille s'assoit sur une balançoire dans le parc et pousse avec ses pieds. De plus en plus haut, et le vent souffle dans ses cheveux. Elle a l'impression de pouvoir toucher le ciel. Sur quoi se balance la fille ?",
+      "options": [
+        "Une corde",
+        "Une branche",
+        "Une échelle",
+        "Une balançoire"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce qui monte de plus en plus haut ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 377,
+      "story": "Par une chaude journée, maman remplit une petite piscine d'eau fraîche dans le jardin. Les enfants éclaboussent et donnent des coups de pied dans l'eau en riant fort. Leurs vêtements se mouillent, mais peu importe. Où les enfants éclaboussent-ils par une chaude journée ?",
+      "options": [
+        "Dans l'étang",
+        "Dans la baignoire",
+        "Dans une petite piscine",
+        "Dans la rivière"
+      ],
+      "answerIndex": 2,
+      "hint": "Où est l'eau fraîche ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 378,
+      "story": "Un garçon remplit son pistolet à eau au robinet et court dans le jardin. Il vise son ami et appuie. Un jet d'eau éclabousse son ami, et ils rient tous les deux. Avec quoi le garçon asperge-t-il d'eau ?",
+      "options": [
+        "Un pistolet à eau",
+        "Un tuyau",
+        "Un seau",
+        "Un verre"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'est-ce qu'on remplit au robinet ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 379,
+      "story": "Une fille prépare le déjeuner dans la cuisine. Elle met du fromage et de la tomate entre deux tranches de pain et coupe en deux. Elle le met dans une assiette et l'emporte dans le jardin. Qu'a préparé la fille pour le déjeuner ?",
+      "options": [
+        "Un gâteau",
+        "Un sandwich",
+        "Une soupe",
+        "Une tarte"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce qui va entre deux tranches de pain ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 380,
+      "story": "Un garçon épluche une grosse orange au petit-déjeuner. Le jus sucré coule sur son menton, et le parfum remplit la cuisine. Il la mange morceau par morceau et sourit. Qu'est-ce que le garçon épluche et mange ?",
+      "options": [
+        "Une pomme",
+        "Une banane",
+        "Un citron",
+        "Une orange"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce qui est sucré et sent si bon ?",
+      "icon": "celebration"
+    }
+  ]
+}

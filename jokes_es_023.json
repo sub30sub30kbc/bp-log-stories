@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "jokes": [
+    {
+      "id": 221,
+      "joke": "Mi hermano toca la guitarra en el balcón. Los pájaros cantan con él, y a veces cantan más fuerte que él."
+    },
+    {
+      "id": 222,
+      "joke": "Mi hijo recibió un tambor por su cumpleaños. Ahora nuestra casa tiene música todo el día, y hasta las paredes siguen el ritmo."
+    },
+    {
+      "id": 223,
+      "joke": "El violín es tan pequeño que mi hija lo lleva como una maletita. Dice que es la maleta más pequeña con la voz más fuerte."
+    },
+    {
+      "id": 224,
+      "joke": "Nuestro coro de la ciudad canta los domingos. Cuando cantan juntos, los pájaros de los árboles se detienen a escuchar."
+    },
+    {
+      "id": 225,
+      "joke": "El mago sacó un conejo de su sombrero. El conejo también parecía sorprendido, porque estaba durmiendo hace un minuto."
+    },
+    {
+      "id": 226,
+      "joke": "El payaso de la fiesta hizo un perro con un globo. El perro de globo ladró, y todos los niños se rieron."
+    },
+    {
+      "id": 227,
+      "joke": "El espectáculo de marionetas hizo reír tanto a los niños que las marionetas saludaron tres veces."
+    },
+    {
+      "id": 228,
+      "joke": "En el cine, la película era tan divertida que el hombre de delante se rio durante toda la película. Lo miré a él más que a la película."
+    },
+    {
+      "id": 229,
+      "joke": "En el teatro, los actores eran tan fuertes que la gente de la última fila podía oír cada palabra. La gente de la primera fila podía sentir cada palabra."
+    },
+    {
+      "id": 230,
+      "joke": "La librería tiene tantos libros que me pierdo dentro. Entro por un libro y salgo con cinco."
+    }
+  ]
+}

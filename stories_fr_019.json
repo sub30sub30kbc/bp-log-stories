@@ -1,0 +1,135 @@
+{
+  "language": "fr",
+  "stories": [
+    {
+      "id": 181,
+      "story": "Le meunier verse du blé doré dans le moulin. Les grosses pierres broient le blé en une poudre blanche et douce. Le boulanger prend la poudre pour faire du pain. En quoi le blé se transforme-t-il dans le moulin?",
+      "options": [
+        "Du riz",
+        "Du sucre",
+        "Du sel",
+        "De la farine"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce que le boulanger utilise pour le pain?",
+      "icon": "celebration"
+    },
+    {
+      "id": 182,
+      "story": "Un potier met de l'argile molle sur une roue qui tourne. Ses mains façonnent l'argile en un pot rond. Le pot sèche au soleil et devient dur. Qu'est-ce que le potier façonne?",
+      "options": [
+        "Du bois",
+        "De l'argile",
+        "De la pierre",
+        "Du verre"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce qui est mou sur la roue?",
+      "icon": "celebration"
+    },
+    {
+      "id": 183,
+      "story": "Une fille mélange de la peinture bleue et de la peinture jaune sur sa palette. Elle les remue ensemble, et une nouvelle couleur apparaît. Elle peint l'herbe avec. Quelle couleur fait-elle?",
+      "options": [
+        "Vert",
+        "Rouge",
+        "Violet",
+        "Orange"
+      ],
+      "answerIndex": 0,
+      "hint": "De quelle couleur est l'herbe?",
+      "icon": "celebration"
+    },
+    {
+      "id": 184,
+      "story": "Un garçon ajoute une goutte de peinture rouge à de la peinture blanche. Il mélange lentement, et la peinture devient une couleur douce et claire. Il peint une fleur avec. Quelle couleur fait-il?",
+      "options": [
+        "Bleu",
+        "Brun",
+        "Rose",
+        "Noir"
+      ],
+      "answerIndex": 2,
+      "hint": "De quelle couleur est une fleur douce?",
+      "icon": "celebration"
+    },
+    {
+      "id": 185,
+      "story": "Un garçon souffle dans un anneau et fait une grosse bulle de savon. La bulle monte en flottant et brille de toutes les couleurs de l'arc-en-ciel. Puis elle éclate avec un petit bruit. Qu'est-ce que le garçon souffle?",
+      "options": [
+        "Un ballon",
+        "Un avion en papier",
+        "Un sifflet",
+        "Une bulle de savon"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce qui flotte et brille?",
+      "icon": "celebration"
+    },
+    {
+      "id": 186,
+      "story": "La nuit, un garçon met ses mains devant une lampe. L'ombre sur le mur ressemble à un chien aux oreilles tombantes. Sa sœur rit et applaudit. À quoi ressemble l'ombre sur le mur?",
+      "options": [
+        "Un chat",
+        "Un chien",
+        "Un oiseau",
+        "Un poisson"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce qui a des oreilles tombantes?",
+      "icon": "celebration"
+    },
+    {
+      "id": 187,
+      "story": "Un garçon crie \"Bonjour !\" dans les montagnes. Un instant plus tard, il entend \"Bonjour !\" à nouveau, mais il n'y a personne. Les montagnes lui renvoient sa voix. Qu'est-ce qui renvoie la voix du garçon?",
+      "options": [
+        "La rivière",
+        "Le vent",
+        "L'écho",
+        "Les oiseaux"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce qui répète ses mots?",
+      "icon": "celebration"
+    },
+    {
+      "id": 188,
+      "story": "Un garçon tient un aimant près de quelques clous sur la table. Les clous sautent et collent à l'aimant. Les blocs de bois restent sur la table. Qu'est-ce qui colle à l'aimant?",
+      "options": [
+        "Les blocs de bois",
+        "Le papier",
+        "L'eau",
+        "Les clous"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce qui est fait de métal?",
+      "icon": "celebration"
+    },
+    {
+      "id": 189,
+      "story": "Une fille tient une boussole dans sa main. La petite aiguille oscille et s'arrête, pointant toujours dans la même direction. Son père dit qu'elle pointe vers le nord. Où pointe l'aiguille?",
+      "options": [
+        "Le nord",
+        "Le sud",
+        "L'est",
+        "L'ouest"
+      ],
+      "answerIndex": 0,
+      "hint": "Que dit le père?",
+      "icon": "celebration"
+    },
+    {
+      "id": 190,
+      "story": "Maman met la bouilloire sur le feu. Bientôt, l'eau bout, et la vapeur sort du bec avec un fort sifflement. Maman prépare du thé. Qu'est-ce qui dit à Maman que l'eau est prête?",
+      "options": [
+        "La cloche",
+        "L'horloge",
+        "Le sifflement",
+        "Le chat"
+      ],
+      "answerIndex": 2,
+      "hint": "Quel son fait la bouilloire?",
+      "icon": "celebration"
+    }
+  ]
+}

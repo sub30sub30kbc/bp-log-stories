@@ -1,0 +1,135 @@
+{
+  "language": "es",
+  "stories": [
+    {
+      "id": 471,
+      "story": "En el armario, hay una lata redonda llena de hilos de colores, alfileres y botones. Cuando se cae un botón de una camisa, mamá abre la lata y encuentra un hilo igual. ¿Qué guarda todos los hilos y botones?",
+      "options": [
+        "El cajón",
+        "La bolsa",
+        "La caja de costura",
+        "La cesta"
+      ],
+      "answerIndex": 2,
+      "hint": "Está llena de hilos de colores y botones.",
+      "icon": "celebration"
+    },
+    {
+      "id": 472,
+      "story": "En el estante hay un libro grueso con bolsillos transparentes. Dentro hay fotos de la familia: cumpleaños, vacaciones y primeros días de escuela. La abuela pasa las páginas despacio y sonríe con cada foto. ¿Qué guarda todas las fotos de la familia?",
+      "options": [
+        "El marco",
+        "La caja",
+        "El diario",
+        "El álbum de fotos"
+      ],
+      "answerIndex": 3,
+      "hint": "Pasas sus páginas para ver fotos viejas.",
+      "icon": "celebration"
+    },
+    {
+      "id": 473,
+      "story": "Una niña tiene un librito con un candado pequeño y una llave. Cada noche, escribe sobre su día: sus amigas, su escuela y sus sueños. Nadie más puede leerlo, porque solo ella tiene la llave. ¿Qué guarda sus secretos?",
+      "options": [
+        "El diario",
+        "El cuaderno",
+        "La carta",
+        "El libro"
+      ],
+      "answerIndex": 0,
+      "hint": "Tiene un candadito, y solo ella tiene la llave.",
+      "icon": "celebration"
+    },
+    {
+      "id": 474,
+      "story": "En la pared de la cocina cuelga un papel grande con casillas para cada día. Mamá dibuja un círculo rojo alrededor del día de la excursión. Cada mañana, los niños tachan un día. ¿Qué muestra los días hasta la excursión?",
+      "options": [
+        "El reloj",
+        "El calendario",
+        "El diario",
+        "El mapa"
+      ],
+      "answerIndex": 1,
+      "hint": "Tachas una casilla cada mañana.",
+      "icon": "celebration"
+    },
+    {
+      "id": 475,
+      "story": "Papá lleva en el bolsillo una cartera pequeña de cuero. Dentro hay billetes y monedas brillantes. En la tienda, la abre, paga el pan y guarda el cambio dentro. ¿Qué guarda su dinero?",
+      "options": [
+        "El bolsillo",
+        "La bolsa",
+        "La cartera",
+        "La caja"
+      ],
+      "answerIndex": 2,
+      "hint": "Es una cartera pequeña de cuero en su bolsillo.",
+      "icon": "directions_car"
+    },
+    {
+      "id": 476,
+      "story": "La familia se va de vacaciones mañana. Mamá abre una maleta grande y dura sobre la cama y guarda ropa, zapatos y libros dentro. Papá levanta la maleta, y pesa mucho. Tiene ruedecitas y un asa. ¿Qué guarda la ropa de las vacaciones?",
+      "options": [
+        "La bolsa",
+        "La caja",
+        "La cesta",
+        "La maleta"
+      ],
+      "answerIndex": 3,
+      "hint": "Tiene ruedecitas y un asa.",
+      "icon": "celebration"
+    },
+    {
+      "id": 477,
+      "story": "Mañana, la familia vuela a otro país. Papá revisa un librito azul con su foto dentro. Sin este libro, no pueden subir al avión. Lo guarda seguro en el bolsillo de su chaqueta. ¿Qué necesitan para subir al avión?",
+      "options": [
+        "El pasaporte",
+        "El billete",
+        "El dinero",
+        "El mapa"
+      ],
+      "answerIndex": 0,
+      "hint": "Es un librito azul con tu foto dentro.",
+      "icon": "celebration"
+    },
+    {
+      "id": 478,
+      "story": "Un niño va a visitar a su abuela en tren. En la estación, papá compra una tarjetita de papel y se la da al niño. En el tren, un hombre de uniforme pide ver la tarjeta. ¿Qué compró papá en la estación?",
+      "options": [
+        "Un mapa",
+        "El billete de tren",
+        "Un libro",
+        "Un pasaporte"
+      ],
+      "answerIndex": 1,
+      "hint": "Es una tarjetita de papel para el tren.",
+      "icon": "celebration"
+    },
+    {
+      "id": 479,
+      "story": "Cada mañana, los niños esperan junto a un poste alto con un letrero en la carretera. El letrero muestra un dibujo de un autobús. Cuando llega el autobús amarillo, se para junto al poste, y los niños suben. ¿Dónde esperan los niños el autobús?",
+      "options": [
+        "La estación",
+        "La esquina",
+        "La parada de autobús",
+        "La escuela"
+      ],
+      "answerIndex": 2,
+      "hint": "Es un poste alto con un letrero de autobús.",
+      "icon": "directions_car"
+    },
+    {
+      "id": 480,
+      "story": "En la carretera grande, un poste alto tiene tres luces redondas: roja, amarilla y verde. Cuando brilla la luz roja, los coches se paran. Cuando brilla la luz verde, los coches avanzan. ¿Qué dice a los coches cuándo parar y cuándo avanzar?",
+      "options": [
+        "El letrero",
+        "El policía",
+        "El reloj",
+        "El semáforo"
+      ],
+      "answerIndex": 3,
+      "hint": "Tiene tres luces redondas: roja, amarilla y verde.",
+      "icon": "directions_car"
+    }
+  ]
+}

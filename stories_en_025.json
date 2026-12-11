@@ -1,0 +1,135 @@
+{
+  "language": "en",
+  "stories": [
+    {
+      "id": 241,
+      "story": "A tall giraffe stands in the zoo. Its long neck reaches up to the highest branches of the tree. It eats the green leaves that no other animal can reach. What does the giraffe eat?",
+      "options": [
+        "Grass",
+        "Leaves",
+        "Flowers",
+        "Fruit"
+      ],
+      "answerIndex": 1,
+      "hint": "What grows on the highest branches?",
+      "icon": "park"
+    },
+    {
+      "id": 242,
+      "story": "A kangaroo hops across the dry grass in big jumps. In a warm pocket on her belly, her baby rides along, peeking out at the world. Where does the baby kangaroo ride?",
+      "options": [
+        "In her pocket",
+        "On her back",
+        "In a nest",
+        "On her head"
+      ],
+      "answerIndex": 0,
+      "hint": "What warm place is on her belly?",
+      "icon": "celebration"
+    },
+    {
+      "id": 243,
+      "story": "A grey koala sits high in a tall tree. It sleeps all day in the branches, holding on tight. At night it wakes up and eats the green leaves. When does the koala wake up?",
+      "options": [
+        "At night",
+        "At lunchtime",
+        "At sunrise",
+        "At noon"
+      ],
+      "answerIndex": 0,
+      "hint": "When does it stop sleeping?",
+      "icon": "nights_stay"
+    },
+    {
+      "id": 244,
+      "story": "A black and white panda sits in the bamboo forest. It holds a green bamboo stem in its paws and munches it slowly. It eats bamboo all day long. What does the panda eat?",
+      "options": [
+        "Grass",
+        "Bamboo",
+        "Leaves",
+        "Fruit"
+      ],
+      "answerIndex": 1,
+      "hint": "What grows in the forest around it?",
+      "icon": "celebration"
+    },
+    {
+      "id": 245,
+      "story": "A pink flamingo stands in the shallow water. It stands on one long leg, and the other leg is tucked up under its body. It does not fall over at all. How many legs does the flamingo stand on?",
+      "options": [
+        "Two",
+        "Three",
+        "One",
+        "Four"
+      ],
+      "answerIndex": 2,
+      "hint": "Count the legs touching the water.",
+      "icon": "celebration"
+    },
+    {
+      "id": 246,
+      "story": "A woodpecker sits on a tree trunk. Tap, tap, tap! It pecks at the bark with its strong beak. Soon it finds a fat bug hiding under the bark. What does the woodpecker find?",
+      "options": [
+        "A seed",
+        "A nut",
+        "A leaf",
+        "A bug"
+      ],
+      "answerIndex": 3,
+      "hint": "What hides under the bark?",
+      "icon": "park"
+    },
+    {
+      "id": 247,
+      "story": "A tiny hummingbird hovers in the air in front of a red flower. Its wings move so fast that the boy cannot see them. It drinks the sweet juice from the flower. What does the hummingbird drink?",
+      "options": [
+        "Water",
+        "Rain",
+        "Milk",
+        "The sweet juice"
+      ],
+      "answerIndex": 3,
+      "hint": "What is sweet inside the flower?",
+      "icon": "pets"
+    },
+    {
+      "id": 248,
+      "story": "A big white goose lives in the farmyard. When the postman comes to the gate, the goose runs at him and honks loudly. The postman walks away fast, and the goose is proud. Who does the goose chase away?",
+      "options": [
+        "The farmer",
+        "The dog",
+        "The postman",
+        "The cat"
+      ],
+      "answerIndex": 2,
+      "hint": "Who brings the letters?",
+      "icon": "celebration"
+    },
+    {
+      "id": 249,
+      "story": "A camel walks in the hot desert with a man. Before the journey, the camel drinks and drinks and drinks a lot of water. Then it walks for many days without drinking again. What does the camel drink a lot of before the journey?",
+      "options": [
+        "Milk",
+        "Water",
+        "Juice",
+        "Tea"
+      ],
+      "answerIndex": 1,
+      "hint": "What does it drink again and again?",
+      "icon": "celebration"
+    },
+    {
+      "id": 250,
+      "story": "A little hamster lives in a cage in the boy's room. All night, it runs round and round in its little wheel. In the morning, it sleeps in its soft nest. When does the hamster run in its wheel?",
+      "options": [
+        "At night",
+        "In the morning",
+        "At noon",
+        "In the afternoon"
+      ],
+      "answerIndex": 0,
+      "hint": "When is the room dark and quiet?",
+      "icon": "nights_stay"
+    }
+  ]
+}

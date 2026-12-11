@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "jokes": [
+    {
+      "id": 151,
+      "joke": "We had a snowball fight. I hid behind a tree. My friend's snowball hit the tree, and the snow fell on him instead."
+    },
+    {
+      "id": 152,
+      "joke": "The sun is so strong that my shadow is darker than my clothes. My shadow looks better dressed than I do."
+    },
+    {
+      "id": 153,
+      "joke": "The water in the bird bath froze. The birds stood on it like it was an ice rink."
+    },
+    {
+      "id": 154,
+      "joke": "I built a sandcastle at the beach. The sea took it in one wave, and left a shell as a thank-you gift."
+    },
+    {
+      "id": 155,
+      "joke": "The lift in our hotel was broken. We walked up five floors. By the top, we knew every step by name."
+    },
+    {
+      "id": 156,
+      "joke": "The taxi driver talked the whole way. I learned about his family, his dog, and his favourite food. The ride felt like a visit."
+    },
+    {
+      "id": 157,
+      "joke": "I packed my suitcase, and it would not close. I sat on it, my son sat on it, and then my daughter sat on it. Then it finally closed."
+    },
+    {
+      "id": 158,
+      "joke": "The market is loud on Saturdays. The sellers shout, the children run, and the smell of fresh bread follows you home."
+    },
+    {
+      "id": 159,
+      "joke": "I wore my coat inside out to the market. Nobody noticed until the seller asked why my pockets were on the outside."
+    },
+    {
+      "id": 160,
+      "joke": "My bicycle bell rings by itself on bumpy roads. People think I am saying hello to everyone."
+    }
+  ]
+}

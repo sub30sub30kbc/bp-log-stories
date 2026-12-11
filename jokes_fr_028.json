@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "jokes": [
+    {
+      "id": 271,
+      "joke": "Le cochon dans la boue a l'air très heureux. Il a le meilleur bain de toute la ferme, et il est gratuit."
+    },
+    {
+      "id": 272,
+      "joke": "Le petit agneau suit sa mère partout. C'est la plus petite ombre du champ."
+    },
+    {
+      "id": 273,
+      "joke": "Le veau du champ a essayé de sauter par-dessus la clôture. Il a sauté, il a raté, et il a essayé encore. C'est un veau plein d'espoir."
+    },
+    {
+      "id": 274,
+      "joke": "Les petits poussins suivent la poule en file. Le dernier poussin a toujours deux pas de retard, mais il n'abandonne jamais."
+    },
+    {
+      "id": 275,
+      "joke": "Mon cochon d'Inde couine quand il entend ouvrir le frigo. Il reconnaît le bruit de la nourriture à trois pièces de distance."
+    },
+    {
+      "id": 276,
+      "joke": "Le tamia remplit ses joues de noix jusqu'à ne plus pouvoir fermer la bouche. On dirait qu'il sourit la bouche pleine."
+    },
+    {
+      "id": 277,
+      "joke": "La taupe creuse des tunnels sous mon jardin. L'herbe a l'air bosselée, mais la taupe croit qu'elle a construit un métro."
+    },
+    {
+      "id": 278,
+      "joke": "Le renard visite notre jardin la nuit. Il laisse de petites empreintes le matin, comme une lettre qu'il a oublié d'envoyer."
+    },
+    {
+      "id": 279,
+      "joke": "Le cerf de la forêt mange les feuilles des arbres bas. Il regarde les hautes branches et soupire."
+    },
+    {
+      "id": 280,
+      "joke": "Le lion du zoo rugit une fois par jour. Tout le zoo écoute, puis le lion se rendort."
+    }
+  ]
+}

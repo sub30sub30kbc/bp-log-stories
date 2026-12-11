@@ -1,0 +1,135 @@
+{
+  "language": "es",
+  "stories": [
+    {
+      "id": 271,
+      "story": "Mamá recoge limones amarillos del árbol. Exprime el zumo en una jarra, añade azúcar y agua fría, y lo remueve bien. Los niños lo beben en un día caluroso y sonríen. ¿Qué hace Mamá con los limones?",
+      "options": [
+        "Leche",
+        "Té",
+        "Limonada",
+        "Sopa"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué bebida se hace con limones?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 272,
+      "story": "Una niña salta en los charcos después de la lluvia. Salpica y ríe, saltando de un charco a otro. Cuando vuelve a casa, su vestido está cubierto de manchas marrones. ¿Qué hizo las manchas marrones en su vestido?",
+      "options": [
+        "La lluvia",
+        "La hierba",
+        "La arena",
+        "Los charcos de barro"
+      ],
+      "answerIndex": 3,
+      "hint": "¿En qué saltó?",
+      "icon": "celebration"
+    },
+    {
+      "id": 273,
+      "story": "Mamá pone la compra sobre la mesa en una gran bolsa de papel. ¡La bolsa se mueve! Sale una patita, luego asoma una cabecita. El gato estaba escondido dentro de la bolsa todo el tiempo. ¿Dónde se escondía el gato?",
+      "options": [
+        "En la bolsa de papel",
+        "En el jardín",
+        "Debajo de la cama",
+        "En el tejado"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué cruje cuando se mueve?",
+      "icon": "celebration"
+    },
+    {
+      "id": 274,
+      "story": "En otoño, el viento sopla fuerte por el manzano. Las ramas se agitan y se agitan. Las manzanas maduras caen al suelo una por una. Los niños llenan sus cestas de manzanas. ¿Qué hace caer las manzanas?",
+      "options": [
+        "La lluvia",
+        "El viento",
+        "Los pájaros",
+        "El granjero"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué sopla fuerte en otoño?",
+      "icon": "celebration"
+    },
+    {
+      "id": 275,
+      "story": "Una niña camina a la escuela en una mañana con brisa. Su pelo largo le cruza la cara, y se lo aparta una y otra vez. Su sombrero casi sale volando también. ¿Qué le cruza el pelo por la cara?",
+      "options": [
+        "La lluvia",
+        "El sol",
+        "El viento",
+        "El ventilador"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué sopla en un día con brisa?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 276,
+      "story": "Un conejo está comiendo hierba en el prado cuando oye un ruido fuerte. Golpea el suelo con una pata trasera una y otra vez. Los otros conejos oyen el sonido y saltan a un lugar seguro. ¿Cómo avisa el conejo a los demás?",
+      "options": [
+        "Se escapa corriendo",
+        "Duerme",
+        "Come hierba",
+        "Golpea el suelo con la pata"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué hace con su pata trasera?",
+      "icon": "celebration"
+    },
+    {
+      "id": 277,
+      "story": "Un granjero lleva un cubo de avena al establo. Su caballo oye el cubo y relincha fuerte. El caballo come la avena contento del cubo. El granjero sonríe y acaricia al caballo. ¿Qué come el caballo del cubo?",
+      "options": [
+        "Avena",
+        "Zanahorias",
+        "Manzanas",
+        "Heno"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué llevó el granjero en el cubo?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 278,
+      "story": "Un niño va en bicicleta a la escuela. Pedalea fuerte, pero la bicicleta no se mueve. Mira hacia abajo y ve que la cadena se ha salido de la rueda. ¿Qué detuvo la bicicleta?",
+      "options": [
+        "Se rompió el timbre",
+        "La cadena se salió",
+        "Se pinchó la rueda",
+        "Se cayó el asiento"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué une los pedales con la rueda?",
+      "icon": "celebration"
+    },
+    {
+      "id": 279,
+      "story": "Un gato duerme en un trozo cálido de sol sobre la alfombra. Cuando el sol se mueve por la habitación, el trozo de sol también se mueve. El gato se despierta, camina y se acuesta de nuevo en el trozo soleado. ¿Qué sigue el gato por la habitación?",
+      "options": [
+        "El perro",
+        "La comida",
+        "La luz cálida del sol",
+        "La luna"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué está caliente sobre la alfombra?",
+      "icon": "celebration"
+    },
+    {
+      "id": 280,
+      "story": "Mamá cuelga la ropa limpia en el tendedero para que se seque. Una cabra de la casa de al lado entra en el jardín. Se estira y se come una camisa blanca del tendedero. Mamá se ríe, pero la camisa ya no está. ¿Qué se comió la cabra?",
+      "options": [
+        "La hierba",
+        "La valla",
+        "Las flores",
+        "La camisa blanca"
+      ],
+      "answerIndex": 3,
+      "hint": "¿A quién le encanta comer casi de todo?",
+      "icon": "celebration"
+    }
+  ]
+}

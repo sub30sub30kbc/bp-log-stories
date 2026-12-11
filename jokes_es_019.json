@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "jokes": [
+    {
+      "id": 181,
+      "joke": "Mi hijo bajó por el tobogán diez veces. La undécima vez, el tobogán pidió un descanso."
+    },
+    {
+      "id": 182,
+      "joke": "Encontré una concha en la playa tan grande que se oía el mar dentro. La puse junto a mi cama, y ahora el mar duerme conmigo."
+    },
+    {
+      "id": 183,
+      "joke": "La furgoneta de los helados pone música cuando llega. Todos los niños corren detrás de ella como si fuera un desfile."
+    },
+    {
+      "id": 184,
+      "joke": "Vi un globo aerostático flotar sobre nuestra casa. Era tan silencioso que hasta los pájaros se detuvieron a mirarlo."
+    },
+    {
+      "id": 185,
+      "joke": "Vimos los fuegos artificiales. Cada explosión hacía saltar a mi hermano pequeño. Al final, saltaba antes de la explosión."
+    },
+    {
+      "id": 186,
+      "joke": "La nieve cubrió mi coche por completo. Abrí la puerta, y la nieve entró a visitarme."
+    },
+    {
+      "id": 187,
+      "joke": "El viento amontonó las hojas en una pila grande. Mi hijo saltó dentro, y las hojas saltaron fuera."
+    },
+    {
+      "id": 188,
+      "joke": "El trueno fue tan fuerte que las ventanas temblaron. Mi abuela dijo: \"El cielo está moviendo sus muebles otra vez.\""
+    },
+    {
+      "id": 189,
+      "joke": "Después de la lluvia, apareció un arcoíris sobre la ciudad. Mi hija dijo que es la manera que tiene el cielo de pedir perdón por la lluvia."
+    },
+    {
+      "id": 190,
+      "joke": "La luna era tan brillante anoche que leí mi libro a su luz. El libro trataba de la luna, así que me pareció justo."
+    }
+  ]
+}

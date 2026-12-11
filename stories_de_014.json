@@ -1,0 +1,135 @@
+{
+  "language": "de",
+  "stories": [
+    {
+      "id": 131,
+      "story": "Ein Junge trägt an einem Schneetag warme Handschuhe. Er macht einen großen Schneeball, und seine Hände bleiben in den Handschuhen warm. Er wirft den Schneeball und lacht. Was hält seine Hände warm?",
+      "options": [
+        "Sein Hut",
+        "Sein Schal",
+        "Seine Stiefel",
+        "Seine Handschuhe"
+      ],
+      "answerIndex": 3,
+      "hint": "Was bedeckt seine Hände?",
+      "icon": "sports_soccer"
+    },
+    {
+      "id": 132,
+      "story": "Ein Mädchen trägt einen breiten Sonnenhut im Garten. Der Hut schützt ihr Gesicht vor der hellen Sonne. Sie spielt den ganzen Nachmittag, ohne die Augen zusammenzukneifen. Was schützt ihr Gesicht?",
+      "options": [
+        "Ihr Regenschirm",
+        "Ihr Sonnenhut",
+        "Ihr Schal",
+        "Ihre Brille"
+      ],
+      "answerIndex": 1,
+      "hint": "Was ist breit auf ihrem Kopf?",
+      "icon": "celebration"
+    },
+    {
+      "id": 133,
+      "story": "Im Frühling fallen Blüten von den Bäumen im Park. Rosa Blütenblätter bedecken den Weg wie ein weicher Teppich. Die Kinder laufen sanft über die Blütenblätter. Was bedeckt den Weg im Frühling?",
+      "options": [
+        "Schnee",
+        "Blätter",
+        "Rosa Blütenblätter",
+        "Steine"
+      ],
+      "answerIndex": 2,
+      "hint": "Was fällt von den blühenden Bäumen?",
+      "icon": "park"
+    },
+    {
+      "id": 134,
+      "story": "Die Mutter bügelt das Hemd des Vaters auf dem Bügelbrett. Dampf steigt auf, und die Falten verschwinden eine nach der anderen. Das Hemd sieht glatt und frisch aus. Was verschwindet vom Hemd?",
+      "options": [
+        "Die Falten",
+        "Die Knöpfe",
+        "Die Taschen",
+        "Die Farbe"
+      ],
+      "answerIndex": 0,
+      "hint": "Was glättet das Bügeleisen weg?",
+      "icon": "celebration"
+    },
+    {
+      "id": 135,
+      "story": "Der Vater mäht den Rasen im Garten. Das Gras wird kurz und ordentlich, und der Garten riecht frisch und grün. Die Kinder spielen fröhlich auf dem weichen Gras. Was schneidet der Vater?",
+      "options": [
+        "Die Blumen",
+        "Die Bäume",
+        "Den Zaun",
+        "Das Gras"
+      ],
+      "answerIndex": 3,
+      "hint": "Was wächst auf dem Rasen?",
+      "icon": "celebration"
+    },
+    {
+      "id": 136,
+      "story": "Der weiße Hund wälzt sich fröhlich im grünen Gras. Er steht auf und schüttelt sich, und sein Fell hat überall grüne Flecken. Sein Besitzer lacht über den lustigen Hund. Welche Farbe haben die Flecken auf dem Hund?",
+      "options": [
+        "Braun",
+        "Grün",
+        "Blau",
+        "Rot"
+      ],
+      "answerIndex": 1,
+      "hint": "Welche Farbe hat das Gras?",
+      "icon": "celebration"
+    },
+    {
+      "id": 137,
+      "story": "Die Katze trinkt Milch aus ihrem Unterteller. Ihre Schnurrhaare werden nass von der Milch, also leckt sie sie eine nach der anderen sauber. Dann rollt sie sich zusammen und schläft. Was wird nass von der Milch?",
+      "options": [
+        "Ihr Schwanz",
+        "Ihre Ohren",
+        "Ihre Schnurrhaare",
+        "Ihre Pfoten"
+      ],
+      "answerIndex": 2,
+      "hint": "Was berührt die Milch zuerst?",
+      "icon": "celebration"
+    },
+    {
+      "id": 138,
+      "story": "Ein kleiner Vogel baut ein Nest aus trockenen Zweigen im Baum. Sie legt drei kleine blaue Eier ins Nest und sitzt darauf, um sie warm zu halten. Wie viele Eier sind im Nest?",
+      "options": [
+        "Drei",
+        "Zwei",
+        "Fünf",
+        "Zehn"
+      ],
+      "answerIndex": 0,
+      "hint": "Zähl die blauen Eier.",
+      "icon": "celebration"
+    },
+    {
+      "id": 139,
+      "story": "An einem heißen Tag wälzt sich das Schwein im kühlen Schlamm. Der Schlamm hält das Schwein kühl und glücklich. Das Schwein grunzt leise und schließt die Augen. Warum wälzt sich das Schwein im Schlamm?",
+      "options": [
+        "Um sauber zu werden",
+        "Um sich zu verstecken",
+        "Um zu schlafen",
+        "Um kühl zu bleiben"
+      ],
+      "answerIndex": 3,
+      "hint": "Was macht der Schlamm an einem heißen Tag?",
+      "icon": "celebration"
+    },
+    {
+      "id": 140,
+      "story": "Eine Ziege klettert auf einen kleinen Felsen auf dem Feld. Vom Felsen aus erreicht sie einen niedrigen Ast und frisst die grünen Blätter. Sie kaut fröhlich in der Sonne. Was frisst die Ziege vom Ast?",
+      "options": [
+        "Blumen",
+        "Blätter",
+        "Obst",
+        "Gras"
+      ],
+      "answerIndex": 1,
+      "hint": "Was wächst am Ast?",
+      "icon": "mail"
+    }
+  ]
+}

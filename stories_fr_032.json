@@ -1,0 +1,135 @@
+{
+  "language": "fr",
+  "stories": [
+    {
+      "id": 311,
+      "story": "Une araignée tisse une toile sur la porte de derrière pendant la nuit. Le matin, papa ouvre la porte et entre directement dans la toile collante. Il rit et l'essuie de son visage. Dans quoi papa entre-t-il ?",
+      "options": [
+        "Un rideau",
+        "Une corde",
+        "La toile d'araignée",
+        "Une serviette"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'a tissé l'araignée pendant la nuit ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 312,
+      "story": "Une fille met ses chaussures neuves pour une promenade dans le parc. Après quelques pas, ses pieds commencent à lui faire mal. Les chaussures neuves sont trop serrées, alors elle rentre chez elle et met ses vieilles chaussures. Pourquoi les pieds de la fille lui font-ils mal ?",
+      "options": [
+        "Ses chaussures neuves sont trop serrées",
+        "Ses chaussettes sont mouillées",
+        "La route est chaude",
+        "Ses pieds ont froid"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'a-t-elle mis pour la promenade ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 313,
+      "story": "Une grenouille verte reste immobile sur une grande feuille près de l'étang. Une mouche bourdonne près de son nez. Rapide comme l'éclair, la grenouille sort sa longue langue et attrape la mouche. Avec quoi la grenouille attrape-t-elle la mouche ?",
+      "options": [
+        "Avec ses pattes",
+        "Avec sa langue",
+        "Avec sa queue",
+        "Avec un filet"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce qui sort de la bouche de la grenouille ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 314,
+      "story": "Par une journée chaude, maman remplit le bain d'oiseaux en pierre d'eau fraîche. Bientôt, les petits oiseaux descendent et pataugent dans l'eau. Ils secouent leurs plumes et chantent joyeusement. Où les oiseaux pataugent-ils et se baignent-ils ?",
+      "options": [
+        "Dans l'étang",
+        "Dans la rivière",
+        "Dans le seau",
+        "Dans le bain d'oiseaux"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce que maman a rempli d'eau ?",
+      "icon": "waves"
+    },
+    {
+      "id": 315,
+      "story": "Maman pose un bol de soupe chaude sur la table. Le garçon a faim, mais la soupe est trop chaude pour être mangée. Il souffle sur la soupe encore et encore jusqu'à ce qu'elle refroidisse. Puis il la mange entièrement. Comment le garçon refroidit-il sa soupe ?",
+      "options": [
+        "Il attend toute la journée",
+        "Il souffle dessus",
+        "Il ajoute de l'eau froide",
+        "Il la met au frigo"
+      ],
+      "answerIndex": 1,
+      "hint": "Que fait-il avec sa bouche ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 316,
+      "story": "Un petit escargot commence à grimper le mur du jardin le matin. Il avance très, très lentement, mais il ne s'arrête jamais. Le lendemain matin, il est assis tout en haut du mur. Où est l'escargot le lendemain matin ?",
+      "options": [
+        "En haut du mur",
+        "Sous le mur",
+        "Dans l'étang",
+        "Sur le toit"
+      ],
+      "answerIndex": 0,
+      "hint": "Jusqu'où le lent escargot a-t-il grimpé ?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 317,
+      "story": "Après la pluie, un gros ver de terre est sur le chemin du jardin. Le garçon sait que le soleil chaud va le sécher, alors il le prend doucement et le pose sur l'herbe douce. Le ver s'éloigne en se tortillant, en sécurité. Pourquoi le garçon déplace-t-il le ver ?",
+      "options": [
+        "Pour le donner aux oiseaux",
+        "Pour jouer avec lui",
+        "Pour le cacher",
+        "Pour le mettre en sécurité"
+      ],
+      "answerIndex": 3,
+      "hint": "Que ferait le soleil chaud au ver ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 318,
+      "story": "La nuit, un blaireau sort du bois sombre et entre dans le jardin. Il ne touche ni aux fleurs ni aux légumes. Il mange les pommes sucrées tombées de l'arbre. Que mange le blaireau ?",
+      "options": [
+        "Les fleurs",
+        "Les pommes tombées",
+        "Les légumes",
+        "Le pain"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce qui est tombé de l'arbre ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 319,
+      "story": "Un gros dindon se promène dans la basse-cour, les plumes gonflées. Il glougloute fort, glou, glou, glou, et les poules s'enfuient en courant. Le fermier rit de l'oiseau bruyant. Quel son le dindon fait-il ?",
+      "options": [
+        "Un rugissement",
+        "Une chanson",
+        "Un glouglou",
+        "Un aboiement"
+      ],
+      "answerIndex": 2,
+      "hint": "Que dit le dindon ?",
+      "icon": "waves"
+    },
+    {
+      "id": 320,
+      "story": "Très haut au-dessus des collines, un grand aigle vole en larges cercles. Ses ailes ne bougent pas du tout pendant qu'il plane dans le vent. Tout en bas, il voit un petit lapin dans l'herbe. Qu'est-ce qui vole très haut au-dessus des collines ?",
+      "options": [
+        "L'aigle",
+        "Le corbeau",
+        "L'avion",
+        "Le cerf-volant"
+      ],
+      "answerIndex": 0,
+      "hint": "Qui plane dans le vent sans bouger ses ailes ?",
+      "icon": "celebration"
+    }
+  ]
+}

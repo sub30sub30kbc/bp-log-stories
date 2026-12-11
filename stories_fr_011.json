@@ -1,0 +1,135 @@
+{
+  "language": "fr",
+  "stories": [
+    {
+      "id": 101,
+      "story": "Le maître rentre à la maison après le travail et ouvre la porte. Le chien court vers la porte, remue la queue très vite et saute de joie. Comment le chien montre-t-il qu'il est content ?",
+      "options": [
+        "Il aboie à la lune",
+        "Il se cache sous le lit",
+        "Il remue la queue",
+        "Il dort dans le jardin"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce qui bouge vite derrière lui ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 102,
+      "story": "Grand-mère tricote une longue écharpe rouge. Sa laine rouge s'épuise vers la fin, alors elle finit la dernière partie avec de la laine bleue. L'écharpe est rouge avec un bout bleu. De quelle couleur est le bout de l'écharpe ?",
+      "options": [
+        "Bleu",
+        "Rouge",
+        "Vert",
+        "Jaune"
+      ],
+      "answerIndex": 0,
+      "hint": "Quelle laine a-t-elle utilisée pour finir ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 103,
+      "story": "Un garçon cherche son crayon partout. Il cherche sur le bureau et dans son cartable. Sa maîtresse sourit et montre vers le haut. Le crayon est derrière son oreille. Où était le crayon ?",
+      "options": [
+        "Dans son cartable",
+        "Sous le bureau",
+        "Dans sa poche",
+        "Derrière son oreille"
+      ],
+      "answerIndex": 3,
+      "hint": "À quoi la maîtresse souriait-elle ?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 104,
+      "story": "Une fille dessine une maison avec ses crayons de couleur. Elle dessine une porte rouge, des fenêtres bleues et un soleil jaune dans le ciel. Son dessin est joyeux et coloré. De quelle couleur est la porte de son dessin ?",
+      "options": [
+        "Bleu",
+        "Rouge",
+        "Vert",
+        "Jaune"
+      ],
+      "answerIndex": 1,
+      "hint": "De quelle couleur a-t-elle dessiné la porte ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 105,
+      "story": "Le fermier secoue un sac de maïs dans la cour. Les poules entendent le bruit et courent vers lui de tous les coins de la cour. Elles picorent le maïs joyeusement. Qu'est-ce qui fait courir les poules vers le fermier ?",
+      "options": [
+        "La pluie",
+        "La cloche",
+        "Le maïs",
+        "Le chien"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'y a-t-il dans le sac ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 106,
+      "story": "Un enfant arrose une petite plante sur le rebord de la fenêtre tous les jours. Un matin, il voit une petite feuille verte nouvelle qui pousse sur la plante. Il sourit et l'arrose de nouveau. Qu'est-ce qui a poussé sur la plante ?",
+      "options": [
+        "Une nouvelle feuille",
+        "Une fleur",
+        "Une pomme",
+        "Une pierre"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'est-ce qui est petit et vert ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 107,
+      "story": "La neige tombe doucement toute la matinée. Les enfants rentrent à la maison dans la neige blanche, et leurs traces montrent le chemin du retour. Maman voit les traces et sourit. Qu'est-ce qui montre le chemin de la maison ?",
+      "options": [
+        "Les étoiles",
+        "Les nuages",
+        "Les oiseaux",
+        "Les traces de pas"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce que les pieds laissent dans la neige ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 108,
+      "story": "Maman fait cuire de la soupe dans la cuisine, et la vapeur embue la fenêtre. Un enfant dessine un grand visage souriant sur la fenêtre embuée avec un doigt. Tout le monde rit du visage amusant. Sur quoi l'enfant dessine-t-il ?",
+      "options": [
+        "Sur le miroir",
+        "Sur la fenêtre embuée",
+        "Sur le livre",
+        "Sur le mur"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce que la vapeur a embué ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 109,
+      "story": "Un garçon tape dans son ballon dans le parc, et le ballon roule sous une voiture. Le garçon ne peut pas l'atteindre. Son père s'allonge, passe la main sous la voiture et sort le ballon. Qui aide le garçon à récupérer son ballon ?",
+      "options": [
+        "Sa maîtresse",
+        "Le chien",
+        "Son père",
+        "Le facteur"
+      ],
+      "answerIndex": 2,
+      "hint": "Qui s'allonge pour l'atteindre ?",
+      "icon": "sports_soccer"
+    },
+    {
+      "id": 110,
+      "story": "Le chien mange son dîner dans son bol. Quand le bol est vide, il le lèche jusqu'à ce qu'il soit propre et regarde son maître avec des yeux pleins d'espoir. Que fait le chien après avoir mangé ?",
+      "options": [
+        "Il lèche le bol",
+        "Il cache le bol",
+        "Il casse le bol",
+        "Il enterre le bol"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'est-ce qui est vide ?",
+      "icon": "celebration"
+    }
+  ]
+}

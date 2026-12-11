@@ -1,0 +1,135 @@
+{
+  "language": "en",
+  "stories": [
+    {
+      "id": 121,
+      "story": "At the market, the seller puts oranges on his scale. The scale tips down under their weight. He adds one more orange, and the scale balances. What does the seller weigh?",
+      "options": [
+        "Apples",
+        "Bread",
+        "Oranges",
+        "Flowers"
+      ],
+      "answerIndex": 2,
+      "hint": "What is on the scale?",
+      "icon": "store"
+    },
+    {
+      "id": 122,
+      "story": "The baker sells his last loaf of bread to a smiling customer. The shop is empty now. He says, come back tomorrow for fresh bread. What did the baker sell?",
+      "options": [
+        "The last loaf",
+        "A cake",
+        "A pie",
+        "A bun"
+      ],
+      "answerIndex": 0,
+      "hint": "What was the last thing in the shop?",
+      "icon": "store"
+    },
+    {
+      "id": 123,
+      "story": "The florist waters her tulips in the morning. The sun shines warmly on them, and the tulips open wide with bright colours. Everyone stops to look at them. What opens the tulips?",
+      "options": [
+        "The rain",
+        "The snow",
+        "The wind",
+        "The sunshine"
+      ],
+      "answerIndex": 3,
+      "hint": "What shines on them?",
+      "icon": "wb_sunny"
+    },
+    {
+      "id": 124,
+      "story": "The librarian stamps the boy's book with a date. The boy takes the book home to read. He must bring it back to the library in one week. When must the boy bring the book back?",
+      "options": [
+        "Tomorrow",
+        "In one week",
+        "In one month",
+        "In one year"
+      ],
+      "answerIndex": 1,
+      "hint": "What did the librarian say?",
+      "icon": "menu_book"
+    },
+    {
+      "id": 125,
+      "story": "The bus stops at the corner. The driver opens the door, and the children climb aboard one by one. They sit down, and the bus drives them to school. How do the children get on the bus?",
+      "options": [
+        "Through the window",
+        "Through the roof",
+        "Through the open door",
+        "Through the back"
+      ],
+      "answerIndex": 2,
+      "hint": "What did the driver open?",
+      "icon": "school"
+    },
+    {
+      "id": 126,
+      "story": "The conductor walks down the train and punches each ticket. A small round hole appears in every ticket. The passenger keeps the ticket in his pocket. What appears in the ticket?",
+      "options": [
+        "A small hole",
+        "A picture",
+        "A name",
+        "A coin"
+      ],
+      "answerIndex": 0,
+      "hint": "What does a punch make?",
+      "icon": "train"
+    },
+    {
+      "id": 127,
+      "story": "The sailor raises the white sail on his boat. The wind fills the sail, and the boat moves smoothly across the lake. The sailor smiles at the blue water. What moves the boat?",
+      "options": [
+        "The rain",
+        "The sun",
+        "The fish",
+        "The wind"
+      ],
+      "answerIndex": 3,
+      "hint": "What fills the sail?",
+      "icon": "sailing"
+    },
+    {
+      "id": 128,
+      "story": "The gardener digs potatoes from the earth. He finds one big potato shaped like a heart. He shows it to the children, and they all laugh. What shape is the big potato?",
+      "options": [
+        "A star",
+        "A heart",
+        "A circle",
+        "A square"
+      ],
+      "answerIndex": 1,
+      "hint": "What shape did the gardener find?",
+      "icon": "grass"
+    },
+    {
+      "id": 129,
+      "story": "The cook peels potatoes for the soup. The peels fall into the bin, and the clean potatoes go into the pot. Soon the soup smells wonderful. Where do the potato peels go?",
+      "options": [
+        "Into the pot",
+        "Into the garden",
+        "Into the bin",
+        "Into the fridge"
+      ],
+      "answerIndex": 2,
+      "hint": "What is for rubbish?",
+      "icon": "celebration"
+    },
+    {
+      "id": 130,
+      "story": "A girl eats an ice cream on a hot day. The ice cream melts fast and drips onto her hand. She licks it quickly and laughs. What melts in the hot sun?",
+      "options": [
+        "The ice cream",
+        "The cake",
+        "The bread",
+        "The apple"
+      ],
+      "answerIndex": 0,
+      "hint": "What drips on her hand?",
+      "icon": "wb_sunny"
+    }
+  ]
+}

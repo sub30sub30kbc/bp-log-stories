@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "jokes": [
+    {
+      "id": 61,
+      "joke": "Mi hámster corre en su rueda toda la noche. Creo que está entrenando para una carrera que nunca llega."
+    },
+    {
+      "id": 62,
+      "joke": "La rana de nuestro estanque croa tan fuerte cada noche que los vecinos creen que tenemos un concierto en el jardín."
+    },
+    {
+      "id": 63,
+      "joke": "Saludé con la mano al mono del zoológico. Él me devolvió el saludo. Ahora nos saludamos cada vez que lo visito."
+    },
+    {
+      "id": 64,
+      "joke": "Una abeja se posó en mi sándwich durante el pícnic. Le di todo el sándwich. Volvió con cinco amigas."
+    },
+    {
+      "id": 65,
+      "joke": "Le dije buenos días al caracol del camino del jardín. Me respondió a la hora del almuerzo."
+    },
+    {
+      "id": 66,
+      "joke": "Los patos del parque me siguen a todas partes. Una vez les di pan, y ahora creen que trabajo allí."
+    },
+    {
+      "id": 67,
+      "joke": "El caballo de la granja relincha cada vez que canto. Creo que le gustan mis canciones. El granjero cree que me está pidiendo que pare."
+    },
+    {
+      "id": 68,
+      "joke": "El elefante del zoológico nos roció con agua en un día de calor. Los niños se rieron, yo me mojé y el elefante parecía muy orgulloso."
+    },
+    {
+      "id": 69,
+      "joke": "Un ratón robó un trozo de queso de mi cocina. Dejó un rastro de migas detrás de él, como un pequeño mapa."
+    },
+    {
+      "id": 70,
+      "joke": "Una araña tejió una telaraña en la esquina de mi cuarto. Les dije a los niños que es nuestra decoración nueva, y que fue gratis."
+    }
+  ]
+}

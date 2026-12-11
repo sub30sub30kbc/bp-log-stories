@@ -1,0 +1,135 @@
+{
+  "language": "es",
+  "stories": [
+    {
+      "id": 51,
+      "story": "Mi tía tiene abejas en el jardín. Las abejas vuelan a las flores todos los días. En otoño, ella saca la miel de las colmenas. ¿Qué le dan las abejas a mi tía?",
+      "options": [
+        "Flores",
+        "Leche",
+        "Miel",
+        "Pan"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué saca de las colmenas?",
+      "icon": "celebration"
+    },
+    {
+      "id": 52,
+      "story": "Cada sábado, el granjero carga su carro con huevos y va al mercado. Vende todos los huevos antes del mediodía. ¿Dónde vende el granjero sus huevos?",
+      "options": [
+        "En el mercado",
+        "En su tienda",
+        "En el jardín",
+        "En el tren"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Adónde va cada sábado?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 53,
+      "story": "El jardinero plantó un árbol hace diez años. Ahora el árbol es más alto que la casa. Los niños suben a él cada verano. ¿Qué plantó el jardinero?",
+      "options": [
+        "Una flor",
+        "Un arbusto",
+        "Una zanahoria",
+        "Un árbol"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué es más alto que la casa?",
+      "icon": "celebration"
+    },
+    {
+      "id": 54,
+      "story": "En los días de lluvia, los niños juegan dentro. Construyen un castillo con sillas y mantas. El gato duerme dentro del castillo. ¿Quién duerme dentro del castillo?",
+      "options": [
+        "El perro",
+        "El gato",
+        "La profesora",
+        "El pájaro"
+      ],
+      "answerIndex": 1,
+      "hint": "Mira dentro de las sillas y las mantas.",
+      "icon": "celebration"
+    },
+    {
+      "id": 55,
+      "story": "El caballo del granjero tira del carro hasta el mercado. El carro está lleno de manzanas. En el mercado, el caballo espera y come heno. ¿Qué hay en el carro?",
+      "options": [
+        "Manzanas",
+        "Heno",
+        "Pan",
+        "Zanahorias"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué vende el granjero en el mercado?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 56,
+      "story": "Una niña plantó una semilla de girasol. La regó todos los días. El girasol creció más alto que ella. ¿Qué creció en su jardín?",
+      "options": [
+        "Una rosa",
+        "Un árbol",
+        "Un girasol",
+        "Una zanahoria"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué semilla plantó?",
+      "icon": "celebration"
+    },
+    {
+      "id": 57,
+      "story": "El pescador sale en su barca antes de que salga el sol. Vuelve con una cesta llena de peces. Su mujer cocina los peces para la cena. ¿Qué trae el pescador a casa?",
+      "options": [
+        "Pan",
+        "Flores",
+        "Piedras",
+        "Peces"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué hay en su cesta?",
+      "icon": "celebration"
+    },
+    {
+      "id": 58,
+      "story": "El pastor cuenta sus ovejas antes de la noche. Falta una oveja. La encuentra durmiendo bajo el roble grande. ¿Dónde estaba la oveja perdida?",
+      "options": [
+        "En el río",
+        "Bajo el roble",
+        "En el tejado",
+        "En el granero"
+      ],
+      "answerIndex": 1,
+      "hint": "Mira bajo el árbol grande.",
+      "icon": "celebration"
+    },
+    {
+      "id": 59,
+      "story": "La mujer del panadero hace mermelada con las fresas del jardín. Pone la mermelada en frascos pequeños. Los niños la untan en el pan. ¿De qué fruta está hecha la mermelada?",
+      "options": [
+        "Fresas",
+        "Manzanas",
+        "Uvas",
+        "Naranjas"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué fruta crece en el jardín?",
+      "icon": "celebration"
+    },
+    {
+      "id": 60,
+      "story": "Dos amigos comparten un paraguas bajo la lluvia. Uno sostiene el paraguas y el otro lleva las bolsas de la compra. Los dos se mantienen secos. ¿Por qué se mantienen secos?",
+      "options": [
+        "Corren rápido",
+        "Llevan abrigos",
+        "Comparten el paraguas",
+        "Se quedan en casa"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué les protege de la lluvia?",
+      "icon": "celebration"
+    }
+  ]
+}

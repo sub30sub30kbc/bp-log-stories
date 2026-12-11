@@ -1,0 +1,135 @@
+{
+  "language": "es",
+  "stories": [
+    {
+      "id": 491,
+      "story": "En la fiesta, un niño sostiene una cuerda fina. Al final de la cuerda flota una bola grande y redonda llena de aire. Sube y baja, y el niño debe sujetarla fuerte, o se escapará volando. ¿Qué flota al final de la cuerda?",
+      "options": [
+        "La cometa",
+        "La bandera",
+        "El globo",
+        "La pelota"
+      ],
+      "answerIndex": 2,
+      "hint": "Está lleno de aire y flota hacia arriba.",
+      "icon": "celebration"
+    },
+    {
+      "id": 492,
+      "story": "En la cama hay un oso suave y marrón con orejas redondas y una cinta roja. Una niña pequeña lo abraza cada noche antes de dormir. Cuando está triste, lo aprieta fuerte, y se siente mejor. ¿Qué abraza la niña cada noche?",
+      "options": [
+        "La muñeca",
+        "La almohada",
+        "La manta",
+        "El osito de peluche"
+      ],
+      "answerIndex": 3,
+      "hint": "Es suave y marrón, con orejas redondas.",
+      "icon": "celebration"
+    },
+    {
+      "id": 493,
+      "story": "En la esquina de la habitación hay una casita con habitaciones pequeñas. Dentro hay sillitas, una mesita y una camita. Una niña mueve sus muñequitas de habitación en habitación e inventa historias. ¿Qué es la casita?",
+      "options": [
+        "La casita de muñecas",
+        "La tienda de juguetes",
+        "La caja",
+        "El armario"
+      ],
+      "answerIndex": 0,
+      "hint": "Tiene habitaciones pequeñas con sillitas y una camita.",
+      "icon": "celebration"
+    },
+    {
+      "id": 494,
+      "story": "En el suelo, un niño construye una vía larga con piezas curvas. Una maquinita con tres vagones corre por la vía, echando humo y pitando. El niño la mira dar vueltas y vueltas. ¿Qué corre por la vía?",
+      "options": [
+        "El coche",
+        "El tren de juguete",
+        "El autobús",
+        "La bicicleta"
+      ],
+      "answerIndex": 1,
+      "hint": "Es una maquinita con tres vagones.",
+      "icon": "celebration"
+    },
+    {
+      "id": 495,
+      "story": "En el estante hay un hombrecito de metal con luces que parpadean. Cuando el niño pulsa un botón, el hombrecito camina hacia adelante y dice hola con una voz graciosa. El niño se ríe y pulsa el botón otra vez. ¿Qué camina y habla cuando pulsas su botón?",
+      "options": [
+        "La muñeca",
+        "El coche",
+        "El robot de juguete",
+        "El teléfono"
+      ],
+      "answerIndex": 2,
+      "hint": "Es un hombrecito de metal con luces que parpadean.",
+      "icon": "celebration"
+    },
+    {
+      "id": 496,
+      "story": "Un niño sostiene un juguete redondo en una cuerda. Lo tira hacia abajo, y gira al final de la cuerda. Con un movimiento de la muñeca, vuelve a su mano. Lo hace una y otra vez. ¿Qué gira al final de la cuerda?",
+      "options": [
+        "La pelota",
+        "La peonza",
+        "La cometa",
+        "El yoyó"
+      ],
+      "answerIndex": 3,
+      "hint": "Lo tiras hacia abajo, y vuelve a tu mano.",
+      "icon": "celebration"
+    },
+    {
+      "id": 497,
+      "story": "En el jardín, una niña mete un aro pequeño en un palo en agua con jabón. Sopla suavemente por el aro, y grandes burbujas brillantes flotan en el aire. Las burbujas brillan con todos los colores del arcoíris. ¿Qué hace las burbujas brillantes?",
+      "options": [
+        "La varita de burbujas",
+        "La pajita",
+        "El jabón",
+        "El globo"
+      ],
+      "answerIndex": 0,
+      "hint": "Metes su aro en agua con jabón y soplas.",
+      "icon": "celebration"
+    },
+    {
+      "id": 498,
+      "story": "En el jardín, las flores están secas y sedientas. Una niña lleva una regadera de metal con un pico largo y vierte agua suave sobre las flores. Las flores beben el agua, y sus hojas brillan. ¿Qué vierte agua sobre las flores?",
+      "options": [
+        "La manguera",
+        "La regadera",
+        "El cubo",
+        "El grifo"
+      ],
+      "answerIndex": 1,
+      "hint": "Tiene un pico largo para verter agua suave.",
+      "icon": "celebration"
+    },
+    {
+      "id": 499,
+      "story": "En el jardín, papá carga hojas secas en una bandeja honda de metal con una rueda y dos asas. La empuja hasta el fondo del jardín y vuelca las hojas. ¿Qué lleva las hojas hasta el fondo del jardín?",
+      "options": [
+        "El carro",
+        "La cesta",
+        "La carretilla",
+        "La caja"
+      ],
+      "answerIndex": 2,
+      "hint": "Tiene una rueda y dos asas.",
+      "icon": "directions_car"
+    },
+    {
+      "id": 500,
+      "story": "En el jardín cuelga una casita pequeña de madera llena de semillas. Los pajaritos vuelan a ella cada mañana y picotean las semillas. La niña la llena otra vez cuando está vacía, y los pájaros cantan una canción alegre. ¿Qué guarda las semillas para los pájaros?",
+      "options": [
+        "El nido",
+        "La jaula",
+        "El cuenco",
+        "El comedero de pájaros"
+      ],
+      "answerIndex": 3,
+      "hint": "Los pajaritos vuelan a él cada mañana por semillas.",
+      "icon": "celebration"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "language": "en",
+  "stories": [
+    {
+      "id": 81,
+      "story": "The children make snowballs in the garden. A boy holds his snowball tight, but his warm hands make it melt. Drops of water run between his fingers. What happened to the snowball in his warm hands?",
+      "options": [
+        "It grew bigger",
+        "It froze harder",
+        "It melted",
+        "It flew away"
+      ],
+      "answerIndex": 2,
+      "hint": "What does warmth do to snow?",
+      "icon": "grass"
+    },
+    {
+      "id": 82,
+      "story": "The gardener plants lavender by the wall. All day, the bees visit the purple flowers and buzz happily from one flower to the next. What flowers do the bees visit?",
+      "options": [
+        "Lavender",
+        "Sunflowers",
+        "Tulips",
+        "Daisies"
+      ],
+      "answerIndex": 0,
+      "hint": "What is purple by the wall?",
+      "icon": "grass"
+    },
+    {
+      "id": 83,
+      "story": "A red ladybird lands on a girl's hand. The girl blows on it very gently. The ladybird opens its wings and flies away into the garden. What made the ladybird fly away?",
+      "options": [
+        "The rain",
+        "The loud bell",
+        "The dog",
+        "The gentle blow"
+      ],
+      "answerIndex": 3,
+      "hint": "What did the girl do with her mouth?",
+      "icon": "grass"
+    },
+    {
+      "id": 84,
+      "story": "An ant finds a big crumb on the garden path. The crumb is bigger than the ant, but the ant lifts it and carries it all the way to the nest. What does the ant carry home?",
+      "options": [
+        "A leaf",
+        "A crumb",
+        "A stone",
+        "A flower"
+      ],
+      "answerIndex": 1,
+      "hint": "What did the ant find on the path?",
+      "icon": "grass"
+    },
+    {
+      "id": 85,
+      "story": "Mother hangs the wet shirts on the washing line. The sun shines brightly and the wind blows softly. By noon, all the shirts are dry. What dries the shirts?",
+      "options": [
+        "The rain",
+        "The snow",
+        "The sun and the wind",
+        "The fridge"
+      ],
+      "answerIndex": 2,
+      "hint": "What shines and blows?",
+      "icon": "wb_sunny"
+    },
+    {
+      "id": 86,
+      "story": "Father paints the garden fence white. The dog runs through the wet paint and leaves white paw prints all along the path. What colour are the dog's paws now?",
+      "options": [
+        "White",
+        "Brown",
+        "Black",
+        "Green"
+      ],
+      "answerIndex": 0,
+      "hint": "What colour is the paint?",
+      "icon": "grass"
+    },
+    {
+      "id": 87,
+      "story": "A girl picks red apples and fills her basket. Her mother bakes a pie with the apples, and the kitchen smells sweet and warm. What does her mother bake?",
+      "options": [
+        "Bread",
+        "Soup",
+        "Rice",
+        "An apple pie"
+      ],
+      "answerIndex": 3,
+      "hint": "What did the girl pick?",
+      "icon": "kitchen"
+    },
+    {
+      "id": 88,
+      "story": "A boy goes fishing with his grandfather. He catches a very small fish. His grandfather says it is too small, so the boy gently throws it back into the river. What does the boy do with the small fish?",
+      "options": [
+        "He eats it",
+        "He throws it back",
+        "He keeps it",
+        "He gives it to the cat"
+      ],
+      "answerIndex": 1,
+      "hint": "What did his grandfather say?",
+      "icon": "pets"
+    },
+    {
+      "id": 89,
+      "story": "The postman brings a big parcel to our house. The boy opens the box and finds a brand new kite inside, red and yellow. He runs to the park to fly it. What is inside the parcel?",
+      "options": [
+        "A shoe",
+        "A book",
+        "A new kite",
+        "A cake"
+      ],
+      "answerIndex": 2,
+      "hint": "What did the boy find in the box?",
+      "icon": "park"
+    },
+    {
+      "id": 90,
+      "story": "The teacher writes on the board, and her chalk breaks in half. She picks up the short piece and keeps writing. Her writing is still clear and easy to read. What does the teacher write with?",
+      "options": [
+        "The short piece of chalk",
+        "A pen",
+        "A crayon",
+        "Her finger"
+      ],
+      "answerIndex": 0,
+      "hint": "What broke in half?",
+      "icon": "celebration"
+    }
+  ]
+}

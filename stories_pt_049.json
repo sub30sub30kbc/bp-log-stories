@@ -1,0 +1,135 @@
+{
+  "language": "pt",
+  "stories": [
+    {
+      "id": 481,
+      "story": "Na estrada há faixas brancas e largas pintadas no chão. Quando as crianças querem atravessar, os carros param, e as crianças caminham sobre as faixas em segurança. A mãe dá-lhes a mão. Sobre o que caminham as crianças para atravessar em segurança?",
+      "options": [
+        "A passadeira",
+        "A ponte",
+        "O passeio",
+        "O caminho"
+      ],
+      "answerIndex": 0,
+      "hint": "São faixas brancas e largas pintadas na estrada.",
+      "icon": "directions_car"
+    },
+    {
+      "id": 482,
+      "story": "Um menino está sobre uma prancha plana com quatro rodinhas. Empurra com um pé, e a prancha rola pelo caminho. Salta, e a prancha salta com ele. O que rola pelo caminho debaixo dos seus pés?",
+      "options": [
+        "A bicicleta",
+        "O skate",
+        "A trotinete",
+        "Os patins"
+      ],
+      "answerIndex": 1,
+      "hint": "É uma prancha plana com quatro rodinhas.",
+      "icon": "celebration"
+    },
+    {
+      "id": 483,
+      "story": "Uma menina calça umas botas com quatro rodas em cada pé. Empurra-se e desliza pelo parque, rápida e suave. Usa um capacete, e ri-se enquanto vai. O que tem quatro rodas em cada pé?",
+      "options": [
+        "Os sapatos",
+        "As botas",
+        "Os patins",
+        "A bicicleta"
+      ],
+      "answerIndex": 2,
+      "hint": "Calças-os nos pés para deslizar rápido.",
+      "icon": "celebration"
+    },
+    {
+      "id": 484,
+      "story": "No recreio, uma menina segura uma corda comprida com uma pega em cada ponta. Balança a corda por cima da cabeça e salta sobre ela, sem parar. Um, dois, três, conta enquanto salta. Sobre o que salta ela?",
+      "options": [
+        "O baloiço",
+        "A bola",
+        "O arco",
+        "A corda de saltar"
+      ],
+      "answerIndex": 3,
+      "hint": "Balanças-a por cima da cabeça e saltas sobre ela.",
+      "icon": "celebration"
+    },
+    {
+      "id": 485,
+      "story": "Uma menina põe um arco grande e redondo à volta da cintura. Mexe as ancas, e o arco gira sem parar sem cair. As suas amigas batem palmas e contam quanto tempo ela o mantém. O que gira à volta da sua cintura?",
+      "options": [
+        "O arco",
+        "A corda",
+        "O cinto",
+        "A bola"
+      ],
+      "answerIndex": 0,
+      "hint": "É um arco grande e redondo que gira à volta da tua cintura.",
+      "icon": "celebration"
+    },
+    {
+      "id": 486,
+      "story": "No recreio, dois meninos brincam com bolinhas de vidro. Um menino rola a sua bolinha, e ela bate na bolinha do outro menino. As bolinhas chocam e rolam. O menino que acerta em mais bolinhas ganha. O que são as bolinhas de vidro?",
+      "options": [
+        "As pedras",
+        "Os berlindes",
+        "As contas",
+        "Os botões"
+      ],
+      "answerIndex": 1,
+      "hint": "São bolinhas de vidro que chocam umas com as outras.",
+      "icon": "celebration"
+    },
+    {
+      "id": 487,
+      "story": "Sobre a mesa, um menino alinha retângulos pretos e pequenos com pontos brancos. Empurra o primeiro, e todos caem, um a seguir ao outro, clic, clic, clic. O que caiu um a seguir ao outro?",
+      "options": [
+        "As cartas",
+        "Os blocos",
+        "O dominó",
+        "Os livros"
+      ],
+      "answerIndex": 2,
+      "hint": "São retângulos pretos e pequenos com pontos brancos.",
+      "icon": "celebration"
+    },
+    {
+      "id": 488,
+      "story": "Quatro amigos sentam-se a uma mesa com um baralho de cartas finas de papel. Cada carta tem um número ou uma figura: um rei, uma rainha ou um valete. À vez põem cartas, e quem tem mais pontos ganha. Com o que estão a jogar?",
+      "options": [
+        "O tabuleiro",
+        "Os dados",
+        "As moedas",
+        "As cartas"
+      ],
+      "answerIndex": 3,
+      "hint": "Cada uma tem um número ou uma figura.",
+      "icon": "umbrella"
+    },
+    {
+      "id": 489,
+      "story": "Sobre uma mesa está um tabuleiro quadrado com casas brancas e pretas. Dois jogadores movem pecinhas: um rei, uma rainha e cavalinhos. O jogador que toma o rei do outro ganha o jogo. O que tem casas brancas e pretas?",
+      "options": [
+        "O tabuleiro de xadrez",
+        "A mesa",
+        "O livro",
+        "O chão"
+      ],
+      "answerIndex": 0,
+      "hint": "As suas peças são um rei, uma rainha e cavalinhos.",
+      "icon": "umbrella"
+    },
+    {
+      "id": 490,
+      "story": "Sobre a mesa estão centenas de pecinhas pequenas de formas estranhas. Uma menina vira-as, uma a uma, e encaixa-as juntas. Aos poucos, aparece uma imagem de um castelo. O que está ela a montar?",
+      "options": [
+        "Uma pintura",
+        "O puzzle",
+        "Um póster",
+        "Um livro"
+      ],
+      "answerIndex": 1,
+      "hint": "Tem centenas de pecinhas pequenas que encaixam juntas.",
+      "icon": "celebration"
+    }
+  ]
+}

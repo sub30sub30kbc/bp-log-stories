@@ -1,0 +1,135 @@
+{
+  "language": "pt",
+  "stories": [
+    {
+      "id": 21,
+      "story": "Meu tio rega o jardim toda noite. Ele conversa com os tomates enquanto rega. Os tomates crescem muito. Por que os tomates crescem tanto?",
+      "options": [
+        "Eles gostam das histórias",
+        "Eles bebem muito",
+        "Eles gostam da água",
+        "Eles gostam do sol"
+      ],
+      "answerIndex": 0,
+      "hint": "O que meu tio faz enquanto rega?",
+      "icon": "grass"
+    },
+    {
+      "id": 22,
+      "story": "O sino da escola tocou, e as crianças saíram correndo como um rio. Um menino andou devagar. A professora perguntou por quê. O que o menino disse?",
+      "options": [
+        "Ele está cansado",
+        "Ele perdeu os sapatos",
+        "Ele gosta de andar",
+        "Ele corre só no caminho de casa"
+      ],
+      "answerIndex": 3,
+      "hint": "Quando ele quer correr?",
+      "icon": "school"
+    },
+    {
+      "id": 23,
+      "story": "No trem da noite, um senhor dividiu o pão com um desconhecido. O desconhecido dividiu o chá. Eles conversaram até de manhã. O que os dois homens dividiram?",
+      "options": [
+        "Dinheiro",
+        "Pão e chá",
+        "Passagens",
+        "Assentos"
+      ],
+      "answerIndex": 1,
+      "hint": "O que cada um deu ao outro?",
+      "icon": "train"
+    },
+    {
+      "id": 24,
+      "story": "O sapo sentava na mesma pedra todos os dias. As crianças o chamavam de rei do lago. Um dia, um segundo sapo chegou e sentou na mesma pedra. Quantos reis o lago tem agora?",
+      "options": [
+        "Dois",
+        "Um",
+        "Três",
+        "Nenhum"
+      ],
+      "answerIndex": 0,
+      "hint": "Conte os sapos na pedra.",
+      "icon": "water"
+    },
+    {
+      "id": 25,
+      "story": "No inverno, minha mãe tricota um casaco para o cachorro. O cachorro veste com orgulho. Os vizinhos riem, mas o cachorro não liga. Por que o cachorro não liga?",
+      "options": [
+        "Ele gosta da cor",
+        "Ele gosta dos vizinhos",
+        "Ele está quentinho",
+        "Ele está dormindo"
+      ],
+      "answerIndex": 2,
+      "hint": "O que o casaco faz por ele?",
+      "icon": "ac_unit"
+    },
+    {
+      "id": 26,
+      "story": "O relógio da cozinha parou às três e meia. Meu pai nunca o consertou. Ele diz que o relógio acerta duas vezes por dia. Quando o relógio parado acerta?",
+      "options": [
+        "Nunca",
+        "Duas vezes por dia",
+        "Uma vez por semana",
+        "Só de manhã"
+      ],
+      "answerIndex": 1,
+      "hint": "Quantas vezes os ponteiros marcam a hora certa?",
+      "icon": "schedule"
+    },
+    {
+      "id": 27,
+      "story": "Duas crianças abriram uma barraca de limonada na nossa rua. Elas venderam um copo a manhã inteira. Beberam o resto elas mesmas. O que aconteceu com a limonada?",
+      "options": [
+        "Elas beberam",
+        "Elas venderam tudo",
+        "Elas deram de graça",
+        "Ela caiu no chão"
+      ],
+      "answerIndex": 0,
+      "hint": "Quem bebeu o resto?",
+      "icon": "store"
+    },
+    {
+      "id": 28,
+      "story": "Um pombo senta na estátua da praça todos os dias. A estátua nunca se move. O pombo acha que a estátua é sua melhor amiga. O que o pombo acha que a estátua é?",
+      "options": [
+        "O jantar dele",
+        "O ninho dele",
+        "O inimigo dele",
+        "A melhor amiga dele"
+      ],
+      "answerIndex": 3,
+      "hint": "Quem nunca sai da praça?",
+      "icon": "account_balance"
+    },
+    {
+      "id": 29,
+      "story": "O meu irmãozinho esconde as meias debaixo da cama todas as noites. Esta manhã falta uma meia. O cão está a dormir na cama e uma meia está a sair debaixo da pata dele. Onde está a meia perdida?",
+      "options": [
+        "Na máquina de lavar",
+        "Debaixo da pata do cão",
+        "No jardim",
+        "Na gaveta"
+      ],
+      "answerIndex": 1,
+      "hint": "Vê onde o cão está a dormir.",
+      "icon": "bed"
+    },
+    {
+      "id": 30,
+      "story": "A cabra do fazendeiro fugiu para o jardim e comeu toda a alface. O fazendeiro riu. No dia seguinte, a cabra voltou, olhando para a plantação de cenouras. Por que a cabra voltou?",
+      "options": [
+        "Pela alface",
+        "Pelas cenouras",
+        "Pelo fazendeiro",
+        "Pela cerca"
+      ],
+      "answerIndex": 1,
+      "hint": "Para o que a cabra estava olhando?",
+      "icon": "park"
+    }
+  ]
+}

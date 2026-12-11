@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "jokes": [
+    {
+      "id": 401,
+      "joke": "The globe spins on my desk. I spin it, close my eyes, and point. Every country I touch is a place I want to visit."
+    },
+    {
+      "id": 402,
+      "joke": "My eraser is smaller every week. It eats my mistakes, and it is getting thinner from the work."
+    },
+    {
+      "id": 403,
+      "joke": "The paperclip holds my papers together. It bends, but it never breaks. It is the strongest small thing on my desk."
+    },
+    {
+      "id": 404,
+      "joke": "The windmill turns slowly in the wind. Its big arms wave at the clouds, and the clouds wave back."
+    },
+    {
+      "id": 405,
+      "joke": "The castle stands on the hill. Its walls are thick, and its towers touch the clouds. The king moved out long ago, but the castle stays."
+    },
+    {
+      "id": 406,
+      "joke": "The tunnel is dark and long. We drive through it, and the lights pass one by one like stars."
+    },
+    {
+      "id": 407,
+      "joke": "The harbour is full of boats. They bob on the water, and the ropes creak like a sleepy song."
+    },
+    {
+      "id": 408,
+      "joke": "The fountain sprays water high into the air. The water falls back down, and the pigeons take a shower."
+    },
+    {
+      "id": 409,
+      "joke": "The statue stands in the square. It has stood there for a hundred years, and it has seen everything. It never says a word."
+    },
+    {
+      "id": 410,
+      "joke": "Every snowflake is different. They fall like tiny stars, and they melt on my hand like a secret."
+    }
+  ]
+}

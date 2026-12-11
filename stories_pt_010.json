@@ -1,0 +1,135 @@
+{
+  "language": "pt",
+  "stories": [
+    {
+      "id": 91,
+      "story": "As crianças brincam de esconde-esconde em casa. Uma menina se esconde atrás da cortina longa, mas os sapatos dela aparecem embaixo. Os amigos veem os sapatos e a encontram, rindo. Como os amigos a encontraram?",
+      "options": [
+        "Eles ouviram o cachorro",
+        "Eles viram a gata",
+        "Eles procuraram no jardim",
+        "Eles viram os sapatos dela"
+      ],
+      "answerIndex": 3,
+      "hint": "O que aparecia embaixo da cortina?",
+      "icon": "celebration"
+    },
+    {
+      "id": 92,
+      "story": "O trovão ronca no céu e começa a chover. O cachorro corre para dentro de casa e se esconde debaixo da mesa. Ele fica lá até a tempestade passar. Onde o cachorro se esconde?",
+      "options": [
+        "No telhado",
+        "Debaixo da mesa",
+        "No jardim",
+        "No banho"
+      ],
+      "answerIndex": 1,
+      "hint": "Onde é seguro dentro de casa?",
+      "icon": "celebration"
+    },
+    {
+      "id": 93,
+      "story": "Uma menina acaricia a gata com carinho no colo dela. A gata fecha os olhos e ronrona alto, feliz e quentinha. Ela fica no colo da menina a tarde toda. O que a gata faz quando é acariciada?",
+      "options": [
+        "Ela late",
+        "Ela foge correndo",
+        "Ela ronrona",
+        "Ela dorme no jardim"
+      ],
+      "answerIndex": 2,
+      "hint": "Que som um gato feliz faz?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 94,
+      "story": "Um menino conta as estrelas no céu da noite. De repente, uma estrela brilhante cruza o céu e some. O menino fecha os olhos e faz um pedido. O que o menino viu?",
+      "options": [
+        "Uma estrela cadente",
+        "Um avião",
+        "A lua",
+        "Um vaga-lume"
+      ],
+      "answerIndex": 0,
+      "hint": "O que cruza o céu?",
+      "icon": "celebration"
+    },
+    {
+      "id": 95,
+      "story": "O vizinho empresta ao menino uma escada longa. O menino sobe e colhe cerejas vermelhas do galho mais alto. Ele enche a cestinha com cerejas doces. Como o menino chegou às cerejas altas?",
+      "options": [
+        "Com uma cadeira",
+        "Com uma corda",
+        "Pulando",
+        "Com a escada"
+      ],
+      "answerIndex": 3,
+      "hint": "O que o vizinho emprestou?",
+      "icon": "celebration"
+    },
+    {
+      "id": 96,
+      "story": "A mãe faz uma pizza no forno. O queijo derrete e fica dourado. O menino levanta uma fatia, e o queijo estica em fios longos e macios. O que estica quando o menino levanta uma fatia?",
+      "options": [
+        "O pão",
+        "O queijo derretido",
+        "O tomate",
+        "O prato"
+      ],
+      "answerIndex": 1,
+      "hint": "O que derrete na pizza?",
+      "icon": "celebration"
+    },
+    {
+      "id": 97,
+      "story": "O pai conserta o pneu furado da bicicleta do menino. Ele usa uma bomba, e o pneu se enche devagar de ar. Logo o menino pode andar de bicicleta de novo. O que enche o pneu?",
+      "options": [
+        "A água",
+        "A areia",
+        "O ar",
+        "O leite"
+      ],
+      "answerIndex": 2,
+      "hint": "O que a bomba empurra para dentro?",
+      "icon": "celebration"
+    },
+    {
+      "id": 98,
+      "story": "Uma menina joga migalhas de pão no lago. Os patos nadam até ela rapidinho e comem as migalhas uma por uma. Eles grasnam felizes e esperam por mais. Para o que os patos nadam?",
+      "options": [
+        "As migalhas de pão",
+        "As pedras",
+        "As folhas",
+        "As flores"
+      ],
+      "answerIndex": 0,
+      "hint": "O que a menina jogou?",
+      "icon": "celebration"
+    },
+    {
+      "id": 99,
+      "story": "Um menino faz uma torre alta com blocos de madeira. A torre balança e cai com um estrondo. O menino ri e começa a fazer outra, ainda mais alta. O que acontece com a torre alta?",
+      "options": [
+        "Ela voa embora",
+        "Ela derrete",
+        "Ela vai embora andando",
+        "Ela cai"
+      ],
+      "answerIndex": 3,
+      "hint": "O que uma torre balançando faz?",
+      "icon": "celebration"
+    },
+    {
+      "id": 100,
+      "story": "O pai trabalha no laptop na mesa. A gata pula e senta no teclado quentinho. O pai ri e levanta a gata com cuidado para uma almofada. Onde a gata senta?",
+      "options": [
+        "No chão",
+        "No teclado",
+        "No jardim",
+        "No telhado"
+      ],
+      "answerIndex": 1,
+      "hint": "O que está quentinho sob as mãos do pai?",
+      "icon": "celebration"
+    }
+  ]
+}

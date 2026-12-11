@@ -1,0 +1,135 @@
+{
+  "language": "pt",
+  "stories": [
+    {
+      "id": 181,
+      "story": "O moleiro despeja trigo dourado no moinho. As grandes pedras moem o trigo até virar um pó branco e macio. O padeiro leva o pó para fazer pão. Em que o trigo se transforma no moinho?",
+      "options": [
+        "Arroz",
+        "Açúcar",
+        "Sal",
+        "Farinha"
+      ],
+      "answerIndex": 3,
+      "hint": "O que o padeiro usa para o pão?",
+      "icon": "celebration"
+    },
+    {
+      "id": 182,
+      "story": "Um oleiro coloca argila macia numa roda que gira. Suas mãos moldam a argila numa panela redonda. A panela seca ao sol e fica dura. O que o oleiro molda?",
+      "options": [
+        "Madeira",
+        "Argila",
+        "Pedra",
+        "Vidro"
+      ],
+      "answerIndex": 1,
+      "hint": "O que está macio na roda?",
+      "icon": "celebration"
+    },
+    {
+      "id": 183,
+      "story": "Uma menina mistura tinta azul e tinta amarela na sua paleta. Ela mexe as duas, e aparece uma cor nova. Ela pinta a grama com ela. Que cor ela faz?",
+      "options": [
+        "Verde",
+        "Vermelho",
+        "Roxo",
+        "Laranja"
+      ],
+      "answerIndex": 0,
+      "hint": "De que cor é a grama?",
+      "icon": "celebration"
+    },
+    {
+      "id": 184,
+      "story": "Um menino adiciona uma gota de tinta vermelha à tinta branca. Ele mistura devagar, e a tinta vira uma cor suave e clara. Ele pinta uma flor com ela. Que cor ele faz?",
+      "options": [
+        "Azul",
+        "Marrom",
+        "Rosa",
+        "Preto"
+      ],
+      "answerIndex": 2,
+      "hint": "De que cor é uma flor suave?",
+      "icon": "celebration"
+    },
+    {
+      "id": 185,
+      "story": "Um menino sopra por um anel e faz uma grande bolha de sabão. A bolha sobe flutuando e brilha com todas as cores do arco-íris. Depois estoura com um sonzinho. O que o menino sopra?",
+      "options": [
+        "Um balão",
+        "Um avião de papel",
+        "Um apito",
+        "Uma bolha de sabão"
+      ],
+      "answerIndex": 3,
+      "hint": "O que flutua e brilha?",
+      "icon": "celebration"
+    },
+    {
+      "id": 186,
+      "story": "À noite, um menino coloca as mãos na frente de uma lâmpada. A sombra na parede parece um cachorro com orelhas caídas. Sua irmã ri e bate palmas. Com o que a sombra na parede se parece?",
+      "options": [
+        "Um gato",
+        "Um cachorro",
+        "Um pássaro",
+        "Um peixe"
+      ],
+      "answerIndex": 1,
+      "hint": "O que tem orelhas caídas?",
+      "icon": "celebration"
+    },
+    {
+      "id": 187,
+      "story": "Um menino grita \"Olá!\" nas montanhas. Um momento depois, ele ouve \"Olá!\" de novo, mas não há ninguém. As montanhas devolvem a voz dele. O que devolve a voz do menino?",
+      "options": [
+        "O rio",
+        "O vento",
+        "O eco",
+        "Os pássaros"
+      ],
+      "answerIndex": 2,
+      "hint": "O que repete as palavras dele?",
+      "icon": "celebration"
+    },
+    {
+      "id": 188,
+      "story": "Um menino segura um ímã perto de alguns pregos na mesa. Os pregos pulam e grudam no ímã. Os blocos de madeira ficam na mesa. O que gruda no ímã?",
+      "options": [
+        "Os blocos de madeira",
+        "O papel",
+        "A água",
+        "Os pregos"
+      ],
+      "answerIndex": 3,
+      "hint": "O que é feito de metal?",
+      "icon": "celebration"
+    },
+    {
+      "id": 189,
+      "story": "Uma menina segura uma bússola na mão. A agulha balança e para, sempre apontando para o mesmo lado. Seu pai diz que ela aponta para o norte. Para onde a agulha aponta?",
+      "options": [
+        "Para o norte",
+        "Para o sul",
+        "Para o leste",
+        "Para o oeste"
+      ],
+      "answerIndex": 0,
+      "hint": "O que o pai diz?",
+      "icon": "celebration"
+    },
+    {
+      "id": 190,
+      "story": "A mãe coloca a chaleira no fogão. Logo a água ferve, e o vapor sai pelo bico com um apito alto. A mãe faz chá. O que diz à mãe que a água está pronta?",
+      "options": [
+        "O sino",
+        "O relógio",
+        "O apito",
+        "O gato"
+      ],
+      "answerIndex": 2,
+      "hint": "Que som a chaleira faz?",
+      "icon": "celebration"
+    }
+  ]
+}

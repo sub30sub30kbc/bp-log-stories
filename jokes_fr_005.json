@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "jokes": [
+    {
+      "id": 41,
+      "joke": "J'ai essayé d'arroser le jardin avec une petite tasse. Les fleurs n'avaient pas l'air impressionnées. Maintenant, j'utilise un seau, et les fleurs me respectent."
+    },
+    {
+      "id": 42,
+      "joke": "Notre lapin s'est échappé du jardin. Nous l'avons retrouvé chez le voisin, en train de manger ses carottes. Il a eu un meilleur déjeuner que nous."
+    },
+    {
+      "id": 43,
+      "joke": "Mon grand-père dit que la télévision est trop forte. Il baisse le son, puis il demande pourquoi tout le monde à l'écran chuchote."
+    },
+    {
+      "id": 44,
+      "joke": "J'ai fait un sandwich si grand qu'il ne rentrait pas dans la boîte. J'en ai mangé la moitié au déjeuner et l'autre moitié au dîner. Le sandwich était un plan sur deux jours."
+    },
+    {
+      "id": 45,
+      "joke": "Le bus scolaire était en retard aujourd'hui. Le chauffeur a dit que le bus était fatigué. Tous les enfants l'ont cru."
+    },
+    {
+      "id": 46,
+      "joke": "Ma sœur chante pendant qu'elle fait la vaisselle. Les assiettes sortent propres, mais les voisins ferment leurs fenêtres."
+    },
+    {
+      "id": 47,
+      "joke": "J'ai essayé d'apprendre à danser. Mes pieds ont appris plus vite que mon cerveau. Maintenant, mes pieds dansent, et je les regarde."
+    },
+    {
+      "id": 48,
+      "joke": "Le commerçant m'a rendu trop de monnaie. Je la lui ai rendue. Il a dit : \"Vous êtes le premier client honnête de la journée.\" Je me suis senti comme un héros pendant cinq minutes."
+    },
+    {
+      "id": 49,
+      "joke": "Mon chien croit que l'aspirateur est un monstre. Il se cache sous le lit chaque fois que je nettoie la maison. Le lit est l'endroit le plus sûr du monde."
+    },
+    {
+      "id": 50,
+      "joke": "J'ai oublié mon déjeuner à la maison. Mon ami a partagé son sandwich avec moi. C'était le meilleur sandwich de ma vie, parce que ce n'est pas moi qui l'ai fait."
+    }
+  ]
+}

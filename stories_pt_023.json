@@ -1,0 +1,135 @@
+{
+  "language": "pt",
+  "stories": [
+    {
+      "id": 221,
+      "story": "Nuvens escuras cobrem a aldeia, e pequenas bolas de gelo caem do céu. Elas quicam no telhado e na estrada. As crianças pegam as bolas numa tigela e riem. O que cai do céu?",
+      "options": [
+        "Neve",
+        "Chuva",
+        "Granizo",
+        "Folhas"
+      ],
+      "answerIndex": 2,
+      "hint": "Que bolinhas de gelo quicam no telhado?",
+      "icon": "celebration"
+    },
+    {
+      "id": 222,
+      "story": "De manhã cedo, uma névoa grossa cobre todo o vale. As casas e as árvores mal se veem. Depois o sol nasce, e a névoa derrete devagar. O que derrete no sol da manhã?",
+      "options": [
+        "A neve",
+        "A chuva",
+        "O rio",
+        "A névoa"
+      ],
+      "answerIndex": 3,
+      "hint": "O que cobre o vale de manhã?",
+      "icon": "celebration"
+    },
+    {
+      "id": 223,
+      "story": "Um menino fica junto ao rio e joga uma pedra chata sobre a água. A pedra salta uma, duas, três, depois quatro, depois cinco vezes, antes de afundar. Quantas vezes a pedra salta?",
+      "options": [
+        "Duas",
+        "Três",
+        "Quatro",
+        "Cinco"
+      ],
+      "answerIndex": 3,
+      "hint": "Conte os pulinhos sobre a água.",
+      "icon": "celebration"
+    },
+    {
+      "id": 224,
+      "story": "Um menino caminha até a grande cachoeira nas colinas. A água cai com um rugido alto. Gotinhas de água voam pelo ar e molham o seu rosto. O que molha o rosto do menino?",
+      "options": [
+        "A chuva",
+        "A neve",
+        "A névoa da cachoeira",
+        "O rio"
+      ],
+      "answerIndex": 2,
+      "hint": "O que voa pelo ar perto da água que cai?",
+      "icon": "celebration"
+    },
+    {
+      "id": 225,
+      "story": "Uma menina acha uma concha rosa grande na praia. Ela põe a concha no ouvido e escuta. Ela ouve um som suave como o mar, bem longe. O que a menina ouve na concha?",
+      "options": [
+        "Uma canção",
+        "O som do mar",
+        "Um pássaro",
+        "O vento nas árvores"
+      ],
+      "answerIndex": 1,
+      "hint": "Que som a praia faz?",
+      "icon": "celebration"
+    },
+    {
+      "id": 226,
+      "story": "Um caranguejo ermitão vive numa concha pequena na praia. O caranguejo cresce mais e mais. Um dia ele acha uma concha maior e se muda para a sua casa nova. Para onde o caranguejo se muda?",
+      "options": [
+        "Uma concha maior",
+        "Uma rocha",
+        "Um buraco",
+        "Um balde"
+      ],
+      "answerIndex": 0,
+      "hint": "O que fica pequeno demais para o caranguejo?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 227,
+      "story": "Um menino caminha pela praia e vê uma água-viva na areia. Ela é macia e clara como gelatina, com fios longos pendurados. O pai dele diz, não toque nela. O que o menino não deve tocar?",
+      "options": [
+        "A água-viva",
+        "A estrela-do-mar",
+        "A concha",
+        "O caranguejo"
+      ],
+      "answerIndex": 0,
+      "hint": "O que é macio e claro como gelatina?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 228,
+      "story": "Uma baleia grande nada no mar. Ela sobe à superfície e joga água bem alto por um buraco nas suas costas. A água cai como uma fonte. O que a baleia joga no ar?",
+      "options": [
+        "Areia",
+        "Água",
+        "Bolhas",
+        "Peixes"
+      ],
+      "answerIndex": 1,
+      "hint": "O que cai como uma fonte?",
+      "icon": "celebration"
+    },
+    {
+      "id": 229,
+      "story": "Um golfinho pula fora do mar azul e volta com um grande mergulho. Ele pula de novo e de novo, brincando nas ondas. As crianças no barco batem palmas e riem. O que pula fora do mar?",
+      "options": [
+        "Um peixe",
+        "Um tubarão",
+        "Um golfinho",
+        "Uma baleia"
+      ],
+      "answerIndex": 2,
+      "hint": "Quem brinca nas ondas?",
+      "icon": "celebration"
+    },
+    {
+      "id": 230,
+      "story": "Uma foca deita nas rochas quentes junto ao mar. Ela bate as nadadeiras e os visitantes riem. Depois ela desliza para a água e nada para longe. O que a foca bate?",
+      "options": [
+        "Sua cauda",
+        "Sua cabeça",
+        "Seu nariz",
+        "Suas nadadeiras"
+      ],
+      "answerIndex": 3,
+      "hint": "O que ela junta para aplaudir?",
+      "icon": "celebration"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "language": "pt",
+  "stories": [
+    {
+      "id": 111,
+      "story": "Uma menina aprende a amarrar os cadarços dela. Ela faz dois laços, amarra num laço e puxa firme. Agora os sapatos dela ficam nos pés o dia todo. O que a menina amarra?",
+      "options": [
+        "O cabelo dela",
+        "O vestido dela",
+        "A bolsa dela",
+        "Os cadarços dela"
+      ],
+      "answerIndex": 3,
+      "hint": "O que mantém os sapatos dela nos pés?",
+      "icon": "celebration"
+    },
+    {
+      "id": 112,
+      "story": "O avô conta uma história junto ao fogo quentinho. As crianças sentam perto e ouvem em silêncio. O fogo crepita suave enquanto a história continua. O que as crianças fazem junto ao fogo?",
+      "options": [
+        "Elas jogam bola",
+        "Elas ouvem uma história",
+        "Elas comem sorvete",
+        "Elas dormem no jardim"
+      ],
+      "answerIndex": 1,
+      "hint": "O que o avô conta?",
+      "icon": "celebration"
+    },
+    {
+      "id": 113,
+      "story": "Um menino usa uma capa de chuva amarela e botas fortes. Ele pula nas poças e espirra água bem alto. A roupa dele fica seca e ele ri. O que mantém o menino seco na chuva?",
+      "options": [
+        "O chapéu dele",
+        "As luvas dele",
+        "A capa de chuva dele",
+        "O cachecol dele"
+      ],
+      "answerIndex": 2,
+      "hint": "O que é amarelo e protege da chuva?",
+      "icon": "celebration"
+    },
+    {
+      "id": 114,
+      "story": "O vento sopra forte e vira o guarda-chuva do avesso. O pai vira de volta do jeito certo e segura firme. Eles caminham para casa juntos e ficam secos. O que o vento fez com o guarda-chuva?",
+      "options": [
+        "Virou do avesso",
+        "Fez voar embora",
+        "Encheu de água",
+        "Deixou vermelho"
+      ],
+      "answerIndex": 0,
+      "hint": "Que forma o vento fez?",
+      "icon": "celebration"
+    },
+    {
+      "id": 115,
+      "story": "O sol se põe baixo no céu. As sombras das crianças ficam compridas na grama. Elas perseguem as sombras pelo jardim, rindo. Quando as sombras delas ficam compridas?",
+      "options": [
+        "Ao meio-dia",
+        "À meia-noite",
+        "De manhã",
+        "À noite"
+      ],
+      "answerIndex": 3,
+      "hint": "Quando o sol está se pondo?",
+      "icon": "celebration"
+    },
+    {
+      "id": 116,
+      "story": "Um sapo pula no lago com um grande mergulho. Ondas se espalham pela água em círculos largos. O sapo nada até o outro lado. O que se espalha pela água?",
+      "options": [
+        "As folhas",
+        "As ondas",
+        "As pedras",
+        "As nuvens"
+      ],
+      "answerIndex": 1,
+      "hint": "O que segue um mergulho?",
+      "icon": "celebration"
+    },
+    {
+      "id": 117,
+      "story": "Uma tartaruga caminha bem devagar pelo jardim. Por fim, ela chega ao canteiro de alface e come uma folha verde feliz. Ela não tem pressa nenhuma. O que a tartaruga come?",
+      "options": [
+        "Cenouras",
+        "Maçãs",
+        "Alface",
+        "Pão"
+      ],
+      "answerIndex": 2,
+      "hint": "O que cresce no canteiro?",
+      "icon": "celebration"
+    },
+    {
+      "id": 118,
+      "story": "Um coelho senta na grama e ouve um farfalhar suave. As orelhas compridas dele se mexem, e ele pula rapidinho para os arbustos. O que diz ao coelho que algo está perto?",
+      "options": [
+        "As orelhas dele",
+        "O rabo dele",
+        "As patas dele",
+        "Os bigodes dele"
+      ],
+      "answerIndex": 0,
+      "hint": "O que se mexeu?",
+      "icon": "celebration"
+    },
+    {
+      "id": 119,
+      "story": "Uma coruja pia na árvore escura à noite. Os ratinhos ouvem o pio e se escondem sob as folhas secas. Eles ficam bem quietos até de manhã. Por que os ratinhos se escondem?",
+      "options": [
+        "Eles ouvem a chuva",
+        "Eles ouvem o cachorro",
+        "Eles ouvem o sino",
+        "Eles ouvem a coruja"
+      ],
+      "answerIndex": 3,
+      "hint": "Quem pia à noite?",
+      "icon": "celebration"
+    },
+    {
+      "id": 120,
+      "story": "O cão pastor corre ao redor das ovelhas no campo. Ele guia elas com cuidado pelo portão até o cercado. O fazendeiro fecha o portão e as ovelhas estão seguras. Quem guia as ovelhas para o cercado?",
+      "options": [
+        "O gato",
+        "O cão pastor",
+        "A cabra",
+        "O cavalo"
+      ],
+      "answerIndex": 1,
+      "hint": "Quem corre ao redor das ovelhas?",
+      "icon": "celebration"
+    }
+  ]
+}

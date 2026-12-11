@@ -1,0 +1,45 @@
+{
+  "language": "de",
+  "jokes": [
+    {
+      "id": 101,
+      "joke": "Ich legte einen neuen Teppich in den Flur. Alle stolpern darüber. Jetzt steigen wir darüber wie über einen kleinen Fluss."
+    },
+    {
+      "id": 102,
+      "joke": "Die Fernbedienung war verschwunden. Wir fanden sie in der Spielzeugkiste. Das Baby benutzte sie, um für den Teddybären den Kanal zu wechseln."
+    },
+    {
+      "id": 103,
+      "joke": "Ich bügelte mein Hemd und brannte ein kleines Loch hinein. Jetzt ist es ein Sommerhemd mit extra Luft."
+    },
+    {
+      "id": 104,
+      "joke": "Die Socken meines Sohnes verschwinden immer beim Waschen. Ich glaube, die Waschmaschine frisst von jedem Paar eine Socke."
+    },
+    {
+      "id": 105,
+      "joke": "Unsere Türklingel läutet, wenn der Wind weht. Wir öffnen die Tür, und niemand ist da. Jetzt öffnen wir die Tür für den Wind."
+    },
+    {
+      "id": 106,
+      "joke": "Ich kaufte einen großen Spiegel für das Wohnzimmer. Jetzt sieht der Raum doppelt so groß aus, und ich sehe mich doppelt so oft."
+    },
+    {
+      "id": 107,
+      "joke": "Die Küchenuhr geht zehn Minuten vor. Wir sind immer früh zum Mittagessen und spät zu nichts."
+    },
+    {
+      "id": 108,
+      "joke": "Mein Stuhl quietscht jedes Mal, wenn ich mich hinsetze. Er sagt auf seine Art Hallo."
+    },
+    {
+      "id": 109,
+      "joke": "Ich wollte ein Bild an die Wand hängen. Ich schlug mir mit dem Hammer auf den Daumen. Das Bild hängt gerade, aber mein Daumen ist nicht glücklich."
+    },
+    {
+      "id": 110,
+      "joke": "Unsere Vorhänge sind zu kurz. Die Sonne kommt jeden Morgen herein und weckt mich vor dem Wecker. Die Sonne ist jetzt mein Wecker."
+    }
+  ]
+}

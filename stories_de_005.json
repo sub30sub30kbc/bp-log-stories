@@ -1,0 +1,135 @@
+{
+  "language": "de",
+  "stories": [
+    {
+      "id": 41,
+      "story": "Meine Mutter sät im Frühling Samen. Sie gießt sie jeden Tag. Im Sommer ist der Garten voller roter Blumen. Was ist aus den Samen geworden?",
+      "options": [
+        "Bäume",
+        "Unkraut",
+        "Steine",
+        "Rote Blumen"
+      ],
+      "answerIndex": 3,
+      "hint": "Was wächst im Sommer im Garten?",
+      "icon": "spa"
+    },
+    {
+      "id": 42,
+      "story": "Die Katze fängt jede Woche eine Maus. Sie bringt sie zur Tür und zeigt sie uns. Wir geben ihr eine Schale Milch. Warum geben wir ihr die Milch?",
+      "options": [
+        "Sie hat Durst",
+        "Um ihr zu danken",
+        "Sie ist müde",
+        "Ihr ist kalt"
+      ],
+      "answerIndex": 1,
+      "hint": "Wozu ist die Milch da?",
+      "icon": "home"
+    },
+    {
+      "id": 43,
+      "story": "Tom verlor seinen roten Ball im Park. Er suchte unter der Bank und hinter dem Baum. Dann sah er ihn auf dem Teich schwimmen. Wo war der Ball?",
+      "options": [
+        "Auf dem Teich",
+        "Unter der Bank",
+        "Hinter dem Baum",
+        "Auf dem Dach"
+      ],
+      "answerIndex": 0,
+      "hint": "Was schwamm auf dem Wasser?",
+      "icon": "sports_soccer"
+    },
+    {
+      "id": 44,
+      "story": "Die Lehrerin schrieb die Namen der Kinder an die Tafel. Ein Name fehlte. Der Junge, der mit seiner Familie im Urlaub war, blieb an dem Tag zu Hause. Wessen Name fehlte?",
+      "options": [
+        "Die Lehrerin",
+        "Das neue Mädchen",
+        "Der Junge im Urlaub",
+        "Der Schulleiter"
+      ],
+      "answerIndex": 2,
+      "hint": "Wer war an dem Tag nicht in der Schule?",
+      "icon": "edit"
+    },
+    {
+      "id": 45,
+      "story": "Eine Spinne baute ein Netz in der Fensterecke. Jeden Morgen verfängt sich eine Fliege darin. Die Spinne isst gut. Was fängt die Spinne in ihrem Netz?",
+      "options": [
+        "Vögel",
+        "Bienen",
+        "Schmetterlinge",
+        "Fliegen"
+      ],
+      "answerIndex": 3,
+      "hint": "Was verfängt sich jeden Morgen?",
+      "icon": "window"
+    },
+    {
+      "id": 46,
+      "story": "Mein Vater legt seine Schlüssel jeden Abend in dieselbe Schale. Eines Abends war die Schale leer. Die Schlüssel waren in seiner Manteltasche. Wo hatte er die Schlüssel gelassen?",
+      "options": [
+        "In der Schale",
+        "In seiner Manteltasche",
+        "Auf dem Tisch",
+        "Im Auto"
+      ],
+      "answerIndex": 1,
+      "hint": "Was hatte er an?",
+      "icon": "key"
+    },
+    {
+      "id": 47,
+      "story": "Wenn die Sonne untergeht, gehen die Straßenlaternen eine nach der anderen an. Die Kinder hören auf zu spielen und gehen nach Hause. Was geht abends an?",
+      "options": [
+        "Die Straßenlaternen",
+        "Die Sonne",
+        "Der Mond",
+        "Die Geschäfte"
+      ],
+      "answerIndex": 0,
+      "hint": "Was beleuchtet nachts die Straße?",
+      "icon": "nights_stay"
+    },
+    {
+      "id": 48,
+      "story": "Eine Maus lebt in der Wand der Bäckerei. Jede Nacht frisst sie die Krümel unter dem Ofen. Der Bäcker lässt die Krümel für sie liegen. Wer lässt die Krümel für die Maus liegen?",
+      "options": [
+        "Die Katze",
+        "Die Kunden",
+        "Der Bäcker",
+        "Der Hund"
+      ],
+      "answerIndex": 2,
+      "hint": "Wer lässt jede Nacht die Krümel unter dem Ofen liegen?",
+      "icon": "bakery_dining"
+    },
+    {
+      "id": 49,
+      "story": "Im Herbst fallen die Blätter von den Bäumen. Die Kinder harken sie zu einem großen Haufen. Dann springen sie in den Haufen und lachen. Worin springen die Kinder?",
+      "options": [
+        "Der Fluss",
+        "Der Teich",
+        "Der Schnee",
+        "Der Blätterhaufen"
+      ],
+      "answerIndex": 3,
+      "hint": "Was haben sie zusammengeharkt?",
+      "icon": "park"
+    },
+    {
+      "id": 50,
+      "story": "Der Hund bellt jede Nacht den Mond an. Der Nachbar sagt, der Hund singt für den Mond. Der Hund hört auf, wenn die Wolken den Mond verdecken. Warum hört der Hund auf?",
+      "options": [
+        "Er ist müde",
+        "Er kann den Mond nicht sehen",
+        "Er hat Hunger",
+        "Ihm ist kalt"
+      ],
+      "answerIndex": 1,
+      "hint": "Was verdecken die Wolken?",
+      "icon": "pets"
+    }
+  ]
+}

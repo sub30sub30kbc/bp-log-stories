@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "jokes": [
+    {
+      "id": 101,
+      "joke": "J'ai mis un nouveau tapis dans le couloir. Tout le monde trébuche dessus. Maintenant, nous passons par-dessus comme si c'était une petite rivière."
+    },
+    {
+      "id": 102,
+      "joke": "La télécommande avait disparu. Nous l'avons trouvée dans la boîte à jouets. Le bébé l'utilisait pour changer de chaîne pour l'ours en peluche."
+    },
+    {
+      "id": 103,
+      "joke": "J'ai repassé ma chemise et j'y ai brûlé un petit trou. Maintenant, c'est une chemise d'été avec de l'air en plus."
+    },
+    {
+      "id": 104,
+      "joke": "Les chaussettes de mon fils disparaissent toujours au lavage. Je crois que la machine à laver mange une chaussette de chaque paire."
+    },
+    {
+      "id": 105,
+      "joke": "Notre sonnette sonne quand le vent souffle. Nous ouvrons la porte, et il n'y a personne. Maintenant, nous ouvrons la porte au vent."
+    },
+    {
+      "id": 106,
+      "joke": "J'ai acheté un grand miroir pour le salon. Maintenant, la pièce a l'air deux fois plus grande, et je me vois deux fois plus souvent."
+    },
+    {
+      "id": 107,
+      "joke": "L'horloge de la cuisine avance de dix minutes. Nous sommes toujours en avance pour le déjeuner, et en retard pour rien."
+    },
+    {
+      "id": 108,
+      "joke": "Ma chaise grince chaque fois que je m'assois. Elle dit bonjour à sa façon."
+    },
+    {
+      "id": 109,
+      "joke": "J'ai essayé d'accrocher un tableau au mur. Je me suis frappé le pouce avec le marteau. Le tableau est droit, mais mon pouce n'est pas content."
+    },
+    {
+      "id": 110,
+      "joke": "Nos rideaux sont trop courts. Le soleil entre chaque matin et me réveille avant le réveil. Le soleil est mon réveil maintenant."
+    }
+  ]
+}

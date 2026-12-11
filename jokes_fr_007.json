@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "jokes": [
+    {
+      "id": 61,
+      "joke": "Mon hamster court sur sa roue toute la nuit. Je crois qu'il s'entraîne pour une course qui n'a jamais lieu."
+    },
+    {
+      "id": 62,
+      "joke": "La grenouille de notre étang coasse si fort chaque nuit que les voisins croient que nous avons un concert dans le jardin."
+    },
+    {
+      "id": 63,
+      "joke": "J'ai fait un signe de la main au singe du zoo. Il m'a répondu. Maintenant, nous nous saluons chaque fois que je lui rends visite."
+    },
+    {
+      "id": 64,
+      "joke": "Une abeille s'est posée sur mon sandwich pendant le pique-nique. Je lui ai donné tout le sandwich. Elle est revenue avec cinq amies."
+    },
+    {
+      "id": 65,
+      "joke": "J'ai dit bonjour à l'escargot sur le chemin du jardin. Il m'a répondu à l'heure du déjeuner."
+    },
+    {
+      "id": 66,
+      "joke": "Les canards du parc me suivent partout. Je leur ai donné du pain une fois, et maintenant ils croient que je travaille là."
+    },
+    {
+      "id": 67,
+      "joke": "Le cheval de la ferme hennit chaque fois que je chante. Je crois qu'il aime mes chansons. Le fermier croit qu'il me demande d'arrêter."
+    },
+    {
+      "id": 68,
+      "joke": "L'éléphant du zoo nous a arrosés un jour de chaleur. Les enfants ont ri, je me suis mouillé, et l'éléphant avait l'air très fier."
+    },
+    {
+      "id": 69,
+      "joke": "Une souris a volé un morceau de fromage dans ma cuisine. Elle a laissé une piste de miettes derrière elle, comme une petite carte."
+    },
+    {
+      "id": 70,
+      "joke": "Une araignée a tissé une toile dans le coin de ma chambre. J'ai dit aux enfants que c'est notre nouvelle décoration, et qu'elle était gratuite."
+    }
+  ]
+}

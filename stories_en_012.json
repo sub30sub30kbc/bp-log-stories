@@ -1,0 +1,135 @@
+{
+  "language": "en",
+  "stories": [
+    {
+      "id": 111,
+      "story": "A girl learns to tie her shoelaces. She makes two loops, ties them into a bow, and pulls it tight. Now her shoes stay on her feet all day. What does the girl tie?",
+      "options": [
+        "Her hair",
+        "Her dress",
+        "Her bag",
+        "Her shoelaces"
+      ],
+      "answerIndex": 3,
+      "hint": "What keeps her shoes on?",
+      "icon": "celebration"
+    },
+    {
+      "id": 112,
+      "story": "Grandfather tells a story by the warm fire. The children sit close and listen quietly. The fire crackles softly as the story goes on. What do the children do by the fire?",
+      "options": [
+        "They play ball",
+        "They listen to a story",
+        "They eat ice cream",
+        "They sleep in the garden"
+      ],
+      "answerIndex": 1,
+      "hint": "What does Grandfather tell?",
+      "icon": "local_fire_department"
+    },
+    {
+      "id": 113,
+      "story": "A boy wears a yellow raincoat and strong boots. He jumps in the puddles and splashes the water high. His clothes stay dry and he laughs. What keeps the boy dry in the rain?",
+      "options": [
+        "His hat",
+        "His gloves",
+        "His raincoat",
+        "His scarf"
+      ],
+      "answerIndex": 2,
+      "hint": "What is yellow and keeps the rain off?",
+      "icon": "umbrella"
+    },
+    {
+      "id": 114,
+      "story": "The wind blows hard and turns the umbrella inside out. Father turns it back the right way and holds it tight. They walk home together and stay dry. What did the wind do to the umbrella?",
+      "options": [
+        "It blew it inside out",
+        "It made it fly away",
+        "It filled it with water",
+        "It turned it red"
+      ],
+      "answerIndex": 0,
+      "hint": "What shape did the wind make?",
+      "icon": "celebration"
+    },
+    {
+      "id": 115,
+      "story": "The sun sets low in the sky. The children's shadows grow long on the grass. They chase their shadows across the garden, laughing. When do their shadows grow long?",
+      "options": [
+        "At noon",
+        "At midnight",
+        "In the morning",
+        "In the evening"
+      ],
+      "answerIndex": 3,
+      "hint": "When is the sun setting?",
+      "icon": "grass"
+    },
+    {
+      "id": 116,
+      "story": "A frog jumps into the pond with a big splash. Ripples spread across the water in wide circles. The frog swims away to the other side. What spreads across the water?",
+      "options": [
+        "Leaves",
+        "Ripples",
+        "Stones",
+        "Clouds"
+      ],
+      "answerIndex": 1,
+      "hint": "What follows a splash?",
+      "icon": "water"
+    },
+    {
+      "id": 117,
+      "story": "A turtle walks very slowly across the garden. At last, he reaches the lettuce bed and eats a green leaf happily. He is in no hurry at all. What does the turtle eat?",
+      "options": [
+        "Carrots",
+        "Apples",
+        "Lettuce",
+        "Bread"
+      ],
+      "answerIndex": 2,
+      "hint": "What grows in the bed?",
+      "icon": "grass"
+    },
+    {
+      "id": 118,
+      "story": "A rabbit sits in the grass and hears a soft rustle. His long ears twitch, and he hops away quickly into the bushes. What tells the rabbit that something is near?",
+      "options": [
+        "His ears",
+        "His tail",
+        "His paws",
+        "His whiskers"
+      ],
+      "answerIndex": 0,
+      "hint": "What twitched?",
+      "icon": "pets"
+    },
+    {
+      "id": 119,
+      "story": "An owl hoots in the dark tree at night. The little mice hear the hoot and hide under the dry leaves. They stay very quiet until morning. Why do the mice hide?",
+      "options": [
+        "They hear the rain",
+        "They hear the dog",
+        "They hear the bell",
+        "They hear the owl"
+      ],
+      "answerIndex": 3,
+      "hint": "Who hoots at night?",
+      "icon": "nights_stay"
+    },
+    {
+      "id": 120,
+      "story": "The sheepdog runs around the sheep in the field. He guides them gently through the gate and into the pen. The farmer closes the gate and the sheep are safe. Who guides the sheep into the pen?",
+      "options": [
+        "The cat",
+        "The sheepdog",
+        "The goat",
+        "The horse"
+      ],
+      "answerIndex": 1,
+      "hint": "Who runs around the sheep?",
+      "icon": "pets"
+    }
+  ]
+}

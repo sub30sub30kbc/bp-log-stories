@@ -1,0 +1,68 @@
+{
+  "series_id": "S063",
+  "language": "fr",
+  "title": "L'île du phare",
+  "type": "adventure",
+  "episodes": [
+    {
+      "episode": 1,
+      "id": "S063E01",
+      "title": "Le ferry pour l'île",
+      "text": "Le premier jour de l'été, la famille Carter prit le petit ferry pour l'île du Phare. Papa Tom portait les bagages, maman Sara tenait la carte, et les enfants, Lily et Max, coururent à l'avant du bateau pour regarder la mer. Lily avait dix ans, et Max en avait huit. L'île était petite et verte, avec des falaises blanches et un grand phare sur la plus haute colline. « Regardez ! » cria Max. « Le phare ! Il est si grand ! » Quand le ferry arriva sur l'île, un vieil homme gentil les attendait. « Bienvenue ! » dit-il. « Je suis M. Finn, le gardien du phare. Je vais vous montrer votre petite maison ». En montant la colline, Lily regarda en arrière, vers le phare. Tout en haut, il y avait une petite porte fermée à clé."
+    },
+    {
+      "episode": 2,
+      "id": "S063E02",
+      "title": "La vieille carte",
+      "text": "Cet après-midi-là, la famille explora sa petite maison. Elle était petite et douillette, avec une cheminée, une grande fenêtre et une vue sur la mer. Pendant que maman sortait les affaires des bagages, Lily ouvrit un vieux tiroir de la table. À l'intérieur, elle trouva un papier plié. C'était une carte de l'île, dessinée à la main il y a longtemps. Il y avait des chemins, des plages et un grand X sur la plage du nord. « Maman, regarde ! » cria Lily. « Une carte au trésor ! » Max courut pour voir. « Qu'est-ce qu'il y a au X ? » demanda-t-il. « Je ne sais pas », dit Lily. « Mais la carte montre un chemin dans les pins, jusqu'à la plage du nord ». Papa sourit. « Alors demain, nous suivrons la carte », dit-il. « Et nous verrons le X »."
+    },
+    {
+      "episode": 3,
+      "id": "S063E03",
+      "title": "La grotte de la plage du nord",
+      "text": "Le lendemain matin, la famille suivit la vieille carte à travers les pins. Le chemin était étroit, et les arbres sentaient bon au soleil. Enfin, ils arrivèrent sur la plage du nord, une plage tranquille de sable blanc et de pierres grises et lisses. Max courut devant et trouva une grotte sombre dans les rochers. « Venez voir ! » cria-t-il. Dans la grotte, il faisait frais et silencieux. Sur un rocher plat, il y avait de vieux coquillages, et à côté, une lanterne rouillée. Lily la ramassa avec soin. « Regardez », dit-elle. « Il y a des lettres dessus ». Papa essuya la poussière. « E.F. », lut-il. « Ce sont les initiales de quelqu'un. Mais qui est E.F. ? » Lily mit la lanterne dans son sac. « M. Finn le saura peut-être », dit-elle. « Demandons-lui »."
+    },
+    {
+      "episode": 4,
+      "id": "S063E04",
+      "title": "L'histoire de M. Finn",
+      "text": "Ce soir-là, la famille alla voir M. Finn dans la maison du gardien. Il leur prépara du chocolat chaud, et ils s'assirent près du feu. « Monsieur Finn », dit Lily, « qui est E.F. ? » Elle lui montra la vieille lanterne. M. Finn sourit et prit la lanterne. « E.F., c'était mon grand-père, Elias Finn », dit-il. « Il était le gardien du phare ici, il y a longtemps ». Il leur raconta l'histoire d'une grande tempête, il y a longtemps, quand un bateau s'était perdu dans la mer sombre. Son grand-père avait allumé la lampe du phare et l'avait gardée allumée toute la nuit. Le matin, le bateau était sain et sauf. « La lampe les a sauvés », dit M. Finn. « C'est à cela que sert un phare ». Il se leva. « Voudriez-vous voir la salle de la lampe ? »"
+    },
+    {
+      "episode": 5,
+      "id": "S063E05",
+      "title": "Jusqu'en haut du phare",
+      "text": "Le lendemain, M. Finn emmena la famille par le long escalier en colimaçon du phare. Il y avait cent marches, et Max compta chacune d'elles. « Quatre-vingt-dix-huit, quatre-vingt-dix-neuf, cent ! » cria-t-il. En haut, ils entrèrent dans la salle de la lampe, une pièce ronde en verre avec une grande lampe brillante au milieu. Depuis les fenêtres en verre, ils pouvaient voir toute l'île : les collines vertes, les falaises blanches et la mer bleue tout autour. « C'est magnifique ! » dit Lily. Puis Max montra la mer du doigt. « Regardez ! Des dauphins ! » Trois dauphins sautèrent dans les vagues, brillant au soleil. Tout le monde regarda jusqu'à ce qu'ils s'éloignent en nageant. Mais alors papa regarda le ciel. Des nuages sombres venaient de la mer, et le vent se levait."
+    },
+    {
+      "episode": 6,
+      "id": "S063E06",
+      "title": "La nuit de tempête",
+      "text": "Cette nuit-là, la tempête arriva. Le vent hurlait autour de la petite maison, la pluie battait les fenêtres et la mer rugissait contre les falaises. « La lampe doit être allumée », dit M. Finn en frappant à leur porte. « Voulez-vous m'aider ? » La famille mit ses manteaux et le suivit dans les escaliers du phare. Ensemble, ils allumèrent la grande lampe, et son rayon brillant commença à tourner, balayant la mer sombre encore et encore. « La lumière dit aux bateaux où sont les rochers », dit M. Finn. « Tant qu'elle brûle, ils sont en sécurité ». La famille regarda la lumière tourner toute la nuit, en sécurité et bien au chaud dans la salle de la lampe. Le matin, la tempête était partie, et le soleil brillait sur une mer calme. Mais sur la plage, il y avait un petit bateau."
+    },
+    {
+      "episode": 7,
+      "id": "S063E07",
+      "title": "Le petit bateau de pêche",
+      "text": "Après le petit-déjeuner, la famille descendit à la plage. Le petit bateau était couché sur le côté dans le sable. C'était un bateau de pêche, peint en bleu et blanc, à la corde cassée. À ce moment, un homme arriva en courant. « Mon bateau ! » cria-t-il. « La tempête a cassé ma corde, et la mer l'a apporté jusqu'ici ! » Il s'appelait M. Costa, un pêcheur du village du continent. Ensemble, la famille et M. Costa poussèrent le bateau dans l'eau. Il flottait bien, et M. Costa sourit. « Merci, mes amis ! » dit-il. « Ce soir, je vous apporterai du poisson frais pour votre dîner ». Max sauta de joie. « Du poisson pour le dîner ! » Puis M. Costa dit : « Je connais un endroit secret : les flaques dans les rochers, à marée basse »."
+    },
+    {
+      "episode": 8,
+      "id": "S063E08",
+      "title": "Les flaques dans les rochers",
+      "text": "À marée basse, M. Costa emmena la famille aux flaques des rochers, de l'autre côté de l'île. Les flaques étaient pleines d'eau claire, avec de petits crabes, des étoiles de mer roses et de petits poissons argentés entre les rochers. « Regardez, mais ne les emportez pas », dit M. Costa. « Ils appartiennent à la mer ». Lily trouva une étoile de mer aussi grande que sa main, et Max un crabe qui agitait ses pinces. Ils rirent beaucoup. Puis Max mit la main dans une flaque profonde et sortit quelque chose de brillant. « Regardez ! Une clé ! » cria-t-il. C'était une clé en argent, vieille et rouillée. « Elle est vieille », dit papa. « Je me demande ce qu'elle ouvre ». Lily leva les yeux vers le phare. « La porte fermée ! » dit-elle. « La petite porte tout en haut ! »"
+    },
+    {
+      "episode": 9,
+      "id": "S063E09",
+      "title": "La porte fermée",
+      "text": "Le lendemain matin, la famille monta les escaliers du phare une fois de plus, Max tenant la petite clé d'argent bien serrée dans sa main. En haut, à côté de la salle de la lampe, il y avait la petite porte. Max mit la clé dans la serrure et la tourna. Clic ! La porte s'ouvrit. À l'intérieur, il y avait une toute petite pièce, une petite fenêtre et une étagère en bois. Sur l'étagère, il y avait un vieux livre : le journal du phare, écrit par le grand-père de M. Finn, Elias Finn. Lily l'ouvrit avec soin. À l'intérieur, il y avait les histoires de nombreuses années : tempêtes, bateaux sauvés et nuits calmes d'été. Sur la dernière page, Elias avait écrit : « Un été de plus, une lumière de plus. Le phare sera toujours là, pour tous ceux qui en ont besoin »."
+    },
+    {
+      "episode": 10,
+      "id": "S063E10",
+      "title": "La dernière nuit",
+      "text": "Leur dernière nuit sur l'île, M. Finn invita la famille à allumer la lampe avec lui, une fois de plus. Ils montèrent les escaliers ensemble pendant que le soleil se couchait et que le ciel devenait rose et doré. M. Finn alluma la grande lampe, et son rayon commença à tourner, balayant la mer. « Le phare est comme un ami », dit-il. « Il ne dort jamais, et il montre toujours le chemin de la maison ». Lily et Max regardèrent la lumière jusqu'à ce que les étoiles apparaissent. « Est-ce que nous reviendrons l'été prochain ? » demanda Max. « Oui », dit maman. « L'été prochain, et l'été d'après aussi ». Ils dirent au revoir à M. Finn et au phare, et quand le ferry s'éloigna le matin, ils firent des signes de la main jusqu'à ce que la haute tour blanche devienne petite au loin."
+    }
+  ]
+}

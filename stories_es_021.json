@@ -1,0 +1,135 @@
+{
+  "language": "es",
+  "stories": [
+    {
+      "id": 201,
+      "story": "Una niña suelta su globo rojo en el parque. El globo sube flotando hacia el cielo azul. Lo mira hasta que es un puntito rojo. ¿Adónde flota el globo?",
+      "options": [
+        "Hacia el cielo",
+        "Al estanque",
+        "Bajo la mesa",
+        "A la casa"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué hay sobre el parque?",
+      "icon": "celebration"
+    },
+    {
+      "id": 202,
+      "story": "El viento le quita el sombrero de la cabeza a un niño. El sombrero rueda por la calle, y el niño lo persigue. Por fin, lo atrapa junto a la valla. ¿Qué se lleva el sombrero?",
+      "options": [
+        "La lluvia",
+        "El perro",
+        "El sol",
+        "El viento"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué sopla en un día de tormenta?",
+      "icon": "celebration"
+    },
+    {
+      "id": 203,
+      "story": "La bola de lana de la abuela rueda de la silla. El gatito salta sobre ella y la persigue por la habitación. La lana se desenrolla detrás del gatito en una larga línea. ¿Qué persigue el gatito?",
+      "options": [
+        "Un ratón",
+        "Una bola de lana",
+        "Una mariposa",
+        "Un zapato"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué rodó de la silla?",
+      "icon": "celebration"
+    },
+    {
+      "id": 204,
+      "story": "Un niño termina un rompecabezas grande. Falta una pieza, así que mira debajo del sofá. Allí está, con un poco de polvo. La pone en su lugar, y el dibujo está completo. ¿Dónde estaba la pieza que faltaba?",
+      "options": [
+        "En el jardín",
+        "En la nevera",
+        "Debajo del sofá",
+        "En el tejado"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Debajo de qué miró?",
+      "icon": "celebration"
+    },
+    {
+      "id": 205,
+      "story": "Una niña coloca fichas de dominó en una fila larga. Empuja la primera, y caen una tras otra con un sonido de clic. Toda la fila cae. ¿Qué cae después de la primera?",
+      "options": [
+        "Las fichas de dominó",
+        "Los libros",
+        "Las sillas",
+        "Las tazas"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué colocó en fila?",
+      "icon": "celebration"
+    },
+    {
+      "id": 206,
+      "story": "Un niño hace rodar una canica por el suelo. La canica rueda por debajo de la puerta y entra en la otra habitación. Su hermana la encuentra debajo de la mesa. ¿Por dónde rodó la canica?",
+      "options": [
+        "Al tejado",
+        "Al estanque",
+        "Al árbol",
+        "Por debajo de la puerta"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Por debajo de qué rodó?",
+      "icon": "celebration"
+    },
+    {
+      "id": 207,
+      "story": "Un niño tira un vaso de leche en el desayuno. La leche se extiende por la mesa en un charco blanco. El gato la lame feliz de la mesa. ¿Qué lame el gato?",
+      "options": [
+        "El zumo",
+        "La leche",
+        "El agua",
+        "La sopa"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué es blanco en el charco?",
+      "icon": "celebration"
+    },
+    {
+      "id": 208,
+      "story": "Mamá levanta la tetera y sirve té caliente en una taza. El vapor sube de la taza, y el té huele cálido y dulce. Añade una cucharada de azúcar. ¿Qué sirve Mamá?",
+      "options": [
+        "Leche",
+        "Zumo",
+        "Té caliente",
+        "Agua"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué huele cálido en la taza?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 209,
+      "story": "Un niño se tumba en la hierba y mira las nubes. Una nube parece un gran dragón, y otra parece un barco. Las nubes cambian de forma despacio. ¿A qué se parece una nube?",
+      "options": [
+        "Un dragón",
+        "Un coche",
+        "Una casa",
+        "Un árbol"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué animal vuela en los cuentos?",
+      "icon": "celebration"
+    },
+    {
+      "id": 210,
+      "story": "Nubes oscuras cubren el cielo. Un destello brillante ilumina todo el cielo, y sigue un trueno fuerte. Los niños cuentan hasta que llega el trueno. ¿Qué ilumina el cielo?",
+      "options": [
+        "El sol",
+        "La luna",
+        "El relámpago",
+        "Las estrellas"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué destella antes del trueno?",
+      "icon": "celebration"
+    }
+  ]
+}

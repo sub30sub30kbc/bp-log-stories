@@ -1,0 +1,135 @@
+{
+  "language": "fr",
+  "stories": [
+    {
+      "id": 241,
+      "story": "Une grande girafe est au zoo. Son long cou atteint les branches les plus hautes de l'arbre. Elle mange les feuilles vertes qu'aucun autre animal ne peut atteindre. Qu'est-ce que la girafe mange ?",
+      "options": [
+        "De l'herbe",
+        "Des feuilles",
+        "Des fleurs",
+        "Des fruits"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce qui pousse sur les branches les plus hautes ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 242,
+      "story": "Un kangourou saute dans l'herbe sèche à grands bonds. Dans une poche chaude sur son ventre, son bébé voyage avec elle, en regardant le monde. Où le bébé kangourou voyage-t-il ?",
+      "options": [
+        "Dans sa poche",
+        "Sur son dos",
+        "Dans un nid",
+        "Sur sa tête"
+      ],
+      "answerIndex": 0,
+      "hint": "Quel endroit chaud y a-t-il sur son ventre ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 243,
+      "story": "Un koala gris est assis tout en haut d'un grand arbre. Il dort toute la journée dans les branches, bien accroché. La nuit il se réveille et mange les feuilles vertes. Quand le koala se réveille-t-il ?",
+      "options": [
+        "La nuit",
+        "À l'heure du déjeuner",
+        "Au lever du soleil",
+        "À midi"
+      ],
+      "answerIndex": 0,
+      "hint": "Quand arrête-t-il de dormir ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 244,
+      "story": "Un panda noir et blanc est assis dans la forêt de bambous. Il tient une tige verte de bambou dans ses pattes et la mâche lentement. Il mange du bambou toute la journée. Qu'est-ce que le panda mange ?",
+      "options": [
+        "De l'herbe",
+        "Du bambou",
+        "Des feuilles",
+        "Des fruits"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce qui pousse dans la forêt autour de lui ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 245,
+      "story": "Un flamant rose est dans l'eau peu profonde. Il se tient sur une longue patte, et l'autre patte est repliée sous son corps. Il ne tombe pas du tout. Sur combien de pattes le flamant se tient-il ?",
+      "options": [
+        "Deux",
+        "Trois",
+        "Une",
+        "Quatre"
+      ],
+      "answerIndex": 2,
+      "hint": "Compte les pattes qui touchent l'eau.",
+      "icon": "celebration"
+    },
+    {
+      "id": 246,
+      "story": "Un pivert est assis sur le tronc d'un arbre. Toc, toc, toc ! Il frappe l'écorce avec son bec fort. Bientôt il trouve un gros insecte caché sous l'écorce. Qu'est-ce que le pivert trouve ?",
+      "options": [
+        "Une graine",
+        "Une noix",
+        "Une feuille",
+        "Un insecte"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce qui se cache sous l'écorce ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 247,
+      "story": "Un tout petit colibri flotte dans l'air devant une fleur rouge. Ses ailes bougent si vite que le garçon ne peut pas les voir. Il boit le jus sucré de la fleur. Qu'est-ce que le colibri boit ?",
+      "options": [
+        "De l'eau",
+        "De la pluie",
+        "Du lait",
+        "Le jus sucré"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce qui est sucré dans la fleur ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 248,
+      "story": "Une grande oie blanche vit dans la cour de la ferme. Quand le facteur arrive à la porte, l'oie court vers lui et cacarde très fort. Le facteur s'en va vite, et l'oie est fière. Qui l'oie chasse-t-elle ?",
+      "options": [
+        "Le fermier",
+        "Le chien",
+        "Le facteur",
+        "Le chat"
+      ],
+      "answerIndex": 2,
+      "hint": "Qui apporte les lettres ?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 249,
+      "story": "Un chameau marche dans le désert chaud avec un homme. Avant le voyage, le chameau boit et boit et boit beaucoup d'eau. Puis il marche pendant plusieurs jours sans boire à nouveau. Qu'est-ce que le chameau boit beaucoup avant le voyage ?",
+      "options": [
+        "Du lait",
+        "De l'eau",
+        "Du jus",
+        "Du thé"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce qu'il boit encore et encore ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 250,
+      "story": "Un petit hamster vit dans une cage dans la chambre du garçon. Toute la nuit, il court sans arrêt dans sa petite roue. Le matin, il dort dans son nid doux. Quand le hamster court-il dans sa roue ?",
+      "options": [
+        "La nuit",
+        "Le matin",
+        "À midi",
+        "L'après-midi"
+      ],
+      "answerIndex": 0,
+      "hint": "Quand la chambre est-elle sombre et silencieuse ?",
+      "icon": "celebration"
+    }
+  ]
+}

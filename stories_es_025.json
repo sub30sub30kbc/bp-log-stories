@@ -1,0 +1,135 @@
+{
+  "language": "es",
+  "stories": [
+    {
+      "id": 241,
+      "story": "Una jirafa alta está en el zoo. Su cuello largo llega a las ramas más altas del árbol. Come las hojas verdes que ningún otro animal puede alcanzar. ¿Qué come la jirafa?",
+      "options": [
+        "Hierba",
+        "Hojas",
+        "Flores",
+        "Fruta"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué crece en las ramas más altas?",
+      "icon": "celebration"
+    },
+    {
+      "id": 242,
+      "story": "Un canguro salta por la hierba seca en grandes saltos. En un bolsillo cálido de su barriga, su bebé viaja con ella, mirando el mundo. ¿Dónde viaja el bebé canguro?",
+      "options": [
+        "En su bolsillo",
+        "En su espalda",
+        "En un nido",
+        "En su cabeza"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué lugar cálido hay en su barriga?",
+      "icon": "celebration"
+    },
+    {
+      "id": 243,
+      "story": "Un koala gris se sienta alto en un árbol grande. Duerme todo el día en las ramas, agarrado fuerte. De noche se despierta y come las hojas verdes. ¿Cuándo se despierta el koala?",
+      "options": [
+        "De noche",
+        "A la hora de comer",
+        "Al amanecer",
+        "Al mediodía"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Cuándo deja de dormir?",
+      "icon": "celebration"
+    },
+    {
+      "id": 244,
+      "story": "Un panda blanco y negro se sienta en el bosque de bambú. Sostiene un tallo verde de bambú en sus patas y lo mastica despacio. Come bambú todo el día. ¿Qué come el panda?",
+      "options": [
+        "Hierba",
+        "Bambú",
+        "Hojas",
+        "Fruta"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué crece en el bosque a su alrededor?",
+      "icon": "celebration"
+    },
+    {
+      "id": 245,
+      "story": "Un flamenco rosa está en el agua poco profunda. Está sobre una pata larga, y la otra pata está recogida bajo su cuerpo. No se cae nada. ¿Sobre cuántas patas está el flamenco?",
+      "options": [
+        "Dos",
+        "Tres",
+        "Una",
+        "Cuatro"
+      ],
+      "answerIndex": 2,
+      "hint": "Cuenta las patas que tocan el agua.",
+      "icon": "celebration"
+    },
+    {
+      "id": 246,
+      "story": "Un pájaro carpintero se sienta en el tronco de un árbol. ¡Toc, toc, toc! Pica la corteza con su pico fuerte. Pronto encuentra un bicho gordo escondido bajo la corteza. ¿Qué encuentra el pájaro carpintero?",
+      "options": [
+        "Una semilla",
+        "Una nuez",
+        "Una hoja",
+        "Un bicho"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué se esconde bajo la corteza?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 247,
+      "story": "Un colibrí diminuto flota en el aire frente a una flor roja. Sus alas se mueven tan rápido que el niño no puede verlas. Bebe el jugo dulce de la flor. ¿Qué bebe el colibrí?",
+      "options": [
+        "Agua",
+        "Lluvia",
+        "Leche",
+        "El jugo dulce"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué es dulce dentro de la flor?",
+      "icon": "celebration"
+    },
+    {
+      "id": 248,
+      "story": "Un ganso blanco grande vive en el corral. Cuando el cartero llega a la puerta, el ganso corre hacia él y grazna fuerte. El cartero se va rápido, y el ganso está orgulloso. ¿A quién ahuyenta el ganso?",
+      "options": [
+        "El granjero",
+        "El perro",
+        "El cartero",
+        "El gato"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Quién trae las cartas?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 249,
+      "story": "Un camello camina por el desierto caliente con un hombre. Antes del viaje, el camello bebe y bebe y bebe mucha agua. Luego camina muchos días sin beber otra vez. ¿Qué bebe mucho el camello antes del viaje?",
+      "options": [
+        "Leche",
+        "Agua",
+        "Zumo",
+        "Té"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué bebe una y otra vez?",
+      "icon": "celebration"
+    },
+    {
+      "id": 250,
+      "story": "Un hámster pequeño vive en una jaula en la habitación del niño. Toda la noche, corre una y otra vez en su ruedita. Por la mañana, duerme en su nido suave. ¿Cuándo corre el hámster en su rueda?",
+      "options": [
+        "De noche",
+        "Por la mañana",
+        "Al mediodía",
+        "Por la tarde"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Cuándo está oscura y silenciosa la habitación?",
+      "icon": "celebration"
+    }
+  ]
+}

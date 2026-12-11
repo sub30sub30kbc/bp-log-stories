@@ -1,0 +1,135 @@
+{
+  "language": "de",
+  "stories": [
+    {
+      "id": 81,
+      "story": "Die Kinder machen Schneebälle im Garten. Ein Junge hält seinen Schneeball fest, aber seine warmen Hände lassen ihn schmelzen. Wassertropfen laufen zwischen seinen Fingern. Was ist mit dem Schneeball in seinen warmen Händen passiert?",
+      "options": [
+        "Er ist größer geworden",
+        "Er ist härter gefroren",
+        "Er ist geschmolzen",
+        "Er ist weggeflogen"
+      ],
+      "answerIndex": 2,
+      "hint": "Was macht Wärme mit Schnee?",
+      "icon": "sports_soccer"
+    },
+    {
+      "id": 82,
+      "story": "Der Gärtner pflanzt Lavendel an die Mauer. Den ganzen Tag besuchen die Bienen die lila Blumen und summen fröhlich von einer Blume zur nächsten. Welche Blumen besuchen die Bienen?",
+      "options": [
+        "Den Lavendel",
+        "Die Sonnenblumen",
+        "Die Tulpen",
+        "Die Gänseblümchen"
+      ],
+      "answerIndex": 0,
+      "hint": "Was ist lila an der Mauer?",
+      "icon": "celebration"
+    },
+    {
+      "id": 83,
+      "story": "Ein roter Marienkäfer landet auf der Hand eines Mädchens. Das Mädchen pustet ganz sanft darauf. Der Marienkäfer öffnet seine Flügel und fliegt in den Garten. Was hat den Marienkäfer wegfliegen lassen?",
+      "options": [
+        "Der Regen",
+        "Die laute Glocke",
+        "Der Hund",
+        "Der sanfte Luftstoß"
+      ],
+      "answerIndex": 3,
+      "hint": "Was hat das Mädchen mit dem Mund gemacht?",
+      "icon": "celebration"
+    },
+    {
+      "id": 84,
+      "story": "Eine Ameise findet einen großen Krümel auf dem Gartenweg. Der Krümel ist größer als die Ameise, aber die Ameise hebt ihn hoch und trägt ihn bis zum Nest. Was trägt die Ameise nach Hause?",
+      "options": [
+        "Ein Blatt",
+        "Einen Krümel",
+        "Einen Stein",
+        "Eine Blume"
+      ],
+      "answerIndex": 1,
+      "hint": "Was hat die Ameise auf dem Weg gefunden?",
+      "icon": "celebration"
+    },
+    {
+      "id": 85,
+      "story": "Die Mutter hängt die nassen Hemden auf die Wäscheleine. Die Sonne scheint hell und der Wind weht sanft. Bis Mittag sind alle Hemden trocken. Was trocknet die Hemden?",
+      "options": [
+        "Der Regen",
+        "Der Schnee",
+        "Die Sonne und der Wind",
+        "Der Kühlschrank"
+      ],
+      "answerIndex": 2,
+      "hint": "Was scheint und weht?",
+      "icon": "celebration"
+    },
+    {
+      "id": 86,
+      "story": "Der Vater streicht den Gartenzaun weiß. Der Hund läuft durch die nasse Farbe und hinterlässt weiße Pfotenabdrücke auf dem ganzen Weg. Welche Farbe haben die Pfoten des Hundes jetzt?",
+      "options": [
+        "Weiß",
+        "Braun",
+        "Schwarz",
+        "Grün"
+      ],
+      "answerIndex": 0,
+      "hint": "Welche Farbe hat die Farbe?",
+      "icon": "celebration"
+    },
+    {
+      "id": 87,
+      "story": "Ein Mädchen pflückt rote Äpfel und füllt ihren Korb. Ihre Mutter backt einen Kuchen mit den Äpfeln, und die Küche riecht süß und warm. Was backt ihre Mutter?",
+      "options": [
+        "Brot",
+        "Suppe",
+        "Reis",
+        "Einen Apfelkuchen"
+      ],
+      "answerIndex": 3,
+      "hint": "Was hat das Mädchen gepflückt?",
+      "icon": "celebration"
+    },
+    {
+      "id": 88,
+      "story": "Ein Junge geht mit seinem Großvater angeln. Er fängt einen sehr kleinen Fisch. Sein Großvater sagt, er sei zu klein, also wirft der Junge ihn vorsichtig zurück in den Fluss. Was macht der Junge mit dem kleinen Fisch?",
+      "options": [
+        "Er isst ihn",
+        "Er wirft ihn zurück",
+        "Er behält ihn",
+        "Er gibt ihn der Katze"
+      ],
+      "answerIndex": 1,
+      "hint": "Was hat sein Großvater gesagt?",
+      "icon": "celebration"
+    },
+    {
+      "id": 89,
+      "story": "Der Postbote bringt ein großes Paket zu unserem Haus. Der Junge öffnet die Schachtel und findet einen nagelneuen Drachen darin, rot und gelb. Er läuft in den Park, um ihn steigen zu lassen. Was ist in dem Paket?",
+      "options": [
+        "Ein Schuh",
+        "Ein Buch",
+        "Ein neuer Drachen",
+        "Ein Kuchen"
+      ],
+      "answerIndex": 2,
+      "hint": "Was hat der Junge in der Schachtel gefunden?",
+      "icon": "park"
+    },
+    {
+      "id": 90,
+      "story": "Die Lehrerin schreibt an die Tafel, und ihre Kreide bricht in zwei Hälften. Sie nimmt das kurze Stück und schreibt weiter. Ihre Schrift ist immer noch klar und gut zu lesen. Womit schreibt die Lehrerin?",
+      "options": [
+        "Dem kurzen Stück Kreide",
+        "Einem Stift",
+        "Einem Buntstift",
+        "Ihrem Finger"
+      ],
+      "answerIndex": 0,
+      "hint": "Was ist in zwei Hälften gebrochen?",
+      "icon": "celebration"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "jokes": [
+    {
+      "id": 101,
+      "joke": "Puse una alfombra nueva en el pasillo. Todo el mundo tropieza con ella. Ahora la cruzamos por encima como si fuera un río pequeño."
+    },
+    {
+      "id": 102,
+      "joke": "El mando a distancia estaba perdido. Lo encontramos en la caja de juguetes. El bebé lo usaba para cambiar de canal al osito de peluche."
+    },
+    {
+      "id": 103,
+      "joke": "Planché mi camisa y le quemé un agujero pequeño. Ahora es una camisa de verano con aire extra."
+    },
+    {
+      "id": 104,
+      "joke": "Los calcetines de mi hijo siempre desaparecen en la lavadora. Creo que la lavadora se come un calcetín de cada par."
+    },
+    {
+      "id": 105,
+      "joke": "Nuestro timbre suena cuando sopla el viento. Abrimos la puerta y no hay nadie. Ahora le abrimos la puerta al viento."
+    },
+    {
+      "id": 106,
+      "joke": "Compré un espejo grande para el salón. Ahora la habitación parece el doble de grande y me veo a mí mismo el doble de veces."
+    },
+    {
+      "id": 107,
+      "joke": "El reloj de la cocina adelanta diez minutos. Siempre llegamos pronto al almuerzo y tarde a nada."
+    },
+    {
+      "id": 108,
+      "joke": "Mi silla chirría cada vez que me siento. Saluda a su manera."
+    },
+    {
+      "id": 109,
+      "joke": "Intenté colgar un cuadro en la pared. Me golpeé el pulgar con el martillo. El cuadro está recto, pero mi pulgar no está contento."
+    },
+    {
+      "id": 110,
+      "joke": "Nuestras cortinas son demasiado cortas. El sol entra cada mañana y me despierta antes que el despertador. El sol es mi despertador ahora."
+    }
+  ]
+}

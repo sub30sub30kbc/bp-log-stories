@@ -1,0 +1,135 @@
+{
+  "language": "pt",
+  "stories": [
+    {
+      "id": 411,
+      "story": "Todas as noites, a avó acende uma vela alta e branca sobre a mesa. A sua pequena chama dança e dá uma luz quente. Quando o vento entra pela janela, a chama apaga-se. Uma fina linha de fumo sobe pelo ar. O que dá a luz quente?",
+      "options": [
+        "A vela",
+        "O candeeiro",
+        "O sol",
+        "A lanterna"
+      ],
+      "answerIndex": 0,
+      "hint": "Derrete um pouco de cada vez que arde.",
+      "icon": "celebration"
+    },
+    {
+      "id": 412,
+      "story": "A mãe enche uma panela de metal com água e põe-na no fogão. Em breve a água começa a borbulhar e a cantar. Um assobio fino sai pelo bico, e o vapor sobe pelo ar. A mãe desliga o fogão e serve a água quente. O que canta quando a água ferve?",
+      "options": [
+        "O bule",
+        "A chaleira",
+        "A frigideira",
+        "A chávena"
+      ],
+      "answerIndex": 1,
+      "hint": "Tem um bico e um assobio.",
+      "icon": "celebration"
+    },
+    {
+      "id": 413,
+      "story": "Num dia quente, uma menina serve sumo de laranja num copo alto. Deita três cubos transparentes no sumo. Os cubos arrefecem o sumo, mas aos poucos ficam mais e mais pequenos. Por fim, desaparecem, e o sumo está frio. O que arrefeceu o sumo?",
+      "options": [
+        "O copo",
+        "A colher",
+        "O gelo",
+        "A laranja"
+      ],
+      "answerIndex": 2,
+      "hint": "Derrete numa bebida quente.",
+      "icon": "celebration"
+    },
+    {
+      "id": 414,
+      "story": "A mãe mete as camisas sujas numa grande caixa branca da cozinha. Junta sabão e carrega num botão. A caixa zumbe e gira sem parar. Uma hora depois, as camisas saem limpas e molhadas. O que lavou as camisas?",
+      "options": [
+        "O lava-loiça",
+        "O cesto",
+        "A torneira",
+        "A máquina de lavar"
+      ],
+      "answerIndex": 3,
+      "hint": "Faz girar a roupa sem parar.",
+      "icon": "directions_car"
+    },
+    {
+      "id": 415,
+      "story": "Depois de um duche quente, o menino olha para o espelho da casa de banho. O espelho está todo embaciado, e ele não consegue ver a sua cara. Limpa-o com a mão, e aparece um bocado limpo. Em breve o embaciado volta outra vez. O que está embaciado depois do duche quente?",
+      "options": [
+        "O espelho",
+        "A janela",
+        "O quadro",
+        "A porta"
+      ],
+      "answerIndex": 0,
+      "hint": "Olhas para ele para veres a tua cara.",
+      "icon": "directions_car"
+    },
+    {
+      "id": 416,
+      "story": "A avó deita água quente numa panela redonda com bico. Junta folhas de chá e espera um pouco. Depois serve o chá castanho em chávenas pequenas para todos. A panela fica vazia no fim, e todos ficam quentinhos. O que guarda o chá?",
+      "options": [
+        "A chaleira",
+        "O bule",
+        "A chávena",
+        "O jarro"
+      ],
+      "answerIndex": 1,
+      "hint": "Tem um bico e uma tampinha.",
+      "icon": "celebration"
+    },
+    {
+      "id": 417,
+      "story": "No outono, as folhas secas cobrem o caminho do jardim. O pai pega num pau comprido com pelos duros na ponta. Varre as folhas para um grande monte junto à cerca. O caminho fica limpo outra vez em dez minutos. O que limpou o caminho?",
+      "options": [
+        "O ancinho",
+        "A pá",
+        "A vassoura",
+        "A mangueira"
+      ],
+      "answerIndex": 2,
+      "hint": "Tem pelos duros na ponta de um pau comprido.",
+      "icon": "celebration"
+    },
+    {
+      "id": 418,
+      "story": "Todas as segundas-feiras de manhã, o contentor verde junto ao portão está cheio de sacos. Um camião barulhento para em nossa casa, e dois homens levantam o contentor e despejam-no no camião. O contentor volta vazio, pronto para uma nova semana. O que guarda o lixo a semana toda?",
+      "options": [
+        "A caixa",
+        "O saco",
+        "O cesto",
+        "O contentor do lixo"
+      ],
+      "answerIndex": 3,
+      "hint": "Está junto ao portão e o camião esvazia-o.",
+      "icon": "celebration"
+    },
+    {
+      "id": 419,
+      "story": "O carteiro para no nosso portão e abre a pequena caixa de metal na parede. Põe um envelope branco lá dentro e segue para a casa seguinte. A mãe abre a caixa e sorri ao ver a carta da sua irmã. O que trouxe o carteiro?",
+      "options": [
+        "A carta",
+        "A encomenda",
+        "O jornal",
+        "A chave"
+      ],
+      "answerIndex": 0,
+      "hint": "Vem num envelope branco.",
+      "icon": "directions_car"
+    },
+    {
+      "id": 420,
+      "story": "No seu aniversário, uma menina encontra uma caixa quadrada sobre a mesa. Está embrulhada em papel brilhante com uma fita vermelha em cima. Puxa a fita, abre a caixa e encontra lá dentro um ursinho de peluche macio. Abraça-o o dia todo. O que estava no papel brilhante?",
+      "options": [
+        "Um bolo",
+        "Um presente",
+        "Um livro",
+        "Um chapéu"
+      ],
+      "answerIndex": 1,
+      "hint": "Abres-o no teu aniversário.",
+      "icon": "celebration"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "language": "pt",
+  "jokes": [
+    {
+      "id": 81,
+      "joke": "Os pombos do nosso telhado arrulham todas as manhãs. Parecem um corinho aquecendo a voz para um concerto."
+    },
+    {
+      "id": 82,
+      "joke": "Tentei fazer sopa. A colher ficou em pé sozinha dentro dela. Comemos pão no lugar."
+    },
+    {
+      "id": 83,
+      "joke": "Meu bolo afundou no meio dentro do forno. Enchemos o buraco com creme e o chamamos de bolo piscina."
+    },
+    {
+      "id": 84,
+      "joke": "Tentei comer espaguete com cuidado. Ele acabou na minha camisa. Minha camisa também jantou."
+    },
+    {
+      "id": 85,
+      "joke": "Meu sorvete derreteu antes de eu terminar. Bebi o resto e o chamei de milk-shake."
+    },
+    {
+      "id": 86,
+      "joke": "Deixei cair a caixa inteira de pipoca no cinema. As pessoas atrás de mim agradeceram por eu compartilhar."
+    },
+    {
+      "id": 87,
+      "joke": "Fiz chá e esqueci dele por três horas. Coloquei gelo e o chamei de chá gelado."
+    },
+    {
+      "id": 88,
+      "joke": "Apertei uma laranja no mercado para testar. O suco foi parar na minha camisa. O vendedor disse que a laranja passou no teste."
+    },
+    {
+      "id": 89,
+      "joke": "Meu filho coloca ketchup em tudo, até no sorvete. Ele diz que ketchup é um grupo de alimentos."
+    },
+    {
+      "id": 90,
+      "joke": "A pizza chegou tão rápido que ainda estava quente. Perguntei ao entregador se ele tem um foguete. Ele sorriu e disse: \"Só uma bicicleta.\""
+    }
+  ]
+}

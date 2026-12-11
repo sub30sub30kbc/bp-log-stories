@@ -1,0 +1,68 @@
+{
+  "series_id": "S017",
+  "language": "es",
+  "title": "El autobús nocturno",
+  "type": "travel",
+  "episodes": [
+    {
+      "episode": 1,
+      "id": "S017E01",
+      "title": "El último autobús de la noche",
+      "text": "Cada noche a las diez, Sam conducía el viejo autobús azul fuera de Willow Town. Era el último autobús de la noche, e iba hasta Pine City, parando en cada pueblo pequeño del camino. A Sam le gustaban la carretera tranquila, las estrellas y el sonido suave del motor. Esa noche, un hombre mayor y alto estaba en la parada con una bolsa pequeña y una caja de madera bajo el brazo. 'Un billete a Pine City, por favor', dijo con voz suave. 'Me llamo señor Ellis.' Sam le dio el billete. 'Es un viaje largo', dijo Sam. 'Casi tres horas.' El señor Ellis se sentó cerca del frente y sostuvo la caja de madera con fuerza. 'Lo sé', dijo. 'He esperado veinte años para este viaje.' Pero cuando el autobús llegó al primer pueblo, el señor Ellis no se quedó en su asiento."
+    },
+    {
+      "episode": 2,
+      "id": "S017E02",
+      "title": "Una parada cada vez",
+      "text": "El autobús se detuvo en Mill Town, y el señor Ellis se levantó. 'Esta es mi parada por esta noche', dijo. Sam lo miró sorprendido. 'Pero su billete es para Pine City', dijo Sam. 'Está a tres pueblos de distancia.' El señor Ellis sonrió con tristeza. 'Voy allí, una parada cada vez', dijo. 'Un pueblo cada noche. Ese es mi plan.' Bajó del autobús y caminó por la calle oscura. La noche siguiente, el señor Ellis estaba de nuevo en la parada, en Mill Town, con la misma caja de madera. 'Un billete a Pine City, por favor', dijo, como si fuera la primera vez. Sam le dio el billete. Esa noche, el autobús llevaba a una joven con una guitarra, y ella cantó una canción suave. El señor Ellis cerró los ojos y escuchó. Pero en el pueblo siguiente, se levantó otra vez."
+    },
+    {
+      "episode": 3,
+      "id": "S017E03",
+      "title": "La caja de madera",
+      "text": "La tercera noche, el señor Ellis se sentó de nuevo cerca del frente, y Sam le preguntó por la caja de madera. '¿Qué hay dentro?', preguntó Sam. El señor Ellis abrió la caja muy despacio. Dentro había una pequeña caja de música, vieja y de madera oscura, con un pajarito dorado encima. 'Toca una canción que a mi hija le encantaba cuando era pequeña', dijo. 'La hice para ella hace veinte años, pero nunca se la di.' Sam miró el pajarito. '¿Por qué no?', preguntó. El señor Ellis estuvo callado mucho tiempo. 'Dejé Pine City después de una gran pelea con mi familia', dijo. 'Era orgulloso y estaba enfadado, y nunca volví.' Cerró la caja. 'Ahora voy a casa a pedir perdón.' El autobús se detuvo en Greenfield, y el señor Ellis se levantó. Pero esta vez, la caja de música hizo un pequeño sonido roto."
+    },
+    {
+      "episode": 4,
+      "id": "S017E04",
+      "title": "Una canción rota",
+      "text": "En Greenfield, el señor Ellis se levantó para bajar, pero la caja de música se le resbaló de las manos. La atrapó, pero dentro, algo hizo clic, y el pajarito dorado no se movió. 'Ay, no', dijo. 'La canción está rota.' Sam detuvo el autobús y miró la caja. 'No soy bueno con las cosas pequeñas', dijo Sam, 'pero quizá alguien en este autobús pueda ayudar.' Un joven del fondo se levantó. 'Me llamo Leo', dijo. 'Arreglo relojes y máquinas pequeñas.' Tomó la caja de música con cuidado y abrió la parte de atrás. Una ruedita se había soltado. Leo trabajó con una herramienta pequeña durante diez minutos mientras el autobús esperaba en la oscuridad. Luego dio cuerda a la llave. El pajarito giró, y la canción suave sonó de nuevo. El señor Ellis sonrió por primera vez. 'Gracias', dijo. 'Ahora puedo seguir.' Pero la noche siguiente, empezó a nevar."
+    },
+    {
+      "episode": 5,
+      "id": "S017E05",
+      "title": "Nieve en la carretera",
+      "text": "La quinta noche, la nieve cayó espesa y rápida, y la carretera al pueblo siguiente era blanca y difícil de ver. Sam condujo despacio, y el autobús avanzó como un caracol entre la nieve. 'El autobús llega tarde', dijo. 'Quizá debería caminar.' 'No', dijo Sam. 'Quédese abrigado. Llegaremos.' Pero una hora después, el autobús se hizo más lento y se detuvo. Las ruedas giraban y giraban, pero el autobús no se movía. Estaba atascado en la nieve. Los pasajeros se miraron. Entonces la enfermera del fondo se levantó. 'Empujemos juntos', dijo. 'Todos nosotros.' El señor Ellis, Leo, la enfermera y la mujer de la guitarra empujaron el autobús con todas sus fuerzas. Las ruedas agarraron la carretera y el autobús se movió de nuevo. El señor Ellis se rio. '¡No empujaba un autobús desde hace cuarenta años!', dijo. Pero en la parada siguiente, tenía una nueva preocupación."
+    },
+    {
+      "episode": 6,
+      "id": "S017E06",
+      "title": "Una carta de Pine City",
+      "text": "En el pueblo siguiente, una mujer esperaba en la parada con una carta en la mano. '¿Es usted el señor Ellis?', preguntó. 'La oficina de correos me dio esta carta. Es para usted.' El señor Ellis tomó la carta con las manos temblorosas. Era de su hija, Anna. Sam lo vio leerla a la luz del autobús. 'Dice que me ha esperado', dijo el señor Ellis con voz suave. 'Dice que la puerta está abierta, y que ha guardado mi silla vieja junto a la ventana.' Sus ojos estaban húmedos. 'Dice que recuerda la canción.' Sam sonrió. 'Entonces debe darse prisa', dijo. 'Solo queda un pueblo antes de Pine City.' El señor Ellis guardó la carta en su abrigo, cerca del corazón. 'Mañana por la noche', dijo, 'viajaré todo el camino.' Pero la noche siguiente, el señor Ellis no estaba en la parada."
+    },
+    {
+      "episode": 7,
+      "id": "S017E07",
+      "title": "La parada vacía",
+      "text": "La séptima noche, Sam condujo hasta el pueblo y miró la parada. Estaba vacía. El señor Ellis no estaba allí. Sam esperó cinco minutos, luego diez. Los pasajeros miraron por las ventanas. '¿Dónde está el anciano de la caja de madera?', preguntó la enfermera. Sam no lo sabía. Pensó en la carta, en la caja de música y en veinte años de espera. 'No podemos dejarlo atrás', dijo Sam. Aparcó el autobús y caminó hasta el pequeño hotel de la plaza. El dueño del hotel movió la cabeza. 'El señor Ellis se fue esta mañana', dijo. 'Caminó hasta el puente viejo, y no ha vuelto.' Sam corrió al puente. Allí, en la noche fría, el señor Ellis estaba solo, mirando el río. 'Tengo miedo', dijo. '¿Y si ella ya no me conoce?'"
+    },
+    {
+      "episode": 8,
+      "id": "S017E08",
+      "title": "La charla en el puente",
+      "text": "Sam se quedó en el puente viejo junto al señor Ellis, y miraron juntos el río oscuro. 'Entiendo el miedo', dijo Sam. 'Tuve miedo de conducir este autobús en mi primera noche. Me temblaron las manos todo el camino hasta Pine City.' El señor Ellis asintió despacio. 'Veinte años es mucho tiempo', dijo. 'Anna tenía diez años cuando me fui. Ahora tiene treinta, y tiene su propia familia.' Sam señaló el autobús, donde los pasajeros esperaban con luces cálidas. 'Mire', dijo. 'Leo arregló su caja de música. La enfermera y la mujer de la guitarra empujaron el autobús con usted. Todos viajamos con usted ahora.' El señor Ellis estuvo callado. Luego tomó la caja de madera de debajo del brazo y la abrió. El pajarito giró, y la canción sonó sobre el río. 'De acuerdo', dijo. 'Mañana por la noche, viajo todo el camino.'"
+    },
+    {
+      "episode": 9,
+      "id": "S017E09",
+      "title": "El autobús lleno",
+      "text": "La novena noche, el autobús estaba lleno. Leo se sentó con sus herramientas, la enfermera llevaba un pastel pequeño, y la mujer de la guitarra sostenía su guitarra. El señor Ellis se sentó cerca del frente con la caja de madera en las piernas. 'Esta es la última noche', dijo Sam, y encendió el motor. El autobús rodó por los pueblos oscuros, y la mujer de la guitarra cantó la canción de la caja de música. El señor Ellis contó historias de Pine City cuando era joven: el mercado, el parque grande y la casa con la puerta azul. 'Anna estará en la parada', dijo. 'Escribió que esperará, por muy tarde que llegue el autobús.' El autobús subió la última colina, y las luces de Pine City brillaron abajo. El señor Ellis sostuvo la caja con fuerza. 'Ya casi estamos', dijo Sam. '¿Está listo?'"
+    },
+    {
+      "episode": 10,
+      "id": "S017E10",
+      "title": "En casa, en Pine City",
+      "text": "El autobús entró en Pine City, y las luces eran brillantes y cálidas. En la parada estaba una mujer de pelo gris y sonrisa amable, con la mano de un niño pequeño. '¿Papá?', dijo con voz suave. El señor Ellis bajó del autobús despacio. 'Anna', dijo. 'Soy yo.' Anna corrió hacia él y lo abrazó fuerte, y el niño pequeño miró la caja de madera. 'Esto es para ti', dijo el señor Ellis, y abrió la caja. El pajarito dorado giró, y la canción sonó, suave y dulce. Anna lloró lágrimas felices. 'Recuerdo esta canción', dijo. 'He esperado tanto tiempo para oírla de nuevo.' Los pasajeros saludaron y aplaudieron. El señor Ellis se dio la vuelta y saludó. 'Gracias, autobús nocturno', dijo. 'Me trajiste a casa.' Y cada noche después de eso, Sam condujo el viejo autobús azul, y siempre guardó el asiento delantero para un amigo."
+    }
+  ]
+}

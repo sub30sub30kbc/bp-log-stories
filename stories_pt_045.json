@@ -1,0 +1,135 @@
+{
+  "language": "pt",
+  "stories": [
+    {
+      "id": 441,
+      "story": "O lápis de um menino está rombo, e não escreve bem. Ele mete a ponta numa caixinha de plástico e gira uma manivelinha. Saem finas aparas de madeira, e o lápis fica afiado outra vez. O que afiou o lápis?",
+      "options": [
+        "A tesoura",
+        "A borracha",
+        "O afia-lápis",
+        "A faca"
+      ],
+      "answerIndex": 2,
+      "hint": "Giras a sua manivelinha para afiar o lápis.",
+      "icon": "celebration"
+    },
+    {
+      "id": 442,
+      "story": "Uma menina escreve uma palavra com o seu lápis, mas a palavra está errada. Ela pega num bloquinho macio e esfrega-o sobre a palavra. A palavra desaparece, e o papel fica limpo outra vez. Mas o bloco fica mais pequeno cada vez que ela o usa. O que apagou a palavra errada?",
+      "options": [
+        "O lápis",
+        "A régua",
+        "O pano",
+        "A borracha"
+      ],
+      "answerIndex": 3,
+      "hint": "Fica mais pequeno cada vez que esfregas com ele.",
+      "icon": "celebration"
+    },
+    {
+      "id": 443,
+      "story": "Uma menina corta uma estrela de papel e quer colá-la num cartão. Ela pega num bastãozinho e torce a parte de baixo. Sai uma substância clara e pegajosa, e ela espalha-a sobre a estrela. Prime a estrela no cartão, e ela fica. O que colou a estrela ao cartão?",
+      "options": [
+        "A cola",
+        "A fita",
+        "A tinta",
+        "A água"
+      ],
+      "answerIndex": 0,
+      "hint": "É pegajosa e sai de um bastãozinho.",
+      "icon": "directions_car"
+    },
+    {
+      "id": 444,
+      "story": "Um menino quer pôr o seu papel numa pasta de argolas. Ele pega numa maquinazinha com dois buracos redondos e carrega numa alavanca. Aparecem dois buracos redondos e limpos no papel, e o papel cabe na pasta. O que fez os buracos no papel?",
+      "options": [
+        "A tesoura",
+        "O furador",
+        "O agrafador",
+        "A régua"
+      ],
+      "answerIndex": 1,
+      "hint": "Carrega para baixo e faz buracos redondos e limpos.",
+      "icon": "directions_car"
+    },
+    {
+      "id": 445,
+      "story": "Uma menina quer desenhar uma linha reta no seu livro. Ela pega numa peça comprida e plana de madeira com números. Segura-a quieta e passa o seu lápis pela borda. A linha fica perfeitamente reta. O que a ajudou a desenhar a linha reta?",
+      "options": [
+        "O lápis",
+        "O livro",
+        "A régua",
+        "A borracha"
+      ],
+      "answerIndex": 2,
+      "hint": "É comprida e plana, com números.",
+      "icon": "celebration"
+    },
+    {
+      "id": 446,
+      "story": "Todas as manhãs, um menino guarda os seus livros, lápis e almoço numa bolsa grande. Põe a bolsa às costas e caminha para a escola. À sexta-feira, a bolsa pesa tanto que os seus ombros doem. O que leva os seus livros para a escola?",
+      "options": [
+        "A caixa",
+        "O cesto",
+        "O bolso",
+        "A mochila"
+      ],
+      "answerIndex": 3,
+      "hint": "Usas-a às costas.",
+      "icon": "celebration"
+    },
+    {
+      "id": 447,
+      "story": "Um menino mete a sua garrafa de água na sua mochila. A caminho da escola, a tampa solta-se, e a água sai. Quando abre a sua mochila, os seus livros estão todos molhados. O que derramou na sua mochila?",
+      "options": [
+        "A garrafa de água",
+        "A lancheira",
+        "O tinteiro",
+        "O sumo"
+      ],
+      "answerIndex": 0,
+      "hint": "Guarda a água que bebes.",
+      "icon": "celebration"
+    },
+    {
+      "id": 448,
+      "story": "O pai serve chá quente num termo alto de prata e fecha a tampa com força. Leva-o para o trabalho, e à hora do almoço, seis horas depois, abre-o. O chá continua quente, e sai vapor da chávena. O que manteve o chá quente o dia todo?",
+      "options": [
+        "A chávena",
+        "O termo",
+        "A chaleira",
+        "A panela"
+      ],
+      "answerIndex": 1,
+      "hint": "É um termo alto de prata com uma tampa forte.",
+      "icon": "celebration"
+    },
+    {
+      "id": 449,
+      "story": "Na cozinha está uma caixa alta e branca que zumbe baixinho dia e noite. Lá dentro, o leite, o queijo e a manteiga ficam frios. Quando o menino abre a porta, uma luzinha acende-se lá dentro. O que mantém o leite frio?",
+      "options": [
+        "O armário",
+        "O forno",
+        "O frigorífico",
+        "O congelador"
+      ],
+      "answerIndex": 2,
+      "hint": "Uma luzinha acende-se quando abres a sua porta.",
+      "icon": "celebration"
+    },
+    {
+      "id": 450,
+      "story": "A mãe abre o forno quente e tira um tabuleiro de pão. Ela usa capas grossas de pano nas mãos para o calor não a queimar. O pão está quente, mas as suas mãos estão seguras. O que protegeu as suas mãos do tabuleiro quente?",
+      "options": [
+        "A toalha",
+        "O avental",
+        "O pano",
+        "As luvas de forno"
+      ],
+      "answerIndex": 3,
+      "hint": "Usas-as nas mãos para pegar em coisas quentes.",
+      "icon": "celebration"
+    }
+  ]
+}

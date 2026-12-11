@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "jokes": [
+    {
+      "id": 81,
+      "joke": "The pigeons on our roof coo every morning. They sound like a small choir warming up for a concert."
+    },
+    {
+      "id": 82,
+      "joke": "I tried to make soup. The spoon stood up in it all by itself. We ate bread instead."
+    },
+    {
+      "id": 83,
+      "joke": "My cake sank in the middle in the oven. We filled the hole with cream and called it a swimming pool cake."
+    },
+    {
+      "id": 84,
+      "joke": "I tried to eat spaghetti neatly. It ended up on my shirt. My shirt had dinner too."
+    },
+    {
+      "id": 85,
+      "joke": "My ice cream melted before I finished it. I drank the rest and called it a milkshake."
+    },
+    {
+      "id": 86,
+      "joke": "I dropped the whole box of popcorn at the cinema. The people behind me said thank you for sharing."
+    },
+    {
+      "id": 87,
+      "joke": "I made tea and forgot about it for three hours. I added ice and called it iced tea."
+    },
+    {
+      "id": 88,
+      "joke": "I squeezed an orange at the market to test it. The juice went all over my shirt. The seller said the orange passed the test."
+    },
+    {
+      "id": 89,
+      "joke": "My son puts ketchup on everything, even on ice cream. He says ketchup is a food group."
+    },
+    {
+      "id": 90,
+      "joke": "The pizza arrived so fast that it was still hot. I asked the driver if he has a rocket. He smiled and said: \"Just a bicycle.\""
+    }
+  ]
+}

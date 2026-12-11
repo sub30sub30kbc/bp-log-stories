@@ -1,0 +1,135 @@
+{
+  "language": "de",
+  "stories": [
+    {
+      "id": 301,
+      "story": "Nach starkem Regen fährt der Bauer mit seinem Traktor über das nasse Feld. Die großen Räder sinken in den weichen Schlamm. Der Traktor kann weder vorwärts noch rückwärts fahren. Der Bauer muss warten, bis das Feld trocknet. Was hält den Traktor auf?",
+      "options": [
+        "Der Schlamm",
+        "Der Schnee",
+        "Der Sand",
+        "Der Regen"
+      ],
+      "answerIndex": 0,
+      "hint": "Was ist nach dem Regen weich?",
+      "icon": "celebration"
+    },
+    {
+      "id": 302,
+      "story": "Ein kleiner Hamster sitzt in seinem Käfig und frisst Samen. Er stopft die Samen in beide Backen, bis sie rund und dick sind. Dann trägt er die Samen in sein kleines Nest. Wo bewahrt der Hamster die Samen auf?",
+      "options": [
+        "In seinem Schwanz",
+        "In seinen Backen",
+        "In seinen Pfoten",
+        "In seinen Ohren"
+      ],
+      "answerIndex": 1,
+      "hint": "Was wird rund und dick?",
+      "icon": "celebration"
+    },
+    {
+      "id": 303,
+      "story": "Ein Mädchen pflanzt Samen ins Gartenbeet. Jeden Morgen picken die Vögel die Samen aus der Erde. Das Mädchen deckt das Beet mit einem feinen Netz ab. Jetzt können die Vögel die Samen nicht mehr erreichen. Was hält die Vögel von den Samen fern?",
+      "options": [
+        "Ein Zaun",
+        "Ein Dach",
+        "Ein Netz",
+        "Eine Decke"
+      ],
+      "answerIndex": 2,
+      "hint": "Was deckt das Beet ab?",
+      "icon": "celebration"
+    },
+    {
+      "id": 304,
+      "story": "Ein Junge faltet ein großes Stück Zeitung immer wieder. Er macht einen hohen spitzen Hut aus dem Papier. Er setzt ihn auf seinen Kopf und marschiert wie ein Soldat durch den Garten. Was macht der Junge aus der Zeitung?",
+      "options": [
+        "Ein Papierschiff",
+        "Ein Papierflieger",
+        "Einen Papierfächer",
+        "Einen Papierhut"
+      ],
+      "answerIndex": 3,
+      "hint": "Was setzt er auf seinen Kopf?",
+      "icon": "celebration"
+    },
+    {
+      "id": 305,
+      "story": "Ein Goldfisch schwimmt in seinem runden Glas auf dem Tisch. Er springt hoch aus dem Wasser und landet auf dem Tisch. Das Mädchen hebt ihn vorsichtig auf und setzt ihn zurück ins Wasser. Der Fisch schwimmt glücklich davon. Wo ist der Goldfisch gelandet?",
+      "options": [
+        "Auf dem Tisch",
+        "Auf dem Boden",
+        "Im Garten",
+        "Im Teich"
+      ],
+      "answerIndex": 0,
+      "hint": "Was ist unter dem Glas?",
+      "icon": "celebration"
+    },
+    {
+      "id": 306,
+      "story": "Ein Junge tritt seinen Fußball fest im Garten. Der Ball rollt ins Blumenbeet und drückt die Blumen platt. Mama schaut die Blumen an und schüttelt den Kopf. Der Junge entschuldigt sich. Was hat der Ball mit den Blumen gemacht?",
+      "options": [
+        "Er hat sie gegossen",
+        "Er hat sie platt gedrückt",
+        "Er hat sie gepflückt",
+        "Er hat sie gepflanzt"
+      ],
+      "answerIndex": 1,
+      "hint": "Wohin ist der Ball gerollt?",
+      "icon": "sports_soccer"
+    },
+    {
+      "id": 307,
+      "story": "Mama steckt die Wäsche in die Waschmaschine und schaltet sie ein. Die Wäsche dreht sich drinnen im Kreis. Die Katze sitzt auf dem Boden und beobachtet die Maschine mit großen Augen. Was beobachtet die Katze?",
+      "options": [
+        "Den Fernseher",
+        "Die Uhr",
+        "Die Waschmaschine",
+        "Den Kühlschrank"
+      ],
+      "answerIndex": 2,
+      "hint": "Was dreht die Wäsche im Kreis?",
+      "icon": "celebration"
+    },
+    {
+      "id": 308,
+      "story": "Eine kleine Melodie spielt auf der Straße. Es ist der Eiswagen, der um die Ecke kommt. Der Hund hört die Musik und läuft zum Tor. Der Junge läuft ihm mit seinen Münzen nach. Was spielt Musik auf der Straße?",
+      "options": [
+        "Der Postbote",
+        "Der Schulbus",
+        "Der Bauer",
+        "Der Eiswagen"
+      ],
+      "answerIndex": 3,
+      "hint": "Was verkauft Eis auf der Straße?",
+      "icon": "celebration"
+    },
+    {
+      "id": 309,
+      "story": "Im Sommer ist ein Feld voller leuchtend roter Blumen. Sie wiegen sich im Wind zwischen dem hohen Gras. Die Kinder pflücken einige und stellen sie zu Hause in eine Vase. Welche roten Blumen wachsen auf dem Feld?",
+      "options": [
+        "Mohnblumen",
+        "Rosen",
+        "Tulpen",
+        "Gänseblümchen"
+      ],
+      "answerIndex": 0,
+      "hint": "Welche roten Blumen wachsen wild auf einem Feld?",
+      "icon": "celebration"
+    },
+    {
+      "id": 310,
+      "story": "Mama macht an einem kalten Abend heiße Schokolade. Sie gießt sie in einen großen Becher. Sie legt weiche weiße Süßigkeiten darauf, und sie schwimmen auf dem Getränk. Die Kinder trinken langsam und lächeln. Was schwimmt auf der heißen Schokolade?",
+      "options": [
+        "Eiswürfel",
+        "Marshmallows",
+        "Steine",
+        "Kekse"
+      ],
+      "answerIndex": 1,
+      "hint": "Welche weichen weißen Süßigkeiten schwimmen oben?",
+      "icon": "celebration"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "series_id": "S090",
+  "language": "fr",
+  "title": "Le parapluie rouge",
+  "type": "mystery",
+  "episodes": [
+    {
+      "episode": 1,
+      "id": "S090E01",
+      "title": "Le parapluie dans le bus",
+      "text": "Alan conduisait le bus numéro douze dans la ville tous les jours. Un lundi matin, après son dernier arrêt, il a marché dans le bus pour vérifier les sièges. Sur le troisième siège, il a trouvé un parapluie rouge vif. Il était petit, bien rangé et sec, même s'il avait plu le matin. Alan a regardé autour de lui, mais le bus était vide. « Quelqu'un l'a oublié », dit-il. Il a mis le parapluie dans la boîte des objets perdus près de son siège et est retourné à la station. Ce soir-là, il en a parlé à son ami de la station. « Le propriétaire viendra peut-être demain », dit son ami. Alan l'espérait. À qui pouvait appartenir le parapluie rouge ?"
+    },
+    {
+      "episode": 2,
+      "id": "S090E02",
+      "title": "Le parapluie revient",
+      "text": "Le mardi matin, Alan a fait son trajet habituel. À la fin de la journée, il a vérifié les sièges de nouveau. À sa grande surprise, le parapluie rouge était de retour sur le troisième siège ! Alan l'a pris et l'a regardé de près. C'était le même parapluie, avec la même petite poignée en bois. « Comme c'est étrange », dit-il. « Le propriétaire l'a encore perdu, ou quelqu'un l'a remis ? » Il a mis le parapluie dans la boîte des objets perdus une fois de plus. Ce soir-là, il y a pensé chez lui. Le parapluie était trop beau pour être abandonné. Demain, il surveillerait le troisième siège plus attentivement. Le parapluie apparaîtrait-il une troisième fois ?"
+    },
+    {
+      "episode": 3,
+      "id": "S090E03",
+      "title": "Surveiller le troisième siège",
+      "text": "Le mercredi, Alan a surveillé le troisième siège toute la journée. Il regardait dans son miroir chaque fois qu'un passager montait ou descendait. Beaucoup de gens ont pris le bus : un vieil homme avec un journal, une mère avec deux enfants, et une jeune femme avec un sac plein de livres. Au dernier arrêt, Alan a vérifié le siège rapidement. Le parapluie rouge était là de nouveau ! Alan était perplexe. Il n'avait vu personne le laisser. Il a ouvert le parapluie et a trouvé une petite étiquette à l'intérieur, mais l'écriture était trop effacée pour être lue. Il l'a refermé doucement et l'a mis dans la boîte des objets perdus. « Je dois trouver le propriétaire », dit-il. « Il doit y avoir un indice quelque part. »"
+    },
+    {
+      "episode": 4,
+      "id": "S090E04",
+      "title": "Un mot sur le siège",
+      "text": "Le jeudi, Alan a eu une idée. Il a écrit un petit mot sur un morceau de papier : « Est-ce votre parapluie rouge ? Dites-le au chauffeur, s'il vous plaît. » Il a posé le mot sur le troisième siège, à côté du parapluie. Toute la journée, les passagers ont lu le mot et ont souri, mais personne n'a pris le parapluie. L'après-midi, la jeune femme avec le sac de livres s'est assise sur le troisième siège. Elle a regardé le parapluie, puis le mot, puis elle a détourné le regard rapidement. Alan l'a remarqué dans son miroir. « Elle sait quelque chose », pensa-t-il. Mais la femme est descendue à l'arrêt de la bibliothèque sans dire un mot. Pourquoi avait-elle détourné le regard ?"
+    },
+    {
+      "episode": 5,
+      "id": "S090E05",
+      "title": "La femme aux livres",
+      "text": "Le vendredi, la jeune femme avec le sac de livres est montée de nouveau dans le bus. Elle s'est assise sur le troisième siège, juste à côté du parapluie rouge. Alan a attendu que le bus s'arrête à un feu rouge, puis il s'est tourné et a parlé gentiment. « Excusez-moi », dit-il. « Ce parapluie est-il à vous ? » La femme a secoué la tête. « Non », dit-elle doucement. « Mais je le vois tous les jours. Je pense qu'il appartient à quelqu'un qui prend ce bus le matin. » Alan l'a remerciée. « Comment vous appelez-vous ? » demanda-t-il. « Mia », dit-elle, « je travaille au magasin de fleurs près de la bibliothèque. » Alan a souri. Mia pourrait l'aider à résoudre le mystère."
+    },
+    {
+      "episode": 6,
+      "id": "S090E06",
+      "title": "Mia aide le chauffeur",
+      "text": "Le samedi, Mia est montée dans le bus avec un petit bouquet de fleurs pour Alan. « Merci de prendre soin du parapluie », dit-elle. « J'ai demandé aux gens du magasin de fleurs, mais personne n'en a perdu un. » Alan l'a remerciée pour les fleurs et les a posées près de son siège. Ensemble, ils ont parlé des passagers du bus du matin. Mia a dit qu'une vieille dame avec un manteau bleu s'asseyait souvent sur le troisième siège tôt le matin. « Elle porte un sac de courses et descend près du marché », dit Mia. Alan a noté cela dans son petit carnet. « Lundi, je chercherai la vieille dame », dit-il. « C'est peut-être elle, la propriétaire. » La vieille dame viendrait-elle lundi ?"
+    },
+    {
+      "episode": 7,
+      "id": "S090E07",
+      "title": "La vieille dame au manteau bleu",
+      "text": "Le lundi matin, Alan a regardé attentivement. Au deuxième arrêt, une vieille dame en manteau bleu est montée dans le bus. Elle portait un sac de courses et s'est assise sur le troisième siège. Alan a souri. Quand elle est descendue près du marché, il a vérifié le siège aussitôt. Le parapluie rouge était là de nouveau ! Alan est descendu vite du bus et l'a appelée. « Excusez-moi ! Ce parapluie est-il à vous ? » La vieille dame s'est retournée, a regardé le parapluie et a secoué la tête avec un sourire. « Non, mon cher », dit-elle. « Le mien est noir. Mais j'ai vu ce rouge bien des fois. » Alan était déçu, mais il l'a remerciée. Le mystère n'était toujours pas résolu."
+    },
+    {
+      "episode": 8,
+      "id": "S090E08",
+      "title": "Un indice sous la pluie",
+      "text": "Le mardi, il a plu très fort toute la matinée. Alan a conduit lentement et prudemment dans les rues mouillées. À l'arrêt de la bibliothèque, Mia est montée avec son sac de livres. Elle était mouillée et n'avait pas de parapluie. « Où est ton parapluie, Mia ? » demanda Alan avec un sourire. Mia a ri. « Je n'en porte jamais », dit-elle. « J'aime la pluie. » Alan a ri aussi, puis il a regardé le parapluie rouge dans la boîte des objets perdus. Soudain, il a eu une nouvelle idée. Le parapluie apparaissait tous les jours, mais personne ne le réclamait. Peut-être que le propriétaire prenait le bus très tôt, avant qu'Alan commence son service. Demain, il viendrait tôt et attendrait. Rencontrerait-il enfin le propriétaire ?"
+    },
+    {
+      "episode": 9,
+      "id": "S090E09",
+      "title": "Attendre tôt le matin",
+      "text": "Le mercredi, Alan est arrivé tôt à la station. Il s'est assis dans son bus et a attendu. À six heures, les premiers passagers sont arrivés. Un homme avec une boîte à lunch est monté, puis une infirmière en blouse blanche, puis un écolier avec un sac lourd. Aucun d'eux ne portait de parapluie rouge. Alan se sentait fatigué, mais il a continué d'attendre. À sept heures, une petite fille est montée dans le bus. Elle s'est assise sur le troisième siège et a ouvert son sac. À l'intérieur, il y avait un dessin d'un parapluie rouge ! Le cœur d'Alan a battu plus vite. « Excuse-moi », dit-il doucement. « C'est toi qui as fait ce dessin ? » La fille a hoché la tête. « C'est le parapluie de ma mère », dit-elle. « Elle le laisse ici tous les jours. »"
+    },
+    {
+      "episode": 10,
+      "id": "S090E10",
+      "title": "La propriétaire est retrouvée",
+      "text": "Le jeudi, la petite fille est revenue avec sa mère. La mère a souri à Alan et a dit : « Merci d'avoir gardé mon parapluie rouge en sécurité. » Elle a expliqué qu'elle prenait le bus tôt pour aller au travail et qu'elle laissait toujours le parapluie sur le troisième siège par erreur, parce qu'elle portait beaucoup de sacs. Chaque jour, Alan le mettait dans la boîte des objets perdus, et chaque jour, le chauffeur suivant le remettait sur le siège. Alan a ri et lui a rendu le parapluie. Mia, qui était dans le bus, a donné une petite fleur à la mère. La mère les a remerciés tous les deux avec un sourire chaleureux. À partir de ce jour, le parapluie rouge n'est plus jamais resté en arrière, et le bus d'Alan semblait un peu plus joyeux chaque matin."
+    }
+  ]
+}

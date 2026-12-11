@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "jokes": [
+    {
+      "id": 311,
+      "joke": "J'ai acheté un imperméable avec une très grande capuche. La capuche est si grande que je ne vois pas où je vais. Je reste au sec, mais je me perds."
+    },
+    {
+      "id": 312,
+      "joke": "Mon fils a construit une tour avec tous les coussins de la maison. Elle est tombée, et il a appelé ça une démolition contrôlée."
+    },
+    {
+      "id": 313,
+      "joke": "Notre nouveau voisin a emménagé avec douze cartons. Trois jours plus tard, il a toujours douze cartons. Les cartons sont ses meubles maintenant."
+    },
+    {
+      "id": 314,
+      "joke": "J'ai commandé une pizza avec du fromage en plus. Le fromage s'étirait de la boîte jusqu'à mon assiette. Je l'ai mangée comme une corde."
+    },
+    {
+      "id": 315,
+      "joke": "Mes chaussures grincent sur le sol de la salle de sport. Chaque pas ressemble à une petite souris. Les souris pensent que je suis l'une des leurs."
+    },
+    {
+      "id": 316,
+      "joke": "Les escargots de mon jardin mangent ma salade tous les soirs. J'ai mis un petit panneau qui dit \"Partagez, s'il vous plaît\". Les escargots ont aussi mangé le panneau."
+    },
+    {
+      "id": 317,
+      "joke": "J'ai essayé de plier un drap-housse. Il s'est défendu, et maintenant il vit en boule dans le placard."
+    },
+    {
+      "id": 318,
+      "joke": "Mon oncle porte un chapeau à l'intérieur. Il dit que le plafond est trop haut, et que le soleil pourrait entrer."
+    },
+    {
+      "id": 319,
+      "joke": "La bibliothèque a un livre sur le silence. C'est le livre le plus silencieux de l'étagère, et personne ne l'a jamais fini."
+    },
+    {
+      "id": 320,
+      "joke": "J'ai emmené ma voiture au lavage. Elle est ressortie propre, puis il a plu. Le lavage n'était qu'un échauffement."
+    }
+  ]
+}

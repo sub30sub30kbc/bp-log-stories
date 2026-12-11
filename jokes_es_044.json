@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "jokes": [
+    {
+      "id": 431,
+      "joke": "Mi hijo puso todos sus juguetes en fila y lo llamó un desfile. Marchó detrás de ellos y saludó a los muebles."
+    },
+    {
+      "id": 432,
+      "joke": "Aprendí un idioma nuevo. Solo aprendí a decir hola, así que ahora digo hola a todo el mundo en ese idioma."
+    },
+    {
+      "id": 433,
+      "joke": "Mi hijo cuenta los coches rojos en la carretera. Ayer contó cincuenta, y luego la carretera se quedó sin coches rojos."
+    },
+    {
+      "id": 434,
+      "joke": "Compré una entrada para un concierto. El cantante cantó primero mi canción favorita. Ahora no me queda nada que esperar."
+    },
+    {
+      "id": 435,
+      "joke": "Compré un horno nuevo tan silencioso que sigo abriendo la puerta para comprobar si funciona. El horno cree que no confío en él."
+    },
+    {
+      "id": 436,
+      "joke": "Compré una silla tan cómoda que me duermo en ella todas las noches. La silla es ahora mi cama favorita."
+    },
+    {
+      "id": 437,
+      "joke": "Compré una lámpara tan brillante que las polillas se mudaron a vivir con ella. Ahora mi lámpara tiene invitados todas las noches."
+    },
+    {
+      "id": 438,
+      "joke": "Mi abuelo contó un chiste en la cena. Nadie se rió, así que se rió solo durante diez minutos. Cree que fue su mejor chiste."
+    },
+    {
+      "id": 439,
+      "joke": "Compré guantes nuevos y perdí uno el primer día. Ahora una mano tiene calor, y la otra está aprendiendo a ser valiente."
+    },
+    {
+      "id": 440,
+      "joke": "Mi esposa lee primero la última página de un libro. Luego lee todo el libro para descubrir cómo llegó a la última página."
+    }
+  ]
+}

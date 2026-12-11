@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "jokes": [
+    {
+      "id": 261,
+      "joke": "Mi hijo sube y baja por la escalera mecánica diez veces. Dice que es la única montaña del centro comercial."
+    },
+    {
+      "id": 262,
+      "joke": "Puse una moneda en la máquina expendedora. Se comió la moneda y no me dio nada. Creo que la máquina está a dieta."
+    },
+    {
+      "id": 263,
+      "joke": "El semáforo se puso en verde, pero el coche de delante no se movió. El conductor todavía estaba decidiendo lo que significa el verde."
+    },
+    {
+      "id": 264,
+      "joke": "El ferri es tan lento que los patos lo adelantan. Los patos saludan al pasar, y el ferri les devuelve el saludo con su bocina."
+    },
+    {
+      "id": 265,
+      "joke": "El flamenco se sostiene sobre una pata todo el día. Lo intenté durante un minuto y me caí. El flamenco gana."
+    },
+    {
+      "id": 266,
+      "joke": "El pavo real del parque abrió su cola. Parecía que cien ojos me miraban, y a todos les gustó mi sombrero."
+    },
+    {
+      "id": 267,
+      "joke": "El pájaro carpintero golpea el árbol todas las mañanas. Creo que está preguntando si hay alguien en casa. Nadie responde nunca."
+    },
+    {
+      "id": 268,
+      "joke": "La gaviota me robó las patatas fritas en la playa. Se llevó mi almuerzo volando y me dejó el papel vacío."
+    },
+    {
+      "id": 269,
+      "joke": "Los cisnes del lago se deslizan despacio. Bajo el agua, sus patas trabajan muy duro. Nunca lo demuestran."
+    },
+    {
+      "id": 270,
+      "joke": "El burro de la granja carga bolsas pesadas todo el día. Nunca se queja, pero deja de andar cuando quiere descansar."
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "language": "fr",
+  "stories": [
+    {
+      "id": 261,
+      "story": "Une fille laisse sa chaussette blanche sur l'herbe pendant la nuit. Il n'a pas plu du tout. Le matin, la chaussette est mouillée partout. L'herbe est mouillée aussi. Qu'est-ce qui a mouillé la chaussette ?",
+      "options": [
+        "La rosée",
+        "La pluie",
+        "La rivière",
+        "Le chien"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'est-ce qui mouille l'herbe par une matinée fraîche ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 262,
+      "story": "Une fille attache un ruban rouge dans ses cheveux. Le vent l'emporte et il tombe dans un arbre. Un oiseau le prend et l'emporte. L'oiseau construit quelque chose dans l'arbre. Que fait l'oiseau avec le ruban ?",
+      "options": [
+        "Il le mange",
+        "Il l'utilise pour son nid",
+        "Il le porte",
+        "Il le jette"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce que l'oiseau construit dans l'arbre ?",
+      "icon": "waves"
+    },
+    {
+      "id": 263,
+      "story": "Un garçon se tient près de la grande fontaine de la place. Il tient une petite pièce dans sa main. Il ferme les yeux, jette la pièce dans l'eau et sourit. Que fait le garçon à la fontaine ?",
+      "options": [
+        "Il achète une boisson",
+        "Il se lave les mains",
+        "Il fait un vœu",
+        "Il nourrit les poissons"
+      ],
+      "answerIndex": 2,
+      "hint": "Que font les gens quand ils jettent une pièce dans une fontaine ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 264,
+      "story": "Une fille oublie d'arroser sa plante pendant une semaine. Les feuilles vertes tombent et ont l'air tristes. Elle donne à la plante un bon verre d'eau. Le soir, les feuilles se redressent. Qu'est-ce qui a fait se redresser la plante ?",
+      "options": [
+        "Le soleil",
+        "Le vent",
+        "La musique",
+        "L'eau"
+      ],
+      "answerIndex": 3,
+      "hint": "De quoi ont besoin les plantes qui ont soif ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 265,
+      "story": "Un garçon tient un grand ballon rouge dans le jardin. Le vent le pousse contre un rosier. Il y a une épine pointue sur la rose. Pop ! Le ballon disparaît. Qu'est-ce qui a fait éclater le ballon ?",
+      "options": [
+        "Une épine",
+        "Le soleil",
+        "La pluie",
+        "Le vent"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'est-ce qui est pointu sur une rose ?",
+      "icon": "sports_soccer"
+    },
+    {
+      "id": 266,
+      "story": "Un garçon cueille une pomme rouge de l'arbre et mord dedans. Dans la pomme, il voit un petit trou et un petit ver blanc. Le ver a mangé une partie de la pomme. Qu'est-ce qui a mangé une partie de la pomme ?",
+      "options": [
+        "Un oiseau",
+        "Un ver",
+        "La pluie",
+        "Le soleil"
+      ],
+      "answerIndex": 1,
+      "hint": "Quel petit animal vit dans les pommes ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 267,
+      "story": "Dans le jardin, une rangée de grands tournesols se tient près de la clôture. Le matin, ils regardent tous vers l'est. Le soir, ils regardent tous vers l'ouest. Ils suivent quelque chose dans le ciel toute la journée. Que suivent les tournesols ?",
+      "options": [
+        "La lune",
+        "Le vent",
+        "Le soleil",
+        "La pluie"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce qui traverse le ciel d'est en ouest ?",
+      "icon": "grass"
+    },
+    {
+      "id": 268,
+      "story": "Un garçon court dans le jardin sous le soleil. Quelque chose court avec lui, mais cela ne fait jamais de bruit. C'est sombre et long sur l'herbe. La nuit, cela disparaît. Qu'est-ce qui court avec le garçon au soleil ?",
+      "options": [
+        "Son chien",
+        "Son ami",
+        "Son cerf-volant",
+        "Son ombre"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce qui disparaît dans le noir ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 269,
+      "story": "Une vache marche lentement dans le champ en mangeant de l'herbe. Pendant qu'elle marche, un doux son de cloche la suit. Le son vient d'une cloche autour de son cou. Le fermier entend la cloche et sait où elle est. Qu'est-ce qui sonne pendant que la vache marche ?",
+      "options": [
+        "Sa cloche",
+        "Sa queue",
+        "La porte",
+        "Le vent"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'est-ce qui pend autour de son cou ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 270,
+      "story": "Le jardinier cueille des roses rouges du rosier. Les roses ont des épines pointues sur leurs tiges. Il porte des gants épais pour que les épines ne lui fassent pas mal. Qu'est-ce qui protège ses mains des épines ?",
+      "options": [
+        "Son chapeau",
+        "Ses gants",
+        "Ses bottes",
+        "Son écharpe"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce qui couvre ses mains ?",
+      "icon": "celebration"
+    }
+  ]
+}

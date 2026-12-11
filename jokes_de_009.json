@@ -1,0 +1,45 @@
+{
+  "language": "de",
+  "jokes": [
+    {
+      "id": 81,
+      "joke": "Die Tauben auf unserem Dach gurren jeden Morgen. Sie klingen wie ein kleiner Chor, der sich für ein Konzert aufwärmt."
+    },
+    {
+      "id": 82,
+      "joke": "Ich versuchte, Suppe zu kochen. Der Löffel stand ganz von allein darin. Wir aßen stattdessen Brot."
+    },
+    {
+      "id": 83,
+      "joke": "Mein Kuchen sank im Ofen in der Mitte ein. Wir füllten das Loch mit Sahne und nannten ihn Schwimmbadkuchen."
+    },
+    {
+      "id": 84,
+      "joke": "Ich versuchte, Spaghetti ordentlich zu essen. Sie landeten auf meinem Hemd. Mein Hemd hatte auch zu Abend gegessen."
+    },
+    {
+      "id": 85,
+      "joke": "Mein Eis schmolz, bevor ich es aufessen konnte. Ich trank den Rest und nannte es einen Milchshake."
+    },
+    {
+      "id": 86,
+      "joke": "Ich ließ die ganze Schachtel Popcorn im Kino fallen. Die Leute hinter mir bedankten sich fürs Teilen."
+    },
+    {
+      "id": 87,
+      "joke": "Ich machte Tee und vergaß ihn drei Stunden lang. Ich gab Eis dazu und nannte ihn Eistee."
+    },
+    {
+      "id": 88,
+      "joke": "Ich drückte auf dem Markt eine Orange, um sie zu testen. Der Saft ging über mein ganzes Hemd. Der Verkäufer sagte, die Orange habe den Test bestanden."
+    },
+    {
+      "id": 89,
+      "joke": "Mein Sohn gibt Ketchup auf alles, sogar auf Eis. Er sagt, Ketchup sei eine Lebensmittelgruppe."
+    },
+    {
+      "id": 90,
+      "joke": "Die Pizza kam so schnell an, dass sie noch heiß war. Ich fragte den Fahrer, ob er eine Rakete habe. Er lächelte und sagte: „Nur ein Fahrrad.\""
+    }
+  ]
+}

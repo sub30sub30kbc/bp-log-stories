@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "jokes": [
+    {
+      "id": 51,
+      "joke": "Le chat dort sur le pain chaud de la boulangerie. Le pain reste chaud, et le chat reste content. Tout le monde y gagne."
+    },
+    {
+      "id": 52,
+      "joke": "J'ai essayé de prendre un arc-en-ciel en photo. L'arc-en-ciel s'est éloigné. Je crois qu'il est timide."
+    },
+    {
+      "id": 53,
+      "joke": "Ma grand-mère tricote des pulls pour tout le monde. L'hiver dernier, elle en a fait un pour le chien. Le chien a chaud, mais il ne peut pas courir avec."
+    },
+    {
+      "id": 54,
+      "joke": "J'ai demandé à mon fils de nourrir le poisson. Il a donné un biscuit au poisson. Le poisson a regardé le biscuit, puis mon fils, puis il s'est éloigné en nageant."
+    },
+    {
+      "id": 55,
+      "joke": "Le train s'est arrêté au milieu d'un champ. Le conducteur a dit qu'une vache était sur la voie. La vache a regardé le train, le train a regardé la vache, et nous avons attendu."
+    },
+    {
+      "id": 56,
+      "joke": "J'ai mis deux chaussures différentes pour aller au travail. Mon collègue l'a remarqué après le déjeuner. Il a dit : \"C'est la nouvelle mode.\" Maintenant, je le fais exprès."
+    },
+    {
+      "id": 57,
+      "joke": "Ma fille a dessiné notre famille. Le chien est plus grand que moi sur le dessin. Elle dit que le chien est le chef de la maison."
+    },
+    {
+      "id": 58,
+      "joke": "J'ai essayé de réparer le robinet qui fuyait. Maintenant, le robinet fuit toujours, mais le sol est propre. J'appelle cela un lavage de sol gratuit."
+    },
+    {
+      "id": 59,
+      "joke": "Le chat du voisin vient chez nous tous les jours pour le déjeuner. Il mange, ne dit rien et s'en va. C'est l'invité le plus silencieux que nous ayons."
+    },
+    {
+      "id": 60,
+      "joke": "J'ai acheté un puzzle de mille pièces. Après une semaine, j'ai trouvé le premier coin. À ce rythme, je finirai dans trois ans."
+    }
+  ]
+}

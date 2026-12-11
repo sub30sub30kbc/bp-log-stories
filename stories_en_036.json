@@ -1,0 +1,135 @@
+{
+  "language": "en",
+  "stories": [
+    {
+      "id": 351,
+      "story": "A boy draws a big sun and a house on the pavement with coloured chalks. His picture is bright and cheerful. Then the rain begins to fall and washes the picture away. What washes the chalk picture away?",
+      "options": [
+        "The rain",
+        "The wind",
+        "The dog",
+        "The sun"
+      ],
+      "answerIndex": 0,
+      "hint": "What falls from the sky?",
+      "icon": "umbrella"
+    },
+    {
+      "id": 352,
+      "story": "Every morning, the dog waits by the front gate. When the postman comes, the dog takes the newspaper in his mouth and carries it into the house. His owner pats him and says, 'Good dog!' What does the dog carry into the house?",
+      "options": [
+        "A stick",
+        "The newspaper",
+        "A shoe",
+        "A bone"
+      ],
+      "answerIndex": 1,
+      "hint": "What does the postman bring?",
+      "icon": "pets"
+    },
+    {
+      "id": 353,
+      "story": "A boy's tooth falls out, and he puts it under his pillow before he goes to sleep. In the morning, the tooth is gone, and a shiny coin lies under his pillow instead. Who leaves a coin under the pillow?",
+      "options": [
+        "His mother",
+        "His father",
+        "The tooth fairy",
+        "The postman"
+      ],
+      "answerIndex": 2,
+      "hint": "What happens while the boy sleeps?",
+      "icon": "celebration"
+    },
+    {
+      "id": 354,
+      "story": "A boy cannot fall asleep, so he closes his eyes and counts sheep jumping over a fence. One, two, three, four, five, six, seven. At seven, his eyes close, and he falls fast asleep. How many sheep does he count before he sleeps?",
+      "options": [
+        "Three",
+        "Five",
+        "Seven",
+        "Ten"
+      ],
+      "answerIndex": 2,
+      "hint": "Count the sheep with him.",
+      "icon": "celebration"
+    },
+    {
+      "id": 355,
+      "story": "At noon, the sun is high in the sky. A girl looks down and sees her shadow hiding right under her feet. It is short and small, not long like in the evening. When is the girl's shadow short and small?",
+      "options": [
+        "At noon",
+        "At midnight",
+        "In the evening",
+        "In the morning"
+      ],
+      "answerIndex": 0,
+      "hint": "When is the sun high in the sky?",
+      "icon": "wb_sunny"
+    },
+    {
+      "id": 356,
+      "story": "A little red ladybird lands on a green leaf. A girl looks closely and counts the black spots on its back: one, two, three, four, five, six, seven. How many spots does the ladybird have?",
+      "options": [
+        "Five",
+        "Seven",
+        "Three",
+        "Nine"
+      ],
+      "answerIndex": 1,
+      "hint": "Count the black spots with the girl.",
+      "icon": "pets"
+    },
+    {
+      "id": 357,
+      "story": "A busy bee lands on a bright yellow flower. It drinks the sweet juice and walks about in the flower. When it flies away, its little legs are covered in yellow dust. What covers the bee's legs?",
+      "options": [
+        "Water",
+        "Rain",
+        "Pollen",
+        "Mud"
+      ],
+      "answerIndex": 2,
+      "hint": "What yellow dust is inside the flower?",
+      "icon": "spa"
+    },
+    {
+      "id": 358,
+      "story": "Rain falls softly from the grey sky. A little girl opens her mouth wide and catches the raindrops on her tongue. She laughs and catches some more. What does the girl catch on her tongue?",
+      "options": [
+        "Snowflakes",
+        "Leaves",
+        "Stones",
+        "Raindrops"
+      ],
+      "answerIndex": 3,
+      "hint": "What falls softly from the sky?",
+      "icon": "umbrella"
+    },
+    {
+      "id": 359,
+      "story": "A boy digs a deep hole in the sand on the beach. He digs and digs until the hole is very deep. Then the sea comes in, and water fills the hole to the top. What fills the hole with water?",
+      "options": [
+        "The sea",
+        "The rain",
+        "The river",
+        "The tap"
+      ],
+      "answerIndex": 0,
+      "hint": "What comes in on the beach?",
+      "icon": "waves"
+    },
+    {
+      "id": 360,
+      "story": "A girl catches a beautiful butterfly in her net in the garden. She looks at its bright wings for a moment. Then she opens the net and lets it fly away into the flowers. What does the girl do with the butterfly?",
+      "options": [
+        "She keeps it",
+        "She sets it free",
+        "She feeds it",
+        "She paints it"
+      ],
+      "answerIndex": 1,
+      "hint": "What happens when she opens the net?",
+      "icon": "grass"
+    }
+  ]
+}

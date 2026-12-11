@@ -1,0 +1,135 @@
+{
+  "language": "es",
+  "stories": [
+    {
+      "id": 361,
+      "story": "Cada mañana, un niño mete una moneda pequeña en su hucha rosa. La sacude y oye un sonido alegre. Después de un mes, la hucha pesa mucho en su mano. Sonríe, porque sus ahorros crecen. ¿Qué hay dentro de la hucha?",
+      "options": [
+        "Juguetes",
+        "Dulces",
+        "Monedas",
+        "Piedras"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué mete cada mañana?",
+      "icon": "celebration"
+    },
+    {
+      "id": 362,
+      "story": "Una niña deja un vaso de agua en la mesa del jardín en una noche fría. Por la mañana, el agua está dura y clara como el cristal. La toca con una cuchara y no se mueve nada. ¿Qué le pasó al agua en la noche fría?",
+      "options": [
+        "Se congeló",
+        "Hirvió",
+        "Se escapó",
+        "Se convirtió en leche"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué hace la noche fría con el agua?",
+      "icon": "celebration"
+    },
+    {
+      "id": 363,
+      "story": "Una niña dobla un cuadrado de papel blanco una y otra vez. Corta figuritas de los bordes con sus tijeras. Luego abre el papel despacio y aparece un dibujo bonito. ¿Qué hizo la niña con el papel?",
+      "options": [
+        "Un barco de papel",
+        "Un sombrero de papel",
+        "Un avión de papel",
+        "Un copo de nieve de papel"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué cae del cielo en invierno?",
+      "icon": "celebration"
+    },
+    {
+      "id": 364,
+      "story": "Una niña recoge bayas oscuras del arbusto grande junto a la valla. Las bayas son dulces y sus dedos se vuelven morados mientras las recoge. Llena su cesta y las lleva a casa para un pastel. ¿Qué recogió la niña?",
+      "options": [
+        "Fresas",
+        "Moras",
+        "Cerezas",
+        "Uvas"
+      ],
+      "answerIndex": 1,
+      "hint": "¿De qué color son sus dedos ahora?",
+      "icon": "celebration"
+    },
+    {
+      "id": 365,
+      "story": "Un niño levanta el felpudo de la puerta principal y encuentra una pequeña llave de plata debajo. Prueba la llave en el cobertizo del jardín y la cerradura se abre con un clic. Ahora puede sacar su pelota del cobertizo. ¿Qué se escondía bajo el felpudo?",
+      "options": [
+        "Una moneda",
+        "Una llave",
+        "Una piedra",
+        "Una hoja"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué abre el cobertizo?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 366,
+      "story": "Una niña pone su muñeca favorita en una camita en el rincón de su cuarto. La cubre con una mantita rosa y le canta una canción suave. La muñeca duerme toda la noche en su camita. ¿Quién duerme en la camita?",
+      "options": [
+        "El gato",
+        "Su hermano",
+        "El perro",
+        "Su muñeca"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Quién lleva la mantita rosa?",
+      "icon": "celebration"
+    },
+    {
+      "id": 367,
+      "story": "Un niño pone su coche de juguete rojo en lo alto de una rampa larga en el jardín. Lo suelta, y el coche baja zumbando por la rampa y cruza la hierba. Se para junto a la valla y el niño corre a buscarlo. ¿Qué baja zumbando por la rampa?",
+      "options": [
+        "Un coche de juguete",
+        "Una pelota",
+        "Una cometa",
+        "Una piedra"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué puso en lo alto de la rampa?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 368,
+      "story": "Cada noche, un niño mira la luna desde su ventana. Una noche es una fina sonrisa de plata. Una semana después, es grande, redonda y brillante. El niño la ve crecer cada noche. ¿Qué crece en el cielo?",
+      "options": [
+        "El sol",
+        "Una estrella",
+        "La luna",
+        "Una nube"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué cambia de forma en el cielo de noche?",
+      "icon": "celebration"
+    },
+    {
+      "id": 369,
+      "story": "Un niño encuentra una pluma blanca y suave en el camino del jardín. Es ligera como el aire y flota cuando sopla sobre ella. Se pone la pluma en el sombrero y vuelve a casa orgulloso. ¿Qué encontró el niño en el camino?",
+      "options": [
+        "Una hoja",
+        "Una piedra",
+        "Una flor",
+        "Una pluma"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué es ligero como el aire?",
+      "icon": "celebration"
+    },
+    {
+      "id": 370,
+      "story": "Una niña camina por la playa cuando baja la marea. Levanta una piedra plana en un pequeño charco de agua y encuentra un cangrejito escondido debajo. El cangrejito mueve sus pinzas y se escabulle. ¿Qué se esconde bajo la piedra en el charco?",
+      "options": [
+        "Un pez",
+        "Un cangrejito",
+        "Una estrella de mar",
+        "Una concha"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué mueve sus pinzas?",
+      "icon": "celebration"
+    }
+  ]
+}

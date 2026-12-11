@@ -1,0 +1,135 @@
+{
+  "language": "de",
+  "stories": [
+    {
+      "id": 241,
+      "story": "Eine große Giraffe steht im Zoo. Ihr langer Hals reicht bis zu den höchsten Ästen des Baumes. Sie frisst die grünen Blätter, die kein anderes Tier erreichen kann. Was frisst die Giraffe?",
+      "options": [
+        "Gras",
+        "Blätter",
+        "Blumen",
+        "Obst"
+      ],
+      "answerIndex": 1,
+      "hint": "Was wächst auf den höchsten Ästen?",
+      "icon": "celebration"
+    },
+    {
+      "id": 242,
+      "story": "Ein Känguru hüpft mit großen Sprüngen über das trockene Gras. In einer warmen Tasche an ihrem Bauch fährt ihr Baby mit und schaut in die Welt hinaus. Wo fährt das Kängurubaby mit?",
+      "options": [
+        "In ihrer Tasche",
+        "Auf ihrem Rücken",
+        "In einem Nest",
+        "Auf ihrem Kopf"
+      ],
+      "answerIndex": 0,
+      "hint": "Welcher warme Platz ist an ihrem Bauch?",
+      "icon": "celebration"
+    },
+    {
+      "id": 243,
+      "story": "Ein grauer Koala sitzt hoch oben in einem großen Baum. Er schläft den ganzen Tag in den Ästen und hält sich fest. Nachts wacht er auf und frisst die grünen Blätter. Wann wacht der Koala auf?",
+      "options": [
+        "Nachts",
+        "Zur Mittagszeit",
+        "Bei Sonnenaufgang",
+        "Mittags"
+      ],
+      "answerIndex": 0,
+      "hint": "Wann hört er auf zu schlafen?",
+      "icon": "celebration"
+    },
+    {
+      "id": 244,
+      "story": "Ein schwarz-weißer Panda sitzt im Bambuswald. Er hält einen grünen Bambusstängel in seinen Pfoten und kaut ihn langsam. Er frisst den ganzen Tag Bambus. Was frisst der Panda?",
+      "options": [
+        "Gras",
+        "Bambus",
+        "Blätter",
+        "Obst"
+      ],
+      "answerIndex": 1,
+      "hint": "Was wächst im Wald um ihn herum?",
+      "icon": "celebration"
+    },
+    {
+      "id": 245,
+      "story": "Ein rosa Flamingo steht im flachen Wasser. Er steht auf einem langen Bein, und das andere Bein ist unter seinem Körper angezogen. Er fällt gar nicht um. Auf wie vielen Beinen steht der Flamingo?",
+      "options": [
+        "Zwei",
+        "Drei",
+        "Einem",
+        "Vier"
+      ],
+      "answerIndex": 2,
+      "hint": "Zähle die Beine, die das Wasser berühren.",
+      "icon": "celebration"
+    },
+    {
+      "id": 246,
+      "story": "Ein Specht sitzt auf dem Stamm eines Baumes. Klopf, klopf, klopf! Er pickt mit seinem starken Schnabel an der Rinde. Bald findet er einen dicken Käfer, der sich unter der Rinde versteckt. Was findet der Specht?",
+      "options": [
+        "Einen Samen",
+        "Eine Nuss",
+        "Ein Blatt",
+        "Einen Käfer"
+      ],
+      "answerIndex": 3,
+      "hint": "Was versteckt sich unter der Rinde?",
+      "icon": "celebration"
+    },
+    {
+      "id": 247,
+      "story": "Ein winziger Kolibri schwebt in der Luft vor einer roten Blume. Seine Flügel bewegen sich so schnell, dass der Junge sie nicht sehen kann. Er trinkt den süßen Saft aus der Blume. Was trinkt der Kolibri?",
+      "options": [
+        "Wasser",
+        "Regen",
+        "Milch",
+        "Den süßen Saft"
+      ],
+      "answerIndex": 3,
+      "hint": "Was ist süß in der Blume?",
+      "icon": "celebration"
+    },
+    {
+      "id": 248,
+      "story": "Eine große weiße Gans lebt auf dem Bauernhof. Wenn der Postbote zum Tor kommt, läuft die Gans auf ihn zu und schnattert laut. Der Postbote geht schnell weg, und die Gans ist stolz. Wen jagt die Gans weg?",
+      "options": [
+        "Den Bauern",
+        "Den Hund",
+        "Den Postboten",
+        "Die Katze"
+      ],
+      "answerIndex": 2,
+      "hint": "Wer bringt die Briefe?",
+      "icon": "celebration"
+    },
+    {
+      "id": 249,
+      "story": "Ein Kamel geht mit einem Mann durch die heiße Wüste. Vor der Reise trinkt das Kamel und trinkt und trinkt viel Wasser. Dann geht es viele Tage, ohne wieder zu trinken. Was trinkt das Kamel vor der Reise viel?",
+      "options": [
+        "Milch",
+        "Wasser",
+        "Saft",
+        "Tee"
+      ],
+      "answerIndex": 1,
+      "hint": "Was trinkt es immer wieder?",
+      "icon": "celebration"
+    },
+    {
+      "id": 250,
+      "story": "Ein kleiner Hamster lebt in einem Käfig im Zimmer des Jungen. Die ganze Nacht läuft er ohne Pause in seinem kleinen Rad. Am Morgen schläft er in seinem weichen Nest. Wann läuft der Hamster in seinem Rad?",
+      "options": [
+        "Nachts",
+        "Am Morgen",
+        "Mittags",
+        "Am Nachmittag"
+      ],
+      "answerIndex": 0,
+      "hint": "Wann ist das Zimmer dunkel und leise?",
+      "icon": "celebration"
+    }
+  ]
+}

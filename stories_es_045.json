@@ -1,0 +1,135 @@
+{
+  "language": "es",
+  "stories": [
+    {
+      "id": 441,
+      "story": "El lápiz de un niño está romo, y no escribe bien. Mete la punta en una cajita de plástico y gira una manivela pequeña. Salen finas virutas de madera, y el lápiz está afilado otra vez. ¿Qué afiló el lápiz?",
+      "options": [
+        "Las tijeras",
+        "La goma",
+        "El sacapuntas",
+        "El cuchillo"
+      ],
+      "answerIndex": 2,
+      "hint": "Giras su manivela pequeña para afilar el lápiz.",
+      "icon": "celebration"
+    },
+    {
+      "id": 442,
+      "story": "Una niña escribe una palabra con su lápiz, pero la palabra está mal. Coge un bloquecito suave y lo frota sobre la palabra. La palabra desaparece, y el papel queda limpio otra vez. Pero el bloque se hace más pequeño cada vez que lo usa. ¿Qué borró la palabra equivocada?",
+      "options": [
+        "El lápiz",
+        "La regla",
+        "El paño",
+        "La goma"
+      ],
+      "answerIndex": 3,
+      "hint": "Se hace más pequeño cada vez que lo frotas.",
+      "icon": "celebration"
+    },
+    {
+      "id": 443,
+      "story": "Una niña corta una estrella de papel y quiere pegarla en una tarjeta. Coge una barrita y gira la parte de abajo. Sale una sustancia clara y pegajosa, y la extiende sobre la estrella. Aprieta la estrella sobre la tarjeta, y se queda. ¿Qué pegó la estrella a la tarjeta?",
+      "options": [
+        "El pegamento",
+        "La cinta",
+        "La pintura",
+        "El agua"
+      ],
+      "answerIndex": 0,
+      "hint": "Es pegajoso y sale de una barrita.",
+      "icon": "celebration"
+    },
+    {
+      "id": 444,
+      "story": "Un niño quiere meter su papel en una carpeta de anillas. Coge una maquinita con dos agujeros redondos y baja una palanca. Aparecen dos agujeros redondos y limpios en el papel, y el papel cabe en la carpeta. ¿Qué hizo los agujeros en el papel?",
+      "options": [
+        "Las tijeras",
+        "La perforadora",
+        "La grapadora",
+        "La regla"
+      ],
+      "answerIndex": 1,
+      "hint": "Baja y hace agujeros redondos y limpios.",
+      "icon": "directions_car"
+    },
+    {
+      "id": 445,
+      "story": "Una niña quiere dibujar una línea recta en su libro. Coge una pieza larga y plana de madera con números. La sujeta quieta y pasa su lápiz por el borde. La línea queda perfectamente recta. ¿Qué le ayudó a dibujar la línea recta?",
+      "options": [
+        "El lápiz",
+        "El libro",
+        "La regla",
+        "La goma"
+      ],
+      "answerIndex": 2,
+      "hint": "Es larga y plana, con números.",
+      "icon": "celebration"
+    },
+    {
+      "id": 446,
+      "story": "Cada mañana, un niño guarda sus libros, lápices y almuerzo en una bolsa grande. Se pone la bolsa en la espalda y camina a la escuela. El viernes, la bolsa pesa tanto que le duelen los hombros. ¿Qué lleva sus libros a la escuela?",
+      "options": [
+        "La caja",
+        "La cesta",
+        "El bolsillo",
+        "La mochila"
+      ],
+      "answerIndex": 3,
+      "hint": "La llevas en la espalda.",
+      "icon": "celebration"
+    },
+    {
+      "id": 447,
+      "story": "Un niño mete su botella de agua en su mochila. De camino a la escuela, la tapa se afloja, y sale agua. Cuando abre su mochila, sus libros están todos mojados. ¿Qué se derramó en su mochila?",
+      "options": [
+        "La botella de agua",
+        "La fiambrera",
+        "El tintero",
+        "El zumo"
+      ],
+      "answerIndex": 0,
+      "hint": "Guarda el agua que bebes.",
+      "icon": "celebration"
+    },
+    {
+      "id": 448,
+      "story": "Papá sirve té caliente en un termo alto de plata y cierra la tapa fuerte. Lo lleva al trabajo, y a la hora del almuerzo, seis horas después, lo abre. El té sigue caliente, y sale vapor de la taza. ¿Qué mantuvo el té caliente todo el día?",
+      "options": [
+        "La taza",
+        "El termo",
+        "La caldera",
+        "La olla"
+      ],
+      "answerIndex": 1,
+      "hint": "Es un termo alto de plata con una tapa fuerte.",
+      "icon": "celebration"
+    },
+    {
+      "id": 449,
+      "story": "En la cocina hay una caja alta y blanca que zumba suave día y noche. Dentro, la leche, el queso y la mantequilla se mantienen fríos. Cuando el niño abre la puerta, se enciende una lucecita dentro. ¿Qué mantiene fría la leche?",
+      "options": [
+        "El armario",
+        "El horno",
+        "La nevera",
+        "El congelador"
+      ],
+      "answerIndex": 2,
+      "hint": "Se enciende una lucecita cuando abres su puerta.",
+      "icon": "celebration"
+    },
+    {
+      "id": 450,
+      "story": "Mamá abre el horno caliente y saca una bandeja de pan. Lleva fundas gruesas de tela en las manos para que el calor no la queme. El pan está caliente, pero sus manos están seguras. ¿Qué protegió sus manos de la bandeja caliente?",
+      "options": [
+        "La toalla",
+        "El delantal",
+        "El paño",
+        "Los guantes de horno"
+      ],
+      "answerIndex": 3,
+      "hint": "Te los pones en las manos para agarrar cosas calientes.",
+      "icon": "celebration"
+    }
+  ]
+}

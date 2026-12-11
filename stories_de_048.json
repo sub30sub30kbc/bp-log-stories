@@ -1,0 +1,135 @@
+{
+  "language": "de",
+  "stories": [
+    {
+      "id": 471,
+      "story": "Im Schrank steht eine runde Dose voller bunter Fäden, Nadeln und Knöpfe. Wenn ein Knopf von einem Hemd fällt, öffnet Mama die Dose und findet einen passenden Faden. Was hält alle Fäden und Knöpfe?",
+      "options": [
+        "Die Schublade",
+        "Die Tasche",
+        "Die Nähdose",
+        "Der Korb"
+      ],
+      "answerIndex": 2,
+      "hint": "Sie ist voller bunter Fäden und Knöpfe.",
+      "icon": "celebration"
+    },
+    {
+      "id": 472,
+      "story": "Auf dem Regal steht ein dickes Buch mit durchsichtigen Taschen. Darin sind Fotos der Familie: Geburtstage, Ferien und erste Schultage. Großmutter blättert langsam durch die Seiten und lächelt bei jedem Foto. Was hält alle Familienfotos?",
+      "options": [
+        "Der Rahmen",
+        "Die Kiste",
+        "Das Tagebuch",
+        "Das Fotoalbum"
+      ],
+      "answerIndex": 3,
+      "hint": "Du blätterst durch seine Seiten, um alte Fotos zu sehen.",
+      "icon": "celebration"
+    },
+    {
+      "id": 473,
+      "story": "Ein Mädchen hat ein kleines Buch mit einem kleinen Schloss und einem Schlüssel. Jeden Abend schreibt sie über ihren Tag: ihre Freundinnen, ihre Schule und ihre Träume. Niemand sonst kann es lesen, denn nur sie hat den Schlüssel. Was bewahrt ihre Geheimnisse?",
+      "options": [
+        "Das Tagebuch",
+        "Das Notizbuch",
+        "Der Brief",
+        "Das Buch"
+      ],
+      "answerIndex": 0,
+      "hint": "Es hat ein kleines Schloss, und nur sie hat den Schlüssel.",
+      "icon": "celebration"
+    },
+    {
+      "id": 474,
+      "story": "An der Küchenwand hängt ein großes Papier mit Kästchen für jeden Tag. Mama malt einen roten Kreis um den Tag des Schulausflugs. Jeden Morgen streichen die Kinder einen Tag durch. Was zeigt die Tage bis zum Schulausflug?",
+      "options": [
+        "Die Uhr",
+        "Der Kalender",
+        "Das Tagebuch",
+        "Die Karte"
+      ],
+      "answerIndex": 1,
+      "hint": "Du streichst jeden Morgen ein Kästchen durch.",
+      "icon": "celebration"
+    },
+    {
+      "id": 475,
+      "story": "Papa trägt eine kleine Lederbrieftasche in seiner Tasche. Darin sind Scheine und glänzende Münzen. Im Laden öffnet er sie, bezahlt das Brot und steckt das Wechselgeld wieder hinein. Was hält sein Geld?",
+      "options": [
+        "Die Tasche",
+        "Der Beutel",
+        "Die Brieftasche",
+        "Die Kiste"
+      ],
+      "answerIndex": 2,
+      "hint": "Es ist eine kleine Lederbrieftasche in seiner Tasche.",
+      "icon": "celebration"
+    },
+    {
+      "id": 476,
+      "story": "Die Familie fährt morgen in den Urlaub. Mama öffnet einen großen harten Koffer auf dem Bett und packt Kleidung, Schuhe und Bücher hinein. Papa hebt den Koffer hoch, und er ist schwer. Er hat kleine Räder und einen Griff. Was hält die Urlaubskleidung?",
+      "options": [
+        "Die Tasche",
+        "Die Kiste",
+        "Der Korb",
+        "Der Koffer"
+      ],
+      "answerIndex": 3,
+      "hint": "Er hat kleine Räder und einen Griff.",
+      "icon": "celebration"
+    },
+    {
+      "id": 477,
+      "story": "Morgen fliegt die Familie in ein anderes Land. Papa prüft ein kleines blaues Buch mit seinem Foto darin. Ohne dieses Buch können sie nicht ins Flugzeug steigen. Er steckt es sicher in seine Jackentasche. Was brauchen sie, um ins Flugzeug zu steigen?",
+      "options": [
+        "Der Reisepass",
+        "Die Fahrkarte",
+        "Das Geld",
+        "Die Karte"
+      ],
+      "answerIndex": 0,
+      "hint": "Es ist ein kleines blaues Buch mit deinem Foto darin.",
+      "icon": "celebration"
+    },
+    {
+      "id": 478,
+      "story": "Ein Junge fährt mit dem Zug zu seiner Großmutter. Am Bahnhof kauft Papa eine kleine Papierkarte und gibt sie dem Jungen. Im Zug bittet ein Mann in Uniform, die Karte zu sehen. Was hat Papa am Bahnhof gekauft?",
+      "options": [
+        "Eine Karte",
+        "Die Fahrkarte",
+        "Ein Buch",
+        "Ein Reisepass"
+      ],
+      "answerIndex": 1,
+      "hint": "Es ist eine kleine Papierkarte für den Zug.",
+      "icon": "celebration"
+    },
+    {
+      "id": 479,
+      "story": "Jeden Morgen warten die Kinder an einem hohen Pfosten mit einem Schild an der Straße. Das Schild zeigt ein Bild von einem Bus. Wenn der gelbe Bus kommt, hält er am Pfosten, und die Kinder steigen ein. Wo warten die Kinder auf den Bus?",
+      "options": [
+        "Der Bahnhof",
+        "Die Ecke",
+        "Die Bushaltestelle",
+        "Die Schule"
+      ],
+      "answerIndex": 2,
+      "hint": "Es ist ein hoher Pfosten mit einem Busschild.",
+      "icon": "celebration"
+    },
+    {
+      "id": 480,
+      "story": "An der großen Straße hat ein hoher Pfosten drei runde Lichter: rot, gelb und grün. Wenn das rote Licht leuchtet, halten die Autos an. Wenn das grüne Licht leuchtet, fahren die Autos weiter. Was sagt den Autos, wann sie anhalten und weiterfahren sollen?",
+      "options": [
+        "Das Schild",
+        "Der Polizist",
+        "Die Uhr",
+        "Die Ampel"
+      ],
+      "answerIndex": 3,
+      "hint": "Sie hat drei runde Lichter: rot, gelb und grün.",
+      "icon": "celebration"
+    }
+  ]
+}

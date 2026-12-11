@@ -1,0 +1,135 @@
+{
+  "language": "es",
+  "stories": [
+    {
+      "id": 11,
+      "story": "Una abeja entró en nuestra cocina y no encontraba la ventana. Mi hijo abrió la puerta y dijo: «Por aquí, por favor». La abeja salió volando. ¿Por dónde salió la abeja de la casa?",
+      "options": [
+        "Por la ventana",
+        "Por la puerta",
+        "Por la chimenea",
+        "Por la pared"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué abrió mi hijo?",
+      "icon": "kitchen"
+    },
+    {
+      "id": 12,
+      "story": "Cada tarde, mi padre ordena sus zapatos junto a la puerta. Esta mañana faltaba un zapato. El perro dormía en un rincón. ¿Qué pasó con el zapato?",
+      "options": [
+        "El perro duerme encima",
+        "Se lo llevó el gato",
+        "Cayó al río",
+        "Se fue solo"
+      ],
+      "answerIndex": 0,
+      "hint": "Mira debajo del perro dormido.",
+      "icon": "meeting_room"
+    },
+    {
+      "id": 13,
+      "story": "La gallina puso sus huevos en la maceta. El granjero los llevó al nido. Al día siguiente los puso en la maceta otra vez. ¿Dónde le gusta poner los huevos a la gallina?",
+      "options": [
+        "En el granero",
+        "En el tejado",
+        "En la maceta",
+        "En el nido"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Dónde puso los huevos dos veces?",
+      "icon": "agriculture"
+    },
+    {
+      "id": 14,
+      "story": "Cada noche, un niño saluda a la luna desde su ventana. Una noche las nubes taparon la luna. El niño saludó de todos modos. ¿A quién saludaba el niño?",
+      "options": [
+        "Las nubes",
+        "La luna",
+        "Las estrellas",
+        "Su amigo"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué había detrás de las nubes?",
+      "icon": "cloud"
+    },
+    {
+      "id": 15,
+      "story": "El gato del sastre duerme sobre la tela todo el día. El sastre dice que si el gato duerme sobre ella, la tela es buena. Hoy el gato duerme sobre la tela azul. ¿Qué piensa el sastre de la tela azul?",
+      "options": [
+        "Es buena",
+        "Es mala",
+        "Es muy suave",
+        "Es muy vieja"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué significa que el gato duerma sobre ella?",
+      "icon": "content_cut"
+    },
+    {
+      "id": 16,
+      "story": "Llovió toda la noche. Por la mañana había agua en el tejado plano. Un pato aterrizó en el agua y se veía muy contento. ¿Qué encontró el pato en el tejado?",
+      "options": [
+        "Un nido",
+        "Un poco de pan",
+        "Un amigo",
+        "Un pequeño charco"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué deja la lluvia?",
+      "icon": "roofing"
+    },
+    {
+      "id": 17,
+      "story": "El cocinero añadió sal a la sopa dos veces por error. La probó y sonrió. Todos la comieron con pan extra. ¿Qué le hizo el cocinero a la sopa?",
+      "options": [
+        "Añadió azúcar",
+        "Olvidó la sal",
+        "Añadió sal dos veces",
+        "La quemó"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué añadió por error?",
+      "icon": "soup_kitchen"
+    },
+    {
+      "id": 18,
+      "story": "El burro se paró en medio del puente y se negó a moverse. El granjero esperó. Luego el granjero llevó las zanahorias al otro lado del puente. El burro lo siguió. ¿Qué hizo moverse al burro?",
+      "options": [
+        "Las zanahorias",
+        "La voz del granjero",
+        "La lluvia",
+        "El viento"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué llevó el granjero al otro lado?",
+      "icon": "landscape"
+    },
+    {
+      "id": 19,
+      "story": "Un pajarito picoteaba nuestra ventana cada mañana. Mi hija puso semillas en el alféizar. Ahora el pajarito viene cada mañana y canta. ¿Con qué paga el pajarito?",
+      "options": [
+        "Semillas",
+        "Canciones",
+        "Plumas",
+        "Dinero"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué hace el pajarito cada mañana?",
+      "icon": "eco"
+    },
+    {
+      "id": 20,
+      "story": "La silla del barbero es muy vieja. Chirría cuando te sientas. El barbero dice que el chirrido es la silla diciendo hola. ¿Qué dice la silla cuando te sientas?",
+      "options": [
+        "Adiós",
+        "Silencio",
+        "Hola",
+        "Quédate quieto"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué dice el barbero que significa el chirrido?",
+      "icon": "chair"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "language": "es",
+  "stories": [
+    {
+      "id": 111,
+      "story": "Una niña aprende a atarse los cordones. Hace dos lazadas, las ata en un lazo y tira fuerte. Ahora sus zapatos se quedan en sus pies todo el día. ¿Qué se ata la niña?",
+      "options": [
+        "Su pelo",
+        "Su vestido",
+        "Su bolsa",
+        "Sus cordones"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué mantiene sus zapatos puestos?",
+      "icon": "celebration"
+    },
+    {
+      "id": 112,
+      "story": "El abuelo cuenta un cuento junto al fuego caliente. Los niños se sientan cerca y escuchan en silencio. El fuego crepita suave mientras sigue el cuento. ¿Qué hacen los niños junto al fuego?",
+      "options": [
+        "Juegan a la pelota",
+        "Escuchan un cuento",
+        "Comen helado",
+        "Duermen en el jardín"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué cuenta el abuelo?",
+      "icon": "celebration"
+    },
+    {
+      "id": 113,
+      "story": "Un niño lleva un chubasquero amarillo y botas fuertes. Salta en los charcos y salpica el agua muy alto. Su ropa se mantiene seca y se ríe. ¿Qué mantiene seco al niño bajo la lluvia?",
+      "options": [
+        "Su gorro",
+        "Sus guantes",
+        "Su chubasquero",
+        "Su bufanda"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué es amarillo y protege de la lluvia?",
+      "icon": "celebration"
+    },
+    {
+      "id": 114,
+      "story": "El viento sopla fuerte y da la vuelta al paraguas. Papá lo vuelve a poner bien y lo agarra fuerte. Caminan a casa juntos y se mantienen secos. ¿Qué le hizo el viento al paraguas?",
+      "options": [
+        "Le dio la vuelta",
+        "Lo hizo volar",
+        "Lo llenó de agua",
+        "Lo puso rojo"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué forma hizo el viento?",
+      "icon": "celebration"
+    },
+    {
+      "id": 115,
+      "story": "El sol se pone bajo en el cielo. Las sombras de los niños se hacen largas sobre la hierba. Persiguen sus sombras por el jardín, riendo. ¿Cuándo se hacen largas sus sombras?",
+      "options": [
+        "Al mediodía",
+        "A medianoche",
+        "Por la mañana",
+        "Por la tarde"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Cuándo se pone el sol?",
+      "icon": "celebration"
+    },
+    {
+      "id": 116,
+      "story": "Una rana salta al estanque con un gran chapuzón. Las ondas se extienden por el agua en círculos grandes. La rana nada hasta el otro lado. ¿Qué se extiende por el agua?",
+      "options": [
+        "Las hojas",
+        "Las ondas",
+        "Las piedras",
+        "Las nubes"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué sigue a un chapuzón?",
+      "icon": "celebration"
+    },
+    {
+      "id": 117,
+      "story": "Una tortuga camina muy despacio por el jardín. Por fin, llega al bancal de lechugas y se come una hoja verde contenta. No tiene ninguna prisa. ¿Qué come la tortuga?",
+      "options": [
+        "Zanahorias",
+        "Manzanas",
+        "Lechuga",
+        "Pan"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué crece en el bancal?",
+      "icon": "celebration"
+    },
+    {
+      "id": 118,
+      "story": "Un conejo se sienta en la hierba y oye un susurro suave. Sus orejas largas se mueven y salta rápido hacia los arbustos. ¿Qué le dice al conejo que algo está cerca?",
+      "options": [
+        "Sus orejas",
+        "Su cola",
+        "Sus patas",
+        "Sus bigotes"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué se movió?",
+      "icon": "celebration"
+    },
+    {
+      "id": 119,
+      "story": "Un búho ulula en el árbol oscuro por la noche. Los ratoncitos oyen el ulular y se esconden bajo las hojas secas. Se quedan muy callados hasta la mañana. ¿Por qué se esconden los ratones?",
+      "options": [
+        "Oyen la lluvia",
+        "Oyen al perro",
+        "Oyen la campana",
+        "Oyen al búho"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Quién ulula por la noche?",
+      "icon": "celebration"
+    },
+    {
+      "id": 120,
+      "story": "El perro pastor corre alrededor de las ovejas en el campo. Las guía con cuidado por la puerta hasta el corral. El granjero cierra la puerta y las ovejas están seguras. ¿Quién guía a las ovejas al corral?",
+      "options": [
+        "El gato",
+        "El perro pastor",
+        "La cabra",
+        "El caballo"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Quién corre alrededor de las ovejas?",
+      "icon": "celebration"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "language": "pt",
+  "stories": [
+    {
+      "id": 371,
+      "story": "Um menino bate no seu tambor grande no jardim. Bum, bum, bum! O som é alto e alegre. A sua irmãzinha ri e bate palmas ao ritmo. O que está o menino a tocar?",
+      "options": [
+        "Uma mesa",
+        "Uma caixa",
+        "Um tambor",
+        "Uma panela"
+      ],
+      "answerIndex": 2,
+      "hint": "O que faz um som de bum, bum?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 372,
+      "story": "Uma menina masca uma pastilha elástica rosa. Ela sopra devagar e uma grande bolha rosa cresce e cresce. Pop! A bolha rebenta em cima do nariz dela, e ela ri. O que rebenta em cima do nariz dela?",
+      "options": [
+        "Uma bolha de pastilha elástica",
+        "Uma bolha de sabão",
+        "Um balão",
+        "Uma gota de chuva"
+      ],
+      "answerIndex": 0,
+      "hint": "O que cresce grande e rosa quando ela sopra?",
+      "icon": "celebration"
+    },
+    {
+      "id": 373,
+      "story": "No inverno, o lago congela duro e liso. Uma menina calça os seus patins e desliza sobre o gelo, às voltas. As suas bochechas estão rosadas e ela ri enquanto gira. O que usa a menina para deslizar sobre o gelo?",
+      "options": [
+        "Patins de gelo",
+        "Botas",
+        "Sandálias",
+        "Meias"
+      ],
+      "answerIndex": 0,
+      "hint": "O que desliza sobre o gelo?",
+      "icon": "celebration"
+    },
+    {
+      "id": 374,
+      "story": "Uma menina desenha quadrados no passeio com os seus gizes coloridos. Ela atira uma pedrinha para o primeiro quadrado e depois salta num pé só de quadrado em quadrado. Não pode pisar as linhas. A que jogo está a menina a jogar?",
+      "options": [
+        "Às escondidas",
+        "À apanhada",
+        "O jogo da macaca",
+        "Saltar à corda"
+      ],
+      "answerIndex": 2,
+      "hint": "Conta os quadrados no passeio.",
+      "icon": "celebration"
+    },
+    {
+      "id": 375,
+      "story": "Dois amigos sentam-se numa tábua comprida no parque. Quando um sobe, o outro desce. Cima, baixo, cima, baixo, eles riem enquanto andam. Em que andam os amigos no parque?",
+      "options": [
+        "Um baloiço",
+        "Um balancé",
+        "Um escorrega",
+        "Um carrossel"
+      ],
+      "answerIndex": 1,
+      "hint": "Quando um sobe, o que desce?",
+      "icon": "celebration"
+    },
+    {
+      "id": 376,
+      "story": "Uma menina senta-se num baloiço no parque e empurra com os pés. Cada vez mais alto, e o vento sopra-lhe no cabelo. Ela sente que pode tocar o céu. Em que baloiça a menina?",
+      "options": [
+        "Uma corda",
+        "Um ramo",
+        "Uma escada",
+        "Um baloiço"
+      ],
+      "answerIndex": 3,
+      "hint": "O que sobe cada vez mais alto?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 377,
+      "story": "Num dia quente, a mãe enche uma piscininha com água fresca no jardim. As crianças chapinham e dão pontapés na água, a rir alto. A roupa delas molha-se, mas não faz mal. Onde chapinham as crianças num dia quente?",
+      "options": [
+        "No lago",
+        "Na banheira",
+        "Numa piscininha",
+        "No rio"
+      ],
+      "answerIndex": 2,
+      "hint": "Onde está a água fresca?",
+      "icon": "celebration"
+    },
+    {
+      "id": 378,
+      "story": "Um menino enche a sua pistola de água na torneira e corre para o jardim. Ele aponta ao amigo e aperta. Um jato de água salpica o amigo, e os dois riem. Com que esguicha água o menino?",
+      "options": [
+        "Uma pistola de água",
+        "Uma mangueira",
+        "Um balde",
+        "Um copo"
+      ],
+      "answerIndex": 0,
+      "hint": "O que se enche na torneira?",
+      "icon": "celebration"
+    },
+    {
+      "id": 379,
+      "story": "Uma menina prepara o almoço na cozinha. Ela coloca queijo e tomate entre duas fatias de pão e corta ao meio. Coloca num prato e leva para o jardim. O que fez a menina para o almoço?",
+      "options": [
+        "Um bolo",
+        "Uma sanduíche",
+        "Uma sopa",
+        "Uma tarte"
+      ],
+      "answerIndex": 1,
+      "hint": "O que vai entre duas fatias de pão?",
+      "icon": "celebration"
+    },
+    {
+      "id": 380,
+      "story": "Um menino descasca uma laranja grande ao pequeno-almoço. O sumo doce escorre-lhe pelo queixo e o cheiro enche a cozinha. Ele come-a pedaço a pedaço e sorri. O que descasca e come o menino?",
+      "options": [
+        "Uma maçã",
+        "Uma banana",
+        "Um limão",
+        "Uma laranja"
+      ],
+      "answerIndex": 3,
+      "hint": "O que é doce e cheira muito bem?",
+      "icon": "celebration"
+    }
+  ]
+}

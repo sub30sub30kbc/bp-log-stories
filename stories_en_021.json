@@ -1,0 +1,135 @@
+{
+  "language": "en",
+  "stories": [
+    {
+      "id": 201,
+      "story": "A girl lets go of her red balloon in the park. The balloon floats up and up into the blue sky. She watches it until it is a tiny red dot. Where does the balloon float?",
+      "options": [
+        "Up into the sky",
+        "Into the pond",
+        "Under the table",
+        "Into the house"
+      ],
+      "answerIndex": 0,
+      "hint": "What is above the park?",
+      "icon": "park"
+    },
+    {
+      "id": 202,
+      "story": "The wind blows a boy's hat off his head. The hat rolls down the street, and the boy chases it. At last, he catches it by the fence. What blows the hat away?",
+      "options": [
+        "The rain",
+        "The dog",
+        "The sun",
+        "The wind"
+      ],
+      "answerIndex": 3,
+      "hint": "What blows on a stormy day?",
+      "icon": "pets"
+    },
+    {
+      "id": 203,
+      "story": "Grandmother's ball of wool rolls off the chair. The kitten pounces on it and chases it across the room. The wool unwinds behind the kitten in a long line. What does the kitten chase?",
+      "options": [
+        "A mouse",
+        "A ball of wool",
+        "A butterfly",
+        "A shoe"
+      ],
+      "answerIndex": 1,
+      "hint": "What rolled off the chair?",
+      "icon": "sports_soccer"
+    },
+    {
+      "id": 204,
+      "story": "A boy finishes a big puzzle. One piece is missing, so he looks under the sofa. There it is, with a little dust on it. He puts it in place, and the picture is complete. Where was the missing piece?",
+      "options": [
+        "In the garden",
+        "In the fridge",
+        "Under the sofa",
+        "On the roof"
+      ],
+      "answerIndex": 2,
+      "hint": "What did he look under?",
+      "icon": "music_note"
+    },
+    {
+      "id": 205,
+      "story": "A girl lines up dominoes in a long row. She tips the first one, and they fall one after another with a clicking sound. The whole row falls down. What falls down after the first one?",
+      "options": [
+        "The dominoes",
+        "The books",
+        "The chairs",
+        "The cups"
+      ],
+      "answerIndex": 0,
+      "hint": "What did she line up?",
+      "icon": "celebration"
+    },
+    {
+      "id": 206,
+      "story": "A boy rolls a marble across the floor. The marble rolls under the door and into the next room. His sister finds it under the table. Where did the marble roll?",
+      "options": [
+        "Onto the roof",
+        "Into the pond",
+        "Up the tree",
+        "Under the door"
+      ],
+      "answerIndex": 3,
+      "hint": "What did it roll under?",
+      "icon": "meeting_room"
+    },
+    {
+      "id": 207,
+      "story": "A boy knocks over a glass of milk at breakfast. The milk spreads across the table in a white puddle. The cat laps it up happily from the table. What does the cat lap up?",
+      "options": [
+        "The juice",
+        "The milk",
+        "The water",
+        "The soup"
+      ],
+      "answerIndex": 1,
+      "hint": "What is white in the puddle?",
+      "icon": "pets"
+    },
+    {
+      "id": 208,
+      "story": "Mother lifts the teapot and pours hot tea into a cup. Steam rises from the cup, and the tea smells warm and sweet. She adds a spoon of sugar. What does Mother pour?",
+      "options": [
+        "Milk",
+        "Juice",
+        "Hot tea",
+        "Water"
+      ],
+      "answerIndex": 2,
+      "hint": "What smells warm in the cup?",
+      "icon": "celebration"
+    },
+    {
+      "id": 209,
+      "story": "A boy lies on the grass and looks at the clouds. One cloud looks like a big dragon, and another looks like a ship. The clouds slowly change shape. What does one cloud look like?",
+      "options": [
+        "A dragon",
+        "A car",
+        "A house",
+        "A tree"
+      ],
+      "answerIndex": 0,
+      "hint": "Which animal flies in fairy tales?",
+      "icon": "celebration"
+    },
+    {
+      "id": 210,
+      "story": "Dark clouds cover the sky. A bright flash lights up the whole sky, and a loud thunder follows. The children count until the thunder comes. What lights up the sky?",
+      "options": [
+        "The sun",
+        "The moon",
+        "The lightning",
+        "The stars"
+      ],
+      "answerIndex": 2,
+      "hint": "What flashes before the thunder?",
+      "icon": "celebration"
+    }
+  ]
+}

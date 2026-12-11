@@ -1,0 +1,135 @@
+{
+  "language": "es",
+  "stories": [
+    {
+      "id": 191,
+      "story": "Un niño mete pan en la tostadora y baja la palanca. En un minuto, el pan salta, dorado y crujiente. Le unta mantequilla. ¿Qué salta de la tostadora?",
+      "options": [
+        "El pastel",
+        "El huevo",
+        "El queso",
+        "La tostada"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué era el pan antes?",
+      "icon": "celebration"
+    },
+    {
+      "id": 192,
+      "story": "Una niña enciende una vela en la mesa. El viento sopla por la ventana abierta, y la llama se apaga. La enciende de nuevo y cierra la ventana. ¿Qué apaga la vela?",
+      "options": [
+        "El viento",
+        "La lluvia",
+        "El gato",
+        "El sol"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué entra por la ventana abierta?",
+      "icon": "celebration"
+    },
+    {
+      "id": 193,
+      "story": "Un niño revuelve azúcar en su té caliente. El azúcar desaparece, pero el té sabe dulce. La cuchara sale limpia. ¿Qué le pasó al azúcar?",
+      "options": [
+        "Se derritió",
+        "Se convirtió en sal",
+        "Se disolvió en el té",
+        "Se fue flotando"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué hace dulce el té?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 194,
+      "story": "Una niña echa cubitos de hielo en su limonada. Los cubitos flotan y se hacen más pequeños poco a poco. La bebida se vuelve fría y fresca. ¿Qué les pasa a los cubitos de hielo?",
+      "options": [
+        "Crecen más",
+        "Se derriten",
+        "Se ponen rojos",
+        "Se hunden como piedras"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué hace el hielo en una bebida fría?",
+      "icon": "celebration"
+    },
+    {
+      "id": 195,
+      "story": "Mamá pone maíz en una olla caliente con tapa. El maíz explota y explota, y las palomitas blancas llenan la olla. Los niños las comen calientes y saladas. ¿Qué llena la olla?",
+      "options": [
+        "El arroz",
+        "Las palomitas",
+        "El pan",
+        "Los fideos"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué explota en la olla?",
+      "icon": "celebration"
+    },
+    {
+      "id": 196,
+      "story": "Papá vierte masa en la sartén. La tortita burbujea y se dora. La lanza al aire, y cae de nuevo en la sartén. ¿Qué lanza Papá al aire?",
+      "options": [
+        "Un pastel",
+        "Una tarta",
+        "Una tortita",
+        "Una galleta"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué se cocina en la sartén?",
+      "icon": "celebration"
+    },
+    {
+      "id": 197,
+      "story": "Un niño pone mantequilla en una tostada caliente. La mantequilla se ablanda y se derrite en el pan. La tostada sabe rica y caliente. ¿Qué le pasa a la mantequilla en la tostada caliente?",
+      "options": [
+        "Se derrite",
+        "Se congela",
+        "Se pone verde",
+        "Sale volando"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué hace el calor con la mantequilla?",
+      "icon": "celebration"
+    },
+    {
+      "id": 198,
+      "story": "Un niño guarda una tableta de chocolate en el bolsillo en un día caluroso. Cuando la saca, el chocolate está blando y pegajoso. Sus manos se ensucian. ¿Qué le pasó al chocolate?",
+      "options": [
+        "Se congeló",
+        "Se convirtió en piedra",
+        "Creció más",
+        "Se derritió"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué hace el sol caliente con el chocolate?",
+      "icon": "celebration"
+    },
+    {
+      "id": 199,
+      "story": "Una niña muerde un limón amarillo. Su cara se arruga, y cierra los ojos con fuerza. \"¡Agrio!\" dice, y todos se ríen. ¿Cómo sabe el limón?",
+      "options": [
+        "Dulce",
+        "Agrio",
+        "Salado",
+        "Amargo"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué dijo la niña?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 200,
+      "story": "Un niño come una rebanada de sandía en el jardín. Escupe las semillas negras en su mano y planta una en la tierra. El verano siguiente, crece una sandía allí. ¿Qué planta el niño?",
+      "options": [
+        "Una semilla de manzana",
+        "Una semilla de flor",
+        "Una semilla de sandía",
+        "Una semilla de zanahoria"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué es negro en la fruta?",
+      "icon": "celebration"
+    }
+  ]
+}

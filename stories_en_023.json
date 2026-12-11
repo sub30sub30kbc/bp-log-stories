@@ -1,0 +1,135 @@
+{
+  "language": "en",
+  "stories": [
+    {
+      "id": 221,
+      "story": "Dark clouds come over the village, and small balls of ice fall from the sky. They bounce on the roof and on the road. The children catch them in a bowl and laugh. What falls from the sky?",
+      "options": [
+        "Snow",
+        "Rain",
+        "Hail",
+        "Leaves"
+      ],
+      "answerIndex": 2,
+      "hint": "What small balls of ice bounce on the roof?",
+      "icon": "pets"
+    },
+    {
+      "id": 222,
+      "story": "In the early morning, a thick fog covers the whole valley. The houses and trees are hard to see. Then the sun rises, and the fog slowly melts away. What melts away in the morning sun?",
+      "options": [
+        "The snow",
+        "The rain",
+        "The river",
+        "The fog"
+      ],
+      "answerIndex": 3,
+      "hint": "What covers the valley in the morning?",
+      "icon": "park"
+    },
+    {
+      "id": 223,
+      "story": "A boy stands by the river and throws a flat stone across the water. The stone skips once, twice, three times, then four, then five, before it sinks. How many times does the stone skip?",
+      "options": [
+        "Two",
+        "Three",
+        "Four",
+        "Five"
+      ],
+      "answerIndex": 3,
+      "hint": "Count the little jumps on the water.",
+      "icon": "water"
+    },
+    {
+      "id": 224,
+      "story": "A boy walks to the big waterfall in the hills. The water falls down with a loud roar. Tiny drops of water fly in the air and wet his face. What wets the boy's face?",
+      "options": [
+        "The rain",
+        "The snow",
+        "The mist from the waterfall",
+        "The river"
+      ],
+      "answerIndex": 2,
+      "hint": "What flies in the air near falling water?",
+      "icon": "celebration"
+    },
+    {
+      "id": 225,
+      "story": "A girl finds a big pink shell on the beach. She holds it to her ear and listens. She hears a soft sound like the sea, far away. What does the girl hear in the shell?",
+      "options": [
+        "A song",
+        "The sound of the sea",
+        "A bird",
+        "The wind in the trees"
+      ],
+      "answerIndex": 1,
+      "hint": "What sound does the beach make?",
+      "icon": "waves"
+    },
+    {
+      "id": 226,
+      "story": "A little hermit crab lives in a small shell on the beach. The crab grows bigger and bigger. One day it finds a bigger shell and moves into its new home. What does the crab move into?",
+      "options": [
+        "A bigger shell",
+        "A rock",
+        "A hole",
+        "A bucket"
+      ],
+      "answerIndex": 0,
+      "hint": "What grows too small for the crab?",
+      "icon": "waves"
+    },
+    {
+      "id": 227,
+      "story": "A boy walks on the beach and sees a jellyfish on the sand. It is soft and clear like jelly, with long strings hanging down. His father says, do not touch it. What must the boy not touch?",
+      "options": [
+        "The jellyfish",
+        "The starfish",
+        "The shell",
+        "The crab"
+      ],
+      "answerIndex": 0,
+      "hint": "What is soft and clear like jelly?",
+      "icon": "waves"
+    },
+    {
+      "id": 228,
+      "story": "A big whale swims in the sea. It comes up to the top and blows water high into the air from a hole on its back. The water falls like a fountain. What does the whale blow into the air?",
+      "options": [
+        "Sand",
+        "Water",
+        "Bubbles",
+        "Fish"
+      ],
+      "answerIndex": 1,
+      "hint": "What falls like a fountain?",
+      "icon": "waves"
+    },
+    {
+      "id": 229,
+      "story": "A dolphin jumps out of the blue sea and splashes back in with a big splash. It jumps again and again, playing in the waves. The children on the boat clap and laugh. What jumps out of the sea?",
+      "options": [
+        "A fish",
+        "A shark",
+        "A dolphin",
+        "A whale"
+      ],
+      "answerIndex": 2,
+      "hint": "Who plays in the waves?",
+      "icon": "waves"
+    },
+    {
+      "id": 230,
+      "story": "A seal lies on the warm rocks by the sea. It claps its flippers together, and the visitors laugh. Then it slides into the water and swims away. What does the seal clap?",
+      "options": [
+        "Its tail",
+        "Its head",
+        "Its nose",
+        "Its flippers"
+      ],
+      "answerIndex": 3,
+      "hint": "What does it clap together?",
+      "icon": "waves"
+    }
+  ]
+}

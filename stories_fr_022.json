@@ -1,0 +1,135 @@
+{
+  "language": "fr",
+  "stories": [
+    {
+      "id": 211,
+      "story": "Le fermier met un homme de paille dans son champ pour faire peur aux oiseaux. Mais les corbeaux n'ont pas peur du tout. Ils s'assoient sur le chapeau de l'homme de paille et bavardent toute la journée. Qui s'assoit sur le chapeau de l'épouvantail ?",
+      "options": [
+        "Les corbeaux",
+        "Le fermier",
+        "Les lapins",
+        "Les abeilles"
+      ],
+      "answerIndex": 0,
+      "hint": "Qui n'a pas peur de l'homme de paille ?",
+      "icon": "waves"
+    },
+    {
+      "id": 212,
+      "story": "Un garçon plie un bateau en papier et le met dans le petit ruisseau. Le bateau flotte, tourne le virage et passe sous le petit pont. Le garçon court le long de la rive en saluant son bateau. Qu'est-ce qui flotte sur le ruisseau ?",
+      "options": [
+        "Une feuille",
+        "Le bateau en papier",
+        "Une pierre",
+        "Un poisson"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce que le garçon a mis dans l'eau ?",
+      "icon": "waves"
+    },
+    {
+      "id": 213,
+      "story": "Un garçon plante une graine de citrouille dans le jardin. Il l'arrose tous les jours. La citrouille devient si grosse qu'il ne peut pas la soulever tout seul. Son père apporte une brouette pour la porter à la maison. Qu'est-ce qui devient trop gros pour être soulevé ?",
+      "options": [
+        "Une carotte",
+        "Une tomate",
+        "Une citrouille",
+        "Une pomme"
+      ],
+      "answerIndex": 2,
+      "hint": "Quelle graine le garçon a-t-il plantée ?",
+      "icon": "umbrella"
+    },
+    {
+      "id": 214,
+      "story": "Une fille cherche un trèfle porte-bonheur dans l'herbe. Elle en trouve un avec trois feuilles, puis un avec deux feuilles. Enfin elle en trouve un avec quatre feuilles et elle sourit. Combien de feuilles a le trèfle porte-bonheur ?",
+      "options": [
+        "Deux",
+        "Trois",
+        "Cinq",
+        "Quatre"
+      ],
+      "answerIndex": 3,
+      "hint": "Compte les feuilles du trèfle porte-bonheur.",
+      "icon": "celebration"
+    },
+    {
+      "id": 215,
+      "story": "La nuit, un petit papillon de nuit brun vole sans arrêt autour de la lampe brillante. Il se cogne contre la lampe encore et encore. Il ne s'envole jamais dans le jardin sombre. Autour de quoi vole le papillon de nuit ?",
+      "options": [
+        "La lune",
+        "L'arbre",
+        "La fenêtre",
+        "La lampe"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce qui brille la nuit ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 216,
+      "story": "Par une chaude nuit d'été, un grillon chante dans l'herbe. Cri, cri, cri, toute la nuit. Le garçon écoute depuis sa fenêtre et s'endort. Qu'est-ce qui chante dans l'herbe la nuit ?",
+      "options": [
+        "Un oiseau",
+        "Une grenouille",
+        "Un grillon",
+        "Une abeille"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce qui fait le bruit cri, cri ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 217,
+      "story": "Une sauterelle verte est assise sur un brin d'herbe. Un garçon tend la main pour la toucher. Hop ! La sauterelle saute haut dans l'air et retombe très loin. Comment la sauterelle s'échappe-t-elle ?",
+      "options": [
+        "Elle vole",
+        "Elle saute",
+        "Elle nage",
+        "Elle se cache sous une pierre"
+      ],
+      "answerIndex": 1,
+      "hint": "Que font ses pattes fortes ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 218,
+      "story": "Une libellule bleue vole au-dessus de l'étang avec ses ailes brillantes. Elle s'arrête dans l'air, puis part comme un petit avion. Le garçon la regarde tout l'après-midi. Qu'est-ce qui vole au-dessus de l'étang ?",
+      "options": [
+        "Une libellule",
+        "Un papillon",
+        "Une abeille",
+        "Un oiseau"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'est-ce qui a des ailes brillantes et s'arrête dans l'air ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 219,
+      "story": "Deux escargots font une course sur le chemin du jardin. Le gros escargot s'arrête pour manger une feuille verte. Le petit escargot continue lentement, lentement, et arrive le premier au pot de fleurs. Qui gagne la course ?",
+      "options": [
+        "Le petit escargot",
+        "Le gros escargot",
+        "La fourmi",
+        "Le ver"
+      ],
+      "answerIndex": 0,
+      "hint": "Qui a continué sans s'arrêter ?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 220,
+      "story": "Après la pluie, l'herbe est mouillée et douce. Un gros ver sort de la terre. Un rouge-gorge descend en sautillant, tire le ver et s'envole avec lui. Qui emporte le ver ?",
+      "options": [
+        "Le chat",
+        "Le rouge-gorge",
+        "La grenouille",
+        "Le corbeau"
+      ],
+      "answerIndex": 1,
+      "hint": "Qui descend de l'arbre en sautillant ?",
+      "icon": "celebration"
+    }
+  ]
+}

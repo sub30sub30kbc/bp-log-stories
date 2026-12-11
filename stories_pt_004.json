@@ -1,0 +1,135 @@
+{
+  "language": "pt",
+  "stories": [
+    {
+      "id": 31,
+      "story": "Toda manhã, o coelho do vizinho visita nosso jardim. Ele nunca toca nas flores. Ele sempre para no canteiro de repolhos e come uma folha de repolho. Por que o coelho vem?",
+      "options": [
+        "As flores",
+        "A grama",
+        "Os repolhos",
+        "A cerca"
+      ],
+      "answerIndex": 2,
+      "hint": "O que ele come toda manhã?",
+      "icon": "pets"
+    },
+    {
+      "id": 32,
+      "story": "O avô não encontra os óculos. Ele procurou na cozinha e no jardim. Depois, abriu o livro e os encontrou na página que estava lendo. Onde estavam os óculos?",
+      "options": [
+        "No livro dele",
+        "Na cozinha",
+        "No jardim",
+        "No bolso dele"
+      ],
+      "answerIndex": 0,
+      "hint": "Onde ele estava lendo?",
+      "icon": "visibility"
+    },
+    {
+      "id": 33,
+      "story": "Tom soltou sua pipa no parque. O vento parou e a pipa caiu numa árvore alta. O pai dele subiu na árvore e trouxe a pipa para baixo. O que segurava a pipa na árvore?",
+      "options": [
+        "O vento",
+        "As nuvens",
+        "Os pássaros",
+        "Os galhos"
+      ],
+      "answerIndex": 3,
+      "hint": "Com o que as árvores seguram as coisas?",
+      "icon": "air"
+    },
+    {
+      "id": 34,
+      "story": "A mãe pendurou camisas brancas no varal. O vento jogou uma camisa na grama. O cachorro correu por cima dela com as patas cheias de lama. De que cor são as pegadas na camisa?",
+      "options": [
+        "Branco",
+        "Marrom",
+        "Azul",
+        "Verde"
+      ],
+      "answerIndex": 1,
+      "hint": "O que há nas patas do cachorro?",
+      "icon": "checkroom"
+    },
+    {
+      "id": 35,
+      "story": "De manhã, os pássaros cantam no jardim. À tarde, eles ficam quietos na sombra da árvore grande. Por que os pássaros ficam na sombra?",
+      "options": [
+        "Está frio",
+        "Está chovendo",
+        "Está quente",
+        "Está escuro"
+      ],
+      "answerIndex": 2,
+      "hint": "Quando procuramos sombra?",
+      "icon": "music_note"
+    },
+    {
+      "id": 36,
+      "story": "O fazendeiro conta as galinhas todas as noites. Uma noite, ele contou nove, mas tem dez galinhas. De manhã, a décima galinha estava sentada sobre os ovos no ninho. Onde estava a décima galinha?",
+      "options": [
+        "Sobre os ovos no ninho",
+        "No campo",
+        "No telhado",
+        "No rio"
+      ],
+      "answerIndex": 0,
+      "hint": "Onde as galinhas sentam à noite?",
+      "icon": "agriculture"
+    },
+    {
+      "id": 37,
+      "story": "Minha irmã pinta quadros do mar. Ela usa tinta azul para a água e tinta amarela para a areia. Hoje ela pintou um sol vermelho no céu. De que cor é o sol no quadro dela?",
+      "options": [
+        "Azul",
+        "Vermelho",
+        "Amarelo",
+        "Verde"
+      ],
+      "answerIndex": 1,
+      "hint": "De que cor ela pintou o sol?",
+      "icon": "palette"
+    },
+    {
+      "id": 38,
+      "story": "O relógio velho do corredor bate a cada hora. Ao meio-dia, ele bate doze vezes. Minha irmãzinha conta as badaladas e depois diz que é hora do almoço. Como ela sabe que é hora do almoço?",
+      "options": [
+        "O relógio mostra a hora",
+        "A barriga dela está vazia",
+        "O sol está alto",
+        "O relógio bate doze vezes"
+      ],
+      "answerIndex": 3,
+      "hint": "Quantas vezes ele bate ao meio-dia?",
+      "icon": "alarm"
+    },
+    {
+      "id": 39,
+      "story": "Um caracol atravessou o caminho do jardim. Atrás dele, o caminho estava brilhando. As crianças riram e disseram que o caracol deixou uma estrada de prata. O que o caracol deixou para trás?",
+      "options": [
+        "Uma pedra",
+        "Uma folha",
+        "Um rastro brilhante",
+        "Uma flor"
+      ],
+      "answerIndex": 2,
+      "hint": "O que estava brilhando atrás dele?",
+      "icon": "route"
+    },
+    {
+      "id": 40,
+      "story": "Todo inverno, o lago congela. Os patos andam sobre o gelo. Os peixes ficam debaixo do gelo. Onde estão os peixes no inverno?",
+      "options": [
+        "Debaixo do gelo",
+        "No telhado",
+        "Nas árvores",
+        "No celeiro"
+      ],
+      "answerIndex": 0,
+      "hint": "Onde está a água?",
+      "icon": "waves"
+    }
+  ]
+}

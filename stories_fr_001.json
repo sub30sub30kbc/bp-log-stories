@@ -1,0 +1,135 @@
+{
+  "language": "fr",
+  "stories": [
+    {
+      "id": 1,
+      "story": "Chaque matin, mon chat s'assoit près de la fenêtre et regarde la rue. Quand la voiture bleue passe, elle reste endormie. Quand la voiture rouge passe, elle court vers la porte. Qu'est-ce que le chat attend ?",
+      "options": [
+        "Son maître",
+        "Le facteur",
+        "Son petit-déjeuner",
+        "Le soleil"
+      ],
+      "answerIndex": 0,
+      "hint": "Qui rentre à la maison dans la voiture rouge ?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 2,
+      "story": "Le matin, il n'y a plus de lait et il y a des miettes par terre. Le chien a dormi toute la nuit. Le chat a dormi toute la nuit. Le petit garçon a du lait sur le menton. Qui a bu le lait ?",
+      "options": [
+        "Le frigo",
+        "Le chat",
+        "Le petit garçon",
+        "Le chien"
+      ],
+      "answerIndex": 2,
+      "hint": "Regarde le lait sur le menton de quelqu'un.",
+      "icon": "local_drink"
+    },
+    {
+      "id": 3,
+      "story": "Une chaussure est près de la porte. L'autre chaussure est dans le jardin. Le chien dort à côté de la chaussure dans le jardin. Qu'est-il arrivé à la chaussure ?",
+      "options": [
+        "Le vent l'a emportée",
+        "Le chien l'a prise",
+        "Elle est partie toute seule",
+        "Le chat l'a cachée"
+      ],
+      "answerIndex": 1,
+      "hint": "Qui dort à côté de la chaussure ?",
+      "icon": "meeting_room"
+    },
+    {
+      "id": 4,
+      "story": "Grand-mère a posé douze biscuits sur une assiette et elle est sortie. Les enfants jouaient dans le jardin. Grand-père lisait un livre dans la cuisine. Une heure plus tard, il ne restait que quatre biscuits. Qui a mangé les biscuits ?",
+      "options": [
+        "Grand-père",
+        "Les enfants",
+        "Le chat",
+        "Le chien"
+      ],
+      "answerIndex": 0,
+      "hint": "Qui était dans la cuisine tout le temps ?",
+      "icon": "cookie"
+    },
+    {
+      "id": 5,
+      "story": "Il n'a pas plu aujourd'hui. Papa a arrosé le jardin avec le tuyau. Le chien a couru dans l'eau. Le parapluie était debout dans le jardin. Maintenant, le parapluie est mouillé. Qu'est-ce qui l'a mouillé ?",
+      "options": [
+        "La pluie",
+        "La rivière",
+        "Le bain",
+        "L'eau du tuyau"
+      ],
+      "answerIndex": 3,
+      "hint": "Qui arrosait le jardin ?",
+      "icon": "umbrella"
+    },
+    {
+      "id": 6,
+      "story": "La sonnette a sonné cinq fois aujourd'hui, mais personne n'était à la porte. Le facteur n'est pas venu. Les voisins ne sont pas venus. Notre perroquet était assis près de la porte, l'air très content. Qui a sonné ?",
+      "options": [
+        "Le perroquet",
+        "Le facteur",
+        "Le voisin",
+        "Le vent"
+      ],
+      "answerIndex": 0,
+      "hint": "Qui a appris le son de la sonnette ?",
+      "icon": "doorbell"
+    },
+    {
+      "id": 7,
+      "story": "J'ai mis un petit miroir à côté de l'aquarium. Le poisson nage vers le miroir chaque jour et le regarde longtemps. Que regarde le poisson ?",
+      "options": [
+        "La nourriture",
+        "Le miroir",
+        "Lui-même",
+        "Un autre poisson"
+      ],
+      "answerIndex": 2,
+      "hint": "Il n'y a qu'un seul poisson dans l'aquarium.",
+      "icon": "water_drop"
+    },
+    {
+      "id": 8,
+      "story": "Dans le train, un petit garçon comptait quelque chose dans les champs. Il en a compté quarante-trois. À la fin, il a dit : « Ils gagnent ! » Que comptait-il ?",
+      "options": [
+        "Les nuages",
+        "Les vaches",
+        "Les voitures",
+        "Les oiseaux"
+      ],
+      "answerIndex": 1,
+      "hint": "Elles sont dans les champs et mangent de l'herbe.",
+      "icon": "train"
+    },
+    {
+      "id": 9,
+      "story": "Chaque matin à quatre heures, toute la rue sent le pain chaud. La boutique est encore fermée. Le boulanger travaille déjà à l'intérieur. Qui réveille la rue avec cette odeur ?",
+      "options": [
+        "Le boulanger",
+        "Le laitier",
+        "Le soleil",
+        "Le coq"
+      ],
+      "answerIndex": 0,
+      "hint": "Qui travaille avant le lever du soleil ?",
+      "icon": "bakery_dining"
+    },
+    {
+      "id": 10,
+      "story": "J'ai acheté un lit douillet pour mon chat. Elle n'y dort jamais. Chaque nuit, elle dort dans le carton dans lequel le lit est arrivé. Où dort le chat ?",
+      "options": [
+        "Dans le lit",
+        "Sur la chaise",
+        "Sous la table",
+        "Dans le carton"
+      ],
+      "answerIndex": 3,
+      "hint": "Dans quoi le lit est-il arrivé ?",
+      "icon": "pets"
+    }
+  ]
+}

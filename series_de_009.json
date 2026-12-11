@@ -1,0 +1,68 @@
+{
+  "series_id": "S009",
+  "language": "de",
+  "title": "Der kleine rote Zug",
+  "type": "travel",
+  "episodes": [
+    {
+      "episode": 1,
+      "id": "S009E01",
+      "title": "Der kleine rote Zug",
+      "text": "Jeden Morgen verließ ein kleiner roter Zug den Bahnhof von Green Valley. Er war klein, aber er war stark. Sein Fahrer war Herr Ben, ein freundlicher Mann mit einem grauen Schnurrbart. Er polierte den Zug jeden Tag, bis er glänzte. Der Zug fuhr hinauf in die Berge, vorbei an Feldern und Flüssen, bis zum Dorf Pine Hill. Jede Woche fuhr ein Mädchen namens Sophie mit dem Zug. Sie besuchte ihre Großmutter in Pine Hill. Sophie saß immer am Fenster mit ihrem Buch. Herr Ben winkte ihr immer zu. «Guten Morgen, Sophie!», rief er. «Guten Morgen, Herr Ben!», sagte sie. Die Fahrt war langsam, aber Sophie liebte jede Minute."
+    },
+    {
+      "episode": 2,
+      "id": "S009E02",
+      "title": "Ein Buch und eine Geschichte",
+      "text": "Auf ihrer nächsten Fahrt brachte Sophie ein neues Buch über Berge mit. Herr Ben sah das Buch, als sie aus dem Zug stieg. «Magst du Berge?», fragte er. Sophie nickte. «Ich lese gern über sie». Herr Ben lächelte. «Dann erzähle ich dir eine Geschichte», sagte er. «Vor langer Zeit brachte dieser Zug Holz aus den Wäldern der Berge. Die Männer arbeiteten hart, und der Zug arbeitete auch hart». Sophie hörte mit weit offenen Augen zu. «Ist der Zug sehr alt?», fragte sie. «Ja», sagte Herr Ben. «Er ist älter als ich. Aber er fährt immer noch gut». Sophie sah den kleinen roten Zug an. Sie hoffte, dass er noch viele Jahre fahren würde."
+    },
+    {
+      "episode": 3,
+      "id": "S009E03",
+      "title": "Die alte Brücke",
+      "text": "Eines Morgens kam ein Ingenieur, um die alte Brücke über den Fluss anzusehen. Er ging darunter und sah sich das Holz und den Stein an. Dann schüttelte er den Kopf. «Diese Brücke ist schwach», sagte er zu Herrn Ben. «Sie braucht eine Reparatur. Bis dahin muss der Zug langsam fahren, sehr langsam». Herr Ben wurde besorgt. Sophie hörte die Nachricht, als sie in den Zug stieg. «Wird der Zug anhalten?», fragte sie. Herr Ben lächelte, aber seine Augen waren traurig. «Noch nicht», sagte er. «Aber die Brücke muss bald repariert werden». Sophie sah aus dem Fenster auf den Fluss unten. Das Wasser floss schnell und kalt. Was würde mit ihrem kleinen Zug geschehen?"
+    },
+    {
+      "episode": 4,
+      "id": "S009E04",
+      "title": "Briefe und Plakate",
+      "text": "In dieser Woche hatte Sophie eine Idee. Sie schrieb Briefe an die Leute in Green Valley und Pine Hill. «Bitte helft uns, unseren Zug zu retten», schrieb sie. Sie machte Plakate mit ihren Freunden aus der Schule. Die Plakate zeigten den kleinen roten Zug, der über die Brücke fuhr. «Rettet unseren Zug!», stand darauf. Sophie hängte die Plakate in Läden, in der Schule und am Bahnhof auf. Herr Ben half ihr. Die Leute lasen die Plakate und sprachen über den Zug. Ein alter Mann sagte: «Ich bin mit diesem Zug gefahren, als ich ein Junge war». Eine Frau sagte: «Meine Großmutter ist auch damit gefahren». Sophie fühlte Hoffnung. Vielleicht würde das Dorf helfen. Aber wer würde die Reparatur bezahlen?"
+    },
+    {
+      "episode": 5,
+      "id": "S009E05",
+      "title": "Das Dorf trifft sich",
+      "text": "Am Samstag trafen sich die Leute von Green Valley im Dorfsaal. Herr Ben stand auf und erzählte ihnen von der Brücke. «Die Reparatur wird Geld kosten», sagte er. «Aber ohne die Brücke gibt es keinen Zug». Sophie stand auch auf. Ihre Stimme zitterte ein wenig. «Der Zug bringt mich zu meiner Großmutter», sagte sie. «Er bringt alle zu ihren Familien. Bitte helft uns». Der Raum wurde still. Dann stand ein alter Bauer auf. «Ich gebe Holz aus meinem Wald», sagte er. Ein Ladenbesitzer sagte: «Ich gebe Geld». Einer nach dem anderen versprach zu helfen. Sophie lächelte. Die Brücke würde repariert werden. Aber die Arbeit hatte gerade erst begonnen."
+    },
+    {
+      "episode": 6,
+      "id": "S009E06",
+      "title": "Arbeit an der Brücke",
+      "text": "Am Montag begann die Arbeit. Die Männer trugen neues Holz zur Brücke. Der Ingenieur zeigte ihnen, was zu tun war. Der kleine rote Zug fuhr noch, aber nur bis zum Fluss. Sophie ging über die alte Fußgängerbrücke, um ihre Großmutter auf der anderen Seite zu treffen. Es war ein langer Weg, aber es machte ihr nichts aus. Herr Ben fuhr den Zug jeden Tag langsam und vorsichtig. «Bald wird die Brücke wieder stark sein», sagte er. Sophie sah den Männern bei der Arbeit zu. Sie hämmerten und sägten vom Morgen bis zum Abend. Eines Tages lächelte der Ingenieur. «Das neue Holz ist drin», sagte er. «Morgen testen wir die Brücke». Sophie konnte es kaum erwarten."
+    },
+    {
+      "episode": 7,
+      "id": "S009E07",
+      "title": "Die Probefahrt",
+      "text": "Am Morgen des Tests kamen alle zum Bahnhof. Der Ingenieur stand bei der Brücke mit seinem Notizbuch. Herr Ben saß im kleinen roten Zug. Sophie saß neben ihm und hielt ihr Buch fest. «Bereit?», fragte der Ingenieur. Herr Ben nickte. Der Zug fuhr vorwärts, langsam, sehr langsam. Er rollte auf die Brücke. Das Holz zitterte nicht. Der Zug überquerte den Fluss und erreichte die andere Seite. Alle Leute jubelten laut. «Es funktioniert!», rief Sophie. Herr Ben lächelte und wischte sich die Augen. «Unser Zug ist zurück», sagte er. Aber der Zug brauchte noch eine Sache, bevor die Fahrt wieder beginnen konnte."
+    },
+    {
+      "episode": 8,
+      "id": "S009E08",
+      "title": "Blumen am Bahnhof",
+      "text": "In der nächsten Woche putzten die Leute von Pine Hill den kleinen Bahnhof. Sie strichen die Bänke weiß. Sophie und ihre Großmutter pflanzten rote Blumen entlang des Bahnsteigs. «Der Zug verdient einen hübschen Bahnhof», sagte ihre Großmutter. Herr Ben polierte den Zug, bis er wie neu glänzte. Er steckte eine kleine Flagge vorne an. Am Freitag war die erste volle Fahrt nach der Reparatur bereit. Sophie packte ihre Tasche. Sie legte ihr Buch hinein und einen Strauß Blumen für ihre Großmutter. «Morgen ist der große Tag», sagte sie. Herr Ben nickte. «Ja, Sophie. Morgen fährt der kleine rote Zug wieder bis nach Pine Hill»."
+    },
+    {
+      "episode": 9,
+      "id": "S009E09",
+      "title": "Der Festzug",
+      "text": "Am Samstag veranstaltete das Dorf ein Fest, um den Zug zu feiern. Der kleine rote Zug war voller Leute. Die Kinder schwenkten Fahnen. Die Musiker spielten fröhliche Lieder. Sophie saß am Fenster mit ihrer Großmutter, die für das Fest nach Green Valley gekommen war. «Schau, Großmutter!», sagte Sophie. «Die Berge sind so schön!». Ihre Großmutter lächelte. «Ich bin mit diesem Zug gefahren, als ich so alt war wie du», sagte sie. Herr Ben fuhr langsam, damit alle die Aussicht sehen konnten. Der Zug überquerte die neue Brücke. Sie zitterte gar nicht. Alle jubelten. Aber der beste Teil des Tages sollte noch kommen."
+    },
+    {
+      "episode": 10,
+      "id": "S009E10",
+      "title": "Zu Hause im Zug",
+      "text": "Auf dem Fest dankten die Leute von Green Valley Herrn Ben und Sophie. Der alte Bauer gab Sophie einen kleinen Holzzug. «Für das Mädchen, das unseren Zug gerettet hat», sagte er. Sophie drückte ihn fest an sich. Dann fuhren alle zusammen mit dem kleinen roten Zug zurück nach Pine Hill. Die Sonne ging hinter den Bergen unter, und der Himmel wurde rosa und golden. Sophie saß neben ihrer Großmutter und Herrn Ben. «Dieser Zug gehört zu unserer Familie», sagte ihre Großmutter. Sophie lächelte. «Und er wird noch viele Jahre fahren». Von diesem Tag an fuhr der kleine rote Zug jeden Morgen, durch Berge und Dörfer, und brachte Freunde und Familien nach Hause."
+    }
+  ]
+}

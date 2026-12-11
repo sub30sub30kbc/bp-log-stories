@@ -1,0 +1,135 @@
+{
+  "language": "de",
+  "stories": [
+    {
+      "id": 491,
+      "story": "Auf der Party hält ein Junge eine dünne Schnur. Am Ende der Schnur schwebt eine große runde Kugel voller Luft. Sie wippt auf und ab, und der Junge muss sie festhalten, sonst fliegt sie weg. Was schwebt am Ende der Schnur?",
+      "options": [
+        "Der Drachen",
+        "Die Flagge",
+        "Der Luftballon",
+        "Der Ball"
+      ],
+      "answerIndex": 2,
+      "hint": "Er ist voller Luft und schwebt nach oben.",
+      "icon": "sports_soccer"
+    },
+    {
+      "id": 492,
+      "story": "Auf dem Bett sitzt ein weicher brauner Bär mit runden Ohren und einem roten Band. Ein kleines Mädchen umarmt ihn jeden Abend vor dem Schlafengehen. Wenn sie traurig ist, drückt sie ihn fest, und sie fühlt sich besser. Was umarmt das Mädchen jeden Abend?",
+      "options": [
+        "Die Puppe",
+        "Das Kopfkissen",
+        "Die Decke",
+        "Der Teddybär"
+      ],
+      "answerIndex": 3,
+      "hint": "Er ist weich und braun, mit runden Ohren.",
+      "icon": "celebration"
+    },
+    {
+      "id": 493,
+      "story": "In der Ecke des Zimmers steht ein winziges Haus mit kleinen Zimmern. Darin sind winzige Stühle, ein winziger Tisch und ein winziges Bett. Ein Mädchen bewegt ihre kleinen Puppen von Zimmer zu Zimmer und denkt sich Geschichten aus. Was ist das winzige Haus?",
+      "options": [
+        "Das Puppenhaus",
+        "Der Spielzeugladen",
+        "Die Kiste",
+        "Der Schrank"
+      ],
+      "answerIndex": 0,
+      "hint": "Es hat winzige Zimmer mit winzigen Stühlen und einem winzigen Bett.",
+      "icon": "celebration"
+    },
+    {
+      "id": 494,
+      "story": "Auf dem Boden baut ein Junge eine lange Strecke aus gebogenen Teilen. Eine kleine Lok mit drei Wagen fährt auf der Strecke, dampft und pfeift. Der Junge sieht ihr zu, wie sie immer im Kreis fährt. Was fährt auf der Strecke?",
+      "options": [
+        "Das Auto",
+        "Die Spielzeugeisenbahn",
+        "Der Bus",
+        "Das Fahrrad"
+      ],
+      "answerIndex": 1,
+      "hint": "Es ist eine kleine Lok mit drei Wagen.",
+      "icon": "celebration"
+    },
+    {
+      "id": 495,
+      "story": "Auf dem Regal steht ein kleiner Metallmann mit blinkenden Lichtern. Wenn der Junge einen Knopf drückt, geht der Mann vorwärts und sagt mit lustiger Stimme Hallo. Der Junge lacht und drückt den Knopf wieder. Was geht und spricht, wenn du seinen Knopf drückst?",
+      "options": [
+        "Die Puppe",
+        "Das Auto",
+        "Der Spielzeugroboter",
+        "Das Telefon"
+      ],
+      "answerIndex": 2,
+      "hint": "Es ist ein kleiner Metallmann mit blinkenden Lichtern.",
+      "icon": "celebration"
+    },
+    {
+      "id": 496,
+      "story": "Ein Junge hält ein rundes Spielzeug an einer Schnur. Er wirft es nach unten, und es dreht sich am Ende der Schnur. Mit einem Ruck seines Handgelenks kommt es zurück in seine Hand. Er macht es immer wieder. Was dreht sich am Ende der Schnur?",
+      "options": [
+        "Der Ball",
+        "Der Kreisel",
+        "Der Drachen",
+        "Das Jo-Jo"
+      ],
+      "answerIndex": 3,
+      "hint": "Du wirfst es nach unten, und es kommt zurück in deine Hand.",
+      "icon": "celebration"
+    },
+    {
+      "id": 497,
+      "story": "Im Garten taucht ein Mädchen einen kleinen Ring an einem Stab in Seifenwasser. Sie bläst sanft durch den Ring, und große glänzende Blasen schweben in der Luft. Die Blasen glänzen in allen Farben des Regenbogens. Was macht die glänzenden Blasen?",
+      "options": [
+        "Der Seifenblasenstab",
+        "Der Strohhalm",
+        "Die Seife",
+        "Der Luftballon"
+      ],
+      "answerIndex": 0,
+      "hint": "Du tauchst seinen Ring in Seifenwasser und bläst.",
+      "icon": "celebration"
+    },
+    {
+      "id": 498,
+      "story": "Im Garten sind die Blumen trocken und durstig. Ein Mädchen trägt eine Metallgießkanne mit einer langen Tülle und gießt sanft Wasser über die Blumen. Die Blumen trinken das Wasser, und ihre Blätter glänzen. Was gießt Wasser über die Blumen?",
+      "options": [
+        "Der Schlauch",
+        "Die Gießkanne",
+        "Der Eimer",
+        "Der Wasserhahn"
+      ],
+      "answerIndex": 1,
+      "hint": "Sie hat eine lange Tülle, um Wasser sanft zu gießen.",
+      "icon": "celebration"
+    },
+    {
+      "id": 499,
+      "story": "Im Garten lädt Papa trockene Blätter in eine tiefe Metallwanne mit einem Rad und zwei Griffen. Er schiebt sie bis ans Ende des Gartens und kippt die Blätter aus. Was trägt die Blätter bis ans Ende des Gartens?",
+      "options": [
+        "Der Wagen",
+        "Der Korb",
+        "Die Schubkarre",
+        "Die Kiste"
+      ],
+      "answerIndex": 2,
+      "hint": "Sie hat ein Rad und zwei Griffe.",
+      "icon": "celebration"
+    },
+    {
+      "id": 500,
+      "story": "Im Garten hängt ein kleines Holzhaus voller Samen. Kleine Vögel fliegen jeden Morgen dorthin und picken die Samen. Das Mädchen füllt es wieder, wenn es leer ist, und die Vögel singen ein fröhliches Lied. Was hält die Samen für die Vögel?",
+      "options": [
+        "Das Nest",
+        "Der Käfig",
+        "Die Schüssel",
+        "Das Vogelfutterhaus"
+      ],
+      "answerIndex": 3,
+      "hint": "Kleine Vögel fliegen jeden Morgen dorthin, um Samen zu holen.",
+      "icon": "music_note"
+    }
+  ]
+}

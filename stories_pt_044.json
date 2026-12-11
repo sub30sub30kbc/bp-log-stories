@@ -1,0 +1,135 @@
+{
+  "language": "pt",
+  "stories": [
+    {
+      "id": 431,
+      "story": "Depois do banho, um menino está todo molhado. Pega num pano grande e macio do gancho e esfrega os braços e as pernas até ficar seco. Depois pendura o pano outra vez no gancho, e agora o pano está molhado em vez dele. O que secou o menino?",
+      "options": [
+        "A toalha",
+        "O sabão",
+        "A esponja",
+        "A camisa"
+      ],
+      "answerIndex": 0,
+      "hint": "Penduras-a num gancho depois do banho.",
+      "icon": "directions_car"
+    },
+    {
+      "id": 432,
+      "story": "Todas as manhãs, uma menina tira uma escova plana da sua gaveta. Passa-a pelo seu cabelo comprido sem parar até o cabelo ficar liso e arrumado. A escova está cheia de cabelos soltos, e ela limpa-a com os dedos. O que deixa o seu cabelo liso?",
+      "options": [
+        "O pente",
+        "A escova",
+        "O espelho",
+        "A toalha"
+      ],
+      "answerIndex": 1,
+      "hint": "Passas-a pelo teu cabelo.",
+      "icon": "directions_car"
+    },
+    {
+      "id": 433,
+      "story": "No lava-loiça da cozinha, há um bloco amarelo e macio cheio de buraquinhos. Quando a menina o aperta debaixo da torneira, ele enche-se de água. Quando o aperta sobre um prato, a água sai e o prato fica limpo. O que absorve a água?",
+      "options": [
+        "O pano",
+        "A toalha",
+        "A esponja",
+        "O sabão"
+      ],
+      "answerIndex": 2,
+      "hint": "Está cheio de buraquinhos e absorve a água.",
+      "icon": "celebration"
+    },
+    {
+      "id": 434,
+      "story": "O chão da cozinha está sujo depois do almoço. A mãe enche um balde com água quente e pega num pau comprido com tiras macias na ponta. Mete-o no balde e limpa o chão até brilhar. O que limpou o chão?",
+      "options": [
+        "A vassoura",
+        "O pano",
+        "A escova",
+        "A esfregona"
+      ],
+      "answerIndex": 3,
+      "hint": "Tem tiras macias e vai dentro de um balde.",
+      "icon": "celebration"
+    },
+    {
+      "id": 435,
+      "story": "Um menino corre para o seu quarto todas as noites. Conta os degraus ao subir: um, dois, três, até doze. À noite, os degraus rangem sob os seus pés, e a sua mãe ouve-o lá de baixo. O que sobe ele para chegar ao seu quarto?",
+      "options": [
+        "As escadas",
+        "A escada de mão",
+        "O elevador",
+        "A colina"
+      ],
+      "answerIndex": 0,
+      "hint": "Contas os seus degraus ao subir.",
+      "icon": "celebration"
+    },
+    {
+      "id": 436,
+      "story": "À noite, o quarto está escuro. Uma menina procura um quadradinho branco na parede junto à porta. Carrega nele com um dedo, e o quarto enche-se de luz brilhante. Carrega outra vez, e o quarto fica escuro de novo. O que liga e desliga a luz?",
+      "options": [
+        "O candeeiro",
+        "O interruptor",
+        "A lâmpada",
+        "A vela"
+      ],
+      "answerIndex": 1,
+      "hint": "É um quadradinho na parede junto à porta.",
+      "icon": "directions_car"
+    },
+    {
+      "id": 437,
+      "story": "Sobre a secretária está uma luz alta com um abajur redondo. À noite, o pai liga-a para ler o seu livro. A sua luz suave cai sobre as páginas, e as palavras veem-se bem. Quando acaba, desliga-a e o quarto fica escuro. O que ilumina as páginas do livro?",
+      "options": [
+        "A vela",
+        "O sol",
+        "O candeeiro",
+        "A lanterna"
+      ],
+      "answerIndex": 2,
+      "hint": "Está sobre a secretária com um abajur redondo.",
+      "icon": "celebration"
+    },
+    {
+      "id": 438,
+      "story": "Na sala de estar, um pano macio com desenhos está no chão. Um dia, a mãe enrola-o e leva-o para fora. Debaixo dele, o chão tem pó, e ela varre-o. Depois desenrola o pano outra vez, e a sala parece nova. O que está no chão da sala de estar?",
+      "options": [
+        "A cortina",
+        "A manta",
+        "A toalha",
+        "O tapete"
+      ],
+      "answerIndex": 3,
+      "hint": "Enrolas-o para limpar o chão debaixo dele.",
+      "icon": "celebration"
+    },
+    {
+      "id": 439,
+      "story": "No sofá está um saco quadrado e macio cheio de penas. Um menino pega nele e põe-no atrás das costas para se sentar confortavelmente. Mais tarde, cai no chão, e o cão dorme sobre ele a tarde toda. O que torna confortável sentar-se no sofá?",
+      "options": [
+        "A almofada",
+        "A manta",
+        "O travesseiro",
+        "A cadeira"
+      ],
+      "answerIndex": 0,
+      "hint": "É macio, quadrado, e está cheio de penas.",
+      "icon": "celebration"
+    },
+    {
+      "id": 440,
+      "story": "Contra a parede está uma estrutura alta de madeira com tábuas compridas e planas. A mãe guarda os seus livros nas tábuas em filas arrumadas. Um dia, o menino tira um livro, e mais três livros caem no chão. O que guarda os livros em filas arrumadas?",
+      "options": [
+        "A mesa",
+        "A estante",
+        "A caixa",
+        "A gaveta"
+      ],
+      "answerIndex": 1,
+      "hint": "Tem tábuas compridas e planas para os livros.",
+      "icon": "celebration"
+    }
+  ]
+}

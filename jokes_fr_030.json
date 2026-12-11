@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "jokes": [
+    {
+      "id": 291,
+      "joke": "Mon lave-vaisselle nettoie les assiettes, mais il laisse une tache sur chaque verre. C'est sa signature."
+    },
+    {
+      "id": 292,
+      "joke": "Mon éponge de cuisine est vieille et plate. Elle a lavé mille assiettes et n'a rien demandé."
+    },
+    {
+      "id": 293,
+      "joke": "Mon balai reste dans le coin toute la journée. Il ne travaille que quand je lui tiens la main."
+    },
+    {
+      "id": 294,
+      "joke": "J'ai passé la serpillière. Le sol est resté propre cinq minutes, puis le chien l'a traversé avec ses pattes pleines de boue."
+    },
+    {
+      "id": 295,
+      "joke": "Mes lacets se défont tout seuls tous les jours. Je crois qu'ils préparent leur évasion."
+    },
+    {
+      "id": 296,
+      "joke": "Mon portefeuille est si vide que les pièces à l'intérieur font écho."
+    },
+    {
+      "id": 297,
+      "joke": "Mon porte-clés a douze clés. Je sais seulement ce que deux d'entre elles ouvrent."
+    },
+    {
+      "id": 298,
+      "joke": "Le chargeur de mon téléphone est si court que je dois m'asseoir par terre pour charger mon téléphone. Le sol est maintenant mon bureau."
+    },
+    {
+      "id": 299,
+      "joke": "Mon Wi-Fi est lent dans la cuisine. Le signal s'arrête à la porte, comme s'il avait peur de la cuisine."
+    },
+    {
+      "id": 300,
+      "joke": "Une touche de mon clavier a cessé de fonctionner. C'est la barre d'espace, alors maintenant tous mes mots se collent."
+    }
+  ]
+}

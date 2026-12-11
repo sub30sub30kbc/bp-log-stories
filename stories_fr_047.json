@@ -1,0 +1,135 @@
+{
+  "language": "fr",
+  "stories": [
+    {
+      "id": 461,
+      "story": "Les jours de pluie, les parapluies mouillés gouttent sur le sol du couloir. Papa met un grand pot rond près de la porte. Maintenant tout le monde met son parapluie mouillé dans le pot, et le sol reste sec. Qu'est-ce qui garde le sol du couloir sec ?",
+      "options": [
+        "Le porte-parapluies",
+        "Le porte-manteau",
+        "Le paillasson",
+        "Le meuble à chaussures"
+      ],
+      "answerIndex": 0,
+      "hint": "Les parapluies mouillés sont dedans près de la porte.",
+      "icon": "celebration"
+    },
+    {
+      "id": 462,
+      "story": "Près de la porte se tient un grand bâton avec des petits crochets. Quand des invités arrivent, ils accrochent leurs manteaux aux crochets. En hiver, le bâton est plein de manteaux épais et de chapeaux. Qu'est-ce qui tient les manteaux des invités ?",
+      "options": [
+        "La chaise",
+        "Le porte-manteau",
+        "L'étagère",
+        "La porte"
+      ],
+      "answerIndex": 1,
+      "hint": "Il a des petits crochets pour les manteaux et les chapeaux.",
+      "icon": "celebration"
+    },
+    {
+      "id": 463,
+      "story": "Près de la porte se tient un cadre bas en bois avec des étagères plates. Chaque soir, la famille pose ses chaussures sur les étagères en paires bien rangées. Le matin, chacun trouve ses chaussures tout de suite. Qu'est-ce qui tient les chaussures en paires bien rangées ?",
+      "options": [
+        "La boîte",
+        "Le panier",
+        "Le meuble à chaussures",
+        "L'armoire"
+      ],
+      "answerIndex": 2,
+      "hint": "Il a des étagères plates pour les chaussures près de la porte.",
+      "icon": "celebration"
+    },
+    {
+      "id": 464,
+      "story": "Devant la porte se trouve un paillasson rugueux et brun. Quand les gens rentrent du jardin, ils frottent leurs chaussures sur le paillasson. La boue reste sur le paillasson, et le sol propre reste propre. Qu'est-ce qui retient la boue des chaussures ?",
+      "options": [
+        "Le tapis",
+        "La moquette",
+        "La serviette",
+        "Le paillasson"
+      ],
+      "answerIndex": 3,
+      "hint": "Tu frottes tes chaussures dessus avant d'entrer.",
+      "icon": "celebration"
+    },
+    {
+      "id": 465,
+      "story": "Un livreur roule lentement dans notre rue. Il regarde chaque porte, mais il ne trouve pas la bonne maison. Puis il voit deux grands chiffres noirs sur notre porte : 24. Il sourit et nous apporte la boîte. Qu'est-ce qui lui a dit que c'était la bonne maison ?",
+      "options": [
+        "Le numéro de la maison",
+        "La boîte aux lettres",
+        "La sonnette",
+        "Le portail"
+      ],
+      "answerIndex": 0,
+      "hint": "Ce sont deux grands chiffres noirs sur la porte.",
+      "icon": "celebration"
+    },
+    {
+      "id": 466,
+      "story": "Le matin, le soleil brille droit par la fenêtre, et c'est trop lumineux pour lire. Maman tire un cordon, et de longues bandes plates couvrent la fenêtre. La pièce est fraîche et douce maintenant. Qu'est-ce qui a couvert la fenêtre ?",
+      "options": [
+        "Le rideau",
+        "Les stores",
+        "La vitre",
+        "La porte"
+      ],
+      "answerIndex": 1,
+      "hint": "Tu tires un cordon, et de longues bandes plates se ferment.",
+      "icon": "celebration"
+    },
+    {
+      "id": 467,
+      "story": "Par une chaude journée, l'air de la pièce est immobile et chaud. Papa tire un cordon au plafond, et trois longues pales commencent à tourner. Une brise fraîche souffle sur tout le monde, et la pièce semble fraîche. Qu'est-ce qui a fait la brise fraîche ?",
+      "options": [
+        "La fenêtre",
+        "La lampe",
+        "Le ventilateur de plafond",
+        "La porte"
+      ],
+      "answerIndex": 2,
+      "hint": "Ses trois longues pales tournent au plafond.",
+      "icon": "celebration"
+    },
+    {
+      "id": 468,
+      "story": "En hiver, la pièce est froide le matin. Sous la fenêtre se tient une boîte blanche en métal avec de l'eau chaude dedans. Elle donne de la chaleur toute la journée, et la pièce est chaude. Qu'est-ce qui chauffe la pièce en hiver ?",
+      "options": [
+        "Le feu",
+        "La couverture",
+        "La lampe",
+        "Le radiateur"
+      ],
+      "answerIndex": 3,
+      "hint": "C'est une boîte blanche en métal sous la fenêtre.",
+      "icon": "celebration"
+    },
+    {
+      "id": 469,
+      "story": "Au mur est accrochée une petite boîte ronde avec des chiffres. Papa tourne un petit bouton jusqu'à 20, et la maison se réchauffe. Quand la maison est assez chaude, le chauffage s'arrête tout seul. Qu'est-ce qui dit au chauffage quand s'arrêter ?",
+      "options": [
+        "Le thermostat",
+        "L'horloge",
+        "L'interrupteur",
+        "Le robinet"
+      ],
+      "answerIndex": 0,
+      "hint": "Tu tournes son petit bouton pour choisir la chaleur.",
+      "icon": "celebration"
+    },
+    {
+      "id": 470,
+      "story": "Au plafond de la cuisine, il y a un petit disque blanc. Un jour, il commence à biper fort, encore et encore. Papa agite une serviette dessous, et le bip s'arrête. C'était la fumée du pain grillé. Qu'est-ce qui a bipé à cause de la fumée ?",
+      "options": [
+        "L'horloge",
+        "Le détecteur de fumée",
+        "La bouilloire",
+        "Le téléphone"
+      ],
+      "answerIndex": 1,
+      "hint": "Il est au plafond et bipe à cause de la fumée.",
+      "icon": "celebration"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "language": "en",
+  "stories": [
+    {
+      "id": 451,
+      "story": "Father puts a flat round pan on the stove and adds a little oil. He breaks two eggs into the pan, and they sizzle and turn white. The smell fills the kitchen, and soon breakfast is ready. What cooked the eggs?",
+      "options": [
+        "The frying pan",
+        "The pot",
+        "The plate",
+        "The oven"
+      ],
+      "answerIndex": 0,
+      "hint": "It is flat and round, and the eggs sizzle in it.",
+      "icon": "kitchen"
+    },
+    {
+      "id": 452,
+      "story": "Mother stirs the soup in a big pot. She uses a long spoon made of wood, and it does not get hot in her hand. She tastes the soup, adds a little salt, and stirs again. What stirs the soup?",
+      "options": [
+        "The fork",
+        "The wooden spoon",
+        "The knife",
+        "The ladle"
+      ],
+      "answerIndex": 1,
+      "hint": "It is made of wood and does not get hot.",
+      "icon": "celebration"
+    },
+    {
+      "id": 453,
+      "story": "A girl drinks tea from a small cup with a little handle. One day, she sees a tiny crack on the rim of the cup. Her mother says the cup is still good, but she must be careful with it. What has a tiny crack on its rim?",
+      "options": [
+        "The plate",
+        "The glass",
+        "The teacup",
+        "The bowl"
+      ],
+      "answerIndex": 2,
+      "hint": "It is small, with a little handle for tea.",
+      "icon": "directions_car"
+    },
+    {
+      "id": 454,
+      "story": "A boy carries a round flat dish to the table. It slips from his hand and falls on the floor. It breaks into five pieces, and Mother sweeps them up. The boy is sad, but Mother says accidents happen. What broke into five pieces?",
+      "options": [
+        "The cup",
+        "The bowl",
+        "The glass",
+        "The plate"
+      ],
+      "answerIndex": 3,
+      "hint": "It is round and flat, and you eat from it.",
+      "icon": "directions_car"
+    },
+    {
+      "id": 455,
+      "story": "Mother covers the table with a big white cloth before lunch. A boy spills his red juice, and a red mark stays on the cloth. Mother takes the cloth off and washes it, and the mark is gone. What had a red mark from the juice?",
+      "options": [
+        "The tablecloth",
+        "The napkin",
+        "The towel",
+        "The curtain"
+      ],
+      "answerIndex": 0,
+      "hint": "It covers the whole table before lunch.",
+      "icon": "celebration"
+    },
+    {
+      "id": 456,
+      "story": "At lunch, Father shakes a small pot over his soup. Tiny black bits fall into the soup, and the soup tastes warm and spicy. Father breathes in and sneezes loudly, and everyone laughs. What made Father sneeze?",
+      "options": [
+        "The salt",
+        "The pepper",
+        "The sugar",
+        "The soup"
+      ],
+      "answerIndex": 1,
+      "hint": "Tiny black bits make you sneeze.",
+      "icon": "celebration"
+    },
+    {
+      "id": 457,
+      "story": "In the kitchen cupboard, there is a small bowl of white grains. Ants found the bowl, and now they march in a long line to carry the sweet grains away. Mother moves the bowl to a high shelf. What are the ants carrying away?",
+      "options": [
+        "The salt",
+        "The rice",
+        "The sugar",
+        "The flour"
+      ],
+      "answerIndex": 2,
+      "hint": "It is sweet and white, and ants love it.",
+      "icon": "kitchen"
+    },
+    {
+      "id": 458,
+      "story": "In the cupboard stands a glass jar of golden sweetness. The lid is stuck tight, and Father cannot open it. He runs the jar under hot water, and at last the lid turns. The toast tastes sweet and golden. What was stuck in the jar?",
+      "options": [
+        "The jam",
+        "The butter",
+        "The syrup",
+        "The honey"
+      ],
+      "answerIndex": 3,
+      "hint": "It is golden and sweet, and bees make it.",
+      "icon": "celebration"
+    },
+    {
+      "id": 459,
+      "story": "Mother opens a thick book to bake a cake. The pages are sticky, and two pages are stuck together. She pulls them apart gently and finds the cake recipe with her grandmother's notes in the margin. What has the cake recipe inside?",
+      "options": [
+        "The recipe book",
+        "The notebook",
+        "The letter",
+        "The menu"
+      ],
+      "answerIndex": 0,
+      "hint": "It is full of recipes, with notes in the margin.",
+      "icon": "menu_book"
+    },
+    {
+      "id": 460,
+      "story": "Before she bakes, Mother ties a cloth around her waist and neck. It covers her dress so the flour does not make it white. After baking, the cloth is white with flour, but her dress is clean. What kept her dress clean?",
+      "options": [
+        "The towel",
+        "The apron",
+        "The shirt",
+        "The gloves"
+      ],
+      "answerIndex": 1,
+      "hint": "You tie it around your waist before you cook.",
+      "icon": "celebration"
+    }
+  ]
+}

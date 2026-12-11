@@ -1,0 +1,135 @@
+{
+  "language": "fr",
+  "stories": [
+    {
+      "id": 81,
+      "story": "Les enfants font des boules de neige dans le jardin. Un garçon tient bien sa boule de neige, mais ses mains chaudes la font fondre. Des gouttes d'eau coulent entre ses doigts. Qu'est-il arrivé à la boule de neige dans ses mains chaudes ?",
+      "options": [
+        "Elle a grandi",
+        "Elle a encore plus gelé",
+        "Elle a fondu",
+        "Elle s'est envolée"
+      ],
+      "answerIndex": 2,
+      "hint": "Que fait la chaleur à la neige ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 82,
+      "story": "Le jardinier plante de la lavande près du mur. Toute la journée, les abeilles visitent les fleurs violettes et bourdonnent joyeusement d'une fleur à l'autre. Quelles fleurs les abeilles visitent-elles ?",
+      "options": [
+        "La lavande",
+        "Les tournesols",
+        "Les tulipes",
+        "Les marguerites"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'est-ce qui est violet près du mur ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 83,
+      "story": "Une coccinelle rouge se pose sur la main d'une fille. La fille souffle dessus très doucement. La coccinelle ouvre ses ailes et s'envole dans le jardin. Qu'est-ce qui a fait s'envoler la coccinelle ?",
+      "options": [
+        "La pluie",
+        "La cloche forte",
+        "Le chien",
+        "Le souffle doux"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce que la fille a fait avec sa bouche ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 84,
+      "story": "Une fourmi trouve une grosse miette sur le chemin du jardin. La miette est plus grosse que la fourmi, mais la fourmi la soulève et la porte jusqu'à la fourmilière. Que porte la fourmi à la maison ?",
+      "options": [
+        "Une feuille",
+        "Une miette",
+        "Une pierre",
+        "Une fleur"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce que la fourmi a trouvé sur le chemin ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 85,
+      "story": "Maman étend les chemises mouillées sur la corde à linge. Le soleil brille fort et le vent souffle doucement. À midi, toutes les chemises sont sèches. Qu'est-ce qui sèche les chemises ?",
+      "options": [
+        "La pluie",
+        "La neige",
+        "Le soleil et le vent",
+        "Le frigo"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce qui brille et souffle ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 86,
+      "story": "Papa peint la clôture du jardin en blanc. Le chien court dans la peinture fraîche et laisse des traces blanches tout le long du chemin. De quelle couleur sont les pattes du chien maintenant ?",
+      "options": [
+        "Blanches",
+        "Marron",
+        "Noires",
+        "Vertes"
+      ],
+      "answerIndex": 0,
+      "hint": "De quelle couleur est la peinture ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 87,
+      "story": "Une fille cueille des pommes rouges et remplit son panier. Sa mère fait une tarte avec les pommes, et la cuisine sent bon et chaud. Que fait sa mère ?",
+      "options": [
+        "Du pain",
+        "De la soupe",
+        "Du riz",
+        "Une tarte aux pommes"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce que la fille a cueilli ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 88,
+      "story": "Un garçon va à la pêche avec son grand-père. Il attrape un tout petit poisson. Son grand-père dit qu'il est trop petit, alors le garçon le remet doucement dans la rivière. Que fait le garçon avec le petit poisson ?",
+      "options": [
+        "Il le mange",
+        "Il le remet à l'eau",
+        "Il le garde",
+        "Il le donne au chat"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'a dit son grand-père ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 89,
+      "story": "Le facteur apporte un gros colis à notre maison. Le garçon ouvre la boîte et y trouve un cerf-volant tout neuf, rouge et jaune. Il court au parc pour le faire voler. Qu'y a-t-il dans le colis ?",
+      "options": [
+        "Une chaussure",
+        "Un livre",
+        "Un cerf-volant neuf",
+        "Un gâteau"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce que le garçon a trouvé dans la boîte ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 90,
+      "story": "La maîtresse écrit au tableau, et sa craie se casse en deux. Elle prend le petit morceau et continue d'écrire. Son écriture reste claire et facile à lire. Avec quoi la maîtresse écrit-elle ?",
+      "options": [
+        "Le petit morceau de craie",
+        "Un stylo",
+        "Un crayon de couleur",
+        "Son doigt"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'est-ce qui s'est cassé en deux ?",
+      "icon": "celebration"
+    }
+  ]
+}

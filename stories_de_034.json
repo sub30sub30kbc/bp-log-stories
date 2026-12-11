@@ -1,0 +1,135 @@
+{
+  "language": "de",
+  "stories": [
+    {
+      "id": 331,
+      "story": "Nachdem der Schnee gefallen ist, legt sich ein Mädchen auf den Rücken in den weichen weißen Schnee. Sie bewegt ihre Arme wie Flügel auf und ab. Als sie aufsteht, liegt ein Schneeengel im Schnee. Was macht das Mädchen im Schnee?",
+      "options": [
+        "Einen Schneeengel",
+        "Einen Schneemann",
+        "Einen Schneeball",
+        "Ein Schneehaus"
+      ],
+      "answerIndex": 0,
+      "hint": "Welche Form bleibt zurück?",
+      "icon": "celebration"
+    },
+    {
+      "id": 332,
+      "story": "Ein Junge zieht seinen Schlitten auf den verschneiten Hügel hinauf. Er setzt sich darauf und stößt sich ab. Der Schlitten gleitet den Hügel hinunter, schnell und glatt, und der Junge lacht den ganzen Weg. Was gleitet den verschneiten Hügel hinunter?",
+      "options": [
+        "Das Fahrrad",
+        "Der Schlitten",
+        "Der Wagen",
+        "Das Boot"
+      ],
+      "answerIndex": 1,
+      "hint": "Worauf sitzt der Junge?",
+      "icon": "celebration"
+    },
+    {
+      "id": 333,
+      "story": "Ein Junge steckt seine Münzen in die Manteltasche. Auf dem Weg zur Schule fallen die Münzen eine nach der anderen auf die Straße. Zu Hause findet Mama ein kleines Loch in der Tasche. Was ließ die Münzen herausfallen?",
+      "options": [
+        "Der Wind",
+        "Der Regen",
+        "Das Loch in der Tasche",
+        "Der Hund"
+      ],
+      "answerIndex": 2,
+      "hint": "Was fand Mama in der Tasche?",
+      "icon": "celebration"
+    },
+    {
+      "id": 334,
+      "story": "Ein Junge pflückt reife Orangen vom Baum und presst sie in einer Saftpresse aus. Süßer Saft läuft in ein Glas. Er trinkt ihn zum Frühstück und lächelt. Was macht der Junge aus den Orangen?",
+      "options": [
+        "Milch",
+        "Tee",
+        "Suppe",
+        "Frisch gepressten Orangensaft"
+      ],
+      "answerIndex": 3,
+      "hint": "Was ist Süßes im Glas?",
+      "icon": "celebration"
+    },
+    {
+      "id": 335,
+      "story": "Der Bauer bindet ein Seil an einen Eimer und lässt ihn in den tiefen Brunnen hinab. Der Eimer füllt sich mit kaltem, klarem Wasser. Er zieht das Seil hoch, und der Eimer kommt voll herauf. Woher holt der Bauer das Wasser?",
+      "options": [
+        "Aus dem Brunnen",
+        "Aus dem Fluss",
+        "Aus dem Wasserhahn",
+        "Aus dem Teich"
+      ],
+      "answerIndex": 0,
+      "hint": "Was ist tief in der Erde?",
+      "icon": "celebration"
+    },
+    {
+      "id": 336,
+      "story": "In der Werkstatt des Schmieds brennt das Feuer hell und heiß. Der Schmied nimmt das glühende Eisen aus dem Feuer und hämmert es auf seinem Amboss. Helle Funken fliegen in alle Richtungen. Wer hämmert das heiße Eisen?",
+      "options": [
+        "Der Bauer",
+        "Der Schmied",
+        "Der Bäcker",
+        "Der Schneider"
+      ],
+      "answerIndex": 1,
+      "hint": "Wessen Werkstatt ist das?",
+      "icon": "celebration"
+    },
+    {
+      "id": 337,
+      "story": "Ein rotes Feuerwehrauto rast mit heulender Sirene die Straße entlang. Die Kinder bleiben stehen und winken, als es vorbeirast. Die Feuerwehrleute winken vom Auto zurück. Was rast mit heulender Sirene vorbei?",
+      "options": [
+        "Der Bus",
+        "Das Auto",
+        "Das Feuerwehrauto",
+        "Der Zug"
+      ],
+      "answerIndex": 2,
+      "hint": "Was ist rot und hat eine Sirene?",
+      "icon": "celebration"
+    },
+    {
+      "id": 338,
+      "story": "Ein kleiner Junge steht am Rand der belebten Straße. Er weiß nicht, wie er hinüberkommen soll. Der Polizist nimmt seine Hand und geht mit ihm auf die andere Seite. Wer hilft dem Jungen über die Straße?",
+      "options": [
+        "Der Postbote",
+        "Der Bauer",
+        "Der Lehrer",
+        "Der Polizist"
+      ],
+      "answerIndex": 3,
+      "hint": "Wer nimmt seine Hand?",
+      "icon": "celebration"
+    },
+    {
+      "id": 339,
+      "story": "Ein Junge schaut zum blauen Himmel hinauf und sieht ein Flugzeug hoch oben fliegen. Hinter dem Flugzeug zieht sich eine lange weiße Linie über den Himmel. Der Junge schaut ihr zu, bis sie verblasst. Was hinterlässt das Flugzeug am Himmel?",
+      "options": [
+        "Eine weiße Spur",
+        "Eine schwarze Wolke",
+        "Einen Regenbogen",
+        "Ein rotes Band"
+      ],
+      "answerIndex": 0,
+      "hint": "Was zieht sich über den Himmel?",
+      "icon": "celebration"
+    },
+    {
+      "id": 340,
+      "story": "Früh am Morgen steigt ein großer Heißluftballon über die grünen Felder. Seine leuchtenden Farben glänzen in der Sonne. Die Menschen im Korb winken den Bauern unten zu. Was schwebt über den Feldern?",
+      "options": [
+        "Ein Drachen",
+        "Der Heißluftballon",
+        "Ein Flugzeug",
+        "Eine Wolke"
+      ],
+      "answerIndex": 1,
+      "hint": "Was hat einen Korb darunter?",
+      "icon": "sports_soccer"
+    }
+  ]
+}

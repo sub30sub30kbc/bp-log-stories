@@ -1,0 +1,135 @@
+{
+  "language": "es",
+  "stories": [
+    {
+      "id": 131,
+      "story": "Un niño lleva guantes calientes en un día de nieve. Hace una bola de nieve grande y sus manos se mantienen calientes dentro de los guantes. Tira la bola de nieve y se ríe. ¿Qué mantiene calientes sus manos?",
+      "options": [
+        "Su gorro",
+        "Su bufanda",
+        "Sus botas",
+        "Sus guantes"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué cubre sus manos?",
+      "icon": "celebration"
+    },
+    {
+      "id": 132,
+      "story": "Una niña lleva un sombrero ancho para el sol en el jardín. El sombrero protege su cara del sol brillante. Juega toda la tarde sin entrecerrar los ojos. ¿Qué protege su cara?",
+      "options": [
+        "Su paraguas",
+        "Su sombrero para el sol",
+        "Su bufanda",
+        "Sus gafas"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué es ancho en su cabeza?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 133,
+      "story": "En primavera, las flores caen de los árboles del parque. Los pétalos rosas cubren el camino como una alfombra suave. Los niños caminan suave sobre los pétalos. ¿Qué cubre el camino en primavera?",
+      "options": [
+        "La nieve",
+        "Las hojas",
+        "Los pétalos rosas",
+        "Las piedras"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué cae de los árboles en flor?",
+      "icon": "celebration"
+    },
+    {
+      "id": 134,
+      "story": "Mamá plancha la camisa de papá en la tabla de planchar. Sube vapor y las arrugas desaparecen una a una. La camisa queda lisa y fresca. ¿Qué desaparece de la camisa?",
+      "options": [
+        "Las arrugas",
+        "Los botones",
+        "Los bolsillos",
+        "El color"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué alisa la plancha?",
+      "icon": "celebration"
+    },
+    {
+      "id": 135,
+      "story": "Papá corta el césped del jardín. La hierba queda corta y ordenada, y el jardín huele fresco y verde. Los niños juegan felices sobre la hierba blanda. ¿Qué corta papá?",
+      "options": [
+        "Las flores",
+        "Los árboles",
+        "La valla",
+        "La hierba"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué crece en el césped?",
+      "icon": "celebration"
+    },
+    {
+      "id": 136,
+      "story": "El perro blanco se revuelca feliz en la hierba verde. Se levanta y se sacude, y su pelo tiene manchas verdes por todas partes. Su dueño se ríe del perro gracioso. ¿De qué color son las manchas del perro?",
+      "options": [
+        "Marrones",
+        "Verdes",
+        "Azules",
+        "Rojas"
+      ],
+      "answerIndex": 1,
+      "hint": "¿De qué color es la hierba?",
+      "icon": "celebration"
+    },
+    {
+      "id": 137,
+      "story": "La gata bebe leche de su platito. Sus bigotes se mojan con leche, así que los lame uno a uno hasta dejarlos limpios. Luego se acurruca y duerme. ¿Qué se moja con leche?",
+      "options": [
+        "Su cola",
+        "Sus orejas",
+        "Sus bigotes",
+        "Sus patas"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué toca la leche primero?",
+      "icon": "celebration"
+    },
+    {
+      "id": 138,
+      "story": "Un pajarito hace un nido con ramitas secas en el árbol. Pone tres huevitos azules en el nido y se sienta sobre ellos para mantenerlos calientes. ¿Cuántos huevos hay en el nido?",
+      "options": [
+        "Tres",
+        "Dos",
+        "Cinco",
+        "Diez"
+      ],
+      "answerIndex": 0,
+      "hint": "Cuenta los huevos azules.",
+      "icon": "celebration"
+    },
+    {
+      "id": 139,
+      "story": "En un día caluroso, el cerdo se revuelca en el barro fresco. El barro mantiene fresco y contento al cerdo. El cerdo gruñe suave y cierra los ojos. ¿Por qué se revuelca el cerdo en el barro?",
+      "options": [
+        "Para limpiarse",
+        "Para esconderse",
+        "Para dormir",
+        "Para mantenerse fresco"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué hace el barro en un día caluroso?",
+      "icon": "celebration"
+    },
+    {
+      "id": 140,
+      "story": "Una cabra sube a una roca pequeña en el campo. Desde la roca, llega a una rama baja y se come las hojas verdes. Mastica feliz al sol. ¿Qué come la cabra de la rama?",
+      "options": [
+        "Flores",
+        "Hojas",
+        "Fruta",
+        "Hierba"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué crece en la rama?",
+      "icon": "celebration"
+    }
+  ]
+}

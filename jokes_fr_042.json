@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "jokes": [
+    {
+      "id": 411,
+      "joke": "J'ai acheté une carte pour me repérer dans la nouvelle ville. Je l'ai pliée dans le mauvais sens, et maintenant toute la ville est à l'envers."
+    },
+    {
+      "id": 412,
+      "joke": "Mon fils a mis la télécommande dans le réfrigérateur. Il a dit que la télécommande avait chaud et qu'elle devait se refroidir."
+    },
+    {
+      "id": 413,
+      "joke": "J'ai entendu une chanson à la radio et je l'ai fredonnée toute la journée. J'ai oublié les paroles, alors je l'ai fredonnée plus fort."
+    },
+    {
+      "id": 414,
+      "joke": "Mon fils a essayé d'attraper son ombre. Il a couru en rond tout l'après-midi, et son ombre a couru avec lui."
+    },
+    {
+      "id": 415,
+      "joke": "Mon fils compte les moutons pour s'endormir. La nuit dernière, les moutons l'ont compté à leur tour, et maintenant ils sont tous les deux réveillés."
+    },
+    {
+      "id": 416,
+      "joke": "J'ai acheté un billet pour voir un film. Je me suis endormi dans les cinq premières minutes et j'ai rêvé tout le film moi-même."
+    },
+    {
+      "id": 417,
+      "joke": "J'ai poussé une porte pendant cinq minutes avant de voir l'affiche. L'affiche disait « Tirer ». La porte a été très patiente avec moi."
+    },
+    {
+      "id": 418,
+      "joke": "Ma fille a dessiné un tableau sur le mur du salon. Elle a dit que ce n'est pas un désordre, c'est du papier peint avec une histoire."
+    },
+    {
+      "id": 419,
+      "joke": "J'ai acheté une ceinture trop longue. Maintenant, je l'enroule deux fois, et mon pantalon croit qu'il a deux ceintures."
+    },
+    {
+      "id": 420,
+      "joke": "Mon fils cache ses légumes sous son assiette. Il dit que l'assiette les a mangés, et l'assiette ne discute jamais."
+    }
+  ]
+}

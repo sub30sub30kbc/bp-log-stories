@@ -1,0 +1,45 @@
+{
+  "language": "de",
+  "jokes": [
+    {
+      "id": 201,
+      "joke": "Der Seemann winkte von seinem Boot. Er winkt seit zwanzig Jahren, und das Meer winkt immer noch zurück."
+    },
+    {
+      "id": 202,
+      "joke": "Der Leuchtturmwärter schaltet das Licht jede Nacht ein. Die Schiffe sagen mit ihren Hörnern Danke."
+    },
+    {
+      "id": 203,
+      "joke": "Wir bestiegen einen Berg. Oben konnten wir drei Dörfer und ein sehr kleines Auto sehen. Der Berg ließ alles winzig aussehen."
+    },
+    {
+      "id": 204,
+      "joke": "Wir stellten ein Zelt im Garten auf. Es fiel zweimal um, aber beim dritten Mal blieb es stehen. Das Zelt schläft auch gern draußen."
+    },
+    {
+      "id": 205,
+      "joke": "Wir saßen um das Lagerfeuer und erzählten Geschichten. Das Feuer hörte jede Geschichte und klatschte mit seinen Funken."
+    },
+    {
+      "id": 206,
+      "joke": "Wir breiteten unsere Picknickdecke unter einem großen Baum aus. Der Baum ließ ein Blatt auf unsere Sandwiches fallen, wie ein kleines Geschenk."
+    },
+    {
+      "id": 207,
+      "joke": "Mein Vater zündete den Grill an, und der Rauch ging direkt in den Garten nebenan. Unsere Freunde kamen mit Tellern, und jetzt gehört der Grill auch ihnen."
+    },
+    {
+      "id": 208,
+      "joke": "Ich drehte den Gartenschlauch auf, und er spritzte mich an statt die Blumen. Ich glaube, die Blumen haben gelacht."
+    },
+    {
+      "id": 209,
+      "joke": "Der Gärtner schneidet die Hecke in die Form einer großen Kugel. Die Nachbarn denken, wir hätten einen grünen Ballon im Garten."
+    },
+    {
+      "id": 210,
+      "joke": "Der Imker trägt einen großen Hut mit einem Netz. Die Bienen versuchen, sein Gesicht zu finden, aber das Netz gewinnt immer."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "jokes": [
+    {
+      "id": 321,
+      "joke": "La bicicleta de mi hija tiene ruedines. Ella pedalea tan rápido que los ruedines piden un descanso."
+    },
+    {
+      "id": 322,
+      "joke": "Me puse guantes para abrir el congelador. El congelador estaba más frío que el invierno de fuera."
+    },
+    {
+      "id": 323,
+      "joke": "Intenté atrapar una mariposa con una red. La mariposa voló en círculo y se posó en mi cabeza. La red me atrapó a mí."
+    },
+    {
+      "id": 324,
+      "joke": "Mi gato duerme en la cesta de la ropa. Puse ropa limpia encima de él. Ahora la ropa huele a gato, y el gato huele a ropa limpia."
+    },
+    {
+      "id": 325,
+      "joke": "Mi hijo perdió un diente. Lo puso bajo la almohada. Por la mañana, el diente había desaparecido y había una moneda. El hada de los dientes trabaja de noche."
+    },
+    {
+      "id": 326,
+      "joke": "Hice palomitas en casa. Un grano saltó tan alto que tocó el techo. Lo llamamos el valiente."
+    },
+    {
+      "id": 327,
+      "joke": "El banco de la parada del autobús siempre está mojado por la mañana. Ahora llevo una toallita. El banco y yo somos buenos amigos."
+    },
+    {
+      "id": 328,
+      "joke": "La muñeca de mi hija perdió un brazo. Ella lo vendó con una tirita y dijo que la muñeca ahora es una valiente soldado."
+    },
+    {
+      "id": 329,
+      "joke": "Intenté aprender a tocar la trompeta. Los vecinos también la aprendieron, porque podían oír cada nota."
+    },
+    {
+      "id": 330,
+      "joke": "El panadero de la tienda de la esquina le da a mi hijo un panecillo cada mañana. Mi hijo cree que el panadero es su mejor amigo. El panadero cree que mi hijo es su mejor cliente."
+    }
+  ]
+}

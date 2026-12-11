@@ -1,0 +1,135 @@
+{
+  "language": "de",
+  "stories": [
+    {
+      "id": 321,
+      "story": "Ein kleiner Oktopus schwimmt zwischen den Felsen am Meeresgrund. Ein großer Fisch schwimmt vorbei, und der Oktopus ändert seine Farbe, um genau wie die grauen Felsen auszusehen. Der Fisch schwimmt weiter, ohne ihn zu sehen. Wie versteckt sich der Oktopus?",
+      "options": [
+        "Er schwimmt schnell weg",
+        "Er versteckt sich in einer Muschel",
+        "Er springt aus dem Wasser",
+        "Er ändert seine Farbe"
+      ],
+      "answerIndex": 3,
+      "hint": "Was tut er, um wie die Felsen auszusehen?",
+      "icon": "celebration"
+    },
+    {
+      "id": 322,
+      "story": "Eine große Meeresschildkröte schwimmt langsam durch das warme Meer. Nachts kriecht sie auf den Sandstrand. Sie gräbt ein Loch in den Sand und legt dort ihre Eier ab. Wo legt die Meeresschildkröte ihre Eier ab?",
+      "options": [
+        "Im Meer",
+        "Am Sandstrand",
+        "Auf einem Felsen",
+        "In einem Nest in einem Baum"
+      ],
+      "answerIndex": 1,
+      "hint": "Wohin kriecht sie nachts?",
+      "icon": "celebration"
+    },
+    {
+      "id": 323,
+      "story": "Nachts hüpft eine dicke Kröte langsam durch den Garten. Sie frisst weder die Blumen noch die Blätter. Sie frisst die kleinen Nacktschnecken, die am Salat knabbern. Der Gärtner freut sich, sie zu sehen. Was frisst die Kröte?",
+      "options": [
+        "Die Blumen",
+        "Die Blätter",
+        "Die Nacktschnecken",
+        "Die Samen"
+      ],
+      "answerIndex": 2,
+      "hint": "Wer knabbert am Salat?",
+      "icon": "celebration"
+    },
+    {
+      "id": 324,
+      "story": "Beim Picknick summt eine Wespe immer wieder um das offene Marmeladenglas. Sie setzt sich auf den Rand und probiert die süße Marmelade. Die Kinder verscheuchen sie, aber sie kommt sofort zurück. Was summt um das Marmeladenglas?",
+      "options": [
+        "Die Wespe",
+        "Die Biene",
+        "Der Schmetterling",
+        "Die Fliege"
+      ],
+      "answerIndex": 0,
+      "hint": "Wer liebt süße Marmelade?",
+      "icon": "celebration"
+    },
+    {
+      "id": 325,
+      "story": "Beim Picknick hält der Junge ein Sandwich in der Hand. Das Sandwich rutscht ihm aus den Fingern und fällt aufs Gras. Blitzschnell läuft der Hund herbei und frisst es auf. Wer frisst das gefallene Sandwich?",
+      "options": [
+        "Die Katze",
+        "Der Hund",
+        "Der Vogel",
+        "Das Kaninchen"
+      ],
+      "answerIndex": 1,
+      "hint": "Wer läuft blitzschnell herbei?",
+      "icon": "celebration"
+    },
+    {
+      "id": 326,
+      "story": "Es ist der Geburtstag des Jungen, und Mama zündet die Kerzen auf dem Kuchen an. Der Junge zählt sie: eins, zwei, drei, vier, fünf. Er holt tief Luft und pustet sie alle aus. Wie viele Kerzen sind auf dem Kuchen?",
+      "options": [
+        "Drei",
+        "Vier",
+        "Fünf",
+        "Sechs"
+      ],
+      "answerIndex": 2,
+      "hint": "Zähle die Kerzen mit dem Jungen.",
+      "icon": "celebration"
+    },
+    {
+      "id": 327,
+      "story": "Ein Mädchen findet einen großen Pappkarton im Garten. Sie schneidet eine kleine Tür und ein Fenster hinein und malt ihn mit ihren Buntstiften rosa an. Jetzt spielt sie jeden Tag darin. Was macht das Mädchen aus dem Karton?",
+      "options": [
+        "Ein Spielhaus",
+        "Ein Boot",
+        "Ein Auto",
+        "Einen Hut"
+      ],
+      "answerIndex": 0,
+      "hint": "Worin spielt sie?",
+      "icon": "celebration"
+    },
+    {
+      "id": 328,
+      "story": "Ein Junge stellt seinen kleinen Spielzeugzug auf die Schienen. Er drückt einen Knopf, und der Zug tuckert immer wieder um die Schienen. Er dampft und pfeift, wenn er an den kleinen Häusern vorbeifährt. Was fährt immer wieder um die Schienen?",
+      "options": [
+        "Der Bus",
+        "Der Spielzeugzug",
+        "Das Auto",
+        "Das Flugzeug"
+      ],
+      "answerIndex": 1,
+      "hint": "Was tuckert und pfeift?",
+      "icon": "celebration"
+    },
+    {
+      "id": 329,
+      "story": "Ein Mädchen hält ein Jo-Jo in der Hand und wirft es nach unten. Das Jo-Jo dreht sich bis zum Ende seiner Schnur und klettert dann wieder nach oben. Runter, rauf, runter, rauf, immer wieder. Was geht an einer Schnur auf und ab?",
+      "options": [
+        "Ein Drachen",
+        "Ein Ballon",
+        "Das Jo-Jo",
+        "Eine Schaukel"
+      ],
+      "answerIndex": 2,
+      "hint": "Was dreht sich am Ende seiner Schnur?",
+      "icon": "mail"
+    },
+    {
+      "id": 330,
+      "story": "Ein Mädchen legt einen großen Hula-Hoop-Reifen um ihre Taille und lässt ihn kreisen. Der Reifen dreht sich und dreht sich, ohne herunterzufallen. Sie lacht und lässt ihn immer schneller kreisen. Was kreist um ihre Taille?",
+      "options": [
+        "Ein Seil",
+        "Ein Gürtel",
+        "Ein Schal",
+        "Der Hula-Hoop-Reifen"
+      ],
+      "answerIndex": 3,
+      "hint": "Was dreht sich, ohne herunterzufallen?",
+      "icon": "celebration"
+    }
+  ]
+}

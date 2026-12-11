@@ -1,0 +1,135 @@
+{
+  "language": "en",
+  "stories": [
+    {
+      "id": 301,
+      "story": "After heavy rain, the farmer drives his tractor across the wet field. The big wheels sink into the soft mud. The tractor cannot move forwards or backwards. The farmer must wait for the field to dry. What stops the tractor?",
+      "options": [
+        "The mud",
+        "The snow",
+        "The sand",
+        "The rain"
+      ],
+      "answerIndex": 0,
+      "hint": "What is soft after the rain?",
+      "icon": "umbrella"
+    },
+    {
+      "id": 302,
+      "story": "A little hamster sits in its cage and eats seeds. It stuffs the seeds into both of its cheeks until its cheeks are round and fat. Then it carries the seeds to its little nest. Where does the hamster store the seeds?",
+      "options": [
+        "In its tail",
+        "In its cheeks",
+        "In its paws",
+        "In its ears"
+      ],
+      "answerIndex": 1,
+      "hint": "What grows round and fat?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 303,
+      "story": "A girl plants seeds in the garden bed. Every morning, the birds peck the seeds out of the earth. The girl covers the bed with a fine net. Now the birds cannot reach the seeds. What keeps the birds away from the seeds?",
+      "options": [
+        "A fence",
+        "A roof",
+        "A net",
+        "A blanket"
+      ],
+      "answerIndex": 2,
+      "hint": "What covers the garden bed?",
+      "icon": "grass"
+    },
+    {
+      "id": 304,
+      "story": "A boy folds a big piece of newspaper again and again. He makes a tall pointed hat from the paper. He puts it on his head and marches round the garden like a soldier. What does the boy make from the newspaper?",
+      "options": [
+        "A paper boat",
+        "A paper plane",
+        "A paper fan",
+        "A paper hat"
+      ],
+      "answerIndex": 3,
+      "hint": "What does he put on his head?",
+      "icon": "grass"
+    },
+    {
+      "id": 305,
+      "story": "A goldfish swims in its round bowl on the table. It jumps up high out of the water and lands on the table. The girl picks it up gently and puts it back in the water. The fish swims away happily. Where did the goldfish land?",
+      "options": [
+        "On the table",
+        "On the floor",
+        "In the garden",
+        "In the pond"
+      ],
+      "answerIndex": 0,
+      "hint": "What is under the bowl?",
+      "icon": "celebration"
+    },
+    {
+      "id": 306,
+      "story": "A boy kicks his football hard in the garden. The ball rolls into the flower bed and squashes the flowers flat. Mother looks at the flowers and shakes her head. The boy says sorry. What did the ball do to the flowers?",
+      "options": [
+        "It watered them",
+        "It squashed them flat",
+        "It picked them",
+        "It planted them"
+      ],
+      "answerIndex": 1,
+      "hint": "What did the ball roll into?",
+      "icon": "grass"
+    },
+    {
+      "id": 307,
+      "story": "Mother puts the clothes in the washing machine and switches it on. The clothes spin round and round inside. The cat sits on the floor and watches the machine with big eyes. What does the cat watch?",
+      "options": [
+        "The television",
+        "The clock",
+        "The washing machine",
+        "The fridge"
+      ],
+      "answerIndex": 2,
+      "hint": "What spins the clothes round?",
+      "icon": "pets"
+    },
+    {
+      "id": 308,
+      "story": "A little tune plays in the street. It is the ice cream van coming round the corner. The dog hears the music and runs to the gate. The boy runs after him with his coins. What plays music in the street?",
+      "options": [
+        "The postman",
+        "The school bus",
+        "The farmer",
+        "The ice cream van"
+      ],
+      "answerIndex": 3,
+      "hint": "What sells ice cream in the street?",
+      "icon": "pets"
+    },
+    {
+      "id": 309,
+      "story": "In summer, a field is full of bright red flowers. They sway in the wind among the tall grass. The children pick some and put them in a jar at home. What red flowers grow in the field?",
+      "options": [
+        "Poppies",
+        "Roses",
+        "Tulips",
+        "Daisies"
+      ],
+      "answerIndex": 0,
+      "hint": "What red flowers grow wild in a field?",
+      "icon": "spa"
+    },
+    {
+      "id": 310,
+      "story": "Mother makes hot chocolate on a cold evening. She pours it into a big mug. She drops soft white sweets on top, and they float on the drink. The children drink it slowly and smile. What floats on top of the hot chocolate?",
+      "options": [
+        "Ice cubes",
+        "Marshmallows",
+        "Stones",
+        "Biscuits"
+      ],
+      "answerIndex": 1,
+      "hint": "What soft white sweets float on top?",
+      "icon": "celebration"
+    }
+  ]
+}

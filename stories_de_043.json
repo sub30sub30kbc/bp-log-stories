@@ -1,0 +1,135 @@
+{
+  "language": "de",
+  "stories": [
+    {
+      "id": 421,
+      "story": "An der Wand hängt ein Bild in einem Holzrahmen. Es zeigt ein junges Mädchen mit langen Haaren neben einem großen Baum. Großmutter zeigt auf das Bild und sagt, dass dieses Mädchen sie ist, vor sechzig Jahren. Das Bild hat sich überhaupt nicht verändert. Was zeigt Großmutter als junges Mädchen?",
+      "options": [
+        "Ein Gemälde",
+        "Ein Spiegel",
+        "Ein Foto",
+        "Ein Buch"
+      ],
+      "answerIndex": 2,
+      "hint": "Es wurde vor langer Zeit mit einer Kamera aufgenommen.",
+      "icon": "celebration"
+    },
+    {
+      "id": 422,
+      "story": "Auf dem Regal steht eine runde Glaskugel auf einem kleinen Sockel. In der Kugel steht ein winziges Haus mit einem verschneiten Dach. Wenn der Junge die Kugel schüttelt, fallen weiße Flocken über das kleine Haus wie Schnee. Was lässt es im Haus schneien?",
+      "options": [
+        "Ein Spielzeughaus",
+        "Eine Glaskugel",
+        "Ein Schneemann",
+        "Die Schneekugel"
+      ],
+      "answerIndex": 3,
+      "hint": "Schüttle sie, und weiße Flocken fallen.",
+      "icon": "celebration"
+    },
+    {
+      "id": 423,
+      "story": "Ein Junge geht im Wald mit einer kleinen runden Dose in der Hand. In der Dose bewegt sich eine dünne rote Nadel und bleibt dann stehen. Sie zeigt immer nach Norden, so weiß der Junge, welchen Weg er nach Hause gehen muss. Was zeigt immer nach Norden?",
+      "options": [
+        "Der Kompass",
+        "Die Uhr",
+        "Die Karte",
+        "Die Taschenlampe"
+      ],
+      "answerIndex": 0,
+      "hint": "Seine Nadel findet immer den Norden.",
+      "icon": "celebration"
+    },
+    {
+      "id": 424,
+      "story": "Papa öffnet ein großes gefaltetes Papier auf dem Tisch. Es zeigt Straßen, Flüsse und Dörfer in feinen Linien und Farben. Er legt den Finger auf ein Dorf und sagt, dass wir hier sind, und der See dort ist. Dann faltet er das Papier wieder zusammen. Was zeigt die Straßen und Dörfer?",
+      "options": [
+        "Ein Buch",
+        "Eine Karte",
+        "Ein Brief",
+        "Ein Bild"
+      ],
+      "answerIndex": 1,
+      "hint": "Du faltest sie zusammen und nimmst sie auf Reisen mit.",
+      "icon": "celebration"
+    },
+    {
+      "id": 425,
+      "story": "Nachts gehen die Lichter im Haus aus. Ein Junge nimmt eine kleine Metallröhre aus der Schublade und drückt einen Knopf. Ein heller Strahl leuchtet die dunkle Treppe aus, und er kann sicher gehen. Am Morgen ist der Strahl schwach, und das Licht stirbt. Was hat die dunkle Treppe beleuchtet?",
+      "options": [
+        "Eine Kerze",
+        "Eine Lampe",
+        "Die Taschenlampe",
+        "Die Sonne"
+      ],
+      "answerIndex": 2,
+      "hint": "Sie braucht neue Batterien, wenn das Licht stirbt.",
+      "icon": "celebration"
+    },
+    {
+      "id": 426,
+      "story": "Mama hält eine winzige silberne Nadel mit einem kleinen Loch an einem Ende. Sie fädelt einen langen Faden durch das Loch und macht einen Knoten. Dann näht sie den losen Knopf an Papas Hemd mit schnellen kleinen Stichen wieder an. Was näht den Knopf wieder an?",
+      "options": [
+        "Der Faden",
+        "Die Schere",
+        "Die Stecknadel",
+        "Die Nähnadel"
+      ],
+      "answerIndex": 3,
+      "hint": "Sie hat ein winziges Loch für den Faden.",
+      "icon": "celebration"
+    },
+    {
+      "id": 427,
+      "story": "An dem Hemd des Jungen fehlt vorne ein kleines rundes Ding. Sein Hemd bleibt nicht zu, und der Wind weht es auf. Mama findet das kleine runde Ding auf dem Boden und näht es wieder an. Jetzt bleibt das Hemd zu. Was hält das Hemd zu?",
+      "options": [
+        "Der Knopf",
+        "Der Reißverschluss",
+        "Die Tasche",
+        "Der Kragen"
+      ],
+      "answerIndex": 0,
+      "hint": "Es ist klein, rund und geht durch ein kleines Loch.",
+      "icon": "celebration"
+    },
+    {
+      "id": 428,
+      "story": "Ein Mädchen zieht an einem kalten Morgen ihre warme Jacke an. Sie zieht ein kleines Metallstück von unten nach oben. Die beiden Seiten der Jacke verbinden sich, und ihr ist warm. Aber eines Tages bleibt das Stück auf halbem Weg stecken, und die Jacke bleibt offen. Was verbindet die beiden Seiten der Jacke?",
+      "options": [
+        "Ein Knopf",
+        "Der Reißverschluss",
+        "Ein Band",
+        "Ein Gürtel"
+      ],
+      "answerIndex": 1,
+      "hint": "Du ziehst sein kleines Stück nach oben und unten.",
+      "icon": "celebration"
+    },
+    {
+      "id": 429,
+      "story": "Jeden Morgen und Abend nimmt ein Junge einen kleinen Stock mit weichen Borsten vom Badregal. Er gibt weiße Paste auf die Borsten und putzt seine Zähne auf und ab. Seine Zähne fühlen sich sauber an, und sein Atem riecht frisch. Was reinigt seine Zähne?",
+      "options": [
+        "Die Seife",
+        "Das Handtuch",
+        "Die Zahnbürste",
+        "Der Kamm"
+      ],
+      "answerIndex": 2,
+      "hint": "Du gibst weiße Paste darauf.",
+      "icon": "celebration"
+    },
+    {
+      "id": 430,
+      "story": "In der Badewanne reibt ein Mädchen ein glattes weißes Stück in ihren Händen. Es macht weiche Blasen und riecht nach Blumen. Jede Woche wird das Stück ein wenig kleiner, und eines Tages ist es so klein, dass sie es nicht mehr halten kann. Was macht die Blasen in der Badewanne?",
+      "options": [
+        "Das Handtuch",
+        "Das Wasser",
+        "Der Schwamm",
+        "Die Seife"
+      ],
+      "answerIndex": 3,
+      "hint": "Es wird jedes Mal kleiner, wenn du es benutzt.",
+      "icon": "celebration"
+    }
+  ]
+}

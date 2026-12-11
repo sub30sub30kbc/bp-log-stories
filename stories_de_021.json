@@ -1,0 +1,135 @@
+{
+  "language": "de",
+  "stories": [
+    {
+      "id": 201,
+      "story": "Ein Mädchen lässt ihren roten Luftballon im Park los. Der Ballon schwebt nach oben in den blauen Himmel. Sie schaut ihm nach, bis er ein winziger roter Punkt ist. Wohin schwebt der Ballon?",
+      "options": [
+        "In den Himmel hinauf",
+        "In den Teich",
+        "Unter den Tisch",
+        "Ins Haus"
+      ],
+      "answerIndex": 0,
+      "hint": "Was ist über dem Park?",
+      "icon": "park"
+    },
+    {
+      "id": 202,
+      "story": "Der Wind weht einem Jungen den Hut vom Kopf. Der Hut rollt die Straße hinunter, und der Junge jagt ihm nach. Endlich fängt er ihn am Zaun. Was weht den Hut weg?",
+      "options": [
+        "Der Regen",
+        "Der Hund",
+        "Die Sonne",
+        "Der Wind"
+      ],
+      "answerIndex": 3,
+      "hint": "Was weht an einem stürmischen Tag?",
+      "icon": "celebration"
+    },
+    {
+      "id": 203,
+      "story": "Großmutters Wollknäuel rollt vom Stuhl. Das Kätzchen springt darauf und jagt es durch das Zimmer. Die Wolle wickelt sich hinter dem Kätzchen in einer langen Linie ab. Was jagt das Kätzchen?",
+      "options": [
+        "Eine Maus",
+        "Ein Wollknäuel",
+        "Einen Schmetterling",
+        "Einen Schuh"
+      ],
+      "answerIndex": 1,
+      "hint": "Was ist vom Stuhl gerollt?",
+      "icon": "celebration"
+    },
+    {
+      "id": 204,
+      "story": "Ein Junge beendet ein großes Puzzle. Ein Teil fehlt, also schaut er unter das Sofa. Da ist es, mit ein wenig Staub darauf. Er setzt es ein, und das Bild ist vollständig. Wo war das fehlende Teil?",
+      "options": [
+        "Im Garten",
+        "Im Kühlschrank",
+        "Unter dem Sofa",
+        "Auf dem Dach"
+      ],
+      "answerIndex": 2,
+      "hint": "Worunter hat er geschaut?",
+      "icon": "celebration"
+    },
+    {
+      "id": 205,
+      "story": "Ein Mädchen stellt Dominosteine in einer langen Reihe auf. Sie stößt den ersten an, und sie fallen einer nach dem anderen mit einem Klickgeräusch um. Die ganze Reihe fällt um. Was fällt nach dem ersten um?",
+      "options": [
+        "Die Dominosteine",
+        "Die Bücher",
+        "Die Stühle",
+        "Die Tassen"
+      ],
+      "answerIndex": 0,
+      "hint": "Was hat sie aufgestellt?",
+      "icon": "celebration"
+    },
+    {
+      "id": 206,
+      "story": "Ein Junge rollt eine Murmel über den Boden. Die Murmel rollt unter der Tür hindurch in das nächste Zimmer. Seine Schwester findet sie unter dem Tisch. Wohin ist die Murmel gerollt?",
+      "options": [
+        "Aufs Dach",
+        "In den Teich",
+        "Auf den Baum",
+        "Unter der Tür hindurch"
+      ],
+      "answerIndex": 3,
+      "hint": "Worunter ist sie gerollt?",
+      "icon": "celebration"
+    },
+    {
+      "id": 207,
+      "story": "Ein Junge stößt beim Frühstück ein Glas Milch um. Die Milch breitet sich auf dem Tisch als weiße Pfütze aus. Die Katze schleckt sie fröhlich vom Tisch auf. Was schleckt die Katze auf?",
+      "options": [
+        "Den Saft",
+        "Die Milch",
+        "Das Wasser",
+        "Die Suppe"
+      ],
+      "answerIndex": 1,
+      "hint": "Was ist weiß in der Pfütze?",
+      "icon": "celebration"
+    },
+    {
+      "id": 208,
+      "story": "Mutter hebt die Teekanne und gießt heißen Tee in eine Tasse. Dampf steigt aus der Tasse, und der Tee duftet warm und süß. Sie gibt einen Löffel Zucker dazu. Was gießt Mutter ein?",
+      "options": [
+        "Milch",
+        "Saft",
+        "Heißen Tee",
+        "Wasser"
+      ],
+      "answerIndex": 2,
+      "hint": "Was duftet warm in der Tasse?",
+      "icon": "celebration"
+    },
+    {
+      "id": 209,
+      "story": "Ein Junge liegt im Gras und schaut zu den Wolken. Eine Wolke sieht aus wie ein großer Drache, und eine andere wie ein Schiff. Die Wolken verändern langsam ihre Form. Wie sieht eine Wolke aus?",
+      "options": [
+        "Ein Drache",
+        "Ein Auto",
+        "Ein Haus",
+        "Ein Baum"
+      ],
+      "answerIndex": 0,
+      "hint": "Welches Tier fliegt in Märchen?",
+      "icon": "celebration"
+    },
+    {
+      "id": 210,
+      "story": "Dunkle Wolken bedecken den Himmel. Ein heller Blitz erleuchtet den ganzen Himmel, und ein lauter Donner folgt. Die Kinder zählen, bis der Donner kommt. Was erleuchtet den Himmel?",
+      "options": [
+        "Die Sonne",
+        "Der Mond",
+        "Der Blitz",
+        "Die Sterne"
+      ],
+      "answerIndex": 2,
+      "hint": "Was blitzt vor dem Donner?",
+      "icon": "bed"
+    }
+  ]
+}

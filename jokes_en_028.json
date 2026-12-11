@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "jokes": [
+    {
+      "id": 271,
+      "joke": "The pig in the mud looks very happy. He has the best bath on the whole farm, and it is free."
+    },
+    {
+      "id": 272,
+      "joke": "The little lamb follows its mother everywhere. It is the smallest shadow in the field."
+    },
+    {
+      "id": 273,
+      "joke": "The calf in the field tried to jump over the fence. He jumped, he missed, and he tried again. He is a very hopeful calf."
+    },
+    {
+      "id": 274,
+      "joke": "The little chicks follow the hen in a line. The last chick is always two steps behind, but he never gives up."
+    },
+    {
+      "id": 275,
+      "joke": "My guinea pig squeaks when he hears the fridge open. He knows the sound of food from three rooms away."
+    },
+    {
+      "id": 276,
+      "joke": "The chipmunk fills his cheeks with nuts until he cannot close his mouth. He looks like he is smiling with a full mouth."
+    },
+    {
+      "id": 277,
+      "joke": "The mole digs tunnels under my garden. The grass looks bumpy, but the mole thinks he built a subway."
+    },
+    {
+      "id": 278,
+      "joke": "The fox visits our garden at night. He leaves small footprints in the morning, like a letter he forgot to send."
+    },
+    {
+      "id": 279,
+      "joke": "The deer in the forest eats the leaves from the low trees. He looks up at the high branches and sighs."
+    },
+    {
+      "id": 280,
+      "joke": "The lion at the zoo roars once a day. The whole zoo listens, and then the lion goes back to sleep."
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "language": "pt",
+  "stories": [
+    {
+      "id": 141,
+      "story": "Uma menina oferece uma cenoura na mão dela. O cavalo come a cenoura com cuidado da mão dela e encosta no ombro dela com carinho. A menina ri de alegria. O que o cavalo come da mão da menina?",
+      "options": [
+        "Uma maçã",
+        "Um biscoito",
+        "Uma cenoura",
+        "Uma flor"
+      ],
+      "answerIndex": 2,
+      "hint": "O que a menina segurava?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 142,
+      "story": "Um burro carrega dois jarros de água pela estrada empoeirada. Os jarros tilintam suave enquanto ele anda, mas a água fica segura dentro. Ele chega à aldeia por fim. O que o burro carrega?",
+      "options": [
+        "Jarros de água",
+        "Cestas de pão",
+        "Vasos de flores",
+        "Caixas de brinquedos"
+      ],
+      "answerIndex": 0,
+      "hint": "O que tilinta enquanto ele anda?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 143,
+      "story": "Um menino visita o zoológico com a família. O elefante levanta a tromba comprida e joga água fresca nas costas. O menino ri e bate palmas. Com o que o elefante joga água?",
+      "options": [
+        "Com o rabo dele",
+        "Com as orelhas dele",
+        "Com os pés dele",
+        "Com a tromba dele"
+      ],
+      "answerIndex": 3,
+      "hint": "O que levanta a água?",
+      "icon": "celebration"
+    },
+    {
+      "id": 144,
+      "story": "No zoológico, um macaco descasca uma banana amarela com os dedos espertos dele. Ele come a banana devagar, e os visitantes riem e olham. O que o macaco descasca?",
+      "options": [
+        "Uma laranja",
+        "Uma banana",
+        "Uma maçã",
+        "Uma cenoura"
+      ],
+      "answerIndex": 1,
+      "hint": "Que fruta é amarela?",
+      "icon": "celebration"
+    },
+    {
+      "id": 145,
+      "story": "Um pinguim caminha até o gelo do zoológico. Ele desliza de barriga, rápido e suave. Os visitantes batem palmas, e o pinguim desliza de novo. Como o pinguim se move no gelo?",
+      "options": [
+        "Ele voa",
+        "Ele corre",
+        "Ele desliza de barriga",
+        "Ele nada"
+      ],
+      "answerIndex": 2,
+      "hint": "O que ele faz no gelo?",
+      "icon": "celebration"
+    },
+    {
+      "id": 146,
+      "story": "Uma criança visita uma fazenda e alimenta um cordeirinho com uma mamadeira. O cordeirinho bebe o leite quentinho feliz e abana o rabinho. O que o cordeirinho bebe da mamadeira?",
+      "options": [
+        "Leite",
+        "Água",
+        "Suco",
+        "Chá"
+      ],
+      "answerIndex": 0,
+      "hint": "O que há na mamadeira?",
+      "icon": "celebration"
+    },
+    {
+      "id": 147,
+      "story": "Uma menina colhe ovos numa cesta no galinheiro. Um ovo está quentinho na mão dela. A galinha acabou de botar faz um instante. Por que um ovo está quentinho?",
+      "options": [
+        "O sol esquentou",
+        "A cesta esquentou",
+        "A menina esquentou",
+        "A galinha acabou de botar"
+      ],
+      "answerIndex": 3,
+      "hint": "Quem acabou de botar?",
+      "icon": "celebration"
+    },
+    {
+      "id": 148,
+      "story": "Um menino ajuda o pai a lavar o carro. Ele esfrega com uma esponja, e bolhas de sabão cobrem o carro. Depois de enxaguar, o carro brilha forte no sol. O que faz o carro brilhar?",
+      "options": [
+        "A chuva",
+        "O sabão e a água",
+        "A poeira",
+        "As folhas"
+      ],
+      "answerIndex": 1,
+      "hint": "Com o que o menino esfregou?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 149,
+      "story": "O avô mostra ao menino o relógio de bolso velho dele. O relógio faz tique-taque suave, e os ponteirinhos se movem devagar. O menino ouve o som suave. Que som o relógio faz?",
+      "options": [
+        "Um toque",
+        "Um latido",
+        "Um tique-taque suave",
+        "Um zumbido"
+      ],
+      "answerIndex": 2,
+      "hint": "O que os relógios fazem?",
+      "icon": "celebration"
+    },
+    {
+      "id": 150,
+      "story": "Um menino dobra um pedaço de papel e faz um avião de papel. Ele joga com cuidado, e o avião voa pela sala. Ele pousa suave na estante. O que voa pela sala?",
+      "options": [
+        "O avião de papel",
+        "O livro",
+        "A bola",
+        "O pássaro"
+      ],
+      "answerIndex": 0,
+      "hint": "O que o menino dobrou?",
+      "icon": "celebration"
+    }
+  ]
+}

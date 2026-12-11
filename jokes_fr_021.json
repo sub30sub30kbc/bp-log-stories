@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "jokes": [
+    {
+      "id": 201,
+      "joke": "Le marin a fait signe de la main depuis son bateau. Il fait signe depuis vingt ans, et la mer lui répond toujours."
+    },
+    {
+      "id": 202,
+      "joke": "Le gardien du phare allume la lumière chaque nuit. Les bateaux disent merci avec leurs cornes de brume."
+    },
+    {
+      "id": 203,
+      "joke": "Nous avons grimpé une montagne. En haut, nous pouvions voir trois villages et une très petite voiture. La montagne faisait paraître tout minuscule."
+    },
+    {
+      "id": 204,
+      "joke": "Nous avons monté une tente dans le jardin. Elle est tombée deux fois, mais la troisième fois elle est restée debout. La tente aime aussi dormir dehors."
+    },
+    {
+      "id": 205,
+      "joke": "Nous nous sommes assis autour du feu de camp et nous avons raconté des histoires. Le feu a écouté chaque histoire et a applaudi avec ses étincelles."
+    },
+    {
+      "id": 206,
+      "joke": "Nous avons étendu notre couverture de pique-nique sous un grand arbre. L'arbre a laissé tomber une feuille sur nos sandwichs, comme un petit cadeau."
+    },
+    {
+      "id": 207,
+      "joke": "Mon père a allumé le barbecue, et la fumée est allée directement dans le jardin d'à côté. Nos amis sont venus avec des assiettes, et maintenant le barbecue est aussi à eux."
+    },
+    {
+      "id": 208,
+      "joke": "J'ai ouvert le tuyau d'arrosage, et il m'a arrosé moi au lieu des fleurs. Je crois que les fleurs ont ri."
+    },
+    {
+      "id": 209,
+      "joke": "Le jardinier taille la haie en forme de grosse boule. Les voisins croient que nous avons un ballon vert dans le jardin."
+    },
+    {
+      "id": 210,
+      "joke": "L'apiculteur porte un grand chapeau avec un filet. Les abeilles essaient de trouver son visage, mais le filet gagne toujours."
+    }
+  ]
+}

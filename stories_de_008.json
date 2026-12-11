@@ -1,0 +1,135 @@
+{
+  "language": "de",
+  "stories": [
+    {
+      "id": 71,
+      "story": "Der Bäcker mischt Mehl und Wasser zu einem weichen Teig. Er lässt den Teig an einem warmen Ort. Der Teig wird immer größer, bis er die Schüssel füllt. Was passiert mit dem Teig am warmen Ort?",
+      "options": [
+        "Er friert ein",
+        "Er schmilzt",
+        "Er schläft ein",
+        "Er wird größer"
+      ],
+      "answerIndex": 3,
+      "hint": "Was macht warmer Teig?",
+      "icon": "celebration"
+    },
+    {
+      "id": 72,
+      "story": "Eine kleine Maus lebt im Küchenschrank. Jede Nacht knabbert sie an dem gelben Käse und hinterlässt kleine Löcher darin. Morgens sieht die Mutter die Löcher und lächelt. Was frisst die Maus?",
+      "options": [
+        "Brot",
+        "Käse",
+        "Äpfel",
+        "Reis"
+      ],
+      "answerIndex": 1,
+      "hint": "Was hat kleine Löcher?",
+      "icon": "celebration"
+    },
+    {
+      "id": 73,
+      "story": "Ein Junge beißt in einen roten Apfel. Sein lockerer Zahn wackelt und kommt im Apfel heraus. Seine Mutter legt den kleinen Zahn in eine kleine Schachtel, damit er sicher ist. Wo ist der Zahn herausgekommen?",
+      "options": [
+        "In der Suppe",
+        "Im Bett",
+        "Im Apfel",
+        "In seiner Tasche"
+      ],
+      "answerIndex": 2,
+      "hint": "Worein hat er gebissen?",
+      "icon": "celebration"
+    },
+    {
+      "id": 74,
+      "story": "Es regnet die ganze Nacht. Ein Eimer unter dem Dach füllt sich mit Regenwasser. Am nächsten Tag benutzt der Gärtner dieses Wasser für die durstigen Pflanzen. Was hat den Eimer gefüllt?",
+      "options": [
+        "Der Regen",
+        "Der Schlauch",
+        "Der Fluss",
+        "Der Wasserhahn"
+      ],
+      "answerIndex": 0,
+      "hint": "Was ist die ganze Nacht gefallen?",
+      "icon": "celebration"
+    },
+    {
+      "id": 75,
+      "story": "Der Hund bekommt einen großen Knochen von seinem Besitzer. Er gräbt mit seinen Pfoten ein Loch im Garten, legt den Knochen hinein und bedeckt ihn mit Erde. Wo hat der Hund seinen Knochen versteckt?",
+      "options": [
+        "Im Haus",
+        "Im Teich",
+        "Im Baum",
+        "In der Erde"
+      ],
+      "answerIndex": 3,
+      "hint": "Was hat der Hund gegraben?",
+      "icon": "bed"
+    },
+    {
+      "id": 76,
+      "story": "Die Katze jagt einen gelben Schmetterling durch den Garten. Der Schmetterling fliegt über den Zaun in den nächsten Garten. Die Katze bleibt am Zaun stehen und schaut ihm nach. Wohin ist der Schmetterling geflogen?",
+      "options": [
+        "Ins Haus",
+        "Über den Zaun",
+        "Unter den Tisch",
+        "In den Teich"
+      ],
+      "answerIndex": 1,
+      "hint": "Worüber ist der Schmetterling geflogen?",
+      "icon": "celebration"
+    },
+    {
+      "id": 77,
+      "story": "Ein Junge fährt mit dem Fahrrad die Straße entlang und klingelt. Die Leute auf dem Weg hören die Klingel und gehen zur Seite. Der Junge fährt sicher vorbei und winkt. Was lässt die Leute zur Seite gehen?",
+      "options": [
+        "Der Wind",
+        "Der Hund",
+        "Die Fahrradklingel",
+        "Der Regen"
+      ],
+      "answerIndex": 2,
+      "hint": "Was hat der Junge geläutet?",
+      "icon": "celebration"
+    },
+    {
+      "id": 78,
+      "story": "Ein Mädchen liest ihr Buch unter dem großen Baum. Die warme Sonne macht sie müde, und sie schläft ein. Das Buch liegt auf ihrer Brust, während sie träumt. Wo lag das Buch, während sie schlief?",
+      "options": [
+        "Auf ihrer Brust",
+        "Auf dem Gras",
+        "In ihrer Tasche",
+        "Auf einem Ast"
+      ],
+      "answerIndex": 0,
+      "hint": "Wo lag es, während sie schlief?",
+      "icon": "celebration"
+    },
+    {
+      "id": 79,
+      "story": "Der Schlauch des Gärtners hat ein kleines Loch. Wasser läuft den ganzen Morgen heraus und bildet eine Pfütze auf dem Gras. Zwei durstige Enten kommen und trinken aus der Pfütze. Was hat die Pfütze gemacht?",
+      "options": [
+        "Der Regen",
+        "Der Fluss",
+        "Das Bad",
+        "Der undichte Schlauch"
+      ],
+      "answerIndex": 3,
+      "hint": "Was hat ein Loch?",
+      "icon": "celebration"
+    },
+    {
+      "id": 80,
+      "story": "Die Mutter macht Toast zum Frühstück, aber der Toast wird schwarz und Rauch steigt auf. Die Mutter öffnet das Fenster weit. Warum öffnet sie das Fenster?",
+      "options": [
+        "Um die Katze hereinzulassen",
+        "Um den Rauch herauszulassen",
+        "Um die Vögel zu hören",
+        "Um die Suppe abzukühlen"
+      ],
+      "answerIndex": 1,
+      "hint": "Was steigt vom verbrannten Toast auf?",
+      "icon": "celebration"
+    }
+  ]
+}

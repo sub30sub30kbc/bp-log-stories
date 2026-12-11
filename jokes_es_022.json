@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "jokes": [
+    {
+      "id": 211,
+      "joke": "El socorrista de la piscina vigila a todos mientras nadan. Tiene el mejor asiento de toda la ciudad, y nunca se moja."
+    },
+    {
+      "id": 212,
+      "joke": "El viento se llevó mi sombrilla de playa y la arrastró por la arena. Corrí detrás de ella, y la sombrilla era más rápida que yo."
+    },
+    {
+      "id": 213,
+      "joke": "Intenté nadar, pero el agua me empujaba de vuelta al borde. La piscina quiere que me quede cerca de las escaleras."
+    },
+    {
+      "id": 214,
+      "joke": "Probé a esquiar por primera vez. Me caí siete veces, y la nieve me ayudó a levantarme cada vez."
+    },
+    {
+      "id": 215,
+      "joke": "La patinadora sobre hielo gira tan rápido que parece una pequeña tormenta de nieve. El público la mira y se olvida de parpadear."
+    },
+    {
+      "id": 216,
+      "joke": "Mi amigo corre todas las mañanas antes del amanecer. Dice que el aire de la mañana sabe mejor antes de que la ciudad se despierte."
+    },
+    {
+      "id": 217,
+      "joke": "El entrenador de fútbol grita tan fuerte que hasta los pájaros de la valla escuchan sus planes."
+    },
+    {
+      "id": 218,
+      "joke": "Me apunté a un gimnasio. El primer día, levanté una pesa pequeña y me sentí un héroe. El segundo día, mis brazos pidieron unas vacaciones."
+    },
+    {
+      "id": 219,
+      "joke": "Mi tía hace yoga todas las mañanas. Se pone sobre una pierna como un pájaro, y el pájaro de fuera la imita."
+    },
+    {
+      "id": 220,
+      "joke": "Mi hija practica el piano todas las tardes. Los vecinos ya conocen sus canciones, y tararean con ella desde sus ventanas."
+    }
+  ]
+}

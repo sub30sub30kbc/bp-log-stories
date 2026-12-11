@@ -1,0 +1,135 @@
+{
+  "language": "en",
+  "stories": [
+    {
+      "id": 331,
+      "story": "After the snow falls, a girl lies down on her back in the soft white snow. She moves her arms up and down like wings. When she stands up, a snow angel lies in the snow. What does the girl make in the snow?",
+      "options": [
+        "A snow angel",
+        "A snowman",
+        "A snowball",
+        "A snow house"
+      ],
+      "answerIndex": 0,
+      "hint": "What shape does she leave behind?",
+      "icon": "ac_unit"
+    },
+    {
+      "id": 332,
+      "story": "A boy pulls his sledge to the top of the snowy hill. He sits on it and pushes off. The sledge slides down the hill, fast and smooth, and the boy laughs all the way. What slides down the snowy hill?",
+      "options": [
+        "The bicycle",
+        "The sledge",
+        "The cart",
+        "The boat"
+      ],
+      "answerIndex": 1,
+      "hint": "What does the boy sit on?",
+      "icon": "ac_unit"
+    },
+    {
+      "id": 333,
+      "story": "A boy puts his coins in his coat pocket. As he walks to school, the coins fall out one by one onto the road. At home, Mother finds a little hole in the pocket. What made the coins fall out?",
+      "options": [
+        "The wind",
+        "The rain",
+        "The hole in his pocket",
+        "The dog"
+      ],
+      "answerIndex": 2,
+      "hint": "What did Mother find in the pocket?",
+      "icon": "school"
+    },
+    {
+      "id": 334,
+      "story": "A boy picks ripe oranges from the tree and squeezes them in a squeezer. Sweet juice runs into a glass. He drinks it at breakfast and smiles. What does the boy make from the oranges?",
+      "options": [
+        "Milk",
+        "Tea",
+        "Soup",
+        "Fresh orange juice"
+      ],
+      "answerIndex": 3,
+      "hint": "What is sweet in the glass?",
+      "icon": "park"
+    },
+    {
+      "id": 335,
+      "story": "The farmer ties a rope to a bucket and lowers it into the deep well. The bucket fills with cold, clear water. He pulls the rope up, and the bucket comes up full. Where does the farmer get the water?",
+      "options": [
+        "From the well",
+        "From the river",
+        "From the tap",
+        "From the pond"
+      ],
+      "answerIndex": 0,
+      "hint": "What is deep in the ground?",
+      "icon": "celebration"
+    },
+    {
+      "id": 336,
+      "story": "In the blacksmith's workshop, the fire burns bright and hot. The blacksmith takes the glowing iron out of the fire and hammers it on his anvil. Bright sparks fly in all directions. Who hammers the hot iron?",
+      "options": [
+        "The farmer",
+        "The blacksmith",
+        "The baker",
+        "The tailor"
+      ],
+      "answerIndex": 1,
+      "hint": "Whose workshop is it?",
+      "icon": "park"
+    },
+    {
+      "id": 337,
+      "story": "A red fire engine rushes down the street with its siren wailing. The children stop and wave at it as it speeds past. The firemen wave back from the engine. What rushes past with its siren wailing?",
+      "options": [
+        "The bus",
+        "The car",
+        "The fire engine",
+        "The train"
+      ],
+      "answerIndex": 2,
+      "hint": "What is red and has a siren?",
+      "icon": "park"
+    },
+    {
+      "id": 338,
+      "story": "A little boy stands at the edge of the busy road. He does not know how to cross. The policeman takes his hand and walks with him to the other side. Who helps the boy cross the road?",
+      "options": [
+        "The postman",
+        "The farmer",
+        "The teacher",
+        "The policeman"
+      ],
+      "answerIndex": 3,
+      "hint": "Who takes his hand?",
+      "icon": "celebration"
+    },
+    {
+      "id": 339,
+      "story": "A boy looks up at the blue sky and sees an aeroplane flying high. Behind the aeroplane, a long white line stretches across the sky. The boy watches it until it fades away. What does the aeroplane leave behind in the sky?",
+      "options": [
+        "A white trail",
+        "A black cloud",
+        "A rainbow",
+        "A red ribbon"
+      ],
+      "answerIndex": 0,
+      "hint": "What stretches across the sky?",
+      "icon": "celebration"
+    },
+    {
+      "id": 340,
+      "story": "In the early morning, a big hot air balloon rises over the green fields. Its bright colours shine in the sun. The people in the basket wave down at the farmers below. What floats over the fields?",
+      "options": [
+        "A kite",
+        "The hot air balloon",
+        "An aeroplane",
+        "A cloud"
+      ],
+      "answerIndex": 1,
+      "hint": "What has a basket under it?",
+      "icon": "wb_sunny"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "jokes": [
+    {
+      "id": 171,
+      "joke": "Nuestro portero es tan bueno que el balón nunca llega hasta él. Pasa todo el partido mirando las nubes."
+    },
+    {
+      "id": 172,
+      "joke": "Mi bicicleta tiene una cesta delante. Pongo la compra en ella, y ahora la bicicleta lleva la compra, y yo llevo la bicicleta por las escaleras."
+    },
+    {
+      "id": 173,
+      "joke": "Salté por encima de un charco y caí en un charco más grande. Los charcos son amigos y trabajan juntos."
+    },
+    {
+      "id": 174,
+      "joke": "Mi hijo contó las estrellas anoche. Se detuvo en cien y dijo que el resto puede esperar hasta mañana."
+    },
+    {
+      "id": 175,
+      "joke": "El río siempre tiene prisa, pero nunca llega tarde. Ojalá mi autobús fuera como el río."
+    },
+    {
+      "id": 176,
+      "joke": "Los patos del lago nadan en círculos todo el día. Creo que están dibujando cuadros en el agua."
+    },
+    {
+      "id": 177,
+      "joke": "En el bosque, los árboles susurran cuando sopla el viento. Escuché durante una hora, pero todavía no sé lo que dijeron."
+    },
+    {
+      "id": 178,
+      "joke": "Las gallinas del patio ponen huevos todas las mañanas. Una gallina pone su huevo en la maceta. Cree que las flores necesitan huevos."
+    },
+    {
+      "id": 179,
+      "joke": "Volé una cometa tan alto que tocó una nube. La nube me la devolvió con un poco de lluvia."
+    },
+    {
+      "id": 180,
+      "joke": "Mi hija se columpia tan alto que sus pies tocan el cielo. Dice que el cielo le hace cosquillas en los dedos de los pies."
+    }
+  ]
+}

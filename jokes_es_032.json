@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "jokes": [
+    {
+      "id": 311,
+      "joke": "Compré un impermeable con una capucha muy grande. La capucha es tan grande que no puedo ver por dónde voy. Me mantengo seco, pero me pierdo."
+    },
+    {
+      "id": 312,
+      "joke": "Mi hijo construyó una torre con todos los cojines de la casa. Se cayó, y él la llamó una demolición controlada."
+    },
+    {
+      "id": 313,
+      "joke": "Nuestro vecino nuevo se mudó con doce cajas. Tres días después, todavía tiene doce cajas. Las cajas son sus muebles ahora."
+    },
+    {
+      "id": 314,
+      "joke": "Pedí una pizza con queso extra. El queso se estiraba desde la caja hasta mi plato. Me la comí como una cuerda."
+    },
+    {
+      "id": 315,
+      "joke": "Mis zapatos chirrían en el suelo del gimnasio. Cada paso suena como un ratoncito. Los ratones creen que soy uno de ellos."
+    },
+    {
+      "id": 316,
+      "joke": "Los caracoles de mi jardín se comen mi lechuga todas las noches. Puse un cartelito que dice \"Por favor, compartan\". Los caracoles también se comieron el cartel."
+    },
+    {
+      "id": 317,
+      "joke": "Intenté doblar una sábana ajustable. Se resistió, y ahora vive hecha una bola en el armario."
+    },
+    {
+      "id": 318,
+      "joke": "Mi tío lleva sombrero dentro de casa. Dice que el techo es demasiado alto, y que el sol podría entrar."
+    },
+    {
+      "id": 319,
+      "joke": "La biblioteca tiene un libro sobre el silencio. Es el libro más silencioso de la estantería, y nadie lo ha terminado nunca."
+    },
+    {
+      "id": 320,
+      "joke": "Llevé mi coche al lavadero. Salió limpio, y luego llovió. El lavadero fue solo un calentamiento."
+    }
+  ]
+}

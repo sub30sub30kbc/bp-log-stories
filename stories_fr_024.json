@@ -1,0 +1,135 @@
+{
+  "language": "fr",
+  "stories": [
+    {
+      "id": 231,
+      "story": "Un tout petit hippocampe nage dans la mer, bien droit. Il enroule sa petite queue autour d'un morceau d'algue pour que les vagues ne l'emportent pas. À quoi l'hippocampe s'accroche-t-il ?",
+      "options": [
+        "Un rocher",
+        "Un coquillage",
+        "Un poisson",
+        "L'algue"
+      ],
+      "answerIndex": 3,
+      "hint": "Autour de quoi sa queue s'enroule-t-elle ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 232,
+      "story": "Un petit lézard vert est assis sur un rocher chaud au soleil. Il ne bouge pas du tout. Quand une ombre tombe sur le rocher, le lézard part en un éclair. Où le lézard est-il assis ?",
+      "options": [
+        "Dans l'étang",
+        "Sous une feuille",
+        "Sur un rocher chaud",
+        "Dans un trou"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce que le soleil réchauffe ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 233,
+      "story": "Un caméléon est assis sur une feuille verte. Sa peau change lentement et devient verte comme la feuille. Un garçon le cherche et ne le voit pas du tout. De quelle couleur le caméléon devient-il ?",
+      "options": [
+        "Rouge",
+        "Vert",
+        "Bleu",
+        "Jaune"
+      ],
+      "answerIndex": 1,
+      "hint": "De quelle couleur est la feuille ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 234,
+      "story": "Un serpent se frotte contre une pierre rugueuse dans le jardin. Sa vieille peau tombe en un long morceau, et dessous apparaît une peau neuve et brillante. La vieille peau reste sur l'herbe. Qu'est-ce que le serpent laisse sur l'herbe ?",
+      "options": [
+        "Sa vieille peau",
+        "Sa queue",
+        "Une pierre",
+        "Un œuf"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'est-ce qui tombe en un long morceau ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 235,
+      "story": "La nuit, un renard roux entre dans le jardin. Il ne touche pas aux poules dans leur maison. Il mange les pommes douces tombées de l'arbre. Qu'est-ce que le renard mange ?",
+      "options": [
+        "Les pommes",
+        "Les poules",
+        "Les carottes",
+        "Le pain"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'est-ce qui est tombé de l'arbre ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 236,
+      "story": "À l'aube, un cerf sort de la forêt jusqu'au petit ruisseau. Il baisse la tête et boit l'eau froide et claire. Puis il court dans les arbres. Qu'est-ce que le cerf boit ?",
+      "options": [
+        "Du lait",
+        "De l'eau",
+        "Du jus",
+        "De la pluie"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce qui coule dans le ruisseau ?",
+      "icon": "waves"
+    },
+    {
+      "id": 237,
+      "story": "Une taupe creuse des tunnels sous le jardin toute la nuit. Le matin, de petits tas de terre fraîche sont alignés sur la pelouse. Le jardinier sait qui était occupé dans le noir. Qui a fait les petits tas ?",
+      "options": [
+        "Le lapin",
+        "La souris",
+        "La taupe",
+        "Le ver"
+      ],
+      "answerIndex": 2,
+      "hint": "Qui creuse sous la terre ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 238,
+      "story": "Un castor nage dans la rivière avec un bâton entre les dents. Il porte des bâtons et de la boue à un endroit et construit un mur à travers la rivière. L'eau s'arrête et forme un petit étang. Qu'est-ce que le castor construit ?",
+      "options": [
+        "Un nid",
+        "Une maison",
+        "Un pont",
+        "Un barrage"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce qui arrête l'eau de la rivière ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 239,
+      "story": "Une loutre monte la berge boueuse de la rivière. Puis elle glisse dans l'eau sur son ventre, plouf ! Elle remonte et glisse encore, encore et encore. Par quoi la loutre glisse-t-elle ?",
+      "options": [
+        "Un arbre",
+        "Un rocher",
+        "Une colline",
+        "La berge boueuse"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce qui est boueux près de la rivière ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 240,
+      "story": "Au zoo, un grand lion ouvre sa bouche et rugit. Le son est si fort que tous les visiteurs s'arrêtent pour écouter. Les petits lionceaux se cachent derrière leur mère. Quel son le lion fait-il ?",
+      "options": [
+        "Un aboiement",
+        "Une chanson",
+        "Un rugissement",
+        "Un sifflement"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce qui est plus fort qu'un aboiement ?",
+      "icon": "celebration"
+    }
+  ]
+}

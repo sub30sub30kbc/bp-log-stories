@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "jokes": [
+    {
+      "id": 11,
+      "joke": "Le chien du voisin aboie après le facteur chaque jour. Hier, le facteur a aboyé en retour. Le chien était très surpris."
+    },
+    {
+      "id": 12,
+      "joke": "J'ai essayé de prendre une photo de mon chat qui dormait. Elle a ouvert un œil, comme pour dire : \"Paye-moi d'abord.\""
+    },
+    {
+      "id": 13,
+      "joke": "Mon grand-père a perdu ses lunettes. Il les a retrouvées sur sa tête. Il a dit : \"Elles se cachaient dans l'endroit le plus sûr.\""
+    },
+    {
+      "id": 14,
+      "joke": "La chèvre a mangé mon devoir. Mon professeur a dit : \"Au moins, la chèvre apprend quelque chose.\""
+    },
+    {
+      "id": 15,
+      "joke": "J'ai demandé au serveur une table pour deux. Il m'a donné une table pour une personne et un miroir."
+    },
+    {
+      "id": 16,
+      "joke": "Ma tortue est très lente. Je lui ai acheté un petit vélo. Maintenant, elle est lente, mais élégante."
+    },
+    {
+      "id": 17,
+      "joke": "La poule a traversé la route pour aller de l'autre côté. Au milieu, elle a oublié pourquoi et elle est revenue."
+    },
+    {
+      "id": 18,
+      "joke": "Ma mère m'a appelé à minuit pour me demander comment éteindre son téléphone. Je lui ai dit d'appuyer sur le bouton rouge. Elle a appuyé. C'était la fin de l'appel."
+    },
+    {
+      "id": 19,
+      "joke": "J'ai planté des tomates dans le jardin. Les oiseaux les ont toutes mangées. Cette année, je crois que les oiseaux font pousser leurs propres tomates."
+    },
+    {
+      "id": 20,
+      "joke": "Mon chien cache ses os dans le jardin. Hier, j'ai trouvé douze os et une chaussette. La chaussette reste un mystère."
+    }
+  ]
+}

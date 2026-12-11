@@ -1,0 +1,135 @@
+{
+  "language": "fr",
+  "stories": [
+    {
+      "id": 91,
+      "story": "Les enfants jouent à cache-cache dans la maison. Une fille se cache derrière le long rideau, mais ses chaussures dépassent en dessous. Ses amis voient les chaussures et la trouvent en riant. Comment ses amis l'ont-ils trouvée ?",
+      "options": [
+        "Ils ont entendu le chien",
+        "Ils ont vu le chat",
+        "Ils ont cherché dans le jardin",
+        "Ils ont vu ses chaussures"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce qui dépassait sous le rideau ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 92,
+      "story": "Le tonnerre gronde dans le ciel et la pluie commence à tomber. Le chien court dans la maison et se cache sous la table. Il reste là jusqu'à ce que l'orage passe. Où le chien se cache-t-il ?",
+      "options": [
+        "Sur le toit",
+        "Sous la table",
+        "Dans le jardin",
+        "Dans le bain"
+      ],
+      "answerIndex": 1,
+      "hint": "Où est-on en sécurité à l'intérieur ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 93,
+      "story": "Une fille caresse doucement le chat sur ses genoux. Le chat ferme les yeux et ronronne fort, heureux et au chaud. Il reste sur les genoux de la fille tout l'après-midi. Que fait le chat quand on le caresse ?",
+      "options": [
+        "Il aboie",
+        "Il s'enfuit",
+        "Il ronronne",
+        "Il dort dans le jardin"
+      ],
+      "answerIndex": 2,
+      "hint": "Quel son fait un chat heureux ?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 94,
+      "story": "Un garçon compte les étoiles dans le ciel de la nuit. Soudain, une étoile brillante traverse le ciel et disparaît. Le garçon ferme les yeux et fait un vœu. Qu'a vu le garçon ?",
+      "options": [
+        "Une étoile filante",
+        "Un avion",
+        "La lune",
+        "Une luciole"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'est-ce qui traverse le ciel ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 95,
+      "story": "Le voisin prête au garçon une longue échelle. Le garçon monte et cueille des cerises rouges sur la plus haute branche. Il remplit son petit panier de cerises douces. Comment le garçon a-t-il atteint les cerises hautes ?",
+      "options": [
+        "Avec une chaise",
+        "Avec une corde",
+        "En sautant",
+        "Avec l'échelle"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce que le voisin a prêté ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 96,
+      "story": "Maman fait une pizza au four. Le fromage fond et devient doré. Le garçon soulève une part, et le fromage s'étire en longs fils doux. Qu'est-ce qui s'étire quand le garçon soulève une part ?",
+      "options": [
+        "Le pain",
+        "Le fromage fondu",
+        "La tomate",
+        "L'assiette"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce qui fond sur la pizza ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 97,
+      "story": "Papa répare le pneu crevé du vélo du garçon. Il utilise une pompe, et le pneu se remplit lentement d'air. Bientôt, le garçon peut de nouveau faire du vélo. Qu'est-ce qui remplit le pneu ?",
+      "options": [
+        "L'eau",
+        "Le sable",
+        "L'air",
+        "Le lait"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce que la pompe pousse dedans ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 98,
+      "story": "Une fille jette des miettes de pain dans l'étang. Les canards nagent vite vers elle et mangent les miettes une par une. Ils cancanent joyeusement et attendent la suite. Vers quoi les canards nagent-ils ?",
+      "options": [
+        "Les miettes de pain",
+        "Les pierres",
+        "Les feuilles",
+        "Les fleurs"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'est-ce que la fille a jeté ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 99,
+      "story": "Un garçon construit une haute tour avec des blocs de bois. La tour vacille et tombe avec fracas. Le garçon rit et recommence à la construire, encore plus haute. Qu'arrive-t-il à la haute tour ?",
+      "options": [
+        "Elle s'envole",
+        "Elle fond",
+        "Elle s'en va à pied",
+        "Elle tombe"
+      ],
+      "answerIndex": 3,
+      "hint": "Que fait une tour qui vacille ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 100,
+      "story": "Papa travaille sur son ordinateur portable à la table. Le chat saute et s'assoit sur le clavier chaud. Papa rit et soulève doucement le chat sur un coussin. Où le chat s'assoit-il ?",
+      "options": [
+        "Par terre",
+        "Sur le clavier",
+        "Dans le jardin",
+        "Sur le toit"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce qui est chaud sous les mains de Papa ?",
+      "icon": "celebration"
+    }
+  ]
+}

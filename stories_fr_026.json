@@ -1,0 +1,135 @@
+{
+  "language": "fr",
+  "stories": [
+    {
+      "id": 251,
+      "story": "Une petite horloge en bois est accrochée au mur de la maison de grand-mère. À midi pile, une petite porte s'ouvre, et un petit oiseau en bois sort et chante, coucou ! Qu'est-ce qui sort de l'horloge ?",
+      "options": [
+        "Un petit oiseau en bois",
+        "Une cloche",
+        "Une souris",
+        "Une étoile"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'est-ce qui chante coucou à midi pile ?",
+      "icon": "waves"
+    },
+    {
+      "id": 252,
+      "story": "Une fille a un grand calendrier sur son mur. Chaque matin, elle dessine une croix sur un jour. Il ne reste que cinq croix avant son anniversaire. Qu'est-ce qu'elle barre chaque jour ?",
+      "options": [
+        "Un dessin",
+        "Un jour du calendrier",
+        "Une fleur",
+        "Une étoile"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce qui est accroché à son mur ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 253,
+      "story": "Grand-mère ouvre un grand vieux livre plein de photographies. Elle montre au garçon une photo de son père quand il était petit, avec un grand sourire. Le garçon rit de la vieille photo. Qu'y a-t-il dans le grand vieux livre de grand-mère ?",
+      "options": [
+        "Des histoires",
+        "Des dessins",
+        "Des photographies",
+        "Des lettres"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce qui montre son père quand il était petit ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 254,
+      "story": "Un garçon écrit une lettre à sa grand-mère. Il dessine un petit soleil en haut et écrit au sujet de son nouveau cerf-volant. Il met la lettre dans une enveloppe et la donne au facteur. À qui le garçon écrit-il ?",
+      "options": [
+        "Sa maîtresse",
+        "Son ami",
+        "Le fermier",
+        "Sa grand-mère"
+      ],
+      "answerIndex": 3,
+      "hint": "Qui lira la lettre ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 255,
+      "story": "Grand-mère allume la vieille radio de la cuisine. Une douce musique en sort, et grand-mère commence à danser. Le garçon tape des mains et danse avec elle. Qu'est-ce qui fait la musique ?",
+      "options": [
+        "La télévision",
+        "Le téléphone",
+        "L'horloge",
+        "La radio"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce que grand-mère a allumé ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 256,
+      "story": "Un garçon lit un grand livre sur la forêt. Il trouve une feuille sèche et brune sur le chemin et la met dans son livre. Le lendemain, il ouvre le livre à la même page. Qu'est-ce qui marque sa page ?",
+      "options": [
+        "Un crayon",
+        "Une pierre",
+        "Une feuille sèche",
+        "Une pièce"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce qu'il a trouvé sur le chemin ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 257,
+      "story": "Une fille dessine tous les jours avec sa boîte de crayons. Elle utilise le crayon bleu plus que tous les autres. Maintenant le crayon bleu est le plus court de la boîte. Quel crayon est le plus court ?",
+      "options": [
+        "Le crayon rouge",
+        "Le crayon bleu",
+        "Le crayon vert",
+        "Le crayon jaune"
+      ],
+      "answerIndex": 1,
+      "hint": "Quelle couleur utilise-t-elle le plus ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 258,
+      "story": "Un garçon prend son cartable et il est si lourd qu'il peut à peine le soulever. Dedans il y a dix livres, sa boîte à lunch et une grande bouteille d'eau. Il le porte lentement à l'école. Pourquoi le cartable est-il si lourd ?",
+      "options": [
+        "Il est plein de livres",
+        "Il est vide",
+        "Il est mouillé",
+        "Il est cassé"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'y a-t-il dans le cartable ?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 259,
+      "story": "Une fille met une bouteille d'eau dans son cartable. Le bouchon n'est pas bien fermé, et l'eau coule toute la matinée. Ses livres et son dessin sont mouillés. Qu'est-ce qui a mouillé ses livres ?",
+      "options": [
+        "La bouteille qui fuit",
+        "La pluie",
+        "La rivière",
+        "Le robinet"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'y avait-il dans son cartable ?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 260,
+      "story": "Une fille emporte sa corde à sauter au parc. Elle saute par-dessus la corde encore et encore, un, deux, trois, jusqu'à cinquante. Puis elle s'arrête et rit, essoufflée. Jusqu'à combien compte-t-elle en sautant ?",
+      "options": [
+        "Dix",
+        "Cinquante",
+        "Vingt",
+        "Cinq"
+      ],
+      "answerIndex": 1,
+      "hint": "Compte ses sauts avec elle.",
+      "icon": "celebration"
+    }
+  ]
+}

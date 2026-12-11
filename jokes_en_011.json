@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "jokes": [
+    {
+      "id": 101,
+      "joke": "I put a new rug in the hallway. Everyone trips on it. Now we step over it like it is a small river."
+    },
+    {
+      "id": 102,
+      "joke": "The remote control was missing. We found it in the toy box. The baby was using it to change the channel for the teddy bear."
+    },
+    {
+      "id": 103,
+      "joke": "I ironed my shirt and burned a small hole in it. Now it is a summer shirt with extra air."
+    },
+    {
+      "id": 104,
+      "joke": "My son's socks always disappear in the wash. I think the washing machine eats one sock from every pair."
+    },
+    {
+      "id": 105,
+      "joke": "Our doorbell rings when the wind blows. We open the door, and nobody is there. Now we answer the door for the wind."
+    },
+    {
+      "id": 106,
+      "joke": "I bought a big mirror for the living room. Now the room looks twice as big, and I see myself twice as often."
+    },
+    {
+      "id": 107,
+      "joke": "The clock in the kitchen is ten minutes fast. We are always early for lunch, and late for nothing."
+    },
+    {
+      "id": 108,
+      "joke": "My chair squeaks every time I sit down. It says hello in its own way."
+    },
+    {
+      "id": 109,
+      "joke": "I tried to hang a picture on the wall. I hit my thumb with the hammer. The picture is straight, but my thumb is not happy."
+    },
+    {
+      "id": 110,
+      "joke": "Our curtains are too short. The sun comes in every morning and wakes me up before the alarm. The sun is my alarm now."
+    }
+  ]
+}

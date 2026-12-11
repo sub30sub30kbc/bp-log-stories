@@ -1,0 +1,135 @@
+{
+  "language": "de",
+  "stories": [
+    {
+      "id": 411,
+      "story": "Jeden Abend zündet Großmutter eine große weiße Kerze auf dem Tisch an. Ihre kleine Flamme tanzt und gibt ein warmes Licht. Wenn der Wind durch das Fenster weht, geht die Flamme aus. Eine dünne Rauchlinie steigt in die Luft. Was gibt das warme Licht?",
+      "options": [
+        "Die Kerze",
+        "Die Lampe",
+        "Die Sonne",
+        "Die Taschenlampe"
+      ],
+      "answerIndex": 0,
+      "hint": "Sie schmilzt ein wenig jedes Mal, wenn sie brennt.",
+      "icon": "celebration"
+    },
+    {
+      "id": 412,
+      "story": "Mama füllt einen Metalltopf mit Wasser und stellt ihn auf den Herd. Bald beginnt das Wasser zu blubbern und zu singen. Ein feines Pfeifen kommt aus der Tülle, und Dampf steigt in die Luft. Mama schaltet den Herd aus und gießt das heiße Wasser ein. Was singt, wenn das Wasser kocht?",
+      "options": [
+        "Die Teekanne",
+        "Der Wasserkocher",
+        "Die Pfanne",
+        "Die Tasse"
+      ],
+      "answerIndex": 1,
+      "hint": "Er hat eine Tülle und eine Pfeife.",
+      "icon": "music_note"
+    },
+    {
+      "id": 413,
+      "story": "An einem heißen Tag gießt ein Mädchen Orangensaft in ein hohes Glas. Sie wirft drei klare Würfel in den Saft. Die Würfel machen den Saft kalt, aber langsam werden sie kleiner und kleiner. Am Ende sind sie weg, und der Saft ist kalt. Was hat den Saft kalt gemacht?",
+      "options": [
+        "Das Glas",
+        "Der Löffel",
+        "Das Eis",
+        "Die Orange"
+      ],
+      "answerIndex": 2,
+      "hint": "Es schmilzt in einem warmen Getränk.",
+      "icon": "celebration"
+    },
+    {
+      "id": 414,
+      "story": "Mama steckt die schmutzigen Hemden in eine große weiße Kiste in der Küche. Sie gibt Seife dazu und drückt einen Knopf. Die Kiste brummt und dreht sich immer wieder. Eine Stunde später kommen die Hemden sauber und nass heraus. Was hat die Hemden gewaschen?",
+      "options": [
+        "Das Spülbecken",
+        "Der Korb",
+        "Der Wasserhahn",
+        "Die Waschmaschine"
+      ],
+      "answerIndex": 3,
+      "hint": "Sie dreht die Kleidung immer wieder.",
+      "icon": "celebration"
+    },
+    {
+      "id": 415,
+      "story": "Nach einer heißen Dusche schaut der Junge in den Badezimmerspiegel. Der Spiegel ist ganz beschlagen, und er kann sein Gesicht nicht sehen. Er wischt ihn mit der Hand ab, und eine klare Stelle erscheint. Bald kommt der Beschlag wieder. Was ist nach der heißen Dusche beschlagen?",
+      "options": [
+        "Der Spiegel",
+        "Das Fenster",
+        "Das Bild",
+        "Die Tür"
+      ],
+      "answerIndex": 0,
+      "hint": "Du schaust hinein, um dein Gesicht zu sehen.",
+      "icon": "celebration"
+    },
+    {
+      "id": 416,
+      "story": "Großmutter gießt heißes Wasser in einen runden Topf mit Tülle. Sie gibt Teeblätter dazu und wartet ein wenig. Dann gießt sie den braunen Tee in kleine Tassen für alle. Der Topf ist am Ende leer, und alle sind warm. Was hält den Tee?",
+      "options": [
+        "Der Wasserkocher",
+        "Die Teekanne",
+        "Die Tasse",
+        "Der Krug"
+      ],
+      "answerIndex": 1,
+      "hint": "Sie hat eine Tülle und einen kleinen Deckel.",
+      "icon": "celebration"
+    },
+    {
+      "id": 417,
+      "story": "Im Herbst bedecken trockene Blätter den Gartenweg. Papa nimmt einen langen Stock mit harten Borsten am Ende. Er fegt die Blätter zu einem großen Haufen am Zaun. Der Weg ist in zehn Minuten wieder sauber. Was hat den Weg sauber gemacht?",
+      "options": [
+        "Der Rechen",
+        "Die Schaufel",
+        "Der Besen",
+        "Der Schlauch"
+      ],
+      "answerIndex": 2,
+      "hint": "Er hat harte Borsten am Ende eines langen Stocks.",
+      "icon": "bed"
+    },
+    {
+      "id": 418,
+      "story": "Jeden Montagmorgen ist die große grüne Tonne am Tor voller Säcke. Ein lauter Lastwagen hält vor unserem Haus, und zwei Männer heben die Tonne hoch und kippen sie in den Lastwagen. Die Tonne kommt leer zurück, bereit für eine neue Woche. Was hält den Müll die ganze Woche?",
+      "options": [
+        "Die Kiste",
+        "Der Sack",
+        "Der Korb",
+        "Die Mülltonne"
+      ],
+      "answerIndex": 3,
+      "hint": "Sie steht am Tor und der Lastwagen leert sie.",
+      "icon": "celebration"
+    },
+    {
+      "id": 419,
+      "story": "Der Postbote hält an unserem Tor und öffnet den kleinen Metallkasten an der Wand. Er legt einen weißen Umschlag hinein und geht zum nächsten Haus weiter. Mama öffnet den Kasten und lächelt, als sie den Brief ihrer Schwester sieht. Was hat der Postbote gebracht?",
+      "options": [
+        "Der Brief",
+        "Das Paket",
+        "Die Zeitung",
+        "Der Schlüssel"
+      ],
+      "answerIndex": 0,
+      "hint": "Er kommt in einem weißen Umschlag.",
+      "icon": "celebration"
+    },
+    {
+      "id": 420,
+      "story": "An ihrem Geburtstag findet ein Mädchen eine quadratische Schachtel auf dem Tisch. Sie ist in glänzendes Papier mit einem roten Band darauf eingewickelt. Sie zieht am Band, öffnet die Schachtel und findet einen weichen Plüschbären darin. Sie umarmt ihn den ganzen Tag. Was war in dem glänzenden Papier?",
+      "options": [
+        "Ein Kuchen",
+        "Ein Geschenk",
+        "Ein Buch",
+        "Ein Hut"
+      ],
+      "answerIndex": 1,
+      "hint": "Du öffnest es an deinem Geburtstag.",
+      "icon": "celebration"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "language": "fr",
+  "stories": [
+    {
+      "id": 131,
+      "story": "Un garçon porte des gants chauds par un jour de neige. Il fait une grosse boule de neige, et ses mains restent chaudes dans les gants. Il lance la boule de neige et rit. Qu'est-ce qui garde ses mains au chaud ?",
+      "options": [
+        "Son chapeau",
+        "Son écharpe",
+        "Ses bottes",
+        "Ses gants"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce qui couvre ses mains ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 132,
+      "story": "Une fille porte un large chapeau de soleil dans le jardin. Le chapeau protège son visage du soleil éclatant. Elle joue tout l'après-midi sans plisser les yeux. Qu'est-ce qui protège son visage ?",
+      "options": [
+        "Son parapluie",
+        "Son chapeau de soleil",
+        "Son écharpe",
+        "Ses lunettes"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce qui est large sur sa tête ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 133,
+      "story": "Au printemps, les fleurs tombent des arbres du parc. Des pétales roses couvrent le chemin comme un tapis doux. Les enfants marchent doucement sur les pétales. Qu'est-ce qui couvre le chemin au printemps ?",
+      "options": [
+        "La neige",
+        "Les feuilles",
+        "Des pétales roses",
+        "Les pierres"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce qui tombe des arbres en fleurs ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 134,
+      "story": "Maman repasse la chemise de Papa sur la planche à repasser. La vapeur monte, et les plis disparaissent un par un. La chemise a l'air lisse et fraîche. Qu'est-ce qui disparaît de la chemise ?",
+      "options": [
+        "Les plis",
+        "Les boutons",
+        "Les poches",
+        "La couleur"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'est-ce que le fer lisse ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 135,
+      "story": "Papa tond la pelouse du jardin. L'herbe devient courte et nette, et le jardin sent bon et frais. Les enfants jouent joyeusement sur l'herbe douce. Qu'est-ce que Papa coupe ?",
+      "options": [
+        "Les fleurs",
+        "Les arbres",
+        "La clôture",
+        "L'herbe"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce qui pousse sur la pelouse ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 136,
+      "story": "Le chien blanc se roule joyeusement dans l'herbe verte. Il se lève et se secoue, et sa fourrure est pleine de taches vertes. Son maître rit du chien amusant. De quelle couleur sont les taches sur le chien ?",
+      "options": [
+        "Marron",
+        "Vertes",
+        "Bleues",
+        "Rouges"
+      ],
+      "answerIndex": 1,
+      "hint": "De quelle couleur est l'herbe ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 137,
+      "story": "Le chat boit du lait dans sa soucoupe. Ses moustaches sont mouillées de lait, alors il les lèche une par une jusqu'à ce qu'elles soient propres. Puis il se blottit et dort. Qu'est-ce qui est mouillé de lait ?",
+      "options": [
+        "Sa queue",
+        "Ses oreilles",
+        "Ses moustaches",
+        "Ses pattes"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce qui touche le lait en premier ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 138,
+      "story": "Un petit oiseau construit un nid avec des brindilles sèches dans l'arbre. Il pond trois petits œufs bleus dans le nid et s'assoit dessus pour les garder au chaud. Combien d'œufs y a-t-il dans le nid ?",
+      "options": [
+        "Trois",
+        "Deux",
+        "Cinq",
+        "Dix"
+      ],
+      "answerIndex": 0,
+      "hint": "Compte les œufs bleus.",
+      "icon": "water"
+    },
+    {
+      "id": 139,
+      "story": "Par une journée chaude, le cochon se roule dans la boue fraîche. La boue garde le cochon au frais et content. Le cochon grogne doucement et ferme les yeux. Pourquoi le cochon se roule-t-il dans la boue ?",
+      "options": [
+        "Pour se laver",
+        "Pour se cacher",
+        "Pour dormir",
+        "Pour rester au frais"
+      ],
+      "answerIndex": 3,
+      "hint": "Que fait la boue par une journée chaude ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 140,
+      "story": "Une chèvre grimpe sur un petit rocher dans le champ. Du rocher, elle atteint une branche basse et mange les feuilles vertes. Elle mâche joyeusement au soleil. Que mange la chèvre sur la branche ?",
+      "options": [
+        "Des fleurs",
+        "Des feuilles",
+        "Des fruits",
+        "De l'herbe"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce qui pousse sur la branche ?",
+      "icon": "celebration"
+    }
+  ]
+}

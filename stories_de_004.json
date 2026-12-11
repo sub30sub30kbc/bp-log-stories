@@ -1,0 +1,135 @@
+{
+  "language": "de",
+  "stories": [
+    {
+      "id": 31,
+      "story": "Jeden Morgen besucht das Kaninchen von nebenan unseren Garten. Es berührt nie die Blumen. Es bleibt immer am Kohlbeet stehen und frisst ein Kohlblatt. Wozu kommt das Kaninchen?",
+      "options": [
+        "Die Blumen",
+        "Das Gras",
+        "Die Kohlköpfe",
+        "Der Zaun"
+      ],
+      "answerIndex": 2,
+      "hint": "Was frisst es jeden Morgen?",
+      "icon": "pets"
+    },
+    {
+      "id": 32,
+      "story": "Der Großvater findet seine Brille nicht. Er suchte in der Küche und im Garten. Dann öffnete er sein Buch und fand sie auf der Seite, die er gerade las. Wo war seine Brille?",
+      "options": [
+        "In seinem Buch",
+        "In der Küche",
+        "Im Garten",
+        "In seiner Tasche"
+      ],
+      "answerIndex": 0,
+      "hint": "Wo hat er gelesen?",
+      "icon": "visibility"
+    },
+    {
+      "id": 33,
+      "story": "Tom ließ seinen Drachen im Park steigen. Der Wind hörte auf und der Drachen fiel in einen hohen Baum. Sein Vater kletterte auf den Baum und holte den Drachen herunter. Was hielt den Drachen im Baum fest?",
+      "options": [
+        "Der Wind",
+        "Die Wolken",
+        "Die Vögel",
+        "Die Äste"
+      ],
+      "answerIndex": 3,
+      "hint": "Womit halten Bäume Dinge fest?",
+      "icon": "air"
+    },
+    {
+      "id": 34,
+      "story": "Die Mutter hängte weiße Hemden auf die Wäscheleine. Der Wind wehte ein Hemd auf das Gras. Der Hund lief mit schlammigen Pfoten darüber. Welche Farbe haben die Pfotenabdrücke auf dem Hemd?",
+      "options": [
+        "Weiß",
+        "Braun",
+        "Blau",
+        "Grün"
+      ],
+      "answerIndex": 1,
+      "hint": "Was ist an den Pfoten des Hundes?",
+      "icon": "checkroom"
+    },
+    {
+      "id": 35,
+      "story": "Morgens singen die Vögel im Garten. Nachmittags sitzen sie still im Schatten des großen Baumes. Warum sitzen die Vögel im Schatten?",
+      "options": [
+        "Es ist kalt",
+        "Es regnet",
+        "Es ist heiß",
+        "Es ist dunkel"
+      ],
+      "answerIndex": 2,
+      "hint": "Wann suchen wir Schatten?",
+      "icon": "music_note"
+    },
+    {
+      "id": 36,
+      "story": "Der Bauer zählt jeden Abend seine Hühner. Eines Abends zählte er neun, aber er hat zehn Hühner. Morgens saß das zehnte Huhn auf den Eiern im Nest. Wo war das zehnte Huhn?",
+      "options": [
+        "Auf den Eiern im Nest",
+        "Auf dem Feld",
+        "Auf dem Dach",
+        "Im Fluss"
+      ],
+      "answerIndex": 0,
+      "hint": "Wo sitzen Hennen nachts?",
+      "icon": "agriculture"
+    },
+    {
+      "id": 37,
+      "story": "Meine Schwester malt Bilder vom Meer. Sie nimmt blaue Farbe für das Wasser und gelbe Farbe für den Sand. Heute hat sie eine rote Sonne an den Himmel gemalt. Welche Farbe hat die Sonne in ihrem Bild?",
+      "options": [
+        "Blau",
+        "Rot",
+        "Gelb",
+        "Grün"
+      ],
+      "answerIndex": 1,
+      "hint": "Welche Farbe hat sie für die Sonne genommen?",
+      "icon": "palette"
+    },
+    {
+      "id": 38,
+      "story": "Die alte Uhr im Flur schlägt jede Stunde. Mittags schlägt sie zwölfmal. Meine kleine Schwester zählt die Schläge und sagt dann, dass es Zeit fürs Mittagessen ist. Woher weiß sie, dass es Mittagszeit ist?",
+      "options": [
+        "Die Uhr zeigt die Zeit",
+        "Ihr Magen ist leer",
+        "Die Sonne steht hoch",
+        "Die Uhr schlägt zwölfmal"
+      ],
+      "answerIndex": 3,
+      "hint": "Wie oft schlägt sie mittags?",
+      "icon": "alarm"
+    },
+    {
+      "id": 39,
+      "story": "Eine Schnecke kroch über den Gartenweg. Hinter ihr war der Weg glänzend. Die Kinder lachten und sagten, die Schnecke habe eine silberne Straße hinterlassen. Was hat die Schnecke hinterlassen?",
+      "options": [
+        "Einen Stein",
+        "Ein Blatt",
+        "Eine glänzende Spur",
+        "Eine Blume"
+      ],
+      "answerIndex": 2,
+      "hint": "Was glänzte hinter ihr?",
+      "icon": "route"
+    },
+    {
+      "id": 40,
+      "story": "Jeden Winter friert der Teich zu. Die Enten laufen auf dem Eis. Die Fische bleiben unter dem Eis. Wo sind die Fische im Winter?",
+      "options": [
+        "Unter dem Eis",
+        "Auf dem Dach",
+        "In den Bäumen",
+        "In der Scheune"
+      ],
+      "answerIndex": 0,
+      "hint": "Wo ist das Wasser?",
+      "icon": "waves"
+    }
+  ]
+}

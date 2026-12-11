@@ -1,0 +1,135 @@
+{
+  "language": "pt",
+  "stories": [
+    {
+      "id": 151,
+      "story": "Uma menina planta uma semente num copo no parapeito. Ela rega todos os dias. Um brotinho verde cresce e se inclina para a luz. Para onde o broto cresce?",
+      "options": [
+        "Para o escuro",
+        "Para debaixo da mesa",
+        "Para a geladeira",
+        "Para a luz"
+      ],
+      "answerIndex": 3,
+      "hint": "Para onde as plantas crescem?",
+      "icon": "celebration"
+    },
+    {
+      "id": 152,
+      "story": "Um menino usa botas fortes num dia de chuva. Ele espirra água nas poças, e a água voa bem alto. Os pés dele ficam secos dentro das botas. O que mantém os pés dele secos nas poças?",
+      "options": [
+        "As meias dele",
+        "As botas dele",
+        "O chapéu dele",
+        "As luvas dele"
+      ],
+      "answerIndex": 1,
+      "hint": "O que cobre os pés dele?",
+      "icon": "celebration"
+    },
+    {
+      "id": 153,
+      "story": "A mãe costura um botão solto de volta na camisa do pai. Ela enrola a linha várias vezes, e o botão fica firme e forte. O que a mãe costura de volta?",
+      "options": [
+        "Um bolso",
+        "Uma gola",
+        "Um botão",
+        "Um zíper"
+      ],
+      "answerIndex": 2,
+      "hint": "O que estava solto?",
+      "icon": "celebration"
+    },
+    {
+      "id": 154,
+      "story": "O pai faz uma casinha de madeira para passarinhos com as ferramentas dele. Ele pendura num galho da árvore grande. No dia seguinte, passarinhos vêm visitá-la. O que o pai pendura na árvore?",
+      "options": [
+        "Uma casinha para passarinhos",
+        "Uma lanterna",
+        "Um balanço",
+        "Uma pipa"
+      ],
+      "answerIndex": 0,
+      "hint": "O que ele fez de madeira?",
+      "icon": "celebration"
+    },
+    {
+      "id": 155,
+      "story": "Uma menina canta uma canção de ninar suave para o irmãozinho bebê dela. O bebê fecha os olhos e dorme com um sorriso. O quarto está quieto e quentinho. O que ajuda o bebê a dormir?",
+      "options": [
+        "O sino alto",
+        "A luz forte",
+        "O vento frio",
+        "A canção de ninar suave"
+      ],
+      "answerIndex": 3,
+      "hint": "O que a menina cantou?",
+      "icon": "celebration"
+    },
+    {
+      "id": 156,
+      "story": "Um menino divide os lápis de cor dele com o amigo na escola. O amigo dele desenha um carro vermelho grande com eles. Os dois meninos sorriem para o desenho alegre. O que o menino divide?",
+      "options": [
+        "Os sapatos dele",
+        "Os lápis de cor dele",
+        "O almoço dele",
+        "O chapéu dele"
+      ],
+      "answerIndex": 1,
+      "hint": "Com o que o amigo dele desenha?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 157,
+      "story": "Nossa vizinha faz pão fresco em casa. Ela bate na nossa porta e traz um pão quentinho. Comemos com manteiga no jantar, e está uma delícia. Quem trouxe o pão?",
+      "options": [
+        "O carteiro",
+        "A professora",
+        "A vizinha",
+        "O fazendeiro"
+      ],
+      "answerIndex": 2,
+      "hint": "Quem bateu com um pão?",
+      "icon": "celebration"
+    },
+    {
+      "id": 158,
+      "story": "Um menino joga um graveto longe pelo parque. O cachorro dele corre rápido, pega o graveto e traz de volta para ele. O menino joga de novo, e o cachorro corre de novo. O que o cachorro traz de volta?",
+      "options": [
+        "O graveto",
+        "A bola",
+        "O sapato",
+        "A folha"
+      ],
+      "answerIndex": 0,
+      "hint": "O que o menino jogou?",
+      "icon": "celebration"
+    },
+    {
+      "id": 159,
+      "story": "Uma menina aponta uma luzinha vermelha na parede. A gata vê o pontinho vermelho e persegue, pulando e atacando. A menina move a luz, e a gata segue. O que a gata persegue?",
+      "options": [
+        "Um rato",
+        "Uma borboleta",
+        "Uma bola",
+        "O pontinho vermelho de luz"
+      ],
+      "answerIndex": 3,
+      "hint": "O que brilha na parede?",
+      "icon": "celebration"
+    },
+    {
+      "id": 160,
+      "story": "À noite, as crianças contam as luzinhas no jardim. Dez vaga-lumes pequeninos brilham suave e voam devagar entre as flores. As crianças olham maravilhadas. O que brilha à noite no jardim?",
+      "options": [
+        "A lua",
+        "Os vaga-lumes",
+        "As lâmpadas",
+        "As velas"
+      ],
+      "answerIndex": 1,
+      "hint": "Que luzinhas voam?",
+      "icon": "celebration"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "jokes": [
+    {
+      "id": 21,
+      "joke": "The librarian told me to be quiet. I whispered: \"Sorry.\" She whispered back: \"That is better. Now be even quieter.\""
+    },
+    {
+      "id": 22,
+      "joke": "I bought new shoes for running. I ran to the shop, bought the shoes, and walked home. The shoes were very fast."
+    },
+    {
+      "id": 23,
+      "joke": "My cat knocked my cup off the table. Then she looked at me as if the cup had jumped by itself."
+    },
+    {
+      "id": 24,
+      "joke": "The farmer's cow learned to open the gate. Now the cow visits the neighbours every morning for breakfast."
+    },
+    {
+      "id": 25,
+      "joke": "My friend tried to bake bread. The bread came out flat. He said: \"It is not flat. It is a pancake with big dreams.\""
+    },
+    {
+      "id": 26,
+      "joke": "My son asked why the moon follows our car. I told him the moon is just curious. Now he waves at it every night."
+    },
+    {
+      "id": 27,
+      "joke": "The duck walked into the bakery and asked for bread. The baker gave him bread. The duck paid with a feather."
+    },
+    {
+      "id": 28,
+      "joke": "I lost my keys again. I found them in the fridge, next to the milk. Even my keys want breakfast."
+    },
+    {
+      "id": 29,
+      "joke": "My aunt talks to her plants every day. The plants grow very fast. I think they are afraid of her stories."
+    },
+    {
+      "id": 30,
+      "joke": "The bus was full of people going to the same wedding. The driver said: \"No more passengers!\" Everyone laughed."
+    }
+  ]
+}

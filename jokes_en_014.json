@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "jokes": [
+    {
+      "id": 131,
+      "joke": "The bus driver waves at me every morning, even on Sundays when there is no bus. I wave back from my window."
+    },
+    {
+      "id": 132,
+      "joke": "The fruit seller at the market knows my favourite apples. He saves the best ones for me on Saturdays."
+    },
+    {
+      "id": 133,
+      "joke": "My grandfather tells the same story every Sunday. We all know it by heart, but we laugh at the same part every time."
+    },
+    {
+      "id": 134,
+      "joke": "My grandmother makes soup from whatever is in the fridge. It always tastes different, and it always tastes good."
+    },
+    {
+      "id": 135,
+      "joke": "My little sister hides behind the curtains. Her feet stick out, but she thinks she is invisible."
+    },
+    {
+      "id": 136,
+      "joke": "My son asked for a pet. I gave him a plant. He named it, talks to it, and takes it for walks in its pot."
+    },
+    {
+      "id": 137,
+      "joke": "The children built a fort from blankets. It has a door, a window, and a sign that says \"no grown-ups\". I knocked and asked for permission to enter."
+    },
+    {
+      "id": 138,
+      "joke": "My daughter sings to her dolls. The dolls listen better than her brother."
+    },
+    {
+      "id": 139,
+      "joke": "The baby's first word was \"car\". We do not own a car. The baby learned the word from the window."
+    },
+    {
+      "id": 140,
+      "joke": "My grandfather reads the newspaper upside down. He says the news is better that way."
+    }
+  ]
+}

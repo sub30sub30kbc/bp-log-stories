@@ -1,0 +1,68 @@
+{
+  "series_id": "S078",
+  "language": "fr",
+  "title": "La lettre sans nom",
+  "type": "mystery",
+  "episodes": [
+    {
+      "episode": 1,
+      "id": "S078E01",
+      "title": "Une lettre étrange",
+      "text": "Henry était le facteur du village de Willow, et chaque matin il triait les lettres dans le petit bureau de poste. Un lundi matin, il trouva une lettre étrange dans le sac. Elle n'avait ni nom d'expéditeur ni adresse de retour. Devant, écrit avec soin, il y avait seulement : « La maison sur la colline, village de Willow ». Le timbre venait de Milltown, le village voisin. Henry connaissait toutes les maisons du village, et il connaissait très bien la maison sur la colline. Elle se trouvait en haut de la colline verte, avec une porte rouge et un jardin plein de roses. Mais personne n'y avait vécu depuis deux ans. Pour qui pouvait être cette lettre ?"
+    },
+    {
+      "episode": 2,
+      "id": "S078E02",
+      "title": "La maison vide",
+      "text": "Henry mit la lettre dans son sac et monta la colline jusqu'à la maison à la porte rouge. Le jardin était silencieux, et les fenêtres sombres. Il frappa à la porte, mais personne ne répondit. Il regarda par la fenêtre et ne vit que des pièces vides et des draps blancs sur les chaises. La maison était vide depuis deux ans. Henry redescendit la colline jusqu'au bureau de poste et demanda à son amie, Mme Bell, la femme la plus âgée du village. « La maison sur la colline appartenait à Mme Hart », dit-elle. « Elle a déménagé à Milltown il y a deux ans, pour vivre près de son fils. » Henry leva la lettre vers la lumière. À l'intérieur, il pouvait voir la forme d'un dessin, un bateau, et quelque chose de jaune et de plat."
+    },
+    {
+      "episode": 3,
+      "id": "S078E03",
+      "title": "Une visite à Milltown",
+      "text": "Le lendemain matin, Henry prit le bus pour Milltown pour trouver Mme Hart. Il la trouva dans une petite maison avec un jardin plein de fleurs jaunes. C'était une gentille vieille femme aux cheveux blancs, et elle était très heureuse de voir Henry. Il lui donna la lettre, et elle l'ouvrit avec des mains tremblantes. À l'intérieur, il y avait un dessin d'un bateau rouge sur un lac bleu, et une petite fleur jaune, pressée entre les pages. Sous le dessin, écrit d'une main d'enfant, il y avait : « Merci pour l'été ». Mme Hart sourit, puis une larme coula sur sa joue. « C'est d'un enfant qui a passé l'été avec moi », dit-elle. « Mais il n'y a pas de nom. Qui l'a envoyée ? »"
+    },
+    {
+      "episode": 4,
+      "id": "S078E04",
+      "title": "Le garçon nommé Noah",
+      "text": "Mme Hart s'assit et réfléchit pendant longtemps. « L'été dernier, un garçon est resté chez moi trois semaines », dit-elle enfin. « Il s'appelait Noah, et il avait dix ans. C'était le petit-fils de ma voisine. Chaque jour, nous marchions jusqu'au lac, et il dessinait les bateaux. Il a dessiné le bateau rouge de nombreuses fois. » Henry hocha la tête. « Alors la lettre est de Noah », dit-il. « Mais où est Noah maintenant ? » Mme Hart secoua la tête. « Sa famille a déménagé à la fin de l'été, et je ne sais pas où ils sont allés. Je n'ai plus eu de nouvelles d'eux depuis. » Henry regarda le dessin du bateau rouge. « Alors je dois trouver Noah », dit-il. « Une lettre comme celle-ci doit avoir une réponse. »"
+    },
+    {
+      "episode": 5,
+      "id": "S078E05",
+      "title": "Rue Verte, numéro douze",
+      "text": "Mme Hart alla à son bureau et ouvrit un tiroir plein de vieilles lettres et de cartes. Elle les regarda une par une jusqu'à ce qu'elle trouve une petite carte d'anniversaire. « La voilà », dit-elle. « Cette carte venait de Sara, la mère de Noah, l'année dernière. Regardez derrière. » Derrière la carte, il y avait une adresse, écrite à l'encre bleue : « Rue Verte, numéro douze, Milltown ». Henry écrivit l'adresse dans son carnet. Le lendemain matin, il mit son manteau de facteur et marcha jusqu'à la rue Verte. Le numéro douze était une petite maison avec une porte bleue et un jardin plein de roses rouges. Henry frappa à la porte. Une jeune femme l'ouvrit, et Henry sourit. « Êtes-vous Sara ? » demanda-t-il. « Je viens pour une lettre sans nom. »"
+    },
+    {
+      "episode": 6,
+      "id": "S078E06",
+      "title": "Noah est à l'école",
+      "text": "Sara, la mère de Noah, invita Henry à entrer dans la maison et lui prépara une tasse de thé. « Oui », dit-elle, « Noah a écrit cette lettre il y a deux semaines. Il a dessiné le bateau rouge et pressé la fleur jaune lui-même. Il l'a postée à Milltown, mais il ne savait pas que sa grand-mère avait quitté la maison sur la colline. Il pensait qu'elle y vivait encore. » Henry sourit. « Mme Hart a la lettre maintenant, et elle l'a beaucoup aimée. » Sara regarda l'horloge au mur. « Noah est à l'école », dit-elle. « Il rentre à la maison à quatre heures. » Henry regarda sa montre. Il n'était qu'une heure. « Alors je reviendrai à quatre heures », dit-il. « Je veux rencontrer le garçon qui a envoyé la lettre sans nom. »"
+    },
+    {
+      "episode": 7,
+      "id": "S078E07",
+      "title": "Un garçon de dix ans",
+      "text": "À quatre heures, Henry frappa à la porte bleue de la rue Verte, numéro douze, et un garçon de dix ans l'ouvrit. Il avait les cheveux sombres et les yeux brillants, et il tenait un cartable dans une main. « Es-tu Noah ? » demanda Henry. « Oui », dit le garçon. « Êtes-vous le facteur ? » Henry sourit et s'assit avec Noah dans le jardin. « Ta lettre est arrivée chez ta grand-mère, Mme Hart », dit-il. « Elle l'a lue, et elle a adoré ton dessin du bateau rouge. Elle le garde sur sa table. » Le visage de Noah s'illumina comme le soleil. « Elle l'a aimé ? » demanda-t-il. « Elle l'a beaucoup aimé », dit Henry. Alors Noah courut dans la maison et revint avec du papier et des crayons. « Apporterez-vous une nouvelle lettre pour elle ? » demanda-t-il."
+    },
+    {
+      "episode": 8,
+      "id": "S078E08",
+      "title": "Une nouvelle lettre",
+      "text": "Noah s'assit à la table et dessina un nouveau tableau. Cette fois, il dessina la maison sur la colline, avec sa porte rouge et son jardin plein de roses. Sous le dessin, il écrivit : « Chère grand-mère, tu me manques. » Il plia le papier avec soin et le donna à Henry. « S'il vous plaît, apportez ceci pour elle », dit-il. Henry mit la lettre dans son sac et prit le bus jusqu'à la maison de Mme Hart le lendemain matin. Mme Hart ouvrit la lettre et sourit d'un grand sourire. Elle la lut deux fois, puis elle la lut encore une fois. « Quel bon garçon », dit-elle. Puis elle s'assit à son bureau et sortit son plus beau papier. « Henry, attendez un peu », dit-elle. « Je veux écrire une lettre en réponse à Noah. »"
+    },
+    {
+      "episode": 9,
+      "id": "S078E09",
+      "title": "Une question dans la lettre",
+      "text": "Mme Hart écrivit sa lettre à Noah de sa plus belle écriture. Elle le remercia pour le dessin de la maison sur la colline, et elle lui raconta son jardin plein de fleurs jaunes. À la fin de la lettre, elle écrivit une question : « Viendras-tu me rendre visite en été de nouveau, Noah ? Nous pourrons marcher jusqu'au lac, et tu pourras dessiner les bateaux encore une fois. » Elle mit la lettre dans une enveloppe et la donna à Henry. Henry prit le bus de retour jusqu'à la rue Verte, numéro douze, et donna la lettre à Noah. Noah l'ouvrit aussitôt et la lut dans le jardin. Ses yeux s'ouvrirent de joie. « Oui ! » cria-t-il. « Je viendrai en été ! » Alors il courut dans la maison chercher ses crayons et son papier."
+    },
+    {
+      "episode": 10,
+      "id": "S078E10",
+      "title": "Trois dessins sur le mur",
+      "text": "Noah dessina un tableau de plus pour sa grand-mère. Cette fois, il dessina le bateau rouge sur le lac bleu, et dans le bateau étaient assises deux personnes : un garçon et une vieille femme aux cheveux blancs, souriant ensemble. Il donna le dessin à Henry, et Henry le porta à la maison de Mme Hart. Elle le mit sur son mur, à côté du premier dessin du bateau rouge et du deuxième dessin de la maison sur la colline. Trois dessins pendaient au mur, côte à côte. Cet été-là, Noah vint en visite, comme il l'avait promis, et lui et Mme Hart marchèrent jusqu'au lac chaque jour. Henry souriait chaque fois qu'il y pensait. Une lettre sans nom avait réuni de nouveau une grand-mère et son petit-fils."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "jokes": [
+    {
+      "id": 321,
+      "joke": "Le vélo de ma fille a des petites roues. Elle pédale si vite que les petites roues demandent une pause."
+    },
+    {
+      "id": 322,
+      "joke": "J'ai mis des gants pour ouvrir le congélateur. Le congélateur était plus froid que l'hiver dehors."
+    },
+    {
+      "id": 323,
+      "joke": "J'ai essayé d'attraper un papillon avec un filet. Le papillon a volé en cercle et s'est posé sur ma tête. Le filet m'a attrapé, moi."
+    },
+    {
+      "id": 324,
+      "joke": "Mon chat dort dans le panier à linge. J'ai mis du linge propre sur lui. Maintenant le linge sent le chat, et le chat sent le linge propre."
+    },
+    {
+      "id": 325,
+      "joke": "Mon fils a perdu une dent. Il l'a mise sous son oreiller. Le matin, la dent avait disparu et il y avait une pièce. La petite souris travaille la nuit."
+    },
+    {
+      "id": 326,
+      "joke": "J'ai fait du pop-corn à la maison. Un grain a sauté si haut qu'il a touché le plafond. On l'appelle le courageux."
+    },
+    {
+      "id": 327,
+      "joke": "Le banc de l'arrêt de bus est toujours mouillé le matin. Maintenant j'apporte une petite serviette. Le banc et moi sommes bons amis."
+    },
+    {
+      "id": 328,
+      "joke": "La poupée de ma fille a perdu un bras. Elle l'a bandé avec un pansement et a dit que la poupée est maintenant une brave soldate."
+    },
+    {
+      "id": 329,
+      "joke": "J'ai essayé d'apprendre la trompette. Les voisins l'ont apprise aussi, parce qu'ils entendaient chaque note."
+    },
+    {
+      "id": 330,
+      "joke": "Le boulanger du coin donne un petit pain à mon fils tous les matins. Mon fils pense que le boulanger est son meilleur ami. Le boulanger pense que mon fils est son meilleur client."
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "language": "en",
+  "stories": [
+    {
+      "id": 131,
+      "story": "A boy wears warm gloves on a snowy day. He makes a big snowball, and his hands stay warm inside the gloves. He throws the snowball and laughs. What keeps his hands warm?",
+      "options": [
+        "His hat",
+        "His scarf",
+        "His boots",
+        "His gloves"
+      ],
+      "answerIndex": 3,
+      "hint": "What covers his hands?",
+      "icon": "ac_unit"
+    },
+    {
+      "id": 132,
+      "story": "A girl wears a wide sun hat in the garden. The hat shades her face from the bright sun. She plays all afternoon without squinting. What shades her face?",
+      "options": [
+        "Her umbrella",
+        "Her sun hat",
+        "Her scarf",
+        "Her glasses"
+      ],
+      "answerIndex": 1,
+      "hint": "What is wide on her head?",
+      "icon": "grass"
+    },
+    {
+      "id": 133,
+      "story": "In spring, blossom falls from the trees in the park. Pink petals cover the path like a soft carpet. The children walk gently on the petals. What covers the path in spring?",
+      "options": [
+        "Snow",
+        "Leaves",
+        "Pink petals",
+        "Stones"
+      ],
+      "answerIndex": 2,
+      "hint": "What falls from the blossom trees?",
+      "icon": "park"
+    },
+    {
+      "id": 134,
+      "story": "Mother irons Father's shirt on the ironing board. Steam rises, and the wrinkles disappear one by one. The shirt looks smooth and fresh. What disappears from the shirt?",
+      "options": [
+        "The wrinkles",
+        "The buttons",
+        "The pockets",
+        "The colour"
+      ],
+      "answerIndex": 0,
+      "hint": "What does the iron smooth away?",
+      "icon": "celebration"
+    },
+    {
+      "id": 135,
+      "story": "Father mows the lawn in the garden. The grass becomes short and neat, and the garden smells fresh and green. The children play happily on the soft grass. What does Father cut?",
+      "options": [
+        "The flowers",
+        "The trees",
+        "The fence",
+        "The grass"
+      ],
+      "answerIndex": 3,
+      "hint": "What grows on the lawn?",
+      "icon": "grass"
+    },
+    {
+      "id": 136,
+      "story": "The white dog rolls happily in the green grass. He gets up and shakes himself, and his fur has green stains all over it. His owner laughs at the funny dog. What colour are the stains on the dog?",
+      "options": [
+        "Brown",
+        "Green",
+        "Blue",
+        "Red"
+      ],
+      "answerIndex": 1,
+      "hint": "What colour is the grass?",
+      "icon": "pets"
+    },
+    {
+      "id": 137,
+      "story": "The cat drinks milk from her saucer. Her whiskers get wet with milk, so she licks them clean one by one. Then she curls up and sleeps. What gets wet with milk?",
+      "options": [
+        "Her tail",
+        "Her ears",
+        "Her whiskers",
+        "Her paws"
+      ],
+      "answerIndex": 2,
+      "hint": "What touches the milk first?",
+      "icon": "pets"
+    },
+    {
+      "id": 138,
+      "story": "A little bird builds a nest from dry twigs in the tree. She lays three small blue eggs in the nest and sits on them to keep them warm. How many eggs are in the nest?",
+      "options": [
+        "Three",
+        "Two",
+        "Five",
+        "Ten"
+      ],
+      "answerIndex": 0,
+      "hint": "Count the blue eggs.",
+      "icon": "pets"
+    },
+    {
+      "id": 139,
+      "story": "On a hot day, the pig rolls in the cool mud. The mud keeps the pig cool and happy. The pig grunts softly and closes his eyes. Why does the pig roll in the mud?",
+      "options": [
+        "To get clean",
+        "To hide",
+        "To sleep",
+        "To stay cool"
+      ],
+      "answerIndex": 3,
+      "hint": "What does the mud do on a hot day?",
+      "icon": "celebration"
+    },
+    {
+      "id": 140,
+      "story": "A goat climbs onto a small rock in the field. From the rock, she reaches a low branch and eats the green leaves. She chews happily in the sunshine. What does the goat eat from the branch?",
+      "options": [
+        "Flowers",
+        "Leaves",
+        "Fruit",
+        "Grass"
+      ],
+      "answerIndex": 1,
+      "hint": "What grows on the branch?",
+      "icon": "wb_sunny"
+    }
+  ]
+}

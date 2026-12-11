@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "jokes": [
+    {
+      "id": 491,
+      "joke": "Je remplis la mangeoire le matin. Les oiseaux mangent tout en une heure. Je la remplis à nouveau, et les oiseaux ont encore faim."
+    },
+    {
+      "id": 492,
+      "joke": "Mon abri de jardin est plein d'outils. Je cherche un marteau, et je trouve trois marteaux et aucun clou. Les clous se cachent ailleurs."
+    },
+    {
+      "id": 493,
+      "joke": "Je tourne la vis avec mon tournevis, et la vis tourne en arrière. Nous nous disputons pendant une heure, et la vis gagne."
+    },
+    {
+      "id": 494,
+      "joke": "Le pain de savon devient plus petit chaque jour. Bientôt, il sera si petit que je ne pourrai plus le tenir, et il s'échappera pour toujours."
+    },
+    {
+      "id": 495,
+      "joke": "La bouteille de shampoing dit que c'est pour les cheveux brillants. Mes cheveux brillent maintenant, mais la bouteille est vide après une semaine."
+    },
+    {
+      "id": 496,
+      "joke": "Ma tasse est si grande qu'elle contient deux tasses de thé. Je bois une tasse le matin, et je suis éveillé toute la journée."
+    },
+    {
+      "id": 497,
+      "joke": "Ma fourchette se plie quand je l'appuie sur une pomme de terre. La fourchette est fatiguée, et la pomme de terre est trop forte."
+    },
+    {
+      "id": 498,
+      "joke": "Mon couteau est émoussé. Il écrase la tomate au lieu de la couper. La tomate survit, et je la mange entière."
+    },
+    {
+      "id": 499,
+      "joke": "La poêle est très lourde. J'ai essayé de retourner une crêpe, et la crêpe a atterri par terre. La poêle est innocente."
+    },
+    {
+      "id": 500,
+      "joke": "Le couvercle ne va pas sur la casserole. Il cliquette quand l'eau bout, et il danse sur la casserole comme s'il était content."
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "language": "es",
+  "stories": [
+    {
+      "id": 81,
+      "story": "Los niños hacen bolas de nieve en el jardín. Un niño aprieta su bola de nieve, pero sus manos calientes la derriten. Gotas de agua corren entre sus dedos. ¿Qué le pasó a la bola de nieve en sus manos calientes?",
+      "options": [
+        "Creció",
+        "Se congeló más",
+        "Se derritió",
+        "Se fue volando"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué hace el calor con la nieve?",
+      "icon": "celebration"
+    },
+    {
+      "id": 82,
+      "story": "El jardinero planta lavanda junto al muro. Todo el día, las abejas visitan las flores moradas y zumban felices de una flor a otra. ¿Qué flores visitan las abejas?",
+      "options": [
+        "La lavanda",
+        "Los girasoles",
+        "Los tulipanes",
+        "Las margaritas"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué es morado junto al muro?",
+      "icon": "celebration"
+    },
+    {
+      "id": 83,
+      "story": "Una mariquita roja se posa en la mano de una niña. La niña sopla sobre ella muy suave. La mariquita abre las alas y se va volando al jardín. ¿Qué hizo volar a la mariquita?",
+      "options": [
+        "La lluvia",
+        "La campana fuerte",
+        "El perro",
+        "El soplo suave"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué hizo la niña con la boca?",
+      "icon": "celebration"
+    },
+    {
+      "id": 84,
+      "story": "Una hormiga encuentra una miga grande en el camino del jardín. La miga es más grande que la hormiga, pero la hormiga la levanta y la lleva hasta el hormiguero. ¿Qué lleva la hormiga a casa?",
+      "options": [
+        "Una hoja",
+        "Una miga",
+        "Una piedra",
+        "Una flor"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué encontró la hormiga en el camino?",
+      "icon": "celebration"
+    },
+    {
+      "id": 85,
+      "story": "Mamá cuelga las camisas mojadas en el tendedero. El sol brilla fuerte y el viento sopla suave. Al mediodía, todas las camisas están secas. ¿Qué seca las camisas?",
+      "options": [
+        "La lluvia",
+        "La nieve",
+        "El sol y el viento",
+        "La nevera"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué brilla y sopla?",
+      "icon": "celebration"
+    },
+    {
+      "id": 86,
+      "story": "Papá pinta la valla del jardín de blanco. El perro corre por la pintura fresca y deja huellas blancas por todo el camino. ¿De qué color son las patas del perro ahora?",
+      "options": [
+        "Blancas",
+        "Marrones",
+        "Negras",
+        "Verdes"
+      ],
+      "answerIndex": 0,
+      "hint": "¿De qué color es la pintura?",
+      "icon": "celebration"
+    },
+    {
+      "id": 87,
+      "story": "Una niña recoge manzanas rojas y llena su cesta. Su madre hace un pastel con las manzanas, y la cocina huele dulce y caliente. ¿Qué hace su madre?",
+      "options": [
+        "Pan",
+        "Sopa",
+        "Arroz",
+        "Un pastel de manzana"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué recogió la niña?",
+      "icon": "celebration"
+    },
+    {
+      "id": 88,
+      "story": "Un niño va a pescar con su abuelo. Pesca un pez muy pequeño. Su abuelo dice que es demasiado pequeño, así que el niño lo devuelve con cuidado al río. ¿Qué hace el niño con el pez pequeño?",
+      "options": [
+        "Se lo come",
+        "Lo devuelve al río",
+        "Se lo queda",
+        "Se lo da al gato"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué dijo su abuelo?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 89,
+      "story": "El cartero trae un paquete grande a nuestra casa. El niño abre la caja y encuentra dentro una cometa nueva, roja y amarilla. Corre al parque para volarla. ¿Qué hay dentro del paquete?",
+      "options": [
+        "Un zapato",
+        "Un libro",
+        "Una cometa nueva",
+        "Un pastel"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué encontró el niño en la caja?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 90,
+      "story": "La profesora escribe en la pizarra y su tiza se rompe por la mitad. Coge el trozo corto y sigue escribiendo. Su letra sigue clara y fácil de leer. ¿Con qué escribe la profesora?",
+      "options": [
+        "El trozo corto de tiza",
+        "Un bolígrafo",
+        "Un lápiz de color",
+        "Su dedo"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué se rompió por la mitad?",
+      "icon": "celebration"
+    }
+  ]
+}

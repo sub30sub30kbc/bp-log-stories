@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "jokes": [
+    {
+      "id": 131,
+      "joke": "El conductor del autobús me saluda todas las mañanas, incluso los domingos, cuando no hay autobús. Yo le devuelvo el saludo desde mi ventana."
+    },
+    {
+      "id": 132,
+      "joke": "El vendedor de frutas del mercado conoce mis manzanas favoritas. Me guarda las mejores los sábados."
+    },
+    {
+      "id": 133,
+      "joke": "Mi abuelo cuenta la misma historia todos los domingos. Todos la sabemos de memoria, pero nos reímos en la misma parte cada vez."
+    },
+    {
+      "id": 134,
+      "joke": "Mi abuela hace sopa con lo que hay en el frigorífico. Siempre sabe diferente y siempre sabe bien."
+    },
+    {
+      "id": 135,
+      "joke": "Mi hermana pequeña se esconde detrás de las cortinas. Le asoman los pies, pero ella cree que es invisible."
+    },
+    {
+      "id": 136,
+      "joke": "Mi hijo pidió una mascota. Le di una planta. Le puso nombre, habla con ella y la saca a pasear en su maceta."
+    },
+    {
+      "id": 137,
+      "joke": "Los niños construyeron un fuerte con mantas. Tiene puerta, ventana y un cartel que dice \"prohibidos los mayores\". Llamé a la puerta y pedí permiso para entrar."
+    },
+    {
+      "id": 138,
+      "joke": "Mi hija canta a sus muñecas. Las muñecas escuchan mejor que su hermano."
+    },
+    {
+      "id": 139,
+      "joke": "La primera palabra del bebé fue \"coche\". No tenemos coche. El bebé aprendió la palabra desde la ventana."
+    },
+    {
+      "id": 140,
+      "joke": "Mi abuelo lee el periódico del revés. Dice que las noticias son mejores así."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "jokes": [
+    {
+      "id": 241,
+      "joke": "I tried on a jacket in the shop. It fitted so well that I forgot I was still wearing it when I left."
+    },
+    {
+      "id": 242,
+      "joke": "The supermarket trolley has a wheel that goes its own way. I push it straight, and it turns left. We argue every week."
+    },
+    {
+      "id": 243,
+      "joke": "The greengrocer arranges his apples in a tall pyramid. Every day, one apple rolls off, and he catches it like a juggler."
+    },
+    {
+      "id": 244,
+      "joke": "The bank has a queue that moves so slowly that I finished my book while I waited. The book was about patience."
+    },
+    {
+      "id": 245,
+      "joke": "At the bus stop, an old man feeds the sparrows every morning. The sparrows wait for him like he is their bus."
+    },
+    {
+      "id": 246,
+      "joke": "The tram rings its bell at every corner. The bell says hello to the whole street, and the street says hello back."
+    },
+    {
+      "id": 247,
+      "joke": "At the airport, the planes line up like big birds waiting for their turn to fly. The smallest plane goes first, because it is the most excited."
+    },
+    {
+      "id": 248,
+      "joke": "The hotel gave us a room on the top floor. From the window, the whole town looked like a little toy town."
+    },
+    {
+      "id": 249,
+      "joke": "The restaurant has a menu so long that it takes ten minutes to read. By the time we choose, we are hungry enough to eat the menu."
+    },
+    {
+      "id": 250,
+      "joke": "The café is so small that only four people fit inside. The fifth person waits outside and smells the coffee."
+    }
+  ]
+}

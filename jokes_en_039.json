@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "jokes": [
+    {
+      "id": 381,
+      "joke": "A caterpillar eats one leaf a day. At this speed, the whole tree will take him a year. He is in no hurry."
+    },
+    {
+      "id": 382,
+      "joke": "The bat sleeps upside down all day. At night, he flies out like a small shadow with wings."
+    },
+    {
+      "id": 383,
+      "joke": "The sloth moves so slowly that the leaves grow around him. He is never late, because he never hurries."
+    },
+    {
+      "id": 384,
+      "joke": "The dolphin jumps out of the water and dives back in. He does it again and again, just because it is fun."
+    },
+    {
+      "id": 385,
+      "joke": "The chameleon changes colour to match the leaf. Today he is green, tomorrow he is brown. He is a walking rainbow in slow motion."
+    },
+    {
+      "id": 386,
+      "joke": "The gecko walks on the ceiling. He looks down at me, and I look up at him. We are neighbours in different worlds."
+    },
+    {
+      "id": 387,
+      "joke": "The hummingbird flaps its wings so fast that I cannot see them. It hovers like a tiny helicopter and drinks from the flowers."
+    },
+    {
+      "id": 388,
+      "joke": "The ostrich runs so fast that the wind cannot catch him. His legs are long, and his neck is even longer."
+    },
+    {
+      "id": 389,
+      "joke": "The crocodile lies still all day in the sun. He looks like a log, and the birds sit on him like a bench."
+    },
+    {
+      "id": 390,
+      "joke": "My teapot pours tea so slowly that the cup fills like a small river. The tea tastes better when it takes its time."
+    }
+  ]
+}

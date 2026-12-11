@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "jokes": [
+    {
+      "id": 401,
+      "joke": "El globo terráqueo gira sobre mi escritorio. Lo giro, cierro los ojos y señalo. Cada país que toco es un lugar que quiero visitar."
+    },
+    {
+      "id": 402,
+      "joke": "Mi goma de borrar es más pequeña cada semana. Se come mis errores, y se está volviendo más delgada por el trabajo."
+    },
+    {
+      "id": 403,
+      "joke": "El clip sujeta mis papeles. Se dobla, pero nunca se rompe. Es la cosa pequeña más fuerte de mi escritorio."
+    },
+    {
+      "id": 404,
+      "joke": "El molino gira despacio con el viento. Sus grandes aspas saludan a las nubes, y las nubes devuelven el saludo."
+    },
+    {
+      "id": 405,
+      "joke": "El castillo está sobre la colina. Sus muros son gruesos, y sus torres tocan las nubes. El rey se mudó hace mucho tiempo, pero el castillo se queda."
+    },
+    {
+      "id": 406,
+      "joke": "El túnel es oscuro y largo. Conducimos por él, y las luces pasan una a una como estrellas."
+    },
+    {
+      "id": 407,
+      "joke": "El puerto está lleno de barcos. Se mecen sobre el agua, y las cuerdas crujen como una canción soñolienta."
+    },
+    {
+      "id": 408,
+      "joke": "La fuente lanza agua muy alto en el aire. El agua vuelve a caer, y las palomas se dan una ducha."
+    },
+    {
+      "id": 409,
+      "joke": "La estatua está en la plaza. Lleva cien años ahí, y lo ha visto todo. Nunca dice una palabra."
+    },
+    {
+      "id": 410,
+      "joke": "Cada copo de nieve es diferente. Caen como pequeñas estrellas, y se derriten en mi mano como un secreto."
+    }
+  ]
+}

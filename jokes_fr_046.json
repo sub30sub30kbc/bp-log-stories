@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "jokes": [
+    {
+      "id": 451,
+      "joke": "J'ai essayé de repasser ma chemise alors que je la portais encore. La chemise est lisse maintenant, mais j'ai très chaud."
+    },
+    {
+      "id": 452,
+      "joke": "J'ai acheté des lunettes de soleil si sombres que je ne peux pas voir le soleil. Maintenant, je les porte à l'intérieur, et ma famille croit que je suis une star de cinéma."
+    },
+    {
+      "id": 453,
+      "joke": "Le ballon de mon fils s'est envolé dans le ciel. Il lui a fait un signe de la main et a dit : « Bon voyage, ballon. Envoie-moi une lettre. »"
+    },
+    {
+      "id": 454,
+      "joke": "Mon fils a mis la main dans le pot de biscuits et elle est restée coincée. Il a marché tout l'après-midi avec le pot à la main, comme un gant."
+    },
+    {
+      "id": 455,
+      "joke": "J'ai acheté un pantalon sans passants pour la ceinture. Ma ceinture est maintenant au chômage, et elle reste dans le tiroir toute la journée."
+    },
+    {
+      "id": 456,
+      "joke": "Ma fille a demandé à sa maîtresse ce qui arrive à l'ancienne année quand la nouvelle arrive. La maîtresse a dit qu'elle va dormir pendant onze mois."
+    },
+    {
+      "id": 457,
+      "joke": "J'ai essayé d'apprendre la peinture, et j'ai peint le mur de la cuisine par erreur. Maintenant, la cuisine est mon premier tableau."
+    },
+    {
+      "id": 458,
+      "joke": "Mon fils a demandé à sa maîtresse si la lune est faite de fromage. La maîtresse a dit non, mais mon fils veut toujours la goûter."
+    },
+    {
+      "id": 459,
+      "joke": "Ma fille a demandé à sa maîtresse pourquoi le week-end ne dure que deux jours. La maîtresse a dit : « Parce que le lundi est jaloux. »"
+    },
+    {
+      "id": 460,
+      "joke": "Mon fils a demandé pourquoi la pluie tombe vers le bas et jamais vers le haut. Je lui ai dit que la pluie a peur du vide."
+    }
+  ]
+}

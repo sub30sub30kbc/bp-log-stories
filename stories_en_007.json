@@ -1,0 +1,135 @@
+{
+  "language": "en",
+  "stories": [
+    {
+      "id": 61,
+      "story": "Mother puts a cake in the oven and sets the timer for thirty minutes. The timer rings loudly. Mother takes the cake out, golden and warm. How does Mother know the cake is ready?",
+      "options": [
+        "The cat meows",
+        "The sun sets",
+        "The timer rings",
+        "The phone rings"
+      ],
+      "answerIndex": 2,
+      "hint": "What rings after thirty minutes?",
+      "icon": "celebration"
+    },
+    {
+      "id": 62,
+      "story": "The tap in the kitchen drips all day, drop by drop. Our cat sits by the sink and drinks the drops as they fall. What does the cat drink from?",
+      "options": [
+        "The dripping tap",
+        "The bowl",
+        "The pond",
+        "The bottle"
+      ],
+      "answerIndex": 0,
+      "hint": "Where do the drops fall?",
+      "icon": "kitchen"
+    },
+    {
+      "id": 63,
+      "story": "A boy leaves his lunchbox on the table at home. At lunch time, his mother runs to the school gate with the lunchbox. The boy eats his lunch happily. Who brought the lunch to school?",
+      "options": [
+        "His teacher",
+        "His friend",
+        "The cook",
+        "His mother"
+      ],
+      "answerIndex": 3,
+      "hint": "Who ran to the school gate?",
+      "icon": "school"
+    },
+    {
+      "id": 64,
+      "story": "A mother duck walks to the pond. Five little ducklings follow her in a line, one behind the other. They all splash into the water together. How many ducklings follow their mother?",
+      "options": [
+        "Four",
+        "Five",
+        "Two",
+        "Ten"
+      ],
+      "answerIndex": 1,
+      "hint": "Count the ducklings in the line.",
+      "icon": "water"
+    },
+    {
+      "id": 65,
+      "story": "The children build a snowman in the garden. The warm sun shines all afternoon. The snowman gets smaller and smaller, and his carrot nose falls on the grass. What happened to the snowman?",
+      "options": [
+        "It walked away",
+        "It flew away",
+        "It melted in the sun",
+        "It hid in the house"
+      ],
+      "answerIndex": 2,
+      "hint": "What does the warm sun do to snow?",
+      "icon": "grass"
+    },
+    {
+      "id": 66,
+      "story": "A girl plants beans beside a tall pole in the garden. She waters them every day. The beans climb up and up until they reach the top of the pole. What do the beans climb?",
+      "options": [
+        "The pole",
+        "The fence",
+        "The tree",
+        "The wall"
+      ],
+      "answerIndex": 0,
+      "hint": "What stands beside the beans?",
+      "icon": "grass"
+    },
+    {
+      "id": 67,
+      "story": "The farmer milks his cow every morning. The white milk fills the bucket. The cat waits nearby for a little milk of her own. What fills the bucket?",
+      "options": [
+        "Water",
+        "Juice",
+        "Rain",
+        "Milk"
+      ],
+      "answerIndex": 3,
+      "hint": "What comes from the cow?",
+      "icon": "pets"
+    },
+    {
+      "id": 68,
+      "story": "The children build a big sandcastle at the beach. The waves come in and wash over the sand. The castle melts away, and the children laugh and build it again. What washed the castle away?",
+      "options": [
+        "The wind",
+        "The sea waves",
+        "The rain",
+        "The dog"
+      ],
+      "answerIndex": 1,
+      "hint": "What comes in from the sea?",
+      "icon": "waves"
+    },
+    {
+      "id": 69,
+      "story": "In autumn, a squirrel buries acorns under the dry leaves. He forgets one acorn in the soft earth. In spring, a small green shoot grows from that very spot. What grew from the forgotten acorn?",
+      "options": [
+        "A flower",
+        "A carrot",
+        "A small oak tree",
+        "An apple tree"
+      ],
+      "answerIndex": 2,
+      "hint": "What grows from an acorn?",
+      "icon": "park"
+    },
+    {
+      "id": 70,
+      "story": "The rooster crows loudly when the sun comes up. The farmer wakes up and opens the barn door. The whole village wakes up with the sound. When does the rooster crow?",
+      "options": [
+        "At sunrise",
+        "At midnight",
+        "At noon",
+        "In the evening"
+      ],
+      "answerIndex": 0,
+      "hint": "When does the sun come up?",
+      "icon": "wb_sunny"
+    }
+  ]
+}

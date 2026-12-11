@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "jokes": [
+    {
+      "id": 391,
+      "joke": "La passoire a cent trous. Elle laisse sortir l'eau et garde les pâtes à l'intérieur. C'est le bol le plus malin de la cuisine."
+    },
+    {
+      "id": 392,
+      "joke": "La spatule retourne les crêpes en l'air. Une crêpe a atterri au plafond. Elle est restée là jusqu'au déjeuner."
+    },
+    {
+      "id": 393,
+      "joke": "La râpe transforme un gros bloc en petite neige. La neige fond sur les pâtes, et le dîner est prêt."
+    },
+    {
+      "id": 394,
+      "joke": "Mon thermos garde le thé chaud toute la journée. Je l'ouvre au déjeuner, et la vapeur sort comme un petit nuage."
+    },
+    {
+      "id": 395,
+      "joke": "Ma gourde va partout avec moi. Elle est allée au parc, à l'école et à la plage. Elle voyage plus que moi."
+    },
+    {
+      "id": 396,
+      "joke": "Mon étagère est si pleine que les livres sont les uns sur les autres. Les livres du dessus sont les chanceux, parce qu'ils peuvent voir la pièce."
+    },
+    {
+      "id": 397,
+      "joke": "La bougie brûle lentement sur la table. Sa lumière danse, et les ombres dansent avec elle."
+    },
+    {
+      "id": 398,
+      "joke": "Le télescope de mon grand-père montre la lune de si près que je peux voir ses collines. La lune me regarde en retour."
+    },
+    {
+      "id": 399,
+      "joke": "Mon fils regarde les fourmis avec une loupe. Les fourmis ressemblent à des géantes, et mon fils se sent comme un scientifique."
+    },
+    {
+      "id": 400,
+      "joke": "Ma boussole pointe vers le nord où que j'aille. Je la tourne, et elle pointe toujours vers le nord. La boussole est têtue, mais elle a toujours raison."
+    }
+  ]
+}

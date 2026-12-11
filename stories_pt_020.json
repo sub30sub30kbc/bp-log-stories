@@ -1,0 +1,135 @@
+{
+  "language": "pt",
+  "stories": [
+    {
+      "id": 191,
+      "story": "Um menino coloca pão na torradeira e abaixa a alavanca. Em um minuto, o pão salta, dourado e crocante. Ele passa manteiga nele. O que salta da torradeira?",
+      "options": [
+        "O bolo",
+        "O ovo",
+        "O queijo",
+        "A torrada"
+      ],
+      "answerIndex": 3,
+      "hint": "O que era o pão antes?",
+      "icon": "celebration"
+    },
+    {
+      "id": 192,
+      "story": "Uma menina acende uma vela na mesa. O vento sopra pela janela aberta, e a chama se apaga. Ela acende de novo e fecha a janela. O que apaga a vela?",
+      "options": [
+        "O vento",
+        "A chuva",
+        "O gato",
+        "O sol"
+      ],
+      "answerIndex": 0,
+      "hint": "O que entra pela janela aberta?",
+      "icon": "celebration"
+    },
+    {
+      "id": 193,
+      "story": "Um menino mexe açúcar no seu chá quente. O açúcar desaparece, mas o chá fica doce. A colher sai limpa. O que aconteceu com o açúcar?",
+      "options": [
+        "Ele derreteu",
+        "Ele virou sal",
+        "Ele se dissolveu no chá",
+        "Ele flutuou para longe"
+      ],
+      "answerIndex": 2,
+      "hint": "O que deixa o chá doce?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 194,
+      "story": "Uma menina coloca cubos de gelo na sua limonada. Os cubos flutuam e ficam menores aos poucos. A bebida fica fria e fresca. O que acontece com os cubos de gelo?",
+      "options": [
+        "Eles crescem",
+        "Eles derretem",
+        "Eles ficam vermelhos",
+        "Eles afundam como pedras"
+      ],
+      "answerIndex": 1,
+      "hint": "O que o gelo faz numa bebida fria?",
+      "icon": "celebration"
+    },
+    {
+      "id": 195,
+      "story": "A mãe coloca milho numa panela quente com tampa. O milho estoura e estoura, e a pipoca branca enche a panela. As crianças comem quentinha e salgada. O que enche a panela?",
+      "options": [
+        "O arroz",
+        "A pipoca",
+        "O pão",
+        "O macarrão"
+      ],
+      "answerIndex": 1,
+      "hint": "O que estoura na panela?",
+      "icon": "celebration"
+    },
+    {
+      "id": 196,
+      "story": "O pai despeja massa na frigideira. A panqueca borbulha e fica dourada. Ele a vira no ar, e ela cai de volta na frigideira. O que o pai vira?",
+      "options": [
+        "Um bolo",
+        "Uma torta",
+        "Uma panqueca",
+        "Um biscoito"
+      ],
+      "answerIndex": 2,
+      "hint": "O que cozinha na frigideira?",
+      "icon": "celebration"
+    },
+    {
+      "id": 197,
+      "story": "Um menino passa manteiga numa torrada quente. A manteiga fica macia e derrete no pão. A torrada fica gostosa e quente. O que acontece com a manteiga na torrada quente?",
+      "options": [
+        "Ela derrete",
+        "Ela congela",
+        "Ela fica verde",
+        "Ela voa embora"
+      ],
+      "answerIndex": 0,
+      "hint": "O que o calor faz com a manteiga?",
+      "icon": "celebration"
+    },
+    {
+      "id": 198,
+      "story": "Um menino guarda uma barra de chocolate no bolso num dia quente. Quando ele tira, o chocolate está macio e grudento. Suas mãos ficam sujas. O que aconteceu com o chocolate?",
+      "options": [
+        "Ele congelou",
+        "Ele virou pedra",
+        "Ele cresceu",
+        "Ele derreteu"
+      ],
+      "answerIndex": 3,
+      "hint": "O que o sol quente faz com o chocolate?",
+      "icon": "celebration"
+    },
+    {
+      "id": 199,
+      "story": "Uma menina morde um limão amarelo. Seu rosto se enruga, e ela fecha bem os olhos. \"Azedo!\" ela diz, e todos riem. Como é o gosto do limão?",
+      "options": [
+        "Doce",
+        "Azedo",
+        "Salgado",
+        "Amargo"
+      ],
+      "answerIndex": 1,
+      "hint": "O que a menina disse?",
+      "icon": "celebration"
+    },
+    {
+      "id": 200,
+      "story": "Um menino come uma fatia de melancia no jardim. Ele cospe as sementes pretas na mão e planta uma no solo. No verão seguinte, cresce uma melancia ali. O que o menino planta?",
+      "options": [
+        "Uma semente de maçã",
+        "Uma semente de flor",
+        "Uma semente de melancia",
+        "Uma semente de cenoura"
+      ],
+      "answerIndex": 2,
+      "hint": "O que é preto na fruta?",
+      "icon": "celebration"
+    }
+  ]
+}

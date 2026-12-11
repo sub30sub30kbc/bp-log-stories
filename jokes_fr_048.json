@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "jokes": [
+    {
+      "id": 471,
+      "joke": "J'ai ouvert le pot de peinture, et c'était la mauvaise couleur. Maintenant, le mur est rose, la pièce est rose, et moi je suis rose."
+    },
+    {
+      "id": 472,
+      "joke": "J'ai posé des livres sur l'étagère, et l'étagère se plie au milieu. Tous les livres glissent vers le milieu, comme s'ils tenaient une réunion."
+    },
+    {
+      "id": 473,
+      "joke": "Notre canapé est si moelleux que je m'y enfonce quand je m'assois. J'ai besoin d'aide pour me relever, et le canapé n'aide pas."
+    },
+    {
+      "id": 474,
+      "joke": "Mon oreiller est plat d'un côté et rond de l'autre. Je le retourne chaque nuit, et il n'est jamais dans le bon sens."
+    },
+    {
+      "id": 475,
+      "joke": "Ma couverture est trop courte. Ma tête est au chaud, et mes pieds ont froid. Mes pieds dépassent chaque nuit, comme s'ils voulaient de l'air frais."
+    },
+    {
+      "id": 476,
+      "joke": "Le tiroir de ma cuisine coince. Je tire doucement, et il ne se passe rien. Je tire fort, et il s'ouvre d'un coup, et tout tombe."
+    },
+    {
+      "id": 477,
+      "joke": "J'ai mis trop de savon dans le bain. Les bulles ont recouvert la salle de bain, le miroir et moi. J'ai pris un bain dans un nuage."
+    },
+    {
+      "id": 478,
+      "joke": "J'ai pressé le dentifrice par le milieu, et il a explosé partout sur le lavabo. Maintenant, le lavabo sent la menthe, et mes dents sont toujours sales."
+    },
+    {
+      "id": 479,
+      "joke": "Mon sèche-cheveux sèche mes cheveux en deux minutes. Ensuite, mes cheveux restent dressés le reste de la journée, comme s'ils étaient surpris."
+    },
+    {
+      "id": 480,
+      "joke": "Mon peigne a perdu une dent. Maintenant, il saute une mèche de cheveux chaque fois que je l'utilise. Une mèche de mes cheveux est toujours en désordre."
+    }
+  ]
+}

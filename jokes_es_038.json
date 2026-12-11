@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "jokes": [
+    {
+      "id": 371,
+      "joke": "El alfarero hace tazas con arcilla mojada. Sus manos siempre están sucias, y sus tazas siempre están limpias."
+    },
+    {
+      "id": 372,
+      "joke": "El carpintero construyó una mesa que se tambalea. Puso un trocito de papel debajo de una pata. Ahora el papel es la parte más importante de la mesa."
+    },
+    {
+      "id": 373,
+      "joke": "El herrero golpea el hierro caliente todo el día. Las chispas vuelan como pequeños fuegos artificiales, y él ni siquiera parpadea."
+    },
+    {
+      "id": 374,
+      "joke": "El guía del museo habla de una silla muy vieja durante veinte minutos. La silla ha escuchado la historia mil veces."
+    },
+    {
+      "id": 375,
+      "joke": "El guía turístico camina hacia atrás para que podamos verle la cara. Lleva diez años caminando hacia atrás y nunca ha chocado con nada."
+    },
+    {
+      "id": 376,
+      "joke": "El revisor revisa los billetes con una sonrisa. Conoce a cada pasajero de cara, pero aun así pide el billete."
+    },
+    {
+      "id": 377,
+      "joke": "El bombero baja por la barra tan rápido que sus botas llegan antes que él."
+    },
+    {
+      "id": 378,
+      "joke": "El policía ayudó a mi abuela a cruzar la calle. Caminaba tan despacio que el tráfico esperó, los pájaros esperaron y el policía esperó."
+    },
+    {
+      "id": 379,
+      "joke": "El camarero lleva cinco platos en un brazo. Yo llevo un plato con dos manos. Él es un malabarista, y yo soy su público."
+    },
+    {
+      "id": 380,
+      "joke": "Una mariquita se posó en mi mano. Tiene siete puntos, y los conté dos veces. La mariquita esperó pacientemente, como una maestra."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "jokes": [
+    {
+      "id": 221,
+      "joke": "Mon frère joue de la guitare sur le balcon. Les oiseaux chantent avec lui, et parfois ils chantent plus fort que lui."
+    },
+    {
+      "id": 222,
+      "joke": "Mon fils a reçu un tambour pour son anniversaire. Maintenant, notre maison a de la musique toute la journée, et même les murs suivent le rythme."
+    },
+    {
+      "id": 223,
+      "joke": "Le violon est si petit que ma fille le porte comme une petite valise. Elle dit que c'est la plus petite valise avec la voix la plus forte."
+    },
+    {
+      "id": 224,
+      "joke": "Notre chorale de la ville chante le dimanche. Quand ils chantent ensemble, les oiseaux dans les arbres s'arrêtent pour écouter."
+    },
+    {
+      "id": 225,
+      "joke": "Le magicien a sorti un lapin de son chapeau. Le lapin avait l'air surpris aussi, parce qu'il dormait il y a une minute."
+    },
+    {
+      "id": 226,
+      "joke": "Le clown de la fête a fait un chien avec un ballon. Le chien en ballon a aboyé, et tous les enfants ont ri."
+    },
+    {
+      "id": 227,
+      "joke": "Le spectacle de marionnettes a tellement fait rire les enfants que les marionnettes ont salué trois fois."
+    },
+    {
+      "id": 228,
+      "joke": "Au cinéma, le film était si drôle que l'homme devant moi a ri pendant tout le film. Je l'ai regardé plus que le film."
+    },
+    {
+      "id": 229,
+      "joke": "Au théâtre, les acteurs étaient si forts que les gens du dernier rang pouvaient entendre chaque mot. Les gens du premier rang pouvaient sentir chaque mot."
+    },
+    {
+      "id": 230,
+      "joke": "La librairie a tellement de livres que je m'y perds. J'entre pour un livre et je sors avec cinq."
+    }
+  ]
+}

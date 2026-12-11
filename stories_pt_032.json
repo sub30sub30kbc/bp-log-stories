@@ -1,0 +1,135 @@
+{
+  "language": "pt",
+  "stories": [
+    {
+      "id": 311,
+      "story": "Uma aranha tece uma teia na porta dos fundos durante a noite. De manhã, o papai abre a porta e entra direto na teia pegajosa. Ele ri e a tira do rosto. Com o que o papai se depara?",
+      "options": [
+        "Uma cortina",
+        "Uma corda",
+        "A teia da aranha",
+        "Uma toalha"
+      ],
+      "answerIndex": 2,
+      "hint": "O que a aranha teceu durante a noite?",
+      "icon": "celebration"
+    },
+    {
+      "id": 312,
+      "story": "Uma menina calça seus sapatos novos para passear no parque. Depois de alguns passos, seus pés começam a doer. Os sapatos novos estão apertados demais, então ela volta para casa e calça seus sapatos velhos. Por que os pés da menina doem?",
+      "options": [
+        "Os sapatos novos estão apertados",
+        "As meias estão molhadas",
+        "A rua está quente",
+        "Os pés estão frios"
+      ],
+      "answerIndex": 0,
+      "hint": "O que ela calçou para o passeio?",
+      "icon": "waves"
+    },
+    {
+      "id": 313,
+      "story": "Um sapo verde fica parado numa folha grande junto ao lago. Uma mosca zumbe perto do seu nariz. Rápido como um raio, o sapo estica sua língua comprida e pega a mosca. Com o que o sapo pega a mosca?",
+      "options": [
+        "Com as patas",
+        "Com a língua",
+        "Com o rabo",
+        "Com uma rede"
+      ],
+      "answerIndex": 1,
+      "hint": "O que sai disparado da boca do sapo?",
+      "icon": "celebration"
+    },
+    {
+      "id": 314,
+      "story": "Num dia quente, a mamãe enche o bebedouro de pedra com água fresca. Logo, os passarinhos voam até lá e se molham na água. Eles sacodem as penas e cantam felizes. Onde os pássaros se molham e tomam banho?",
+      "options": [
+        "No lago",
+        "No rio",
+        "No balde",
+        "No bebedouro"
+      ],
+      "answerIndex": 3,
+      "hint": "O que a mamãe encheu de água?",
+      "icon": "bed"
+    },
+    {
+      "id": 315,
+      "story": "A mamãe põe uma tigela de sopa quente na mesa. O menino está com fome, mas a sopa está quente demais para comer. Ele sopra a sopa várias vezes até ela esfriar. Depois come tudo. Como o menino esfria a sopa?",
+      "options": [
+        "Ele espera o dia todo",
+        "Ele sopra sobre ela",
+        "Ele põe água fria",
+        "Ele a põe na geladeira"
+      ],
+      "answerIndex": 1,
+      "hint": "O que ele faz com a boca?",
+      "icon": "celebration"
+    },
+    {
+      "id": 316,
+      "story": "Um caracolzinho começa a subir o muro do jardim de manhã. Ele se move bem, bem devagar, mas nunca para. Na manhã seguinte, ele está sentado no topo do muro. Onde está o caracol na manhã seguinte?",
+      "options": [
+        "No topo do muro",
+        "Debaixo do muro",
+        "No lago",
+        "No telhado"
+      ],
+      "answerIndex": 0,
+      "hint": "Até onde o caracol lento subiu?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 317,
+      "story": "Depois da chuva, uma minhoca gorda está no caminho do jardim. O menino sabe que o sol quente vai secá-la, então ele a pega com cuidado e a põe na grama macia. A minhoca se afasta se contorcendo, em segurança. Por que o menino move a minhoca?",
+      "options": [
+        "Para dar aos pássaros",
+        "Para brincar com ela",
+        "Para escondê-la",
+        "Para mantê-la segura"
+      ],
+      "answerIndex": 3,
+      "hint": "O que o sol quente faria com a minhoca?",
+      "icon": "celebration"
+    },
+    {
+      "id": 318,
+      "story": "À noite, um texugo sai da mata escura e entra no jardim. Ele não toca nas flores nem nos legumes. Ele come as maçãs doces que caíram da árvore. O que o texugo come?",
+      "options": [
+        "As flores",
+        "As maçãs caídas",
+        "Os legumes",
+        "O pão"
+      ],
+      "answerIndex": 1,
+      "hint": "O que caiu da árvore?",
+      "icon": "celebration"
+    },
+    {
+      "id": 319,
+      "story": "Um peru grande anda pelo quintal com as penas eriçadas. Ele gruguleja alto, glu, glu, glu, e as galinhas fogem correndo. O fazendeiro ri do pássaro barulhento. Que som o peru faz?",
+      "options": [
+        "Um rugido",
+        "Uma canção",
+        "Um grugulejo",
+        "Um latido"
+      ],
+      "answerIndex": 2,
+      "hint": "O que o peru diz?",
+      "icon": "celebration"
+    },
+    {
+      "id": 320,
+      "story": "Bem acima das colinas, uma águia grande voa em círculos amplos. Suas asas não se movem enquanto ela plana no vento. Lá embaixo, ela vê um coelhinho na grama. O que voa bem acima das colinas?",
+      "options": [
+        "A águia",
+        "O corvo",
+        "O avião",
+        "A pipa"
+      ],
+      "answerIndex": 0,
+      "hint": "O que plana no vento sem mexer as asas?",
+      "icon": "celebration"
+    }
+  ]
+}

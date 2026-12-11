@@ -1,0 +1,135 @@
+{
+  "language": "fr",
+  "stories": [
+    {
+      "id": 441,
+      "story": "Le crayon d'un garçon est émoussé, et il n'écrit pas bien. Il met la pointe dans une petite boîte en plastique et tourne une petite manivelle. De fins copeaux de bois tombent, et le crayon est à nouveau bien taillé. Qu'est-ce qui a taillé le crayon ?",
+      "options": [
+        "Les ciseaux",
+        "La gomme",
+        "Le taille-crayon",
+        "Le couteau"
+      ],
+      "answerIndex": 2,
+      "hint": "Tu tournes sa petite manivelle pour tailler le crayon.",
+      "icon": "celebration"
+    },
+    {
+      "id": 442,
+      "story": "Une fille écrit un mot avec son crayon, mais le mot est faux. Elle prend un petit bloc doux et le frotte sur le mot. Le mot disparaît, et le papier est propre à nouveau. Mais le bloc devient plus petit chaque fois qu'elle l'utilise. Qu'est-ce qui a effacé le mot faux ?",
+      "options": [
+        "Le crayon",
+        "La règle",
+        "Le chiffon",
+        "La gomme"
+      ],
+      "answerIndex": 3,
+      "hint": "Il devient plus petit chaque fois que tu frottes avec.",
+      "icon": "celebration"
+    },
+    {
+      "id": 443,
+      "story": "Une fille découpe une étoile en papier et veut la coller sur une carte. Elle prend un petit bâton et tourne le bas. Une substance claire et collante sort, et elle l'étale sur l'étoile. Elle appuie l'étoile sur la carte, et elle reste. Qu'est-ce qui a collé l'étoile à la carte ?",
+      "options": [
+        "La colle",
+        "Le ruban adhésif",
+        "La peinture",
+        "L'eau"
+      ],
+      "answerIndex": 0,
+      "hint": "C'est collant et ça sort d'un petit bâton.",
+      "icon": "directions_car"
+    },
+    {
+      "id": 444,
+      "story": "Un garçon veut mettre son papier dans un classeur à anneaux. Il prend une petite machine avec deux trous ronds et appuie sur un levier. Deux trous ronds et nets apparaissent dans le papier, et le papier tient dans le classeur. Qu'est-ce qui a fait les trous dans le papier ?",
+      "options": [
+        "Les ciseaux",
+        "La perforatrice",
+        "L'agrafeuse",
+        "La règle"
+      ],
+      "answerIndex": 1,
+      "hint": "Elle appuie et fait des trous ronds et nets.",
+      "icon": "celebration"
+    },
+    {
+      "id": 445,
+      "story": "Une fille veut tracer une ligne droite dans son livre. Elle prend un long morceau de bois plat avec des chiffres dessus. Elle le tient bien et passe son crayon le long du bord. La ligne est parfaitement droite. Qu'est-ce qui l'a aidée à tracer la ligne droite ?",
+      "options": [
+        "Le crayon",
+        "Le livre",
+        "La règle",
+        "La gomme"
+      ],
+      "answerIndex": 2,
+      "hint": "C'est long et plat, avec des chiffres dessus.",
+      "icon": "celebration"
+    },
+    {
+      "id": 446,
+      "story": "Chaque matin, un garçon range ses livres, ses crayons et son déjeuner dans un grand sac. Il met le sac sur son dos et marche jusqu'à l'école. Le vendredi, le sac est si lourd que ses épaules lui font mal. Qu'est-ce qui porte ses livres à l'école ?",
+      "options": [
+        "La boîte",
+        "Le panier",
+        "La poche",
+        "Le cartable"
+      ],
+      "answerIndex": 3,
+      "hint": "Tu le portes sur ton dos.",
+      "icon": "directions_car"
+    },
+    {
+      "id": 447,
+      "story": "Un garçon met sa bouteille d'eau dans son cartable. Sur le chemin de l'école, le bouchon se desserre, et l'eau coule. Quand il ouvre son cartable, ses livres sont tout mouillés. Qu'est-ce qui a coulé dans son cartable ?",
+      "options": [
+        "La bouteille d'eau",
+        "La boîte à déjeuner",
+        "L'encrier",
+        "Le jus"
+      ],
+      "answerIndex": 0,
+      "hint": "Elle contient l'eau que tu bois.",
+      "icon": "directions_car"
+    },
+    {
+      "id": 448,
+      "story": "Papa verse du thé chaud dans un grand thermos en argent et ferme bien le couvercle. Il l'emporte au travail, et à l'heure du déjeuner, six heures plus tard, il l'ouvre. Le thé est encore chaud, et de la vapeur monte de la tasse. Qu'est-ce qui a gardé le thé chaud toute la journée ?",
+      "options": [
+        "La tasse",
+        "Le thermos",
+        "La bouilloire",
+        "La casserole"
+      ],
+      "answerIndex": 1,
+      "hint": "C'est un grand thermos en argent avec un couvercle bien fermé.",
+      "icon": "celebration"
+    },
+    {
+      "id": 449,
+      "story": "Dans la cuisine se tient une grande boîte blanche qui ronronne doucement jour et nuit. Dedans, le lait, le fromage et le beurre restent froids. Quand le garçon ouvre la porte, une petite lumière s'allume dedans. Qu'est-ce qui garde le lait froid ?",
+      "options": [
+        "Le placard",
+        "Le four",
+        "Le frigo",
+        "Le congélateur"
+      ],
+      "answerIndex": 2,
+      "hint": "Une petite lumière s'allume quand tu ouvres sa porte.",
+      "icon": "celebration"
+    },
+    {
+      "id": 450,
+      "story": "Maman ouvre le four chaud et sort un plateau de pain. Elle porte d'épaisses protections en tissu sur ses mains pour que la chaleur ne la brûle pas. Le pain est chaud, mais ses mains sont en sécurité. Qu'est-ce qui a protégé ses mains du plateau chaud ?",
+      "options": [
+        "La serviette",
+        "Le tablier",
+        "Le chiffon",
+        "Les gants de cuisine"
+      ],
+      "answerIndex": 3,
+      "hint": "Tu les portes sur tes mains pour tenir des choses chaudes.",
+      "icon": "celebration"
+    }
+  ]
+}

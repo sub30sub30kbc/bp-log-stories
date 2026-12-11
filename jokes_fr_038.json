@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "jokes": [
+    {
+      "id": 371,
+      "joke": "Le potier fabrique des tasses avec de l'argile mouillée. Ses mains sont toujours sales, et ses tasses sont toujours propres."
+    },
+    {
+      "id": 372,
+      "joke": "Le menuisier a construit une table qui branle. Il a mis un petit morceau de papier sous un pied. Maintenant, le papier est la partie la plus importante de la table."
+    },
+    {
+      "id": 373,
+      "joke": "Le forgeron frappe le fer chaud toute la journée. Les étincelles volent comme de petits feux d'artifice, et il ne cligne même pas des yeux."
+    },
+    {
+      "id": 374,
+      "joke": "Le guide du musée parle d'une très vieille chaise pendant vingt minutes. La chaise a entendu l'histoire mille fois."
+    },
+    {
+      "id": 375,
+      "joke": "Le guide touristique marche à reculons pour que nous puissions voir son visage. Il marche à reculons depuis dix ans et il ne s'est jamais cogné contre quoi que ce soit."
+    },
+    {
+      "id": 376,
+      "joke": "Le contrôleur vérifie les billets avec un sourire. Il connaît chaque passager de visage, mais il demande quand même le billet."
+    },
+    {
+      "id": 377,
+      "joke": "Le pompier glisse le long de la barre si vite que ses bottes arrivent avant lui."
+    },
+    {
+      "id": 378,
+      "joke": "Le policier a aidé ma grand-mère à traverser la rue. Elle marchait si lentement que la circulation a attendu, les oiseaux ont attendu, et le policier a attendu."
+    },
+    {
+      "id": 379,
+      "joke": "Le serveur porte cinq assiettes sur un seul bras. Je porte une assiette à deux mains. C'est un jongleur, et je suis son public."
+    },
+    {
+      "id": 380,
+      "joke": "Une coccinelle s'est posée sur ma main. Elle a sept points, et je les ai comptés deux fois. La coccinelle a attendu patiemment, comme une maîtresse."
+    }
+  ]
+}

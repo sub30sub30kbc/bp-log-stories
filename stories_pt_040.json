@@ -1,0 +1,135 @@
+{
+  "language": "pt",
+  "stories": [
+    {
+      "id": 391,
+      "story": "Ao amanhecer, um melro pousa no ramo mais alto da árvore. Ele canta uma canção doce e clara que acorda todo o jardim. O menino ouve da sua janela e sorri. Que pássaro canta ao amanhecer?",
+      "options": [
+        "Uma coruja",
+        "Um corvo",
+        "Um pato",
+        "Um melro"
+      ],
+      "answerIndex": 3,
+      "hint": "Quem canta quando o sol nasce?",
+      "icon": "celebration"
+    },
+    {
+      "id": 392,
+      "story": "Uma pega salta para a mesa do jardim e vê uma colher brilhante. Ela apanha a colher com o bico e voa para o seu ninho. A pega adora coisas brilhantes. O que leva a pega da mesa?",
+      "options": [
+        "Um pedaço de pão",
+        "Uma flor",
+        "Uma colher brilhante",
+        "Uma pedra"
+      ],
+      "answerIndex": 2,
+      "hint": "O que levou ela no bico?",
+      "icon": "celebration"
+    },
+    {
+      "id": 393,
+      "story": "Uma galinha senta-se sobre os seus ovos no ninho durante muitos dias. Uma manhã, aparece uma pequena fenda num ovo. Toc, toc! Um pintinho amarelo sai a bicar e pia. O que nasce do ovo?",
+      "options": [
+        "Um patinho",
+        "Uma rã",
+        "Um pintinho",
+        "Um peixe"
+      ],
+      "answerIndex": 2,
+      "hint": "O que sai a bicar da casca?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 394,
+      "story": "Um bezerrinho está no celeiro ao lado da mãe. O fazendeiro traz um balde de leite morno e o bezerrinho bebe tudo com sorvos alegres. As suas pernas são compridas e trémulas. Quem bebe o leite morno do balde?",
+      "options": [
+        "Um bezerrinho",
+        "Um cordeirinho",
+        "Um cachorrinho",
+        "Um potro"
+      ],
+      "answerIndex": 0,
+      "hint": "Quem bebe do balde?",
+      "icon": "celebration"
+    },
+    {
+      "id": 395,
+      "story": "Um cavalo bebé está no campo sobre pernas compridas e trémulas. Ele dá alguns passinhos e depois cai suavemente na relva. A mãe empurra-o com o focinho e ele tenta outra vez. Que animal bebé está sobre pernas trémulas?",
+      "options": [
+        "Um bezerro",
+        "Um cordeiro",
+        "Um cachorrinho",
+        "Um potro"
+      ],
+      "answerIndex": 3,
+      "hint": "De quem são as pernas compridas e trémulas?",
+      "icon": "celebration"
+    },
+    {
+      "id": 396,
+      "story": "Um menino faz girar o seu pião no chão. O pião gira sem parar, cantarolando uma canção suave. As suas cores misturam-se enquanto gira. Por fim, balança e cai. O que gira e cantarola no chão?",
+      "options": [
+        "Uma bola",
+        "Um pião",
+        "Uma moeda",
+        "Uma roda"
+      ],
+      "answerIndex": 1,
+      "hint": "O que gira e cantarola?",
+      "icon": "celebration"
+    },
+    {
+      "id": 397,
+      "story": "Um menino caminha na praia e encontra um seixo cinzento e liso com uma risca branca. Cabe mesmo bem na sua mão. Ele coloca-o no bolso e leva-o para casa como um tesouro. O que guarda o menino no bolso?",
+      "options": [
+        "Uma concha",
+        "Um seixo",
+        "Uma moeda",
+        "Um botão"
+      ],
+      "answerIndex": 1,
+      "hint": "O que cabe mesmo bem na sua mão?",
+      "icon": "celebration"
+    },
+    {
+      "id": 398,
+      "story": "No início da primavera, pequenas flores brancas abrem-se no jardim. Pendem como sininhos brancos de caules verdes e finos. São as primeiras flores a acordar depois do inverno. Que flores brancas florescem primeiro na primavera?",
+      "options": [
+        "Narcisos",
+        "Rosas",
+        "Flocos-de-neve",
+        "Tulipas"
+      ],
+      "answerIndex": 2,
+      "hint": "O que pende como sininhos brancos?",
+      "icon": "celebration"
+    },
+    {
+      "id": 399,
+      "story": "Na primavera, o bosque está cheio de flores azuis. Elas crescem como um tapete azul e macio sob as árvores, e o seu cheiro doce enche o ar. As crianças caminham devagar entre elas. Que flores azuis tapetam o bosque?",
+      "options": [
+        "Campainhas-azuis",
+        "Margaridas",
+        "Rosas",
+        "Girassóis"
+      ],
+      "answerIndex": 0,
+      "hint": "O que forma um tapete azul no bosque?",
+      "icon": "celebration"
+    },
+    {
+      "id": 400,
+      "story": "No outono, um menino encontra nozes castanhas e brilhantes debaixo da árvore grande do parque. São lisas e redondas e cabem na sua mão como bolinhas. Ele enche os bolsos com elas. O que apanha o menino debaixo da árvore?",
+      "options": [
+        "Bolotas",
+        "Pedras",
+        "Maçãs",
+        "Castanhas-da-índia"
+      ],
+      "answerIndex": 3,
+      "hint": "O que é brilhante, castanho e redondo?",
+      "icon": "celebration"
+    }
+  ]
+}

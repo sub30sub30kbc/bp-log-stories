@@ -1,0 +1,135 @@
+{
+  "language": "en",
+  "stories": [
+    {
+      "id": 311,
+      "story": "A spider builds a web across the back door during the night. In the morning, Father opens the door and walks straight into the sticky web. He laughs and wipes it off his face. What did Father walk into?",
+      "options": [
+        "A curtain",
+        "A rope",
+        "The spider's web",
+        "A towel"
+      ],
+      "answerIndex": 2,
+      "hint": "What did the spider build in the night?",
+      "icon": "nights_stay"
+    },
+    {
+      "id": 312,
+      "story": "A girl puts on her brand new shoes for a walk in the park. After a few steps, her feet begin to hurt. The new shoes are too tight, so she goes home and puts on her old shoes. Why do the girl's feet hurt?",
+      "options": [
+        "Her new shoes are too tight",
+        "Her socks are wet",
+        "The road is hot",
+        "Her feet are cold"
+      ],
+      "answerIndex": 0,
+      "hint": "What did she put on for the walk?",
+      "icon": "park"
+    },
+    {
+      "id": 313,
+      "story": "A green frog sits still on a big leaf by the pond. A fly buzzes close to his nose. Quick as a flash, the frog sticks out his long tongue and catches the fly. What does the frog catch the fly with?",
+      "options": [
+        "His feet",
+        "His tongue",
+        "His tail",
+        "A net"
+      ],
+      "answerIndex": 1,
+      "hint": "What shoots out of the frog's mouth?",
+      "icon": "pets"
+    },
+    {
+      "id": 314,
+      "story": "On a hot day, Mother fills the stone birdbath with cool water. Soon, little birds fly down and splash in the water. They shake their feathers and sing happily. Where do the birds splash and bathe?",
+      "options": [
+        "In the pond",
+        "In the river",
+        "In the bucket",
+        "In the birdbath"
+      ],
+      "answerIndex": 3,
+      "hint": "What did Mother fill with water?",
+      "icon": "pets"
+    },
+    {
+      "id": 315,
+      "story": "Mother puts a bowl of hot soup on the table. The boy is hungry, but the soup is too hot to eat. He blows on the soup again and again until it cools down. Then he eats it all up. How does the boy cool his soup?",
+      "options": [
+        "He waits all day",
+        "He blows on it",
+        "He adds cold water",
+        "He puts it in the fridge"
+      ],
+      "answerIndex": 1,
+      "hint": "What does he do with his mouth?",
+      "icon": "celebration"
+    },
+    {
+      "id": 316,
+      "story": "A little snail starts to climb the garden wall in the morning. He moves very, very slowly, but he never stops. By the next morning, he is sitting at the very top of the wall. Where is the snail by the next morning?",
+      "options": [
+        "At the top of the wall",
+        "Under the wall",
+        "In the pond",
+        "On the roof"
+      ],
+      "answerIndex": 0,
+      "hint": "How far did the slow snail climb?",
+      "icon": "grass"
+    },
+    {
+      "id": 317,
+      "story": "After the rain, a fat worm lies on the garden path. The boy knows the hot sun will dry it out, so he picks it up gently and puts it on the soft grass. The worm wriggles away safely. Why does the boy move the worm?",
+      "options": [
+        "To feed it to the birds",
+        "To play with it",
+        "To hide it",
+        "To keep it safe"
+      ],
+      "answerIndex": 3,
+      "hint": "What would the hot sun do to the worm?",
+      "icon": "grass"
+    },
+    {
+      "id": 318,
+      "story": "At night, a badger comes out of the dark wood and into the garden. It does not touch the flowers or the vegetables. It eats the sweet apples that fell from the tree. What does the badger eat?",
+      "options": [
+        "The flowers",
+        "The fallen apples",
+        "The vegetables",
+        "The bread"
+      ],
+      "answerIndex": 1,
+      "hint": "What fell from the tree?",
+      "icon": "grass"
+    },
+    {
+      "id": 319,
+      "story": "A big turkey walks round the farmyard with his feathers puffed out. He gobbles loudly, gobble, gobble, gobble, and the hens run away. The farmer laughs at the noisy bird. What sound does the turkey make?",
+      "options": [
+        "A roar",
+        "A song",
+        "A gobble",
+        "A bark"
+      ],
+      "answerIndex": 2,
+      "hint": "What does the turkey say?",
+      "icon": "pets"
+    },
+    {
+      "id": 320,
+      "story": "High above the hills, a big eagle flies in wide circles. Its wings do not move at all as it rides the wind. Far below, it sees a little rabbit in the grass. What flies high above the hills?",
+      "options": [
+        "The eagle",
+        "The crow",
+        "The aeroplane",
+        "The kite"
+      ],
+      "answerIndex": 0,
+      "hint": "What rides the wind without moving its wings?",
+      "icon": "pets"
+    }
+  ]
+}

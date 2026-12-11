@@ -1,0 +1,135 @@
+{
+  "language": "fr",
+  "stories": [
+    {
+      "id": 381,
+      "story": "Une fille ouvre des cosses vertes dans le jardin et trouve des rangées de petits pois ronds à l'intérieur. Les petits pois sortent un par un dans son bol. Elle en mange un, et il est doux et frais. Qu'est-ce qui sort des cosses vertes ?",
+      "options": [
+        "Des haricots",
+        "Des petits pois",
+        "Des pierres",
+        "Des graines"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce qui est petit, rond et vert ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 382,
+      "story": "Papa fait cuire des épis de maïs pour le dîner. Le maïs est jaune et sucré, et le beurre fond dessus. Le garçon le tient à deux mains et le mange en tournant. Qu'est-ce que le garçon mange à deux mains ?",
+      "options": [
+        "Une carotte",
+        "Un sandwich",
+        "Une pomme",
+        "Un épi de maïs"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce qui est jaune et sucré ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 383,
+      "story": "Chaque matin, papa prépare une boisson chaude dans la cuisine. La vapeur monte de sa tasse, et l’odeur réveille toute la maison. Il la boit lentement et lit son journal. Quelle boisson chaude papa prépare-t-il chaque matin ?",
+      "options": [
+        "Du thé",
+        "Du lait",
+        "Du café",
+        "Du jus"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce qui sent bon et réveille la maison ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 384,
+      "story": "Un garçon cueille des fruits sur l'arbre du jardin. Les fruits sont ronds, violets et sucrés. Il en mange un, et le jus coule sur son menton. Son panier est vite plein. Quel fruit le garçon cueille-t-il ?",
+      "options": [
+        "Des prunes",
+        "Des pommes",
+        "Des oranges",
+        "Des poires"
+      ],
+      "answerIndex": 0,
+      "hint": "Quel fruit est rond et violet ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 385,
+      "story": "Une fille cueille des fruits sur le vieil arbre près du mur. Les fruits sont verts et sucrés, et ils sont tendres quand elle les presse doucement. Elle en met quatre dans son panier pour le déjeuner. Quel fruit la fille cueille-t-elle ?",
+      "options": [
+        "Des pommes",
+        "Des prunes",
+        "Des citrons",
+        "Des poires"
+      ],
+      "answerIndex": 3,
+      "hint": "Quel fruit est vert et tendre ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 386,
+      "story": "Maman épluche un oignon dans la cuisine pour faire de la soupe. Ses yeux commencent à pleurer, et bientôt des larmes coulent sur ses joues. Elle rit et ouvre la fenêtre. Qu'est-ce qui fait pleurer les yeux de maman ?",
+      "options": [
+        "La fumée",
+        "Le savon",
+        "Un oignon",
+        "Le poivre"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce qu'on met dans la soupe ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 387,
+      "story": "Une fille coupe un long légume vert sur la planche. À l'intérieur, il est vert pâle et plein d'eau. Elle mange une tranche, et c'est frais et croquant. Quel légume la fille coupe-t-elle ?",
+      "options": [
+        "Un concombre",
+        "Une carotte",
+        "Une pomme de terre",
+        "Un chou"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'est-ce qui est long, vert et frais ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 388,
+      "story": "Une fille garde un petit cochon d'Inde dans un clapier dans le jardin. Quand elle apporte de la laitue fraîche, le petit animal couine de joie et la grignote joyeusement. Il a une douce fourrure brune et de petites pattes. Qu'est-ce qui couine pour de la laitue ?",
+      "options": [
+        "Une souris",
+        "Un cochon d’Inde",
+        "Un lapin",
+        "Un hamster"
+      ],
+      "answerIndex": 1,
+      "hint": "Qui couine de joie ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 389,
+      "story": "Une petite perruche bleue vit dans une cage près de la fenêtre. Chaque matin, elle chante une douce chanson, et parfois elle dit un mot clair : « Bonjour ! » Toute la famille sourit en l'entendant. Quel oiseau dit « Bonjour ! » ?",
+      "options": [
+        "Une perruche",
+        "Un canari",
+        "Un rouge-gorge",
+        "Un perroquet"
+      ],
+      "answerIndex": 0,
+      "hint": "Qui dit un mot clair ?",
+      "icon": "waves"
+    },
+    {
+      "id": 390,
+      "story": "Un petit moineau brun sautille sur le chemin du jardin. Il est petit et rapide, et il picore les miettes que la fille a laissées sur la marche. Puis il s'envole dans l'arbre et chante. Quel petit oiseau brun sautille sur le chemin ?",
+      "options": [
+        "Un rouge-gorge",
+        "Un moineau",
+        "Un pigeon",
+        "Un corbeau"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce qui est petit et brun ?",
+      "icon": "waves"
+    }
+  ]
+}

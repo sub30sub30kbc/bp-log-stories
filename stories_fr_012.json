@@ -1,0 +1,135 @@
+{
+  "language": "fr",
+  "stories": [
+    {
+      "id": 111,
+      "story": "Une fille apprend à nouer ses lacets. Elle fait deux boucles, les noue en nœud et tire fort. Maintenant, ses chaussures restent à ses pieds toute la journée. Qu'est-ce que la fille noue ?",
+      "options": [
+        "Ses cheveux",
+        "Sa robe",
+        "Son sac",
+        "Ses lacets"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce qui tient ses chaussures ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 112,
+      "story": "Grand-père raconte une histoire près du feu chaud. Les enfants s'assoient tout près et écoutent en silence. Le feu crépite doucement pendant que l'histoire continue. Que font les enfants près du feu ?",
+      "options": [
+        "Ils jouent au ballon",
+        "Ils écoutent une histoire",
+        "Ils mangent une glace",
+        "Ils dorment dans le jardin"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce que Grand-père raconte ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 113,
+      "story": "Un garçon porte un imperméable jaune et de bonnes bottes. Il saute dans les flaques et éclabousse l'eau très haut. Ses vêtements restent secs et il rit. Qu'est-ce qui garde le garçon au sec sous la pluie ?",
+      "options": [
+        "Son chapeau",
+        "Ses gants",
+        "Son imperméable",
+        "Son écharpe"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce qui est jaune et protège de la pluie ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 114,
+      "story": "Le vent souffle fort et retourne le parapluie. Papa le remet à l'endroit et le tient bien fort. Ils rentrent à la maison ensemble et restent au sec. Qu'est-ce que le vent a fait au parapluie ?",
+      "options": [
+        "Il l'a retourné",
+        "Il l'a fait s'envoler",
+        "Il l'a rempli d'eau",
+        "Il l'a rendu rouge"
+      ],
+      "answerIndex": 0,
+      "hint": "Quelle forme le vent a-t-il faite ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 115,
+      "story": "Le soleil se couche bas dans le ciel. Les ombres des enfants s'allongent sur l'herbe. Ils poursuivent leurs ombres dans le jardin en riant. Quand leurs ombres s'allongent-elles ?",
+      "options": [
+        "À midi",
+        "À minuit",
+        "Le matin",
+        "Le soir"
+      ],
+      "answerIndex": 3,
+      "hint": "Quand le soleil se couche-t-il ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 116,
+      "story": "Une grenouille saute dans l'étang avec un grand plouf. Des vagues se propagent sur l'eau en grands cercles. La grenouille nage jusqu'à l'autre côté. Qu'est-ce qui se propage sur l'eau ?",
+      "options": [
+        "Des feuilles",
+        "Des vagues",
+        "Des pierres",
+        "Des nuages"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce qui suit un plouf ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 117,
+      "story": "Une tortue marche très lentement dans le jardin. Enfin, elle arrive au carré de laitues et mange une feuille verte avec plaisir. Elle n'est pas du tout pressée. Que mange la tortue ?",
+      "options": [
+        "Des carottes",
+        "Des pommes",
+        "De la laitue",
+        "Du pain"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce qui pousse dans le carré ?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 118,
+      "story": "Un lapin est assis dans l'herbe et entend un léger bruissement. Ses longues oreilles remuent, et il saute vite dans les buissons. Qu'est-ce qui dit au lapin que quelque chose est près ?",
+      "options": [
+        "Ses oreilles",
+        "Sa queue",
+        "Ses pattes",
+        "Ses moustaches"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'est-ce qui a remué ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 119,
+      "story": "Un hibou hulule dans l'arbre sombre la nuit. Les petites souris entendent le hululement et se cachent sous les feuilles sèches. Elles restent très silencieuses jusqu'au matin. Pourquoi les souris se cachent-elles ?",
+      "options": [
+        "Elles entendent la pluie",
+        "Elles entendent le chien",
+        "Elles entendent la cloche",
+        "Elles entendent le hibou"
+      ],
+      "answerIndex": 3,
+      "hint": "Qui hulule la nuit ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 120,
+      "story": "Le chien de berger court autour des moutons dans le champ. Il les guide doucement par la porte jusqu'à l'enclos. Le fermier ferme la porte et les moutons sont en sécurité. Qui guide les moutons dans l'enclos ?",
+      "options": [
+        "Le chat",
+        "Le chien de berger",
+        "La chèvre",
+        "Le cheval"
+      ],
+      "answerIndex": 1,
+      "hint": "Qui court autour des moutons ?",
+      "icon": "celebration"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "language": "pt",
+  "jokes": [
+    {
+      "id": 261,
+      "joke": "O meu filho sobe e desce na escada rolante dez vezes. Diz que é a única montanha do centro comercial."
+    },
+    {
+      "id": 262,
+      "joke": "Pus uma moeda na máquina de venda automática. Ela comeu a moeda e não me deu nada. Acho que a máquina está de dieta."
+    },
+    {
+      "id": 263,
+      "joke": "O semáforo ficou verde, mas o carro da frente não se mexeu. O condutor ainda estava a decidir o que significa o verde."
+    },
+    {
+      "id": 264,
+      "joke": "O ferry é tão lento que os patos o ultrapassam. Os patos acenam ao passar, e o ferry responde com a buzina."
+    },
+    {
+      "id": 265,
+      "joke": "O flamingo fica sobre uma perna o dia todo. Tentei por um minuto e caí. O flamingo ganha."
+    },
+    {
+      "id": 266,
+      "joke": "O pavão do parque abriu a cauda. Parecia que cem olhos estavam a olhar para mim, e todos gostaram do meu chapéu."
+    },
+    {
+      "id": 267,
+      "joke": "O pica-pau bate na árvore todas as manhãs. Acho que está a perguntar se está alguém em casa. Ninguém responde nunca."
+    },
+    {
+      "id": 268,
+      "joke": "A gaivota roubou as minhas batatas fritas na praia. Voou com o meu almoço e deixou-me o papel vazio."
+    },
+    {
+      "id": 269,
+      "joke": "Os cisnes do lago deslizam devagar. Debaixo de água, as patas deles trabalham muito. Nunca mostram isso."
+    },
+    {
+      "id": 270,
+      "joke": "O burro da quinta carrega sacos pesados o dia todo. Nunca se queixa, mas para de andar quando quer descansar."
+    }
+  ]
+}

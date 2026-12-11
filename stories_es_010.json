@@ -1,0 +1,135 @@
+{
+  "language": "es",
+  "stories": [
+    {
+      "id": 91,
+      "story": "Los niños juegan al escondite en la casa. Una niña se esconde detrás de la cortina larga, pero sus zapatos asoman por debajo. Sus amigos ven los zapatos y la encuentran, riendo. ¿Cómo la encontraron sus amigos?",
+      "options": [
+        "Oyeron al perro",
+        "Vieron al gato",
+        "Buscaron en el jardín",
+        "Vieron sus zapatos"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué asomaba por debajo de la cortina?",
+      "icon": "celebration"
+    },
+    {
+      "id": 92,
+      "story": "Truena en el cielo y empieza a llover. El perro corre dentro de la casa y se esconde debajo de la mesa. Se queda allí hasta que pasa la tormenta. ¿Dónde se esconde el perro?",
+      "options": [
+        "En el tejado",
+        "Debajo de la mesa",
+        "En el jardín",
+        "En el baño"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Dónde está seguro dentro?",
+      "icon": "celebration"
+    },
+    {
+      "id": 93,
+      "story": "Una niña acaricia a la gata suave sobre su regazo. La gata cierra los ojos y ronronea fuerte, feliz y calentita. Se queda en el regazo de la niña toda la tarde. ¿Qué hace la gata cuando la acarician?",
+      "options": [
+        "Ladra",
+        "Se va corriendo",
+        "Ronronea",
+        "Duerme en el jardín"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué sonido hace un gato feliz?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 94,
+      "story": "Un niño cuenta las estrellas del cielo nocturno. De repente, una estrella brillante cruza el cielo y desaparece. El niño cierra los ojos y pide un deseo. ¿Qué vio el niño?",
+      "options": [
+        "Una estrella fugaz",
+        "Un avión",
+        "La luna",
+        "Una luciérnaga"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué cruza el cielo?",
+      "icon": "celebration"
+    },
+    {
+      "id": 95,
+      "story": "El vecino le presta al niño una escalera larga. El niño sube y recoge cerezas rojas de la rama más alta. Llena su cestita con cerezas dulces. ¿Cómo llegó el niño a las cerezas altas?",
+      "options": [
+        "Con una silla",
+        "Con una cuerda",
+        "Saltando",
+        "Con la escalera"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué le prestó el vecino?",
+      "icon": "celebration"
+    },
+    {
+      "id": 96,
+      "story": "Mamá hace una pizza en el horno. El queso se derrite y se pone dorado. El niño levanta una porción y el queso se estira en hilos largos y blandos. ¿Qué se estira cuando el niño levanta una porción?",
+      "options": [
+        "El pan",
+        "El queso derretido",
+        "El tomate",
+        "El plato"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué se derrite en la pizza?",
+      "icon": "celebration"
+    },
+    {
+      "id": 97,
+      "story": "Papá arregla la rueda pinchada de la bicicleta del niño. Usa una bomba y la rueda se llena poco a poco de aire. Pronto el niño puede montar en bicicleta otra vez. ¿Qué llena la rueda?",
+      "options": [
+        "El agua",
+        "La arena",
+        "El aire",
+        "La leche"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué mete la bomba dentro?",
+      "icon": "celebration"
+    },
+    {
+      "id": 98,
+      "story": "Una niña tira migas de pan al estanque. Los patos nadan hacia ella rápido y se comen las migas una a una. Graznan felices y esperan más. ¿Hacia qué nadan los patos?",
+      "options": [
+        "Las migas de pan",
+        "Las piedras",
+        "Las hojas",
+        "Las flores"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué tiró la niña?",
+      "icon": "celebration"
+    },
+    {
+      "id": 99,
+      "story": "Un niño hace una torre alta con bloques de madera. La torre se tambalea y se cae con un golpe. El niño se ríe y empieza a hacerla otra vez, aún más alta. ¿Qué le pasa a la torre alta?",
+      "options": [
+        "Se va volando",
+        "Se derrite",
+        "Se va andando",
+        "Se cae"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué hace una torre que se tambalea?",
+      "icon": "celebration"
+    },
+    {
+      "id": 100,
+      "story": "Papá trabaja en su portátil en la mesa. La gata salta y se sienta en el teclado caliente. Papá se ríe y levanta a la gata con cuidado hasta un cojín. ¿Dónde se sienta la gata?",
+      "options": [
+        "En el suelo",
+        "En el teclado",
+        "En el jardín",
+        "En el tejado"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué está caliente bajo las manos de papá?",
+      "icon": "celebration"
+    }
+  ]
+}

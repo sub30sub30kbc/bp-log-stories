@@ -1,0 +1,45 @@
+{
+  "language": "de",
+  "jokes": [
+    {
+      "id": 241,
+      "joke": "Ich probierte eine Jacke im Laden an. Sie passte so gut, dass ich vergaß, dass ich sie noch trug, als ich hinausging."
+    },
+    {
+      "id": 242,
+      "joke": "Der Einkaufswagen im Supermarkt hat ein Rad, das seinen eigenen Weg geht. Ich schiebe ihn geradeaus, und er biegt nach links ab. Wir streiten uns jede Woche."
+    },
+    {
+      "id": 243,
+      "joke": "Der Gemüsehändler stapelt seine Äpfel zu einer hohen Pyramide. Jeden Tag rollt ein Apfel herunter, und er fängt ihn wie ein Jongleur."
+    },
+    {
+      "id": 244,
+      "joke": "Die Bank hat eine Schlange, die sich so langsam bewegt, dass ich mein Buch fertig las, während ich wartete. Das Buch handelte von Geduld."
+    },
+    {
+      "id": 245,
+      "joke": "An der Bushaltestelle füttert ein alter Mann jeden Morgen die Spatzen. Die Spatzen warten auf ihn, als wäre er ihr Bus."
+    },
+    {
+      "id": 246,
+      "joke": "Die Straßenbahn läutet an jeder Ecke ihre Glocke. Die Glocke sagt der ganzen Straße Hallo, und die Straße sagt Hallo zurück."
+    },
+    {
+      "id": 247,
+      "joke": "Am Flughafen stehen die Flugzeuge Schlange wie große Vögel, die darauf warten, dass sie fliegen dürfen. Das kleinste Flugzeug geht zuerst, weil es am aufgeregtesten ist."
+    },
+    {
+      "id": 248,
+      "joke": "Das Hotel gab uns ein Zimmer im obersten Stock. Vom Fenster aus sah die ganze Stadt wie eine kleine Spielzeugstadt aus."
+    },
+    {
+      "id": 249,
+      "joke": "Das Restaurant hat eine Speisekarte, die so lang ist, dass man zehn Minuten zum Lesen braucht. Wenn wir uns entschieden haben, sind wir hungrig genug, um die Speisekarte zu essen."
+    },
+    {
+      "id": 250,
+      "joke": "Das Café ist so klein, dass nur vier Personen hineinpassen. Die fünfte Person wartet draußen und riecht den Kaffee."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "series_id": "S008",
+  "language": "es",
+  "title": "El libro de recetas de la abuela",
+  "type": "food",
+  "episodes": [
+    {
+      "episode": 1,
+      "id": "S008E01",
+      "title": "El libro del desván",
+      "text": "Un sábado por la mañana, Lily subió al desván de la vieja casa de su abuela. El polvo cubría las cajas. La luz del sol entraba por la ventana pequeña. En un rincón, Lily encontró un libro grueso con una tapa roja. Las páginas eran amarillas y viejas. «Libro de recetas de la abuela», leyó. Lo llevó abajo, donde su abuela Rosa estaba sentada junto a la ventana. Rosa sonrió y tocó la tapa. «Escribí este libro cuando era joven», dijo. «Cada receta tiene una historia». Lily abrió la primera página. «Sopa de tomate», decía. «¿Cocinamos una receta cada semana?», preguntó Lily. Rosa asintió. «Sí, querida. Empecemos»."
+    },
+    {
+      "episode": 2,
+      "id": "S008E02",
+      "title": "Sopa de tomate",
+      "text": "El domingo, Lily y Rosa cocinaron la primera receta: sopa de tomate. Rosa enseñó a Lily a cortar los tomates rojos. «Despacio», dijo. «Y ten cuidado con el cuchillo». Lily removió la olla mientras Rosa añadía sal y un poco de azúcar. La cocina olía cálida y dulce. Mientras se cocinaba la sopa, Rosa contó una historia a Lily. «Cuando era niña, recogía tomates en el jardín de mi madre», dijo. «El sol era fuerte y los tomates eran dulces». Lily probó la sopa. Era rica y caliente. Se sintió feliz. Esa noche, Lily escribió en su cuaderno: «La sopa de tomate sabe a verano». Pero ¿qué historia traería la próxima receta?"
+    },
+    {
+      "episode": 3,
+      "id": "S008E03",
+      "title": "Pan del horno",
+      "text": "La semana siguiente, la receta era pan. Rosa enseñó a Lily a mezclar harina y agua. «Ahora esperamos», dijo Rosa. «La masa debe subir despacio». Lily miró cómo la masa crecía más y más. Tardó mucho tiempo. Lily se sintió impaciente. «¿Por qué es tan lento?», preguntó. Rosa se rio. «El buen pan no puede tener prisa», dijo. «Mi madre me enseñó eso. Ella horneaba pan cada mañana antes de que saliera el sol». Por fin, el pan entró en el horno. El olor llenó toda la casa. Cuando salió, era dorado y caliente. Lily rompió un trozo. Era suave por dentro. No podía esperar a la semana siguiente."
+    },
+    {
+      "episode": 4,
+      "id": "S008E04",
+      "title": "Tarta de manzana en otoño",
+      "text": "La tercera receta era tarta de manzana. El hermano de Lily, Ben, ayudó esta vez. Peló las manzanas mientras Lily estiraba la masa. Rosa les contó sobre el otoño de hace mucho tiempo. «Recogíamos manzanas del árbol grande detrás de nuestra casa», dijo. «A tu madre le gustaba la tarta de manzana más que ninguna otra comida». Ben sonrió. «A mí también me gusta», dijo. Lily puso la tarta en el horno. Mientras se horneaba, Rosa cantó una canción vieja y suave. La tarta salió dorada, con vapor dulce. La comieron caliente, con crema. «Esta es la mejor tarta», dijo Ben. Lily miró el libro. La página siguiente tenía una mancha pequeña. ¿Qué se había derramado allí, hace tanto tiempo?"
+    },
+    {
+      "episode": 5,
+      "id": "S008E05",
+      "title": "Un guiso en un día de lluvia",
+      "text": "Llovió toda la semana, y la siguiente receta era guiso de verduras. Rosa enseñó a Lily a cortar zanahorias, patatas y cebollas. La olla burbujeaba en la cocina. La lluvia golpeaba la ventana. Rosa contó a Lily sobre el viejo mercado del pueblo. «En los días de lluvia, mi madre compraba verduras a un anciano amable», dijo. «Siempre nos daba una zanahoria extra, por suerte». Lily se rio. «¿Por suerte?». Rosa asintió. «Sí. Y nuestro guiso siempre tenía suerte». Comieron el guiso con pan caliente. Fuera, la lluvia seguía cayendo. Lily se sintió cálida y segura. Miró el libro otra vez. Algunas páginas ya estaban sueltas. Esperaba que el libro durara hasta el final."
+    },
+    {
+      "episode": 6,
+      "id": "S008E06",
+      "title": "La tarta de limón",
+      "text": "La siguiente receta era tarta de limón. Lily estaba segura de que sería fácil. Mezcló la harina, los huevos y el jugo de limón. Pero olvidó el azúcar. Cuando la tarta salió del horno, Rosa probó un bocado y sonrió. «Está muy ácida, querida», dijo. Lily se sintió triste. «La arruiné», dijo. Rosa negó con la cabeza. «No, no la arruinaste. Cada cocinero comete un error. Mi primera tarta también fue ácida». Hicieron la tarta otra vez, esta vez con azúcar. Quedó suave, dulce y fresca. Lily comió dos trozos. Escribió en su cuaderno: «Un error no es el final. Es una lección». La siguiente receta sería pasta, la favorita de Rosa."
+    },
+    {
+      "episode": 7,
+      "id": "S008E07",
+      "title": "Pasta y una boda",
+      "text": "La pasta era la séptima receta, y era la favorita de Rosa. Enseñó a Lily a estirar la masa muy fina. «Mi madre estiraba la pasta así el día de su boda», dijo Rosa. Sus ojos brillaban. «Comimos pasta con salsa de tomate, y todos bailaron hasta tarde». Lily intentó estirar la masa, pero se rompió. Rosa la ayudó, mano sobre mano. «Despacio», dijo. «Siente la masa». Por fin, la pasta estuvo lista. La cocinaron y la comieron con salsa caliente. Ben dijo que era la mejor cena de todas. Lily miró a Rosa. Su abuela parecía joven otra vez, solo por un momento. ¿Qué otros recuerdos estaban escondidos en este libro viejo?"
+    },
+    {
+      "episode": 8,
+      "id": "S008E08",
+      "title": "Galletas de miel",
+      "text": "La semana siguiente, Lily horneó galletas de miel. La receta era sencilla, pero el olor era maravilloso. Rosa contó a Lily que las galletas de miel eran para compartir. «Cuando era joven, daba galletas a todos nuestros vecinos», dijo. Lily puso las galletas calientes en una cesta y las llevó a la señora Ana, la vecina. La señora Ana sonrió. «Tu abuela me hacía estas galletas hace muchos años», dijo. Lily se sintió orgullosa. De vuelta en casa, Rosa pasó las páginas del libro. Una página estaba suelta y cayó al suelo. Lily la recogió. Faltaba la última página. «Abuela», dijo, «¿dónde está la última receta?». Rosa miró el libro y sonrió con una sonrisa extraña y tranquila."
+    },
+    {
+      "episode": 9,
+      "id": "S008E09",
+      "title": "La página perdida",
+      "text": "Lily buscó la página perdida por toda la casa. Miró debajo del sofá. Miró en la cocina. Miró en el desván otra vez. Nada. «No te preocupes», dijo Rosa. «La última receta no está perdida. Está escondida». Lily se sintió confundida. «¿Escondida? ¿Dónde?». Rosa señaló el libro. «Mira dentro de la tapa de atrás», dijo. Lily abrió la tapa. Allí, doblada y pequeña, había una nota. «La última receta es para una reunión familiar», decía. «Cocina la sopa que más le guste a tu familia e invita a todas las personas que quieres». Los ojos de Lily se abrieron mucho. Supo enseguida qué hacer. Mañana invitaría a toda la familia. Pero ¿qué sopa cocinaría?"
+    },
+    {
+      "episode": 10,
+      "id": "S008E10",
+      "title": "Una mesa llena de amor",
+      "text": "El domingo, llegó toda la familia. Ben, sus padres, sus tías y la señora Ana se sentaron alrededor de la mesa grande. Lily cocinó la sopa de la primera página, la sopa de tomate, porque era la favorita de la familia. Rosa la probó y sonrió. «Está perfecta», dijo. Todos comieron, hablaron y rieron. Después de la cena, Rosa tomó un bolígrafo y abrió la parte de atrás del libro. Escribió una receta nueva con su letra cuidada: «Sopa de tomate de Lily». «Ahora el libro también es tuyo», dijo. Lily abrazó a su abuela. El libro viejo ya no era solo de Rosa. Era de las dos, y las historias seguirían, una receta a la vez."
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "language": "pt",
+  "stories": [
+    {
+      "id": 51,
+      "story": "Minha tia cria abelhas no jardim. As abelhas voam para as flores todos os dias. No outono, ela tira o mel das colmeias. O que as abelhas dão para minha tia?",
+      "options": [
+        "Flores",
+        "Leite",
+        "Mel",
+        "Pão"
+      ],
+      "answerIndex": 2,
+      "hint": "O que ela tira das colmeias?",
+      "icon": "celebration"
+    },
+    {
+      "id": 52,
+      "story": "Todo sábado, o fazendeiro carrega o carrinho com ovos e vai ao mercado. Ele vende todos os ovos antes do meio-dia. Onde o fazendeiro vende os ovos?",
+      "options": [
+        "No mercado",
+        "Na loja dele",
+        "No jardim",
+        "No trem"
+      ],
+      "answerIndex": 0,
+      "hint": "Para onde ele vai todo sábado?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 53,
+      "story": "O jardineiro plantou uma árvore há dez anos. Agora a árvore é mais alta que a casa. As crianças sobem nela todo verão. O que o jardineiro plantou?",
+      "options": [
+        "Uma flor",
+        "Um arbusto",
+        "Uma cenoura",
+        "Uma árvore"
+      ],
+      "answerIndex": 3,
+      "hint": "O que é mais alto que a casa?",
+      "icon": "celebration"
+    },
+    {
+      "id": 54,
+      "story": "Nos dias de chuva, as crianças brincam dentro de casa. Elas constroem um castelo com cadeiras e cobertores. O gato dorme dentro do castelo. Quem dorme dentro do castelo?",
+      "options": [
+        "O cachorro",
+        "O gato",
+        "A professora",
+        "O pássaro"
+      ],
+      "answerIndex": 1,
+      "hint": "Olhe dentro das cadeiras e dos cobertores.",
+      "icon": "celebration"
+    },
+    {
+      "id": 55,
+      "story": "O cavalo do fazendeiro puxa o carrinho até o mercado. O carrinho está cheio de maçãs. No mercado, o cavalo espera e come feno. O que há no carrinho?",
+      "options": [
+        "Maçãs",
+        "Feno",
+        "Pão",
+        "Cenouras"
+      ],
+      "answerIndex": 0,
+      "hint": "O que o fazendeiro vende no mercado?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 56,
+      "story": "Uma menina plantou uma semente de girassol. Ela regou todos os dias. O girassol cresceu mais alto que ela. O que cresceu no jardim dela?",
+      "options": [
+        "Uma rosa",
+        "Uma árvore",
+        "Um girassol",
+        "Uma cenoura"
+      ],
+      "answerIndex": 2,
+      "hint": "Que semente ela plantou?",
+      "icon": "celebration"
+    },
+    {
+      "id": 57,
+      "story": "O pescador sai no barco antes de o sol nascer. Ele volta com uma cesta cheia de peixes. A esposa dele cozinha os peixes para o jantar. O que o pescador traz para casa?",
+      "options": [
+        "Pão",
+        "Flores",
+        "Pedras",
+        "Peixes"
+      ],
+      "answerIndex": 3,
+      "hint": "O que há na cesta dele?",
+      "icon": "celebration"
+    },
+    {
+      "id": 58,
+      "story": "O pastor conta as ovelhas antes da noite. Falta uma ovelha. Ele a encontra dormindo debaixo do carvalho grande. Onde estava a ovelha perdida?",
+      "options": [
+        "No rio",
+        "Debaixo do carvalho",
+        "No telhado",
+        "No celeiro"
+      ],
+      "answerIndex": 1,
+      "hint": "Olhe debaixo da árvore grande.",
+      "icon": "directions_car"
+    },
+    {
+      "id": 59,
+      "story": "A esposa do padeiro faz geleia com os morangos do jardim. Ela coloca a geleia em potes pequenos. As crianças passam no pão. De que fruta é feita a geleia?",
+      "options": [
+        "Morangos",
+        "Maçãs",
+        "Uvas",
+        "Laranjas"
+      ],
+      "answerIndex": 0,
+      "hint": "Que fruta cresce no jardim?",
+      "icon": "celebration"
+    },
+    {
+      "id": 60,
+      "story": "Dois amigos dividem um guarda-chuva na chuva. Um segura o guarda-chuva e o outro carrega as sacolas de compras. Os dois ficam secos. Por que eles ficam secos?",
+      "options": [
+        "Eles correm rápido",
+        "Eles usam casacos",
+        "Eles dividem o guarda-chuva",
+        "Eles ficam em casa"
+      ],
+      "answerIndex": 2,
+      "hint": "O que protege eles da chuva?",
+      "icon": "directions_car"
+    }
+  ]
+}

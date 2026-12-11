@@ -1,0 +1,135 @@
+{
+  "language": "en",
+  "stories": [
+    {
+      "id": 261,
+      "story": "A girl leaves her white sock on the grass overnight. It did not rain at all. In the morning, the sock is wet all over. The grass is wet too. What made the sock wet?",
+      "options": [
+        "The dew",
+        "The rain",
+        "The river",
+        "The dog"
+      ],
+      "answerIndex": 0,
+      "hint": "What wets the grass on a cool morning?",
+      "icon": "nights_stay"
+    },
+    {
+      "id": 262,
+      "story": "A girl ties a red ribbon in her hair. The wind blows it off, and it lands in a tree. A bird picks it up and carries it away. The bird is building something in the tree. What does the bird do with the ribbon?",
+      "options": [
+        "It eats it",
+        "It uses it for its nest",
+        "It wears it",
+        "It throws it away"
+      ],
+      "answerIndex": 1,
+      "hint": "What is the bird building in the tree?",
+      "icon": "pets"
+    },
+    {
+      "id": 263,
+      "story": "A boy stands by the big fountain in the square. He holds a small coin in his hand. He closes his eyes, throws the coin into the water, and smiles. What does the boy do at the fountain?",
+      "options": [
+        "He buys a drink",
+        "He washes his hands",
+        "He makes a wish",
+        "He feeds the fish"
+      ],
+      "answerIndex": 2,
+      "hint": "What do people do when they throw a coin in a fountain?",
+      "icon": "celebration"
+    },
+    {
+      "id": 264,
+      "story": "A girl forgets to water her plant for a week. The green leaves droop down and look sad. She gives the plant a big drink of water. By evening, the leaves stand up again. What made the plant stand up again?",
+      "options": [
+        "The sun",
+        "The wind",
+        "The music",
+        "The water"
+      ],
+      "answerIndex": 3,
+      "hint": "What do thirsty plants need?",
+      "icon": "celebration"
+    },
+    {
+      "id": 265,
+      "story": "A boy holds a big red balloon in the garden. The wind pushes it against a rose bush. There is a sharp thorn on the rose. Pop! The balloon is gone. What popped the balloon?",
+      "options": [
+        "A thorn",
+        "The sun",
+        "The rain",
+        "The wind"
+      ],
+      "answerIndex": 0,
+      "hint": "What is sharp on a rose?",
+      "icon": "grass"
+    },
+    {
+      "id": 266,
+      "story": "A boy picks a red apple from the tree and bites into it. Inside the apple, he sees a tiny hole and a little white worm. The worm has eaten part of the apple. What ate part of the apple?",
+      "options": [
+        "A bird",
+        "A worm",
+        "The rain",
+        "The sun"
+      ],
+      "answerIndex": 1,
+      "hint": "What tiny animal lives inside apples?",
+      "icon": "park"
+    },
+    {
+      "id": 267,
+      "story": "In the garden, a row of tall sunflowers stands by the fence. In the morning, they all face the east. In the evening, they all face the west. They follow something across the sky all day. What do the sunflowers follow?",
+      "options": [
+        "The moon",
+        "The wind",
+        "The sun",
+        "The rain"
+      ],
+      "answerIndex": 2,
+      "hint": "What moves across the sky from east to west?",
+      "icon": "grass"
+    },
+    {
+      "id": 268,
+      "story": "A boy runs across the garden in the sunshine. Something runs with him, but it never makes a sound. It is dark and long on the grass. At night, it disappears. What runs with the boy in the sunshine?",
+      "options": [
+        "His dog",
+        "His friend",
+        "His kite",
+        "His shadow"
+      ],
+      "answerIndex": 3,
+      "hint": "What disappears in the dark?",
+      "icon": "grass"
+    },
+    {
+      "id": 269,
+      "story": "A cow walks slowly across the field, eating grass. As she walks, a soft ringing sound follows her. The sound comes from a bell around her neck. The farmer hears the bell and knows where she is. What rings as the cow walks?",
+      "options": [
+        "Her bell",
+        "Her tail",
+        "The gate",
+        "The wind"
+      ],
+      "answerIndex": 0,
+      "hint": "What hangs around her neck?",
+      "icon": "celebration"
+    },
+    {
+      "id": 270,
+      "story": "The gardener picks red roses from the bush. The roses have sharp thorns on their stems. He wears thick gloves on his hands so the thorns cannot hurt him. What protects his hands from the thorns?",
+      "options": [
+        "His hat",
+        "His gloves",
+        "His boots",
+        "His scarf"
+      ],
+      "answerIndex": 1,
+      "hint": "What covers his hands?",
+      "icon": "grass"
+    }
+  ]
+}

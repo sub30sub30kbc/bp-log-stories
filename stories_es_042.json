@@ -1,0 +1,135 @@
+{
+  "language": "es",
+  "stories": [
+    {
+      "id": 411,
+      "story": "Cada noche, la abuela enciende una vela alta y blanca sobre la mesa. Su pequeña llama baila y da una luz cálida. Cuando el viento entra por la ventana, la llama se apaga. Una fina línea de humo sube por el aire. ¿Qué da la luz cálida?",
+      "options": [
+        "La vela",
+        "La lámpara",
+        "El sol",
+        "La linterna"
+      ],
+      "answerIndex": 0,
+      "hint": "Se derrite un poco cada vez que arde.",
+      "icon": "celebration"
+    },
+    {
+      "id": 412,
+      "story": "Mamá llena de agua una olla de metal y la pone sobre el fuego. Pronto el agua empieza a burbujear y a cantar. Un silbido fino sale por el pico, y el vapor sube por el aire. Mamá apaga el fuego y sirve el agua caliente. ¿Qué canta cuando hierve el agua?",
+      "options": [
+        "La tetera",
+        "El hervidor",
+        "La sartén",
+        "La taza"
+      ],
+      "answerIndex": 1,
+      "hint": "Tiene un pico y un silbido.",
+      "icon": "celebration"
+    },
+    {
+      "id": 413,
+      "story": "En un día caluroso, una niña sirve zumo de naranja en un vaso alto. Echa tres cubos transparentes en el zumo. Los cubos enfrían el zumo, pero poco a poco se hacen más y más pequeños. Al final, desaparecen, y el zumo está frío. ¿Qué enfrió el zumo?",
+      "options": [
+        "El vaso",
+        "La cuchara",
+        "El hielo",
+        "La naranja"
+      ],
+      "answerIndex": 2,
+      "hint": "Se derrite en una bebida caliente.",
+      "icon": "celebration"
+    },
+    {
+      "id": 414,
+      "story": "Mamá mete las camisas sucias en una gran caja blanca de la cocina. Añade jabón y pulsa un botón. La caja zumba y gira una y otra vez. Una hora después, las camisas salen limpias y mojadas. ¿Qué lavó las camisas?",
+      "options": [
+        "El fregadero",
+        "La cesta",
+        "El grifo",
+        "La lavadora"
+      ],
+      "answerIndex": 3,
+      "hint": "Hace girar la ropa una y otra vez.",
+      "icon": "celebration"
+    },
+    {
+      "id": 415,
+      "story": "Después de una ducha caliente, el niño mira el espejo del baño. El espejo está todo nublado, y no puede ver su cara. Lo limpia con la mano, y aparece un trozo claro. Pronto la nube vuelve otra vez. ¿Qué está nublado después de la ducha caliente?",
+      "options": [
+        "El espejo",
+        "La ventana",
+        "El cuadro",
+        "La puerta"
+      ],
+      "answerIndex": 0,
+      "hint": "Te miras en él para ver tu cara.",
+      "icon": "directions_car"
+    },
+    {
+      "id": 416,
+      "story": "La abuela vierte agua caliente en una olla redonda con pico. Añade hojas de té y espera un poco. Luego sirve el té marrón en tazas pequeñas para todos. La olla queda vacía al final, y todos están calentitos. ¿Qué guarda el té?",
+      "options": [
+        "La caldera",
+        "La tetera",
+        "La taza",
+        "La jarra"
+      ],
+      "answerIndex": 1,
+      "hint": "Tiene un pico y una tapita.",
+      "icon": "celebration"
+    },
+    {
+      "id": 417,
+      "story": "En otoño, las hojas secas cubren el camino del jardín. Papá coge un palo largo con pelos duros en la punta. Barre las hojas hasta formar un gran montón junto a la valla. El camino queda limpio otra vez en diez minutos. ¿Qué limpió el camino?",
+      "options": [
+        "El rastrillo",
+        "La pala",
+        "La escoba",
+        "La manguera"
+      ],
+      "answerIndex": 2,
+      "hint": "Tiene pelos duros en la punta de un palo largo.",
+      "icon": "celebration"
+    },
+    {
+      "id": 418,
+      "story": "Cada lunes por la mañana, el cubo verde junto a la puerta está lleno de bolsas. Un camión ruidoso se para en nuestra casa, y dos hombres levantan el cubo y lo vacían en el camión. El cubo vuelve vacío, listo para una nueva semana. ¿Qué guarda la basura toda la semana?",
+      "options": [
+        "La caja",
+        "La bolsa",
+        "La cesta",
+        "El cubo de basura"
+      ],
+      "answerIndex": 3,
+      "hint": "Está junto a la puerta y el camión lo vacía.",
+      "icon": "celebration"
+    },
+    {
+      "id": 419,
+      "story": "El cartero se para en nuestra puerta y abre la pequeña caja de metal de la pared. Pone un sobre blanco dentro y sigue hasta la casa siguiente. Mamá abre la caja y sonríe al ver la carta de su hermana. ¿Qué trajo el cartero?",
+      "options": [
+        "La carta",
+        "El paquete",
+        "El periódico",
+        "La llave"
+      ],
+      "answerIndex": 0,
+      "hint": "Viene en un sobre blanco.",
+      "icon": "directions_car"
+    },
+    {
+      "id": 420,
+      "story": "En su cumpleaños, una niña encuentra una caja cuadrada sobre la mesa. Está envuelta en papel brillante con una cinta roja encima. Tira de la cinta, abre la caja y encuentra dentro un osito de peluche suave. Lo abraza todo el día. ¿Qué había en el papel brillante?",
+      "options": [
+        "Un pastel",
+        "Un regalo",
+        "Un libro",
+        "Un sombrero"
+      ],
+      "answerIndex": 1,
+      "hint": "Lo abres en tu cumpleaños.",
+      "icon": "celebration"
+    }
+  ]
+}

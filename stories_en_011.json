@@ -1,0 +1,135 @@
+{
+  "language": "en",
+  "stories": [
+    {
+      "id": 101,
+      "story": "The owner comes home after work and opens the door. The dog runs to the door, wags his tail very fast, and jumps up happily. How does the dog show that he is happy?",
+      "options": [
+        "He barks at the moon",
+        "He hides under the bed",
+        "He wags his tail",
+        "He sleeps in the garden"
+      ],
+      "answerIndex": 2,
+      "hint": "What moves fast behind him?",
+      "icon": "pets"
+    },
+    {
+      "id": 102,
+      "story": "Grandmother knits a long red scarf. Her red wool runs out near the end, so she finishes the last part with blue wool. The scarf is red with a blue end. What colour is the end of the scarf?",
+      "options": [
+        "Blue",
+        "Red",
+        "Green",
+        "Yellow"
+      ],
+      "answerIndex": 0,
+      "hint": "What wool did she use to finish?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 103,
+      "story": "A boy looks for his pencil everywhere. He looks on the desk and in his bag. His teacher smiles and points up. The pencil is behind his ear. Where was the pencil?",
+      "options": [
+        "In his bag",
+        "Under the desk",
+        "In his pocket",
+        "Behind his ear"
+      ],
+      "answerIndex": 3,
+      "hint": "What did the teacher smile at?",
+      "icon": "celebration"
+    },
+    {
+      "id": 104,
+      "story": "A girl draws a house with her crayons. She draws a red door, blue windows, and a yellow sun in the sky. Her picture is bright and cheerful. What colour is the door in her drawing?",
+      "options": [
+        "Blue",
+        "Red",
+        "Green",
+        "Yellow"
+      ],
+      "answerIndex": 1,
+      "hint": "What colour did she draw the door?",
+      "icon": "wb_sunny"
+    },
+    {
+      "id": 105,
+      "story": "The farmer shakes a bag of corn in the yard. The chickens hear the sound and run to him from all corners of the yard. They peck the corn happily. What makes the chickens run to the farmer?",
+      "options": [
+        "The rain",
+        "The bell",
+        "The corn",
+        "The dog"
+      ],
+      "answerIndex": 2,
+      "hint": "What is in the bag?",
+      "icon": "celebration"
+    },
+    {
+      "id": 106,
+      "story": "A child waters a small plant on the windowsill every day. One morning, she sees a tiny new green leaf growing on the plant. She smiles and waters it again. What grew on the plant?",
+      "options": [
+        "A new leaf",
+        "A flower",
+        "An apple",
+        "A stone"
+      ],
+      "answerIndex": 0,
+      "hint": "What is tiny and green?",
+      "icon": "window"
+    },
+    {
+      "id": 107,
+      "story": "Snow falls softly all morning. The children walk home through the white snow, and their footprints show the way back to the house. Mother sees the footprints and smiles. What shows the way home?",
+      "options": [
+        "The stars",
+        "The clouds",
+        "The birds",
+        "The footprints"
+      ],
+      "answerIndex": 3,
+      "hint": "What do feet leave in the snow?",
+      "icon": "ac_unit"
+    },
+    {
+      "id": 108,
+      "story": "Mother cooks soup in the kitchen, and steam fogs up the window. A child draws a big smiling face on the foggy window with one finger. Everyone laughs at the funny face. What does the child draw on?",
+      "options": [
+        "The mirror",
+        "The foggy window",
+        "The book",
+        "The wall"
+      ],
+      "answerIndex": 1,
+      "hint": "What did the steam fog up?",
+      "icon": "kitchen"
+    },
+    {
+      "id": 109,
+      "story": "A boy kicks his ball in the park, and the ball rolls under a car. The boy cannot reach it. His father lies down, reaches under the car, and pulls the ball out. Who helps the boy get his ball?",
+      "options": [
+        "His teacher",
+        "The dog",
+        "His father",
+        "The postman"
+      ],
+      "answerIndex": 2,
+      "hint": "Who lies down to reach it?",
+      "icon": "park"
+    },
+    {
+      "id": 110,
+      "story": "The dog eats his dinner from his bowl. When the bowl is empty, he licks it clean and looks up at his owner with hopeful eyes. What does the dog do after eating?",
+      "options": [
+        "He licks the bowl",
+        "He hides the bowl",
+        "He breaks the bowl",
+        "He buries the bowl"
+      ],
+      "answerIndex": 0,
+      "hint": "What is empty?",
+      "icon": "pets"
+    }
+  ]
+}

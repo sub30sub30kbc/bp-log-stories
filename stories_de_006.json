@@ -1,0 +1,135 @@
+{
+  "language": "de",
+  "stories": [
+    {
+      "id": 51,
+      "story": "Meine Tante hält Bienen im Garten. Die Bienen fliegen jeden Tag zu den Blumen. Im Herbst nimmt sie den Honig aus den Bienenstöcken. Was geben die Bienen meiner Tante?",
+      "options": [
+        "Blumen",
+        "Milch",
+        "Honig",
+        "Brot"
+      ],
+      "answerIndex": 2,
+      "hint": "Was nimmt sie aus den Bienenstöcken?",
+      "icon": "celebration"
+    },
+    {
+      "id": 52,
+      "story": "Jeden Samstag belädt der Bauer seinen Wagen mit Eiern und fährt zum Markt. Bis Mittag verkauft er alle Eier. Wo verkauft der Bauer seine Eier?",
+      "options": [
+        "Auf dem Markt",
+        "In seinem Laden",
+        "Im Garten",
+        "Im Zug"
+      ],
+      "answerIndex": 0,
+      "hint": "Wohin fährt er jeden Samstag?",
+      "icon": "celebration"
+    },
+    {
+      "id": 53,
+      "story": "Der Gärtner pflanzte vor zehn Jahren einen Baum. Jetzt ist der Baum höher als das Haus. Die Kinder klettern jeden Sommer darauf. Was hat der Gärtner gepflanzt?",
+      "options": [
+        "Eine Blume",
+        "Einen Busch",
+        "Eine Karotte",
+        "Einen Baum"
+      ],
+      "answerIndex": 3,
+      "hint": "Was ist höher als das Haus?",
+      "icon": "mail"
+    },
+    {
+      "id": 54,
+      "story": "An Regentagen spielen die Kinder drinnen. Sie bauen eine Burg aus Stühlen und Decken. Die Katze schläft in der Burg. Wer schläft in der Burg?",
+      "options": [
+        "Der Hund",
+        "Die Katze",
+        "Die Lehrerin",
+        "Der Vogel"
+      ],
+      "answerIndex": 1,
+      "hint": "Schau in die Stühle und Decken hinein.",
+      "icon": "celebration"
+    },
+    {
+      "id": 55,
+      "story": "Das Pferd des Bauern zieht den Wagen zum Markt. Der Wagen ist voller Äpfel. Auf dem Markt wartet das Pferd und frisst Heu. Was ist im Wagen?",
+      "options": [
+        "Äpfel",
+        "Heu",
+        "Brot",
+        "Karotten"
+      ],
+      "answerIndex": 0,
+      "hint": "Was verkauft der Bauer auf dem Markt?",
+      "icon": "celebration"
+    },
+    {
+      "id": 56,
+      "story": "Ein kleines Mädchen pflanzte einen Sonnenblumenkern. Sie goss ihn jeden Tag. Die Sonnenblume wurde größer als sie. Was wuchs in ihrem Garten?",
+      "options": [
+        "Eine Rose",
+        "Ein Baum",
+        "Eine Sonnenblume",
+        "Eine Karotte"
+      ],
+      "answerIndex": 2,
+      "hint": "Welchen Samen hat sie gepflanzt?",
+      "icon": "celebration"
+    },
+    {
+      "id": 57,
+      "story": "Der Fischer fährt vor Sonnenaufgang mit seinem Boot hinaus. Er kommt mit einem Korb voller Fische zurück. Seine Frau kocht die Fische zum Abendessen. Was bringt der Fischer nach Hause?",
+      "options": [
+        "Brot",
+        "Blumen",
+        "Steine",
+        "Fische"
+      ],
+      "answerIndex": 3,
+      "hint": "Was ist in seinem Korb?",
+      "icon": "celebration"
+    },
+    {
+      "id": 58,
+      "story": "Der Schäfer zählt seine Schafe vor der Nacht. Ein Schaf fehlt. Er findet es schlafend unter der großen Eiche. Wo war das fehlende Schaf?",
+      "options": [
+        "Im Fluss",
+        "Unter der Eiche",
+        "Auf dem Dach",
+        "In der Scheune"
+      ],
+      "answerIndex": 1,
+      "hint": "Schau unter den großen Baum.",
+      "icon": "celebration"
+    },
+    {
+      "id": 59,
+      "story": "Die Frau des Bäckers macht Marmelade aus den Erdbeeren im Garten. Sie füllt die Marmelade in kleine Gläser. Die Kinder streichen sie aufs Brot. Aus welcher Frucht ist die Marmelade gemacht?",
+      "options": [
+        "Erdbeeren",
+        "Äpfel",
+        "Trauben",
+        "Orangen"
+      ],
+      "answerIndex": 0,
+      "hint": "Welche Frucht wächst im Garten?",
+      "icon": "celebration"
+    },
+    {
+      "id": 60,
+      "story": "Zwei Freunde teilen sich einen Regenschirm im Regen. Einer hält den Schirm, der andere trägt die Einkaufstüten. Beide bleiben trocken. Warum bleiben sie trocken?",
+      "options": [
+        "Sie rennen schnell",
+        "Sie tragen Mäntel",
+        "Sie teilen den Regenschirm",
+        "Sie bleiben zu Hause"
+      ],
+      "answerIndex": 2,
+      "hint": "Was hält den Regen von ihnen ab?",
+      "icon": "celebration"
+    }
+  ]
+}

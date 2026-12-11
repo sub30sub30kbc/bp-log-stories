@@ -1,0 +1,135 @@
+{
+  "language": "pt",
+  "stories": [
+    {
+      "id": 401,
+      "story": "Uma menina apanha uma pinha castanha na floresta. Ela está bem fechada. Ela leva-a para casa e, no quarto quente, ela abre-se devagar como uma flor. O que se abre no quarto quente?",
+      "options": [
+        "Uma flor",
+        "Uma noz",
+        "Uma folha",
+        "Uma pinha"
+      ],
+      "answerIndex": 3,
+      "hint": "O que se abre como uma flor?",
+      "icon": "celebration"
+    },
+    {
+      "id": 402,
+      "story": "Um menino caminha na floresta e vê um cogumelo vermelho com manchas brancas debaixo de uma árvore. Ele está sobre um caule branco e fino como um guarda-chuva pequeno. Ele olha para ele, mas não lhe toca. O que encontra o menino debaixo da árvore?",
+      "options": [
+        "Uma flor",
+        "Um cogumelo",
+        "Uma maçã",
+        "Uma pedra"
+      ],
+      "answerIndex": 1,
+      "hint": "O que está como um guarda-chuva pequeno?",
+      "icon": "celebration"
+    },
+    {
+      "id": 403,
+      "story": "Uma menina apanha uma florzinha amarela da relva. Ela segura-a debaixo do queixo e o queixo dela brilha amarelo à luz. As amigas riem-se e revezam-se. Que flor amarela brilha debaixo do queixo dela?",
+      "options": [
+        "Uma margarida",
+        "Um girassol",
+        "Um botão-de-ouro",
+        "Uma tulipa"
+      ],
+      "answerIndex": 2,
+      "hint": "O que faz o queixo dela brilhar amarelo?",
+      "icon": "celebration"
+    },
+    {
+      "id": 404,
+      "story": "À noite, uma menina leva uma lanterna pelo caminho escuro do jardim. A luz quente brilha sobre as pedras e as flores. Ela consegue ver o caminho até ao portão e não tem medo. O que ilumina o caminho dela no escuro?",
+      "options": [
+        "Uma lanterna",
+        "Uma vela",
+        "Uma tocha",
+        "A lua"
+      ],
+      "answerIndex": 0,
+      "hint": "O que brilha no caminho escuro?",
+      "icon": "celebration"
+    },
+    {
+      "id": 405,
+      "story": "Um menino olha através de um tubo comprido para o céu noturno. A lua parece grande e próxima, e ele consegue ver as crateras redondas na sua face. Ele observa durante muito tempo, maravilhado. Através de que olha o menino para ver a lua?",
+      "options": [
+        "Um telescópio",
+        "Um espelho",
+        "Uma janela",
+        "Uma câmara"
+      ],
+      "answerIndex": 0,
+      "hint": "O que faz a lua parecer grande e próxima?",
+      "icon": "celebration"
+    },
+    {
+      "id": 406,
+      "story": "Uma menina segura dois tubinhos junto aos olhos no parque. Ao longe, um pássaro num ramo parece grande e claro. Ela consegue ver o seu peito vermelho e o seu biquinho. O que segura a menina junto aos olhos?",
+      "options": [
+        "Óculos",
+        "Um espelho",
+        "Uma câmara",
+        "Binóculos"
+      ],
+      "answerIndex": 3,
+      "hint": "O que faz as coisas longínquas parecerem próximas?",
+      "icon": "celebration"
+    },
+    {
+      "id": 407,
+      "story": "Um menino segura um vidro redondo sobre uma folha verde. Através do vidro, a folha parece enorme e ele consegue ver cada risquinha nela. O vidro faz as coisas pequenas parecerem grandes. O que faz a folha parecer enorme?",
+      "options": [
+        "Um espelho",
+        "Uma lupa",
+        "Uma janela",
+        "Uma lanterna"
+      ],
+      "answerIndex": 1,
+      "hint": "O que faz as coisas pequenas parecerem grandes?",
+      "icon": "celebration"
+    },
+    {
+      "id": 408,
+      "story": "Um menino sopra um apito pequeno no parque. Piu! O cão ouve o som e vem a correr depressa pela relva. O menino faz festas ao cão e dá-lhe uma guloseima. Que som chama o cão de volta?",
+      "options": [
+        "Um sino",
+        "Um tambor",
+        "Um apito",
+        "Uma canção"
+      ],
+      "answerIndex": 2,
+      "hint": "Que som sopra o menino?",
+      "icon": "celebration"
+    },
+    {
+      "id": 409,
+      "story": "Uma menina toca um tubo comprido de madeira na escola. Ela tapa os buraquinhos com os dedos e sopra devagar. Sai uma melodia doce e os amigos ouvem em silêncio. Que instrumento toca a menina?",
+      "options": [
+        "Um tambor",
+        "Uma flauta",
+        "Um piano",
+        "Uma guitarra"
+      ],
+      "answerIndex": 1,
+      "hint": "O que tem buraquinhos para os dedos?",
+      "icon": "celebration"
+    },
+    {
+      "id": 410,
+      "story": "Um menino senta-se a um piano grande e preto e prime as teclas brancas. Notas claras soam uma após a outra e depressa ele toca uma melodia. A mãe ouve e sorri. O que toca o menino?",
+      "options": [
+        "Um piano",
+        "Um tambor",
+        "Uma flauta",
+        "Uma guitarra"
+      ],
+      "answerIndex": 0,
+      "hint": "O que tem teclas brancas e pretas?",
+      "icon": "celebration"
+    }
+  ]
+}

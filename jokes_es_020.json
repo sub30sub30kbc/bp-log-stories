@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "jokes": [
+    {
+      "id": 191,
+      "joke": "Me desperté temprano para ver el amanecer. El sol salió despacio, como si también tuviera sueño."
+    },
+    {
+      "id": 192,
+      "joke": "Vimos la puesta de sol desde la colina. El cielo se volvió naranja, rosa y morado, como si alguien hubiera derramado pintura."
+    },
+    {
+      "id": 193,
+      "joke": "El granjero del mercado vende huevos de sus propias gallinas. Conoce a cada gallina por su nombre, y las gallinas lo conocen por su sombrero."
+    },
+    {
+      "id": 194,
+      "joke": "La florista envuelve las flores tan bien que casi no quise regalarlas. Me quedé con el envoltorio y regalé las flores."
+    },
+    {
+      "id": 195,
+      "joke": "El barbero me preguntó si quería el pelo corto. Dije que sí. Ahora mi pelo es corto y mis orejas tienen frío."
+    },
+    {
+      "id": 196,
+      "joke": "El fotógrafo dijo: \"Di queso.\" Dije queso, y la cámara hizo clic. Ahora sonrío cada vez que oigo la palabra queso."
+    },
+    {
+      "id": 197,
+      "joke": "Nuestro vecino es cocinero. Cuando cocina, toda la calle huele la cena y se acerca a su ventana."
+    },
+    {
+      "id": 198,
+      "joke": "Mi maestra escribe tan rápido en la pizarra que la tiza se cansa. Le damos a la tiza un descanso a la hora del almuerzo."
+    },
+    {
+      "id": 199,
+      "joke": "El mecánico arregló mi coche en diez minutos. Dijo que el coche solo estaba fingiendo estar roto."
+    },
+    {
+      "id": 200,
+      "joke": "La voz del piloto es tan tranquila que hasta las nubes escuchan. Mi hijo quiere ser piloto para hablar con el cielo."
+    }
+  ]
+}

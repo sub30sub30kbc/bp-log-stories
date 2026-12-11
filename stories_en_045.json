@@ -1,0 +1,135 @@
+{
+  "language": "en",
+  "stories": [
+    {
+      "id": 441,
+      "story": "A boy's pencil is blunt, and it will not write well. He puts the tip into a small plastic box and turns a little handle. Thin curls of wood fall out, and the pencil is sharp again. What made the pencil sharp?",
+      "options": [
+        "The scissors",
+        "The eraser",
+        "The pencil sharpener",
+        "The knife"
+      ],
+      "answerIndex": 2,
+      "hint": "You turn its little handle to sharpen the pencil.",
+      "icon": "celebration"
+    },
+    {
+      "id": 442,
+      "story": "A girl writes a word with her pencil, but the word is wrong. She takes a small soft block and rubs it over the word. The word disappears, and the paper is clean again. But the block gets smaller every time she uses it. What rubbed the wrong word away?",
+      "options": [
+        "The pencil",
+        "The ruler",
+        "The cloth",
+        "The eraser"
+      ],
+      "answerIndex": 3,
+      "hint": "It gets smaller every time you rub with it.",
+      "icon": "bed"
+    },
+    {
+      "id": 443,
+      "story": "A girl cuts a paper star and wants to stick it on a card. She takes a small stick and twists the bottom. A clear sticky stuff comes out, and she spreads it on the star. She presses the star on the card, and it stays. What stuck the star to the card?",
+      "options": [
+        "The glue",
+        "The tape",
+        "The paint",
+        "The water"
+      ],
+      "answerIndex": 0,
+      "hint": "It is sticky and comes out of a small stick.",
+      "icon": "directions_car"
+    },
+    {
+      "id": 444,
+      "story": "A boy wants to put his paper in a ring binder. He takes a small machine with two round holes and presses a handle down. Two neat round holes appear in the paper, and the paper fits in the binder. What made the holes in the paper?",
+      "options": [
+        "The scissors",
+        "The hole punch",
+        "The stapler",
+        "The ruler"
+      ],
+      "answerIndex": 1,
+      "hint": "It presses down and makes neat round holes.",
+      "icon": "celebration"
+    },
+    {
+      "id": 445,
+      "story": "A girl wants to draw a straight line in her book. She takes a long flat piece of wood with numbers on it. She holds it still and draws her pencil along its edge. The line is perfectly straight. What helped her draw the straight line?",
+      "options": [
+        "The pencil",
+        "The book",
+        "The ruler",
+        "The eraser"
+      ],
+      "answerIndex": 2,
+      "hint": "It is long and flat, with numbers on it.",
+      "icon": "menu_book"
+    },
+    {
+      "id": 446,
+      "story": "Every morning, a boy packs his books, pencils, and lunch into a big bag. He puts the bag on his back and walks to school. By Friday, the bag is so heavy that his shoulders hurt. What carries his books to school?",
+      "options": [
+        "The box",
+        "The basket",
+        "The pocket",
+        "The school bag"
+      ],
+      "answerIndex": 3,
+      "hint": "You wear it on your back.",
+      "icon": "school"
+    },
+    {
+      "id": 447,
+      "story": "A boy puts his bottle of water in his school bag. On the way to school, the cap comes loose, and water runs out. When he opens his bag, his books are all wet. What leaked in his bag?",
+      "options": [
+        "The water bottle",
+        "The lunchbox",
+        "The ink pot",
+        "The juice box"
+      ],
+      "answerIndex": 0,
+      "hint": "It holds the water you drink.",
+      "icon": "school"
+    },
+    {
+      "id": 448,
+      "story": "Father pours hot tea into a tall silver flask and closes the lid tight. He takes it to work, and at lunch time, six hours later, he opens it. The tea is still hot, and steam rises from the cup. What kept the tea hot all day?",
+      "options": [
+        "The cup",
+        "The thermos",
+        "The kettle",
+        "The pot"
+      ],
+      "answerIndex": 1,
+      "hint": "It is a tall silver flask with a tight lid.",
+      "icon": "celebration"
+    },
+    {
+      "id": 449,
+      "story": "In the kitchen stands a tall white box that hums softly day and night. Inside, the milk, cheese, and butter stay cold. When the boy opens the door, a small light comes on inside. What keeps the milk cold?",
+      "options": [
+        "The cupboard",
+        "The oven",
+        "The fridge",
+        "The freezer"
+      ],
+      "answerIndex": 2,
+      "hint": "A small light comes on when you open its door.",
+      "icon": "kitchen"
+    },
+    {
+      "id": 450,
+      "story": "Mother opens the hot oven and takes out a tray of bread. She wears thick cloth covers on her hands so the heat does not burn her. The bread is hot, but her hands are safe. What protected her hands from the hot tray?",
+      "options": [
+        "The towel",
+        "The apron",
+        "The cloth",
+        "The oven gloves"
+      ],
+      "answerIndex": 3,
+      "hint": "You wear them on your hands to hold hot things.",
+      "icon": "bakery_dining"
+    }
+  ]
+}

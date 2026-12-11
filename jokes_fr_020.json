@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "jokes": [
+    {
+      "id": 191,
+      "joke": "Je me suis réveillé tôt pour voir le lever du soleil. Le soleil s'est levé lentement, comme s'il avait encore sommeil lui aussi."
+    },
+    {
+      "id": 192,
+      "joke": "Nous avons regardé le coucher du soleil depuis la colline. Le ciel est devenu orange, rose et violet, comme si quelqu'un avait renversé de la peinture."
+    },
+    {
+      "id": 193,
+      "joke": "Le fermier du marché vend des œufs de ses propres poules. Il connaît chaque poule par son nom, et les poules le connaissent par son chapeau."
+    },
+    {
+      "id": 194,
+      "joke": "La fleuriste emballe les fleurs si joliment que je n'ai presque pas voulu les offrir. J'ai gardé l'emballage et j'ai offert les fleurs."
+    },
+    {
+      "id": 195,
+      "joke": "Le coiffeur m'a demandé si je voulais les cheveux courts. J'ai dit oui. Maintenant, mes cheveux sont courts, et mes oreilles ont froid."
+    },
+    {
+      "id": 196,
+      "joke": "Le photographe a dit : \"Dites fromage.\" J'ai dit fromage, et l'appareil a fait un clic. Maintenant, je souris chaque fois que j'entends le mot fromage."
+    },
+    {
+      "id": 197,
+      "joke": "Notre voisin est cuisinier. Quand il cuisine, toute la rue sent le dîner et s'approche de sa fenêtre."
+    },
+    {
+      "id": 198,
+      "joke": "Ma maîtresse écrit si vite au tableau que la craie se fatigue. Nous donnons à la craie une pause à l'heure du déjeuner."
+    },
+    {
+      "id": 199,
+      "joke": "Le mécanicien a réparé ma voiture en dix minutes. Il a dit que la voiture faisait seulement semblant d'être en panne."
+    },
+    {
+      "id": 200,
+      "joke": "La voix du pilote est si calme que même les nuages écoutent. Mon fils veut être pilote pour parler au ciel."
+    }
+  ]
+}

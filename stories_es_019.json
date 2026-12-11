@@ -1,0 +1,135 @@
+{
+  "language": "es",
+  "stories": [
+    {
+      "id": 181,
+      "story": "El molinero echa trigo dorado en el molino. Las grandes piedras muelen el trigo hasta hacer un polvo blanco y suave. El panadero lleva el polvo para hacer pan. ¿En qué se convierte el trigo en el molino?",
+      "options": [
+        "Arroz",
+        "Azúcar",
+        "Sal",
+        "Harina"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué usa el panadero para el pan?",
+      "icon": "celebration"
+    },
+    {
+      "id": 182,
+      "story": "Un alfarero pone arcilla blanda en una rueda que gira. Sus manos dan forma a la arcilla hasta hacer una vasija redonda. La vasija se seca al sol y se endurece. ¿A qué da forma el alfarero?",
+      "options": [
+        "Madera",
+        "Arcilla",
+        "Piedra",
+        "Vidrio"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué está blando en la rueda?",
+      "icon": "celebration"
+    },
+    {
+      "id": 183,
+      "story": "Una niña mezcla pintura azul y pintura amarilla en su paleta. Las revuelve, y aparece un color nuevo. Pinta la hierba con él. ¿Qué color hace?",
+      "options": [
+        "Verde",
+        "Rojo",
+        "Morado",
+        "Naranja"
+      ],
+      "answerIndex": 0,
+      "hint": "¿De qué color es la hierba?",
+      "icon": "celebration"
+    },
+    {
+      "id": 184,
+      "story": "Un niño añade una gota de pintura roja a la pintura blanca. La mezcla despacio, y la pintura se vuelve un color suave y claro. Pinta una flor con ella. ¿Qué color hace?",
+      "options": [
+        "Azul",
+        "Marrón",
+        "Rosa",
+        "Negro"
+      ],
+      "answerIndex": 2,
+      "hint": "¿De qué color es una flor suave?",
+      "icon": "celebration"
+    },
+    {
+      "id": 185,
+      "story": "Un niño sopla por un aro y hace una gran pompa de jabón. La pompa sube flotando y brilla con todos los colores del arcoíris. Luego explota con un sonido pequeñito. ¿Qué sopla el niño?",
+      "options": [
+        "Un globo",
+        "Un avión de papel",
+        "Un silbato",
+        "Una pompa de jabón"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué flota y brilla?",
+      "icon": "celebration"
+    },
+    {
+      "id": 186,
+      "story": "De noche, un niño pone sus manos delante de una lámpara. La sombra en la pared parece un perro con orejas caídas. Su hermana se ríe y aplaude. ¿A qué se parece la sombra en la pared?",
+      "options": [
+        "Un gato",
+        "Un perro",
+        "Un pájaro",
+        "Un pez"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué tiene orejas caídas?",
+      "icon": "celebration"
+    },
+    {
+      "id": 187,
+      "story": "Un niño grita \"¡Hola!\" en las montañas. Un momento después, escucha \"¡Hola!\" otra vez, pero no hay nadie. Las montañas le devuelven su voz. ¿Qué le devuelve la voz al niño?",
+      "options": [
+        "El río",
+        "El viento",
+        "El eco",
+        "Los pájaros"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué repite sus palabras?",
+      "icon": "celebration"
+    },
+    {
+      "id": 188,
+      "story": "Un niño acerca un imán a unos clavos en la mesa. Los clavos saltan y se pegan al imán. Los bloques de madera se quedan en la mesa. ¿Qué se pega al imán?",
+      "options": [
+        "Los bloques de madera",
+        "El papel",
+        "El agua",
+        "Los clavos"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué está hecho de metal?",
+      "icon": "celebration"
+    },
+    {
+      "id": 189,
+      "story": "Una niña tiene una brújula en la mano. La aguja se mueve y se detiene, siempre apuntando al mismo lado. Su padre dice que apunta al norte. ¿Adónde apunta la aguja?",
+      "options": [
+        "Al norte",
+        "Al sur",
+        "Al este",
+        "Al oeste"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué dice el padre?",
+      "icon": "celebration"
+    },
+    {
+      "id": 190,
+      "story": "Mamá pone la tetera en la cocina. Pronto hierve el agua, y el vapor sale por el pico con un silbido fuerte. Mamá prepara té. ¿Qué le dice a Mamá que el agua está lista?",
+      "options": [
+        "La campana",
+        "El reloj",
+        "El silbido",
+        "El gato"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué sonido hace la tetera?",
+      "icon": "celebration"
+    }
+  ]
+}

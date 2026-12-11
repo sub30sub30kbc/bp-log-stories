@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "jokes": [
+    {
+      "id": 271,
+      "joke": "El cerdo en el barro parece muy contento. Tiene el mejor baño de toda la granja, y es gratis."
+    },
+    {
+      "id": 272,
+      "joke": "El corderito sigue a su madre a todas partes. Es la sombra más pequeña del campo."
+    },
+    {
+      "id": 273,
+      "joke": "El ternero del campo intentó saltar la valla. Saltó, falló y lo intentó de nuevo. Es un ternero con mucha esperanza."
+    },
+    {
+      "id": 274,
+      "joke": "Los pollitos siguen a la gallina en fila. El último pollito siempre va dos pasos por detrás, pero nunca se rinde."
+    },
+    {
+      "id": 275,
+      "joke": "Mi cobaya chilla cuando oye abrir el frigorífico. Conoce el sonido de la comida desde tres habitaciones."
+    },
+    {
+      "id": 276,
+      "joke": "La ardilla listada se llena las mejillas de nueces hasta que no puede cerrar la boca. Parece que sonríe con la boca llena."
+    },
+    {
+      "id": 277,
+      "joke": "El topo cava túneles bajo mi jardín. La hierba se ve llena de bultos, pero el topo cree que construyó un metro."
+    },
+    {
+      "id": 278,
+      "joke": "El zorro visita nuestro jardín por la noche. Deja huellas pequeñas por la mañana, como una carta que olvidó enviar."
+    },
+    {
+      "id": 279,
+      "joke": "El ciervo del bosque come las hojas de los árboles bajos. Mira las ramas altas y suspira."
+    },
+    {
+      "id": 280,
+      "joke": "El león del zoológico ruge una vez al día. Todo el zoológico escucha, y luego el león vuelve a dormir."
+    }
+  ]
+}

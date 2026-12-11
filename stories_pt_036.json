@@ -1,0 +1,135 @@
+{
+  "language": "pt",
+  "stories": [
+    {
+      "id": 351,
+      "story": "Um menino desenha um sol grande e uma casa na calçada com giz colorido. Seu desenho é brilhante e alegre. Depois começa a chover e a chuva apaga o desenho. O que apaga o desenho de giz?",
+      "options": [
+        "A chuva",
+        "O vento",
+        "O cachorro",
+        "O sol"
+      ],
+      "answerIndex": 0,
+      "hint": "O que cai do céu?",
+      "icon": "celebration"
+    },
+    {
+      "id": 352,
+      "story": "Toda manhã, o cachorro espera junto ao portão. Quando o carteiro chega, o cachorro pega o jornal com a boca e o leva para dentro de casa. Seu dono lhe faz um carinho e diz: «Bom cachorro!». O que o cachorro leva para dentro de casa?",
+      "options": [
+        "Um pau",
+        "O jornal",
+        "Um sapato",
+        "Um osso"
+      ],
+      "answerIndex": 1,
+      "hint": "O que o carteiro traz?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 353,
+      "story": "O dente de um menino cai, e ele o põe debaixo do travesseiro antes de dormir. De manhã, o dente sumiu, e uma moeda brilhante está debaixo do travesseiro. Quem deixa uma moeda debaixo do travesseiro?",
+      "options": [
+        "Sua mãe",
+        "Seu pai",
+        "A fada do dente",
+        "O carteiro"
+      ],
+      "answerIndex": 2,
+      "hint": "O que acontece enquanto o menino dorme?",
+      "icon": "celebration"
+    },
+    {
+      "id": 354,
+      "story": "Um menino não consegue dormir, então ele fecha os olhos e conta ovelhas pulando uma cerca. Uma, duas, três, quatro, cinco, seis, sete. Às sete, seus olhos se fecham e ele dorme. Quantas ovelhas ele conta antes de dormir?",
+      "options": [
+        "Três",
+        "Cinco",
+        "Sete",
+        "Dez"
+      ],
+      "answerIndex": 2,
+      "hint": "Conte as ovelhas com ele.",
+      "icon": "celebration"
+    },
+    {
+      "id": 355,
+      "story": "Ao meio-dia, o sol está alto no céu. Uma menina olha para baixo e vê sua sombra escondida bem debaixo dos seus pés. Ela é curta e pequena, não comprida como à tarde. Quando a sombra da menina é curta e pequena?",
+      "options": [
+        "Ao meio-dia",
+        "À meia-noite",
+        "À tarde",
+        "De manhã"
+      ],
+      "answerIndex": 0,
+      "hint": "Quando o sol está alto no céu?",
+      "icon": "celebration"
+    },
+    {
+      "id": 356,
+      "story": "Uma joaninha vermelha pousa numa folha verde. Uma menina olha de perto e conta as pintas pretas nas costas dela: uma, duas, três, quatro, cinco, seis, sete. Quantas pintas a joaninha tem?",
+      "options": [
+        "Cinco",
+        "Sete",
+        "Três",
+        "Nove"
+      ],
+      "answerIndex": 1,
+      "hint": "Conte as pintas pretas com a menina.",
+      "icon": "celebration"
+    },
+    {
+      "id": 357,
+      "story": "Uma abelha ocupada pousa numa flor amarela brilhante. Ela bebe o suco doce e caminha pela flor. Quando ela voa embora, suas perninhas estão cobertas de pó amarelo. O que cobre as perninhas da abelha?",
+      "options": [
+        "Água",
+        "Chuva",
+        "Pólen",
+        "Lama"
+      ],
+      "answerIndex": 2,
+      "hint": "Que pó amarelo há dentro da flor?",
+      "icon": "celebration"
+    },
+    {
+      "id": 358,
+      "story": "A chuva cai suavemente do céu cinzento. Uma menina abre bem a boca e pega as gotas de chuva com a língua. Ela ri e pega mais algumas. O que a menina pega com a língua?",
+      "options": [
+        "Flocos de neve",
+        "Folhas",
+        "Pedras",
+        "Gotas de chuva"
+      ],
+      "answerIndex": 3,
+      "hint": "O que cai suavemente do céu?",
+      "icon": "celebration"
+    },
+    {
+      "id": 359,
+      "story": "Um menino cava um buraco fundo na areia da praia. Ele cava e cava até o buraco ficar bem fundo. Depois o mar chega, e a água enche o buraco até em cima. O que enche o buraco de água?",
+      "options": [
+        "O mar",
+        "A chuva",
+        "O rio",
+        "A torneira"
+      ],
+      "answerIndex": 0,
+      "hint": "O que chega à praia?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 360,
+      "story": "Uma menina pega uma borboleta bonita com sua rede no jardim. Ela olha suas asas brilhantes por um momento. Depois ela abre a rede e a deixa voar para as flores. O que a menina faz com a borboleta?",
+      "options": [
+        "Ela fica com ela",
+        "Ela a solta",
+        "Ela a alimenta",
+        "Ela a pinta"
+      ],
+      "answerIndex": 1,
+      "hint": "O que acontece quando ela abre a rede?",
+      "icon": "celebration"
+    }
+  ]
+}

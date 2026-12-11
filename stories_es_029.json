@@ -1,0 +1,135 @@
+{
+  "language": "es",
+  "stories": [
+    {
+      "id": 281,
+      "story": "Un niño deja caer una manzana roja y redonda en la colina. La manzana rueda colina abajo, cada vez más rápido, hasta que se para al pie junto a la valla. El niño corre tras ella y la recoge. ¿Qué hace la manzana en la colina?",
+      "options": [
+        "Rueda colina abajo",
+        "Sale volando",
+        "Flota",
+        "Se esconde"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué hacen las cosas redondas en una colina?",
+      "icon": "celebration"
+    },
+    {
+      "id": 282,
+      "story": "Mamá planta semillas de zanahoria en el jardín. Las riega todos los días. Las hojas verdes crecen sobre la tierra, pero las zanahorias crecen escondidas debajo. Cuando saca una, es larga y naranja. ¿Dónde crecen las zanahorias?",
+      "options": [
+        "En el árbol",
+        "Debajo de la tierra",
+        "En el aire",
+        "En el tejado"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué está escondido bajo la tierra?",
+      "icon": "celebration"
+    },
+    {
+      "id": 283,
+      "story": "En primavera, el granjero corta la lana gruesa de sus ovejas. La abuela lava la lana y teje un jersey calentito con ella. El niño lleva el jersey en invierno y se mantiene caliente. ¿De qué está hecho el jersey?",
+      "options": [
+        "Algodón",
+        "Seda",
+        "Lana",
+        "Paja"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué viene de la oveja?",
+      "icon": "celebration"
+    },
+    {
+      "id": 284,
+      "story": "Una niña recoge margaritas blancas en el prado. Une los tallos uno por uno, haciendo una larga cadena de flores. Se pone la cadena alrededor del cuello como un collar. ¿Qué hace la niña con las margaritas?",
+      "options": [
+        "Un racimo de uvas",
+        "Una corona de hojas",
+        "Una pulsera",
+        "Una cadena de margaritas"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué une ella?",
+      "icon": "celebration"
+    },
+    {
+      "id": 285,
+      "story": "Un gato está sentado en la alfombra y ve algo que se mueve detrás de él. Gira y gira, persiguiéndolo. Nunca puede atraparlo, porque siempre está detrás de él. ¿Qué persigue el gato?",
+      "options": [
+        "Su propia cola",
+        "Un ratón",
+        "Una pelota",
+        "Un pájaro"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué está siempre detrás del gato?",
+      "icon": "celebration"
+    },
+    {
+      "id": 286,
+      "story": "Un niño duerme en una tienda en el jardín. Está muy oscuro dentro de la tienda. Enciende su linterna, y una luz brillante ilumina las paredes de la tienda. Ahora puede leer su libro. ¿Qué ilumina la tienda?",
+      "options": [
+        "La luna",
+        "Una linterna",
+        "Una vela",
+        "El sol"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué encendió?",
+      "icon": "celebration"
+    },
+    {
+      "id": 287,
+      "story": "Por la noche, un zorro se acerca sigiloso al corral y mira el gallinero. El perro de la granja oye al zorro y ladra fuerte. El zorro huye al campo oscuro. Las gallinas están a salvo. ¿Quién asusta al zorro?",
+      "options": [
+        "El gato",
+        "El granjero",
+        "El perro",
+        "El gallo"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Quién cuida a las gallinas por la noche?",
+      "icon": "celebration"
+    },
+    {
+      "id": 288,
+      "story": "Mamá cuelga un comedero para pájaros en el árbol. Lo llena de semillas cada mañana. Pronto, los pajaritos visitan el árbol todos los días para comer las semillas. Cantan contentos en las ramas. ¿Quién visita el comedero todos los días?",
+      "options": [
+        "Los gatos",
+        "Los perros",
+        "Las abejas",
+        "Los pájaros"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Quién come semillas de un comedero?",
+      "icon": "celebration"
+    },
+    {
+      "id": 289,
+      "story": "Una niña cuelga su bufanda roja en el tendedero. El viento sopla fuerte y levanta la bufanda del tendedero. Vuela por el aire y cae sobre el arbusto grande del jardín. ¿Dónde cayó la bufanda?",
+      "options": [
+        "En el arbusto",
+        "En el estanque",
+        "En el tejado",
+        "En la casa"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué hay junto al tendedero?",
+      "icon": "celebration"
+    },
+    {
+      "id": 290,
+      "story": "Un niño está bajo el manzano con una cesta. Se estira y sacude una rama baja. Las manzanas caen a la hierba, y llena su cesta con ellas. ¿Cómo baja el niño las manzanas?",
+      "options": [
+        "Sube al árbol",
+        "Sacude la rama",
+        "Espera la lluvia",
+        "Las recoge una por una"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué hace caer las manzanas?",
+      "icon": "celebration"
+    }
+  ]
+}

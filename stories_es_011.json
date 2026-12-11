@@ -1,0 +1,135 @@
+{
+  "language": "es",
+  "stories": [
+    {
+      "id": 101,
+      "story": "El dueño vuelve a casa después del trabajo y abre la puerta. El perro corre a la puerta, mueve la cola muy rápido y salta de alegría. ¿Cómo muestra el perro que está contento?",
+      "options": [
+        "Ladra a la luna",
+        "Se esconde debajo de la cama",
+        "Mueve la cola",
+        "Duerme en el jardín"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué se mueve rápido detrás de él?",
+      "icon": "celebration"
+    },
+    {
+      "id": 102,
+      "story": "La abuela teje una bufanda roja larga. Su lana roja se acaba casi al final, así que termina la última parte con lana azul. La bufanda es roja con el final azul. ¿De qué color es el final de la bufanda?",
+      "options": [
+        "Azul",
+        "Rojo",
+        "Verde",
+        "Amarillo"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué lana usó para terminar?",
+      "icon": "celebration"
+    },
+    {
+      "id": 103,
+      "story": "Un niño busca su lápiz por todas partes. Busca en el escritorio y en su mochila. Su profesora sonríe y señala hacia arriba. El lápiz está detrás de su oreja. ¿Dónde estaba el lápiz?",
+      "options": [
+        "En su mochila",
+        "Debajo del escritorio",
+        "En su bolsillo",
+        "Detrás de su oreja"
+      ],
+      "answerIndex": 3,
+      "hint": "¿A qué sonrió la profesora?",
+      "icon": "celebration"
+    },
+    {
+      "id": 104,
+      "story": "Una niña dibuja una casa con sus lápices de colores. Dibuja una puerta roja, ventanas azules y un sol amarillo en el cielo. Su dibujo es alegre y lleno de color. ¿De qué color es la puerta de su dibujo?",
+      "options": [
+        "Azul",
+        "Roja",
+        "Verde",
+        "Amarilla"
+      ],
+      "answerIndex": 1,
+      "hint": "¿De qué color dibujó la puerta?",
+      "icon": "celebration"
+    },
+    {
+      "id": 105,
+      "story": "El granjero agita una bolsa de maíz en el patio. Las gallinas oyen el sonido y corren hacia él desde todos los rincones del patio. Picotean el maíz contentas. ¿Qué hace que las gallinas corran hacia el granjero?",
+      "options": [
+        "La lluvia",
+        "La campana",
+        "El maíz",
+        "El perro"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué hay en la bolsa?",
+      "icon": "celebration"
+    },
+    {
+      "id": 106,
+      "story": "Un niño riega una plantita en el alféizar todos los días. Una mañana, ve una hojita verde nueva creciendo en la planta. Sonríe y la riega otra vez. ¿Qué creció en la planta?",
+      "options": [
+        "Una hoja nueva",
+        "Una flor",
+        "Una manzana",
+        "Una piedra"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué es pequeño y verde?",
+      "icon": "celebration"
+    },
+    {
+      "id": 107,
+      "story": "La nieve cae suave toda la mañana. Los niños caminan a casa por la nieve blanca, y sus huellas muestran el camino de vuelta a la casa. Mamá ve las huellas y sonríe. ¿Qué muestra el camino a casa?",
+      "options": [
+        "Las estrellas",
+        "Las nubes",
+        "Los pájaros",
+        "Las huellas"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué dejan los pies en la nieve?",
+      "icon": "celebration"
+    },
+    {
+      "id": 108,
+      "story": "Mamá cocina sopa en la cocina y el vapor empaña la ventana. Un niño dibuja una cara grande y sonriente en la ventana empañada con un dedo. Todos se ríen de la cara graciosa. ¿En qué dibuja el niño?",
+      "options": [
+        "En el espejo",
+        "En la ventana empañada",
+        "En el libro",
+        "En la pared"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué empañó el vapor?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 109,
+      "story": "Un niño patea su pelota en el parque y la pelota rueda debajo de un coche. El niño no puede alcanzarla. Su padre se tumba, mete la mano debajo del coche y saca la pelota. ¿Quién ayuda al niño a recuperar su pelota?",
+      "options": [
+        "Su profesora",
+        "El perro",
+        "Su padre",
+        "El cartero"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Quién se tumba para alcanzarla?",
+      "icon": "celebration"
+    },
+    {
+      "id": 110,
+      "story": "El perro come su cena de su cuenco. Cuando el cuenco está vacío, lo lame hasta dejarlo limpio y mira a su dueño con ojos de esperanza. ¿Qué hace el perro después de comer?",
+      "options": [
+        "Lame el cuenco",
+        "Esconde el cuenco",
+        "Rompe el cuenco",
+        "Entierra el cuenco"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué está vacío?",
+      "icon": "celebration"
+    }
+  ]
+}

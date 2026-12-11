@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "jokes": [
+    {
+      "id": 81,
+      "joke": "Les pigeons sur notre toit roucoulent tous les matins. On dirait un petit chœur qui s'échauffe pour un concert."
+    },
+    {
+      "id": 82,
+      "joke": "J'ai essayé de faire de la soupe. La cuillère est restée debout toute seule dedans. Nous avons mangé du pain à la place."
+    },
+    {
+      "id": 83,
+      "joke": "Mon gâteau s'est affaissé au milieu dans le four. Nous avons rempli le trou de crème et nous l'avons appelé le gâteau piscine."
+    },
+    {
+      "id": 84,
+      "joke": "J'ai essayé de manger des spaghettis proprement. Ils ont fini sur ma chemise. Ma chemise a dîné aussi."
+    },
+    {
+      "id": 85,
+      "joke": "Ma glace a fondu avant que je la finisse. J'ai bu le reste et je l'ai appelé un milk-shake."
+    },
+    {
+      "id": 86,
+      "joke": "J'ai fait tomber toute la boîte de pop-corn au cinéma. Les gens derrière moi m'ont remercié d'avoir partagé."
+    },
+    {
+      "id": 87,
+      "joke": "J'ai fait du thé et je l'ai oublié pendant trois heures. J'ai ajouté de la glace et je l'ai appelé du thé glacé."
+    },
+    {
+      "id": 88,
+      "joke": "J'ai pressé une orange au marché pour la goûter. Le jus est allé partout sur ma chemise. Le vendeur a dit que l'orange avait réussi le test."
+    },
+    {
+      "id": 89,
+      "joke": "Mon fils met du ketchup sur tout, même sur la glace. Il dit que le ketchup est un groupe d'aliments."
+    },
+    {
+      "id": 90,
+      "joke": "La pizza est arrivée si vite qu'elle était encore chaude. J'ai demandé au livreur s'il avait une fusée. Il a souri et a dit : \"Juste un vélo.\""
+    }
+  ]
+}

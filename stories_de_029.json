@@ -1,0 +1,135 @@
+{
+  "language": "de",
+  "stories": [
+    {
+      "id": 281,
+      "story": "Ein Junge lässt einen runden roten Apfel auf dem Hügel fallen. Der Apfel rollt den Hügel hinunter, immer schneller, bis er unten am Zaun liegen bleibt. Der Junge läuft ihm nach und hebt ihn auf. Was macht der Apfel auf dem Hügel?",
+      "options": [
+        "Er rollt den Hügel hinunter",
+        "Er fliegt weg",
+        "Es treibt davon",
+        "Er versteckt sich"
+      ],
+      "answerIndex": 0,
+      "hint": "Was tun runde Dinge auf einem Hügel?",
+      "icon": "celebration"
+    },
+    {
+      "id": 282,
+      "story": "Mama pflanzt Karottensamen im Garten. Sie gießt sie jeden Tag. Grüne Blätter wachsen über dem Boden, aber die Karotten wachsen versteckt darunter. Wenn sie eine herauszieht, ist sie lang und orange. Wo wachsen die Karotten?",
+      "options": [
+        "Auf dem Baum",
+        "Unter der Erde",
+        "In der Luft",
+        "Auf dem Dach"
+      ],
+      "answerIndex": 1,
+      "hint": "Was ist unter dem Boden versteckt?",
+      "icon": "celebration"
+    },
+    {
+      "id": 283,
+      "story": "Im Frühling schneidet der Bauer die dicke Wolle von seinen Schafen. Die Großmutter wäscht die Wolle und strickt daraus einen warmen Pullover. Der Junge trägt den Pullover im Winter und bleibt warm. Woraus ist der Pullover gemacht?",
+      "options": [
+        "Aus Baumwolle",
+        "Aus Seide",
+        "Aus Wolle",
+        "Aus Stroh"
+      ],
+      "answerIndex": 2,
+      "hint": "Was kommt vom Schaf?",
+      "icon": "ac_unit"
+    },
+    {
+      "id": 284,
+      "story": "Ein Mädchen pflückt weiße Gänseblümchen auf der Wiese. Sie verbindet die Stiele einen nach dem anderen und macht eine lange Kette aus Blumen. Sie legt die Kette wie eine Halskette um ihren Hals. Was macht das Mädchen aus den Gänseblümchen?",
+      "options": [
+        "Eine Traube",
+        "Eine Krone aus Blättern",
+        "Ein Armband",
+        "Eine Kette aus Gänseblümchen"
+      ],
+      "answerIndex": 3,
+      "hint": "Was verbindet sie?",
+      "icon": "celebration"
+    },
+    {
+      "id": 285,
+      "story": "Eine Katze sitzt auf dem Teppich und sieht etwas hinter sich bewegen. Sie dreht sich im Kreis und jagt es. Sie kann es nie fangen, denn es ist immer hinter ihr. Was jagt die Katze?",
+      "options": [
+        "Ihren eigenen Schwanz",
+        "Eine Maus",
+        "Einen Ball",
+        "Einen Vogel"
+      ],
+      "answerIndex": 0,
+      "hint": "Was ist immer hinter der Katze?",
+      "icon": "celebration"
+    },
+    {
+      "id": 286,
+      "story": "Ein Junge schläft in einem Zelt im Garten. Es ist sehr dunkel im Zelt. Er schaltet seine Taschenlampe ein, und helles Licht leuchtet auf die Zeltwände. Jetzt kann er sein Buch lesen. Was erhellt das Zelt?",
+      "options": [
+        "Der Mond",
+        "Eine Taschenlampe",
+        "Eine Kerze",
+        "Die Sonne"
+      ],
+      "answerIndex": 1,
+      "hint": "Was hat er eingeschaltet?",
+      "icon": "celebration"
+    },
+    {
+      "id": 287,
+      "story": "Nachts schleicht sich ein Fuchs in den Hof und schaut zum Hühnerstall. Der Hofhund hört den Fuchs und bellt laut. Der Fuchs rennt ins dunkle Feld. Die Hühner sind sicher. Wer verscheucht den Fuchs?",
+      "options": [
+        "Die Katze",
+        "Der Bauer",
+        "Der Hund",
+        "Der Hahn"
+      ],
+      "answerIndex": 2,
+      "hint": "Wer bewacht nachts die Hühner?",
+      "icon": "celebration"
+    },
+    {
+      "id": 288,
+      "story": "Mama hängt ein kleines Vogelfutterhaus in den Baum. Sie füllt es jeden Morgen mit Samen. Bald besuchen kleine Vögel jeden Tag den Baum, um die Samen zu fressen. Sie singen fröhlich in den Zweigen. Wer besucht jeden Tag das Futterhaus?",
+      "options": [
+        "Die Katzen",
+        "Die Hunde",
+        "Die Bienen",
+        "Die Vögel"
+      ],
+      "answerIndex": 3,
+      "hint": "Wer frisst Samen aus einem Futterhaus?",
+      "icon": "music_note"
+    },
+    {
+      "id": 289,
+      "story": "Ein Mädchen hängt ihren roten Schal auf die Wäscheleine. Der Wind weht stark und hebt den Schal von der Leine. Er fliegt durch die Luft und landet auf dem großen Busch im Garten. Wo ist der Schal gelandet?",
+      "options": [
+        "Auf dem Busch",
+        "Im Teich",
+        "Auf dem Dach",
+        "Im Haus"
+      ],
+      "answerIndex": 0,
+      "hint": "Was steht neben der Wäscheleine?",
+      "icon": "celebration"
+    },
+    {
+      "id": 290,
+      "story": "Ein Junge steht mit einem Korb unter dem Apfelbaum. Er reckt sich und schüttelt einen niedrigen Zweig. Äpfel fallen ins Gras, und er füllt seinen Korb damit. Wie holt der Junge die Äpfel herunter?",
+      "options": [
+        "Er klettert auf den Baum",
+        "Er schüttelt den Zweig",
+        "Er wartet auf Regen",
+        "Er pflückt sie eine nach der anderen"
+      ],
+      "answerIndex": 1,
+      "hint": "Was lässt die Äpfel fallen?",
+      "icon": "celebration"
+    }
+  ]
+}

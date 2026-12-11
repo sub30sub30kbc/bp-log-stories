@@ -1,0 +1,135 @@
+{
+  "language": "es",
+  "stories": [
+    {
+      "id": 421,
+      "story": "En la pared cuelga una imagen en un marco de madera. Muestra a una niña joven de pelo largo junto a un árbol grande. La abuela señala la imagen y dice que la niña es ella, hace sesenta años. La imagen no ha cambiado nada. ¿Qué muestra a la abuela de joven?",
+      "options": [
+        "Una pintura",
+        "Un espejo",
+        "Una fotografía",
+        "Un libro"
+      ],
+      "answerIndex": 2,
+      "hint": "Se hizo con una cámara hace mucho tiempo.",
+      "icon": "celebration"
+    },
+    {
+      "id": 422,
+      "story": "En el estante hay una bola de cristal redonda sobre una base pequeña. Dentro de la bola hay una casita con el tejado nevado. Cuando el niño sacude la bola, copos blancos caen sobre la casita como nieve. ¿Qué hace nevar dentro de la casita?",
+      "options": [
+        "Una casa de juguete",
+        "Una bola de cristal",
+        "Un muñeco de nieve",
+        "La bola de nieve"
+      ],
+      "answerIndex": 3,
+      "hint": "Sacúdela y caen copos blancos.",
+      "icon": "celebration"
+    },
+    {
+      "id": 423,
+      "story": "Un niño camina por el bosque con una cajita redonda en la mano. Dentro de la caja, una aguja roja y fina se mueve y luego se para. Siempre señala al norte, así el niño sabe por dónde caminar a casa. ¿Qué señala siempre al norte?",
+      "options": [
+        "La brújula",
+        "El reloj",
+        "El mapa",
+        "La linterna"
+      ],
+      "answerIndex": 0,
+      "hint": "Su aguja siempre encuentra el norte.",
+      "icon": "celebration"
+    },
+    {
+      "id": 424,
+      "story": "Papá abre un gran papel doblado sobre la mesa. Muestra caminos, ríos y pueblos con líneas finas y colores. Pone el dedo en un pueblo y dice que estamos aquí, y el lago está allí. Luego dobla el papel otra vez. ¿Qué muestra los caminos y los pueblos?",
+      "options": [
+        "Un libro",
+        "Un mapa",
+        "Una carta",
+        "Un cuadro"
+      ],
+      "answerIndex": 1,
+      "hint": "Lo doblas y lo llevas de viaje.",
+      "icon": "celebration"
+    },
+    {
+      "id": 425,
+      "story": "De noche, las luces se apagan en la casa. Un niño saca un tubo pequeño de metal del cajón y pulsa un botón. Un rayo brillante ilumina las escaleras oscuras, y puede caminar seguro. Por la mañana, el rayo es débil, y la luz se muere. ¿Qué iluminó las escaleras oscuras?",
+      "options": [
+        "Una vela",
+        "Una lámpara",
+        "La linterna",
+        "El sol"
+      ],
+      "answerIndex": 2,
+      "hint": "Necesita pilas nuevas cuando la luz se muere.",
+      "icon": "celebration"
+    },
+    {
+      "id": 426,
+      "story": "Mamá sostiene un alfilerito de plata con un agujero pequeño en un extremo. Pasa un hilo largo por el agujero y hace un nudo. Luego cose el botón suelto de la camisa de papá con puntadas rápidas y pequeñas. ¿Qué cose el botón otra vez?",
+      "options": [
+        "El hilo",
+        "Las tijeras",
+        "El alfiler",
+        "La aguja"
+      ],
+      "answerIndex": 3,
+      "hint": "Tiene un agujerito para el hilo.",
+      "icon": "celebration"
+    },
+    {
+      "id": 427,
+      "story": "A la camisa del niño le falta una cosita redonda por delante. Su camisa no se queda cerrada, y el viento la abre. Mamá encuentra la cosita redonda en el suelo y la cose otra vez. Ahora la camisa se queda cerrada. ¿Qué mantiene cerrada la camisa?",
+      "options": [
+        "El botón",
+        "La cremallera",
+        "El bolsillo",
+        "El cuello"
+      ],
+      "answerIndex": 0,
+      "hint": "Es pequeño, redondo, y pasa por un agujerito.",
+      "icon": "celebration"
+    },
+    {
+      "id": 428,
+      "story": "Una niña se pone su chaqueta caliente en una mañana fría. Tira de una pequeña pieza de metal desde abajo hasta arriba. Los dos lados de la chaqueta se juntan, y ella está calentita. Pero un día la pieza se atasca a mitad de camino, y la chaqueta queda abierta. ¿Qué une los dos lados de la chaqueta?",
+      "options": [
+        "Un botón",
+        "La cremallera",
+        "Una cinta",
+        "Un cinturón"
+      ],
+      "answerIndex": 1,
+      "hint": "Tiras de su piecita hacia arriba y hacia abajo.",
+      "icon": "celebration"
+    },
+    {
+      "id": 429,
+      "story": "Cada mañana y cada noche, un niño coge un palito con pelos suaves del estante del baño. Pone pasta blanca en los pelos y se cepilla los dientes hacia arriba y hacia abajo. Sus dientes quedan limpios, y su aliento huele fresco. ¿Qué limpia sus dientes?",
+      "options": [
+        "El jabón",
+        "La toalla",
+        "El cepillo de dientes",
+        "El peine"
+      ],
+      "answerIndex": 2,
+      "hint": "Le pones pasta blanca encima.",
+      "icon": "celebration"
+    },
+    {
+      "id": 430,
+      "story": "En el baño, una niña frota una barra blanca y suave en sus manos. Hace burbujas suaves y huele a flores. Cada semana la barra se hace un poco más pequeña, y un día es tan pequeña que no puede sujetarla. ¿Qué hace las burbujas en el baño?",
+      "options": [
+        "La toalla",
+        "El agua",
+        "La esponja",
+        "El jabón"
+      ],
+      "answerIndex": 3,
+      "hint": "Se hace más pequeño cada vez que lo usas.",
+      "icon": "celebration"
+    }
+  ]
+}

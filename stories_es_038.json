@@ -1,0 +1,135 @@
+{
+  "language": "es",
+  "stories": [
+    {
+      "id": 371,
+      "story": "Un niño toca su tambor grande en el jardín. ¡Bum, bum, bum! El sonido es fuerte y alegre. Su hermanita ríe y aplaude al ritmo. ¿Qué está tocando el niño?",
+      "options": [
+        "Una mesa",
+        "Una caja",
+        "Un tambor",
+        "Una olla"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué hace un sonido de bum, bum?",
+      "icon": "celebration"
+    },
+    {
+      "id": 372,
+      "story": "Una niña mastica un chicle rosa. Sopla suavemente y una gran burbuja rosa crece y crece. ¡Pop! La burbuja estalla sobre su nariz y ella se ríe. ¿Qué estalla sobre su nariz?",
+      "options": [
+        "Una burbuja de chicle",
+        "Una burbuja de jabón",
+        "Un globo",
+        "Una gota de lluvia"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué crece grande y rosa cuando sopla?",
+      "icon": "celebration"
+    },
+    {
+      "id": 373,
+      "story": "En invierno, el estanque se congela duro y liso. Una niña se pone sus patines y se desliza por el hielo, dando vueltas. Sus mejillas están rosadas y se ríe mientras gira. ¿Qué lleva la niña para deslizarse por el hielo?",
+      "options": [
+        "Patines de hielo",
+        "Botas",
+        "Sandalias",
+        "Calcetines"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué se desliza por el hielo?",
+      "icon": "celebration"
+    },
+    {
+      "id": 374,
+      "story": "Una niña dibuja cuadrados en la acera con sus tizas de colores. Tira una piedrita al primer cuadrado y luego salta a la pata coja de cuadrado en cuadrado. No debe pisar las líneas. ¿A qué juego está jugando la niña?",
+      "options": [
+        "El escondite",
+        "El pilla-pilla",
+        "La rayuela",
+        "Saltar a la comba"
+      ],
+      "answerIndex": 2,
+      "hint": "Cuenta los cuadrados de la acera.",
+      "icon": "celebration"
+    },
+    {
+      "id": 375,
+      "story": "Dos amigos se sientan en una tabla larga en el parque. Cuando uno sube, el otro baja. Arriba, abajo, arriba, abajo, se ríen mientras se balancean. ¿En qué se balancean los amigos en el parque?",
+      "options": [
+        "Un columpio",
+        "Un balancín",
+        "Un tobogán",
+        "Un tiovivo"
+      ],
+      "answerIndex": 1,
+      "hint": "Cuando uno sube, ¿qué baja?",
+      "icon": "celebration"
+    },
+    {
+      "id": 376,
+      "story": "Una niña se sienta en un columpio en el parque y empuja con los pies. Cada vez más alto, y el viento le mueve el pelo. Siente que puede tocar el cielo. ¿En qué se columpia la niña?",
+      "options": [
+        "Una cuerda",
+        "Una rama",
+        "Una escalera",
+        "Un columpio"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué sube cada vez más alto?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 377,
+      "story": "En un día caluroso, mamá llena una piscinita con agua fresca en el jardín. Los niños salpican y patalean en el agua, riendo a carcajadas. Su ropa se moja, pero no les importa. ¿Dónde salpican los niños en un día caluroso?",
+      "options": [
+        "En el estanque",
+        "En la bañera",
+        "En una piscinita",
+        "En el río"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Dónde está el agua fresca?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 378,
+      "story": "Un niño llena su pistola de agua en el grifo y corre al jardín. Apunta a su amigo y aprieta. Un chorro de agua salpica a su amigo y los dos se ríen. ¿Con qué echa agua el niño?",
+      "options": [
+        "Una pistola de agua",
+        "Una manguera",
+        "Un cubo",
+        "Un vaso"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué se llena en el grifo?",
+      "icon": "celebration"
+    },
+    {
+      "id": 379,
+      "story": "Una niña prepara el almuerzo en la cocina. Pone queso y tomate entre dos rebanadas de pan y lo corta por la mitad. Lo pone en un plato y lo lleva al jardín. ¿Qué preparó la niña para el almuerzo?",
+      "options": [
+        "Un pastel",
+        "Un sándwich",
+        "Una sopa",
+        "Una tarta"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué va entre dos rebanadas de pan?",
+      "icon": "celebration"
+    },
+    {
+      "id": 380,
+      "story": "Un niño pela una naranja grande en el desayuno. El jugo dulce le corre por la barbilla y el aroma llena la cocina. La come trozo a trozo y sonríe. ¿Qué pela y come el niño?",
+      "options": [
+        "Una manzana",
+        "Un plátano",
+        "Un limón",
+        "Una naranja"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué es dulce y huele muy bien?",
+      "icon": "celebration"
+    }
+  ]
+}

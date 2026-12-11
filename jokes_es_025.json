@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "jokes": [
+    {
+      "id": 241,
+      "joke": "Me probé una chaqueta en la tienda. Me quedaba tan bien que olvidé que todavía la llevaba puesta cuando salí."
+    },
+    {
+      "id": 242,
+      "joke": "El carrito del supermercado tiene una rueda que va por su cuenta. Lo empujo recto y gira a la izquierda. Discutimos cada semana."
+    },
+    {
+      "id": 243,
+      "joke": "El verdulero coloca sus manzanas en una pirámide alta. Cada día, una manzana se cae rodando, y él la atrapa como un malabarista."
+    },
+    {
+      "id": 244,
+      "joke": "El banco tiene una cola que avanza tan despacio que terminé mi libro mientras esperaba. El libro trataba de la paciencia."
+    },
+    {
+      "id": 245,
+      "joke": "En la parada del autobús, un anciano da de comer a los gorriones todas las mañanas. Los gorriones lo esperan como si fuera su autobús."
+    },
+    {
+      "id": 246,
+      "joke": "El tranvía toca su campana en cada esquina. La campana saluda a toda la calle, y la calle devuelve el saludo."
+    },
+    {
+      "id": 247,
+      "joke": "En el aeropuerto, los aviones hacen cola como pájaros grandes esperando su turno para volar. El avión más pequeño va primero, porque es el más emocionado."
+    },
+    {
+      "id": 248,
+      "joke": "El hotel nos dio una habitación en la última planta. Desde la ventana, toda la ciudad parecía una ciudad de juguete."
+    },
+    {
+      "id": 249,
+      "joke": "El restaurante tiene un menú tan largo que se tarda diez minutos en leerlo. Cuando elegimos, ya tenemos hambre suficiente para comernos el menú."
+    },
+    {
+      "id": 250,
+      "joke": "El café es tan pequeño que solo caben cuatro personas. La quinta persona espera fuera y huele el café."
+    }
+  ]
+}

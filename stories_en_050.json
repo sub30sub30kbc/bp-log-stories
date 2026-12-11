@@ -1,0 +1,135 @@
+{
+  "language": "en",
+  "stories": [
+    {
+      "id": 491,
+      "story": "At the party, a boy holds a thin string. At the end of the string floats a big round ball full of air. It bobs up and down, and the boy must hold it tight, or it will fly away. What floats at the end of the string?",
+      "options": [
+        "The kite",
+        "The flag",
+        "The balloon",
+        "The ball"
+      ],
+      "answerIndex": 2,
+      "hint": "It is full of air and floats up.",
+      "icon": "sports_soccer"
+    },
+    {
+      "id": 492,
+      "story": "On the bed sits a soft brown bear with round ears and a red ribbon. A little girl hugs it every night before she sleeps. When she is sad, she holds it tight, and she feels better. What does the girl hug every night?",
+      "options": [
+        "The doll",
+        "The pillow",
+        "The blanket",
+        "The teddy bear"
+      ],
+      "answerIndex": 3,
+      "hint": "It is soft and brown, with round ears.",
+      "icon": "nights_stay"
+    },
+    {
+      "id": 493,
+      "story": "In the corner of the room stands a tiny house with small rooms. Inside are tiny chairs, a tiny table, and a tiny bed. A girl moves her little dolls from room to room and makes up stories. What is the tiny house?",
+      "options": [
+        "The dollhouse",
+        "The toy shop",
+        "The box",
+        "The cupboard"
+      ],
+      "answerIndex": 0,
+      "hint": "It has tiny rooms with tiny chairs and a tiny bed.",
+      "icon": "bed"
+    },
+    {
+      "id": 494,
+      "story": "On the floor, a boy builds a long track from curved pieces. A little engine with three carriages runs round the track, puffing and whistling. The boy watches it go round and round. What runs round the track?",
+      "options": [
+        "The car",
+        "The toy train",
+        "The bus",
+        "The bicycle"
+      ],
+      "answerIndex": 1,
+      "hint": "It is a little engine with three carriages.",
+      "icon": "train"
+    },
+    {
+      "id": 495,
+      "story": "On the shelf stands a small metal man with blinking lights. When the boy presses a button, the man walks forward and says hello in a funny voice. The boy laughs and presses the button again. What walks and talks when you press its button?",
+      "options": [
+        "The doll",
+        "The car",
+        "The toy robot",
+        "The phone"
+      ],
+      "answerIndex": 2,
+      "hint": "It is a small metal man with blinking lights.",
+      "icon": "celebration"
+    },
+    {
+      "id": 496,
+      "story": "A boy holds a round toy on a string. He throws it down, and it spins at the end of the string. With a flick of his wrist, it comes back up into his hand. He does it again and again. What spins at the end of the string?",
+      "options": [
+        "The ball",
+        "The top",
+        "The kite",
+        "The yo-yo"
+      ],
+      "answerIndex": 3,
+      "hint": "You throw it down, and it comes back to your hand.",
+      "icon": "celebration"
+    },
+    {
+      "id": 497,
+      "story": "In the garden, a girl dips a small ring on a stick into soapy water. She blows gently through the ring, and big shiny bubbles float away in the air. The bubbles shine with all the colours of the rainbow. What makes the shiny bubbles?",
+      "options": [
+        "The bubble wand",
+        "The straw",
+        "The soap",
+        "The balloon"
+      ],
+      "answerIndex": 0,
+      "hint": "You dip its ring in soapy water and blow.",
+      "icon": "grass"
+    },
+    {
+      "id": 498,
+      "story": "In the garden, the flowers are dry and thirsty. A girl carries a metal can with a long spout and pours water gently over the flowers. The flowers drink the water, and their leaves shine. What pours water on the flowers?",
+      "options": [
+        "The hose",
+        "The watering can",
+        "The bucket",
+        "The tap"
+      ],
+      "answerIndex": 1,
+      "hint": "It has a long spout for pouring water gently.",
+      "icon": "grass"
+    },
+    {
+      "id": 499,
+      "story": "In the garden, Father loads dry leaves into a deep metal tray with one wheel and two handles. He pushes it to the back of the garden and tips the leaves out. What carries the leaves to the back of the garden?",
+      "options": [
+        "The cart",
+        "The basket",
+        "The wheelbarrow",
+        "The box"
+      ],
+      "answerIndex": 2,
+      "hint": "It has one wheel and two handles.",
+      "icon": "grass"
+    },
+    {
+      "id": 500,
+      "story": "In the garden hangs a small wooden house full of seeds. Little birds fly to it every morning and peck at the seeds. The girl fills it again when it is empty, and the birds sing a happy song. What holds the seeds for the birds?",
+      "options": [
+        "The nest",
+        "The cage",
+        "The bowl",
+        "The bird feeder"
+      ],
+      "answerIndex": 3,
+      "hint": "Little birds fly to it every morning for seeds.",
+      "icon": "grass"
+    }
+  ]
+}

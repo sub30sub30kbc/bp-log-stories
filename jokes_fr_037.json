@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "jokes": [
+    {
+      "id": 361,
+      "joke": "Le lampadaire devant ma fenêtre clignote toute la nuit. Je crois qu'il m'envoie un message en lumière, mais je ne connais pas le code."
+    },
+    {
+      "id": 362,
+      "joke": "J'ouvre le frigo juste pour vérifier si la lumière est toujours allumée. Elle l'est toujours. Le frigo ne dort jamais."
+    },
+    {
+      "id": 363,
+      "joke": "Nous sommes restés si longtemps dans les embouteillages que le conducteur devant nous a fini son déjeuner, lu son journal et nous a dit au revoir de la main."
+    },
+    {
+      "id": 364,
+      "joke": "Le panneau dit \"Ralentissez\". Je ralentis, et le panneau a toujours l'air inquiet."
+    },
+    {
+      "id": 365,
+      "joke": "J'ai trouvé une place de parking juste devant le magasin. J'étais si content que je suis resté cinq minutes assis dans la voiture juste pour en profiter."
+    },
+    {
+      "id": 366,
+      "joke": "Le laitier laisse le lait devant ma porte avant le lever du soleil. Je ne l'ai jamais vu, mais le lait est toujours là. C'est un ami silencieux."
+    },
+    {
+      "id": 367,
+      "joke": "Le laveur de vitres nettoie les fenêtres du dixième étage. Il fait signe aux gens à l'intérieur, et ils lui répondent comme des voisins."
+    },
+    {
+      "id": 368,
+      "joke": "Le ramoneur est entré propre et il est ressorti noir. La cheminée était contente, et le ramoneur était une personne nouvelle."
+    },
+    {
+      "id": 369,
+      "joke": "Le serrurier a ouvert ma porte en dix secondes. Il dit que chaque porte a un secret, et il les connaît tous."
+    },
+    {
+      "id": 370,
+      "joke": "L'horloger a réparé ma vieille montre. Elle fait de nouveau tic-tac après dix ans. La montre se reposait seulement."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "jokes": [
+    {
+      "id": 31,
+      "joke": "My neighbour sings in the shower every morning. Yesterday he sang in the garden by mistake. The flowers looked very confused."
+    },
+    {
+      "id": 32,
+      "joke": "I followed the recipe exactly. The rice still came out hard like small stones. I called the dish \"mountain soup\" and everyone ate it."
+    },
+    {
+      "id": 33,
+      "joke": "My dog learned to open the fridge. Now he brings me a snack when I look sad. He is a better friend than most people."
+    },
+    {
+      "id": 34,
+      "joke": "The teacher asked my daughter what she wants to be when she grows up. She said: \"A cat, because cats sleep all day and everyone loves them.\""
+    },
+    {
+      "id": 35,
+      "joke": "I planted a sunflower in the garden. It grew so tall it can see into the neighbour's garden. Now the sunflower knows all the gossip."
+    },
+    {
+      "id": 36,
+      "joke": "My umbrella broke in the rain. I used a newspaper instead. Today's news was very wet."
+    },
+    {
+      "id": 37,
+      "joke": "I bought a new alarm clock. It rings so loudly that even the neighbours wake up on time now."
+    },
+    {
+      "id": 38,
+      "joke": "My cat watches television with me every evening. She only likes the shows about birds. She changes the channel with her paw."
+    },
+    {
+      "id": 39,
+      "joke": "The snowman in our garden melted in the sun. He left behind a carrot and a note that said: \"See you next winter.\""
+    },
+    {
+      "id": 40,
+      "joke": "My little brother hid my phone and called it a treasure hunt. I am still looking for the treasure."
+    }
+  ]
+}

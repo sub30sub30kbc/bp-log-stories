@@ -1,0 +1,135 @@
+{
+  "language": "pt",
+  "stories": [
+    {
+      "id": 231,
+      "story": "Um cavalinho-marinho bem pequeno nada no mar, bem direitinho. Ele enrola a sua caudinha num pedaço de alga para que as ondas não o levem embora. Em que o cavalinho-marinho se agarra?",
+      "options": [
+        "Uma rocha",
+        "Uma concha",
+        "Um peixe",
+        "A alga"
+      ],
+      "answerIndex": 3,
+      "hint": "Em que a sua cauda se enrola?",
+      "icon": "celebration"
+    },
+    {
+      "id": 232,
+      "story": "Um lagarto verde pequeno senta numa rocha quente ao sol. Ele não se move nada. Quando uma sombra cai sobre a rocha, o lagarto foge num instante. Onde o lagarto senta?",
+      "options": [
+        "No lago",
+        "Debaixo de uma folha",
+        "Numa rocha quente",
+        "Num buraco"
+      ],
+      "answerIndex": 2,
+      "hint": "O que o sol esquenta?",
+      "icon": "celebration"
+    },
+    {
+      "id": 233,
+      "story": "Um camaleão senta numa folha verde. A sua pele muda devagar e fica verde como a folha. Um menino procura por ele e não consegue vê-lo. De que cor o camaleão fica?",
+      "options": [
+        "Vermelho",
+        "Verde",
+        "Azul",
+        "Amarelo"
+      ],
+      "answerIndex": 1,
+      "hint": "De que cor é a folha?",
+      "icon": "celebration"
+    },
+    {
+      "id": 234,
+      "story": "Uma cobra se esfrega numa pedra áspera do jardim. A sua pele velha sai numa peça comprida, e por baixo aparece uma pele nova e brilhante. A pele velha fica na grama. O que a cobra deixa na grama?",
+      "options": [
+        "Sua pele velha",
+        "Sua cauda",
+        "Uma pedra",
+        "Um ovo"
+      ],
+      "answerIndex": 0,
+      "hint": "O que sai numa peça comprida?",
+      "icon": "celebration"
+    },
+    {
+      "id": 235,
+      "story": "À noite, uma raposa vermelha entra no jardim. Ela não toca nas galinhas da sua casa. Ela come as maçãs doces que caíram da árvore. O que a raposa come?",
+      "options": [
+        "As maçãs",
+        "As galinhas",
+        "As cenouras",
+        "O pão"
+      ],
+      "answerIndex": 0,
+      "hint": "O que caiu da árvore?",
+      "icon": "celebration"
+    },
+    {
+      "id": 236,
+      "story": "Ao amanhecer, um veado sai da floresta até o riacho. Ele abaixa a cabeça e bebe a água fria e clara. Depois ele corre de volta para as árvores. O que o veado bebe?",
+      "options": [
+        "Leite",
+        "Água",
+        "Suco",
+        "Chuva"
+      ],
+      "answerIndex": 1,
+      "hint": "O que corre no riacho?",
+      "icon": "celebration"
+    },
+    {
+      "id": 237,
+      "story": "Uma toupeira cava túneis debaixo do jardim a noite toda. De manhã, montinhos de terra fresca ficam em fila no gramado. O jardineiro sabe quem esteve ocupado no escuro. Quem fez os montinhos?",
+      "options": [
+        "O coelho",
+        "O rato",
+        "A toupeira",
+        "A minhoca"
+      ],
+      "answerIndex": 2,
+      "hint": "Quem cava debaixo da terra?",
+      "icon": "celebration"
+    },
+    {
+      "id": 238,
+      "story": "Um castor nada no rio com um pau nos dentes. Ele leva paus e lama para um lugar e constrói um muro através do rio. A água para e faz um laguinho. O que o castor constrói?",
+      "options": [
+        "Um ninho",
+        "Uma casa",
+        "Uma ponte",
+        "Uma represa"
+      ],
+      "answerIndex": 3,
+      "hint": "O que para a água do rio?",
+      "icon": "celebration"
+    },
+    {
+      "id": 239,
+      "story": "Uma lontra sobe pela margem lamacenta do rio. Depois ela desliza para a água de barriga, splash! Ela sobe e desliza de novo, de novo e de novo. Por onde a lontra desliza?",
+      "options": [
+        "Uma árvore",
+        "Uma rocha",
+        "Uma colina",
+        "A margem lamacenta"
+      ],
+      "answerIndex": 3,
+      "hint": "O que está lamacento junto ao rio?",
+      "icon": "celebration"
+    },
+    {
+      "id": 240,
+      "story": "No zoológico, um leão grande abre a boca e ruge. O som é tão alto que todos os visitantes param para escutar. Os filhotes se escondem atrás da mãe. Que som o leão faz?",
+      "options": [
+        "Um latido",
+        "Uma canção",
+        "Um rugido",
+        "Um assobio"
+      ],
+      "answerIndex": 2,
+      "hint": "O que é mais alto que um latido?",
+      "icon": "celebration"
+    }
+  ]
+}

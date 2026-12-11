@@ -1,0 +1,135 @@
+{
+  "language": "pt",
+  "stories": [
+    {
+      "id": 41,
+      "story": "Minha mãe planta sementes na primavera. Ela rega todos os dias. No verão, o jardim fica cheio de flores vermelhas. Em que as sementes se transformaram?",
+      "options": [
+        "Árvores",
+        "Ervas daninhas",
+        "Pedras",
+        "Flores vermelhas"
+      ],
+      "answerIndex": 3,
+      "hint": "O que cresce no jardim no verão?",
+      "icon": "spa"
+    },
+    {
+      "id": 42,
+      "story": "A gata caça um rato toda semana. Ela traz para a porta e mostra para nós. Damos a ela uma tigela de leite. Por que damos o leite a ela?",
+      "options": [
+        "Ela está com sede",
+        "Para agradecer a ela",
+        "Ela está com sono",
+        "Ela está com frio"
+      ],
+      "answerIndex": 1,
+      "hint": "Para que serve o leite?",
+      "icon": "home"
+    },
+    {
+      "id": 43,
+      "story": "Tom perdeu sua bola vermelha no parque. Ele procurou debaixo do banco e atrás da árvore. Depois, viu a bola flutuando no lago. Onde estava a bola?",
+      "options": [
+        "No lago",
+        "Debaixo do banco",
+        "Atrás da árvore",
+        "No telhado"
+      ],
+      "answerIndex": 0,
+      "hint": "O que estava flutuando na água?",
+      "icon": "sports_soccer"
+    },
+    {
+      "id": 44,
+      "story": "A professora escreveu os nomes das crianças no quadro. Faltava um nome. O menino que estava de férias com a família não veio naquele dia. De quem era o nome que faltava?",
+      "options": [
+        "A professora",
+        "A menina nova",
+        "O menino de férias",
+        "O diretor"
+      ],
+      "answerIndex": 2,
+      "hint": "Quem não estava na escola naquele dia?",
+      "icon": "edit"
+    },
+    {
+      "id": 45,
+      "story": "Uma aranha fez uma teia no canto da janela. Toda manhã, uma mosca fica presa nela. A aranha come bem. O que a aranha pega na teia?",
+      "options": [
+        "Pássaros",
+        "Abelhas",
+        "Borboletas",
+        "Moscas"
+      ],
+      "answerIndex": 3,
+      "hint": "O que fica preso toda manhã?",
+      "icon": "window"
+    },
+    {
+      "id": 46,
+      "story": "Meu pai coloca as chaves na mesma tigela toda noite. Uma noite, a tigela estava vazia. As chaves estavam no bolso do casaco dele. Onde ele tinha deixado as chaves?",
+      "options": [
+        "Na tigela",
+        "No bolso do casaco dele",
+        "Na mesa",
+        "No carro"
+      ],
+      "answerIndex": 1,
+      "hint": "O que ele estava vestindo?",
+      "icon": "key"
+    },
+    {
+      "id": 47,
+      "story": "Quando o sol se põe, as luzes da rua acendem uma por uma. As crianças param de brincar e vão para casa. O que acende à noite?",
+      "options": [
+        "As luzes da rua",
+        "O sol",
+        "A lua",
+        "As lojas"
+      ],
+      "answerIndex": 0,
+      "hint": "O que ilumina a rua à noite?",
+      "icon": "nights_stay"
+    },
+    {
+      "id": 48,
+      "story": "Um rato mora na parede da padaria. Toda noite, ele come as migalhas debaixo do forno. O padeiro deixa as migalhas para ele. Quem deixa as migalhas para o rato?",
+      "options": [
+        "O gato",
+        "Os clientes",
+        "O padeiro",
+        "O cachorro"
+      ],
+      "answerIndex": 2,
+      "hint": "Quem deixa as migalhas debaixo do forno todas as noites?",
+      "icon": "bakery_dining"
+    },
+    {
+      "id": 49,
+      "story": "No outono, as folhas caem das árvores. As crianças as juntam com o ancinho numa pilha grande. Depois, elas pulam na pilha e riem. Em que as crianças pulam?",
+      "options": [
+        "O rio",
+        "O lago",
+        "A neve",
+        "A pilha de folhas"
+      ],
+      "answerIndex": 3,
+      "hint": "O que elas juntaram com o ancinho?",
+      "icon": "park"
+    },
+    {
+      "id": 50,
+      "story": "O cachorro late para a lua toda noite. O vizinho diz que o cachorro está cantando para a lua. O cachorro para quando as nuvens cobrem a lua. Por que o cachorro para?",
+      "options": [
+        "Ele está cansado",
+        "Ele não consegue ver a lua",
+        "Ele está com fome",
+        "Ele está com frio"
+      ],
+      "answerIndex": 1,
+      "hint": "O que as nuvens escondem?",
+      "icon": "pets"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "jokes": [
+    {
+      "id": 141,
+      "joke": "Mi tía hornea un pastel todos los domingos. Toda la calle sabe que es domingo, porque el olor sale por las ventanas."
+    },
+    {
+      "id": 142,
+      "joke": "Mi tío se duerme después del almuerzo todos los días. Lo llama su reunión de la tarde con sus sueños."
+    },
+    {
+      "id": 143,
+      "joke": "Mi vecino me prestó su escalera. Se la devolví después de un mes. Dijo: \"Pensé que te habías mudado con ella.\""
+    },
+    {
+      "id": 144,
+      "joke": "Los hijos del vecino juegan al fútbol en el jardín. El balón siempre cae en mi jardín. Ahora tengo una caja de balones. Es mi colección."
+    },
+    {
+      "id": 145,
+      "joke": "Mi hijo se escondió en el armario jugando al escondite y se durmió. Lo encontramos dos horas después, todavía escondido y todavía dormido."
+    },
+    {
+      "id": 146,
+      "joke": "Llovió el día de la colada. La ropa se lavó dos veces, una por mí y otra por el cielo."
+    },
+    {
+      "id": 147,
+      "joke": "El viento me quitó el sombrero. Voló por la calle y cayó sobre una estatua. La estatua parecía muy elegante."
+    },
+    {
+      "id": 148,
+      "joke": "El verano es tan caluroso aquí que el helado se derrite antes de que la tienda te lo dé. El vendedor te da un vaso y una pajita."
+    },
+    {
+      "id": 149,
+      "joke": "En invierno, mis guantes están en un bolsillo y mi bufanda en otro. Mi sombrero está en mi cabeza. Ese nunca lo pierdo."
+    },
+    {
+      "id": 150,
+      "joke": "Mi hijo colecciona hojas de otoño como si fueran un tesoro. Nuestra casa está llena de hojas. Mi esposa dice que el jardín se mudó dentro."
+    }
+  ]
+}

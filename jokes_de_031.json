@@ -1,0 +1,45 @@
+{
+  "language": "de",
+  "jokes": [
+    {
+      "id": 301,
+      "joke": "Meine Kopfhörer verheddern sich in meiner Tasche. Ich ziehe sie heraus und sie sind verknotet. Meine Tasche ist ein Seemann."
+    },
+    {
+      "id": 302,
+      "joke": "Ich trage eine Uhr, die stehen bleibt, wenn ich laufe. Sie ruht sich gern aus, während ich Sport mache."
+    },
+    {
+      "id": 303,
+      "joke": "Mein Wandkalender steht noch auf Januar. Ich lebe das ganze Jahr im Januar. Es ist ein sehr langer Monat."
+    },
+    {
+      "id": 304,
+      "joke": "Ich drücke jeden Morgen fünfmal die Schlummertaste. Mein Wecker und ich haben eine Abmachung: Er weckt mich, und ich ignoriere ihn."
+    },
+    {
+      "id": 305,
+      "joke": "Meine Fußmatte sagt \"Willkommen\". Die Katze schläft den ganzen Tag darauf, also sagt sie jetzt \"Willkommen\" auf Katzisch."
+    },
+    {
+      "id": 306,
+      "joke": "Unsere Treppe knarrt nachts. Sie verrät uns, wenn sich jemand heimlich in die Küche schleicht."
+    },
+    {
+      "id": 307,
+      "joke": "Ich habe die Fenster geputz. Jetzt kann ich den Garten klar sehen, und der Garten kann mich sehen."
+    },
+    {
+      "id": 308,
+      "joke": "Der Wasserfall hört nie auf zu reden. Er erzählt seit tausend Jahren dieselbe Geschichte."
+    },
+    {
+      "id": 309,
+      "joke": "Der Nebel kam am Morgen. Ich konnte den Garten, die Straße und das Haus des Nachbarn nicht sehen. Der Nebel nahm die ganze Stadt mit auf einen Spaziergang."
+    },
+    {
+      "id": 310,
+      "joke": "Der Frost malte die Fenster weiß. Ich malte ein kleines Gesicht in den Frost, und die Sonne schmolz es bis zum Mittagessen."
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "language": "es",
+  "stories": [
+    {
+      "id": 481,
+      "story": "Por la carretera hay franjas blancas y anchas pintadas en el suelo. Cuando los niños quieren cruzar, los coches se paran, y los niños caminan sobre las franjas con seguridad. Mamá les da la mano. ¿Sobre qué caminan los niños para cruzar con seguridad?",
+      "options": [
+        "El paso de cebra",
+        "El puente",
+        "La acera",
+        "El camino"
+      ],
+      "answerIndex": 0,
+      "hint": "Son franjas blancas y anchas pintadas en la carretera.",
+      "icon": "directions_car"
+    },
+    {
+      "id": 482,
+      "story": "Un niño está sobre una tabla plana con cuatro ruedecitas. Empuja con un pie, y la tabla rueda por el camino. Salta, y la tabla salta con él. ¿Qué rueda por el camino bajo sus pies?",
+      "options": [
+        "La bicicleta",
+        "El monopatín",
+        "El patinete",
+        "Los patines"
+      ],
+      "answerIndex": 1,
+      "hint": "Es una tabla plana con cuatro ruedecitas.",
+      "icon": "celebration"
+    },
+    {
+      "id": 483,
+      "story": "Una niña se pone unas botas con cuatro ruedas en cada pie. Se impulsa y se desliza por el parque, rápido y suave. Lleva casco, y se ríe mientras va. ¿Qué tiene cuatro ruedas en cada pie?",
+      "options": [
+        "Los zapatos",
+        "Las botas",
+        "Los patines",
+        "La bicicleta"
+      ],
+      "answerIndex": 2,
+      "hint": "Te los pones en los pies para deslizarte rápido.",
+      "icon": "celebration"
+    },
+    {
+      "id": 484,
+      "story": "En el patio, una niña sostiene una cuerda larga con un mango en cada punta. Mueve la cuerda por encima de su cabeza y salta sobre ella, una y otra vez. Uno, dos, tres, cuenta mientras salta. ¿Sobre qué salta?",
+      "options": [
+        "El columpio",
+        "La pelota",
+        "El aro",
+        "La cuerda de saltar"
+      ],
+      "answerIndex": 3,
+      "hint": "La mueves por encima de tu cabeza y saltas sobre ella.",
+      "icon": "celebration"
+    },
+    {
+      "id": 485,
+      "story": "Una niña se pone un aro grande y redondo alrededor de la cintura. Mueve las caderas, y el aro gira una y otra vez sin caerse. Sus amigas aplauden y cuentan cuánto tiempo lo mantiene. ¿Qué gira alrededor de su cintura?",
+      "options": [
+        "El aro",
+        "La cuerda",
+        "El cinturón",
+        "La pelota"
+      ],
+      "answerIndex": 0,
+      "hint": "Es un aro grande y redondo que gira alrededor de tu cintura.",
+      "icon": "celebration"
+    },
+    {
+      "id": 486,
+      "story": "En el patio, dos niños juegan con bolitas de cristal. Un niño rueda su bolita, y choca con la bolita del otro niño. Las bolitas chocan y ruedan. El niño que golpea más bolitas gana. ¿Qué son las bolitas de cristal?",
+      "options": [
+        "Las piedras",
+        "Las canicas",
+        "Las cuentas",
+        "Los botones"
+      ],
+      "answerIndex": 1,
+      "hint": "Son bolitas de cristal que chocan entre sí.",
+      "icon": "celebration"
+    },
+    {
+      "id": 487,
+      "story": "Sobre la mesa, un niño pone en fila rectángulos negros y pequeños con puntos blancos. Empuja el primero, y todos caen, uno tras otro, clic, clic, clic. ¿Qué cayó uno tras otro?",
+      "options": [
+        "Las cartas",
+        "Los bloques",
+        "El dominó",
+        "Los libros"
+      ],
+      "answerIndex": 2,
+      "hint": "Son rectángulos negros y pequeños con puntos blancos.",
+      "icon": "celebration"
+    },
+    {
+      "id": 488,
+      "story": "Cuatro amigos se sientan a una mesa con un paquete de cartas finas de papel. Cada carta tiene un número o un dibujo: un rey, una reina o una sota. Por turnos ponen cartas, y el que tiene más puntos gana. ¿Con qué están jugando?",
+      "options": [
+        "El tablero",
+        "Los dados",
+        "Las monedas",
+        "Las cartas"
+      ],
+      "answerIndex": 3,
+      "hint": "Cada una tiene un número o un dibujo.",
+      "icon": "directions_car"
+    },
+    {
+      "id": 489,
+      "story": "Sobre una mesa hay un tablero cuadrado con casillas blancas y negras. Dos jugadores mueven piecitas: un rey, una reina y caballitos. El jugador que toma el rey del otro gana el juego. ¿Qué tiene casillas blancas y negras?",
+      "options": [
+        "El tablero de ajedrez",
+        "La mesa",
+        "El libro",
+        "El suelo"
+      ],
+      "answerIndex": 0,
+      "hint": "Sus piezas son un rey, una reina y caballitos.",
+      "icon": "sports_soccer"
+    },
+    {
+      "id": 490,
+      "story": "Sobre la mesa hay cientos de piecitas pequeñas de formas raras. Una niña las gira, una por una, y las encaja juntas. Poco a poco, aparece una imagen de un castillo. ¿Qué está armando?",
+      "options": [
+        "Una pintura",
+        "El rompecabezas",
+        "Un póster",
+        "Un libro"
+      ],
+      "answerIndex": 1,
+      "hint": "Tiene cientos de piecitas pequeñas que encajan juntas.",
+      "icon": "celebration"
+    }
+  ]
+}

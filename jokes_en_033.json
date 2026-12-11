@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "jokes": [
+    {
+      "id": 321,
+      "joke": "My daughter's bicycle has training wheels. She rides so fast that the training wheels ask for a rest."
+    },
+    {
+      "id": 322,
+      "joke": "I wore gloves to open the freezer. The freezer was colder than the winter outside."
+    },
+    {
+      "id": 323,
+      "joke": "I tried to catch a butterfly with a net. The butterfly flew in a circle and landed on my head. The net caught me instead."
+    },
+    {
+      "id": 324,
+      "joke": "My cat sleeps in the laundry basket. I put clean clothes on top of her. Now the clothes smell like a cat, and the cat smells like clean clothes."
+    },
+    {
+      "id": 325,
+      "joke": "My son lost a tooth. He put it under his pillow. In the morning, the tooth was gone and a coin was there. The tooth fairy works nights."
+    },
+    {
+      "id": 326,
+      "joke": "I made popcorn at home. One kernel popped so high it hit the ceiling. We call it the brave one."
+    },
+    {
+      "id": 327,
+      "joke": "The bench at the bus stop is always wet in the morning. I carry a small towel now. The bench and I are good friends."
+    },
+    {
+      "id": 328,
+      "joke": "My daughter's doll lost an arm. She bandaged it with a plaster and said the doll is now a brave soldier."
+    },
+    {
+      "id": 329,
+      "joke": "I tried to learn the trumpet. The neighbours learned it too, because they could hear every note."
+    },
+    {
+      "id": 330,
+      "joke": "The baker at the corner shop gives my son a small roll every morning. My son thinks the baker is his best friend. The baker thinks my son is his best customer."
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "language": "de",
+  "stories": [
+    {
+      "id": 251,
+      "story": "Eine kleine Holzuhr hängt an der Wand im Haus der Großmutter. Um zwölf Uhr mittags öffnet sich eine kleine Tür, und ein kleiner Holzvogel kommt heraus und singt Kuckuck! Was kommt aus der Uhr heraus?",
+      "options": [
+        "Ein kleiner Holzvogel",
+        "Eine Glocke",
+        "Eine Maus",
+        "Ein Stern"
+      ],
+      "answerIndex": 0,
+      "hint": "Was singt um zwölf Uhr Kuckuck?",
+      "icon": "music_note"
+    },
+    {
+      "id": 252,
+      "story": "Ein Mädchen hat einen großen Kalender an ihrer Wand. Jeden Morgen malt sie ein Kreuz auf einen Tag. Es sind nur noch fünf Kreuze bis zu ihrem Geburtstag. Was streicht sie jeden Tag durch?",
+      "options": [
+        "Ein Bild",
+        "Einen Tag im Kalender",
+        "Eine Blume",
+        "Einen Stern"
+      ],
+      "answerIndex": 1,
+      "hint": "Was hängt an ihrer Wand?",
+      "icon": "celebration"
+    },
+    {
+      "id": 253,
+      "story": "Die Großmutter öffnet ein großes altes Buch voller Fotos. Sie zeigt dem Jungen ein Foto von seinem Vater als kleinem Jungen mit einem großen Lächeln. Der Junge lacht über das alte Foto. Was ist in dem großen alten Buch der Großmutter?",
+      "options": [
+        "Geschichten",
+        "Zeichnungen",
+        "Fotos",
+        "Briefe"
+      ],
+      "answerIndex": 2,
+      "hint": "Was zeigt seinen Vater als kleinen Jungen?",
+      "icon": "celebration"
+    },
+    {
+      "id": 254,
+      "story": "Ein Junge schreibt einen Brief an seine Großmutter. Er malt eine kleine Sonne oben drauf und schreibt über seinen neuen Drachen. Er steckt den Brief in einen Umschlag und gibt ihn dem Postboten. An wen schreibt der Junge?",
+      "options": [
+        "An seine Lehrerin",
+        "An seinen Freund",
+        "An den Bauern",
+        "An seine Großmutter"
+      ],
+      "answerIndex": 3,
+      "hint": "Wer wird den Brief lesen?",
+      "icon": "celebration"
+    },
+    {
+      "id": 255,
+      "story": "Die Großmutter schaltet das alte Radio in der Küche an. Süße Musik kommt heraus, und die Großmutter fängt an zu tanzen. Der Junge klatscht in die Hände und tanzt mit ihr. Was macht die Musik?",
+      "options": [
+        "Der Fernseher",
+        "Das Telefon",
+        "Die Uhr",
+        "Das Radio"
+      ],
+      "answerIndex": 3,
+      "hint": "Was hat die Großmutter angemacht?",
+      "icon": "celebration"
+    },
+    {
+      "id": 256,
+      "story": "Ein Junge liest ein großes Buch über den Wald. Er findet ein trockenes braunes Blatt auf dem Weg und legt es in sein Buch. Am nächsten Tag öffnet er das Buch genau auf derselben Seite. Was markiert seine Seite?",
+      "options": [
+        "Ein Bleistift",
+        "Ein Stein",
+        "Ein trockenes Blatt",
+        "Eine Münze"
+      ],
+      "answerIndex": 2,
+      "hint": "Was hat er auf dem Weg gefunden?",
+      "icon": "celebration"
+    },
+    {
+      "id": 257,
+      "story": "Ein Mädchen malt jeden Tag mit ihrem Kasten Buntstifte. Sie benutzt den blauen Stift mehr als alle anderen. Jetzt ist der blaue Stift der kürzeste im Kasten. Welcher Stift ist der kürzeste?",
+      "options": [
+        "Der rote Stift",
+        "Der blaue Stift",
+        "Der grüne Stift",
+        "Der gelbe Stift"
+      ],
+      "answerIndex": 1,
+      "hint": "Welche Farbe benutzt sie am meisten?",
+      "icon": "celebration"
+    },
+    {
+      "id": 258,
+      "story": "Ein Junge hebt seinen Schulranzen hoch, und er ist so schwer, dass er ihn kaum heben kann. Darin sind zehn Bücher, seine Brotdose und eine große Flasche Wasser. Er trägt ihn langsam zur Schule. Warum ist der Ranzen so schwer?",
+      "options": [
+        "Er ist voller Bücher",
+        "Er ist leer",
+        "Er ist nass",
+        "Er ist kaputt"
+      ],
+      "answerIndex": 0,
+      "hint": "Was ist in dem Ranzen?",
+      "icon": "celebration"
+    },
+    {
+      "id": 259,
+      "story": "Ein Mädchen steckt eine Flasche Wasser in ihren Schulranzen. Der Deckel ist nicht richtig zu, und das Wasser läuft den ganzen Morgen aus. Ihre Bücher und ihre Zeichnung werden nass. Was hat ihre Bücher nass gemacht?",
+      "options": [
+        "Die undichte Flasche",
+        "Der Regen",
+        "Der Fluss",
+        "Der Wasserhahn"
+      ],
+      "answerIndex": 0,
+      "hint": "Was war in ihrem Ranzen?",
+      "icon": "celebration"
+    },
+    {
+      "id": 260,
+      "story": "Ein Mädchen nimmt ihr Springseil mit in den Park. Sie springt wieder und wieder über das Seil, eins, zwei, drei, bis fünfzig. Dann bleibt sie stehen und lacht, außer Atem. Bis wie viel zählt sie beim Springen?",
+      "options": [
+        "Zehn",
+        "Fünfzig",
+        "Zwanzig",
+        "Fünf"
+      ],
+      "answerIndex": 1,
+      "hint": "Zähle ihre Sprünge mit ihr.",
+      "icon": "park"
+    }
+  ]
+}

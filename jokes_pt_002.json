@@ -1,0 +1,45 @@
+{
+  "language": "pt",
+  "jokes": [
+    {
+      "id": 11,
+      "joke": "O cachorro do meu vizinho late para o carteiro todos os dias. Ontem o carteiro latiu de volta. O cachorro ficou muito surpreso."
+    },
+    {
+      "id": 12,
+      "joke": "Tentei tirar uma foto da minha gata dormindo. Ela abriu um olho, como quem diz: \"Me pague primeiro.\""
+    },
+    {
+      "id": 13,
+      "joke": "Meu avô perdeu os óculos. Encontrou na cabeça. Ele disse: \"Estavam escondidos no lugar mais seguro.\""
+    },
+    {
+      "id": 14,
+      "joke": "A cabra comeu minha lição de casa. Minha professora disse: \"Pelo menos a cabra está aprendendo alguma coisa.\""
+    },
+    {
+      "id": 15,
+      "joke": "Pedi ao garçom uma mesa para dois. Ele me deu uma mesa para um e um espelho."
+    },
+    {
+      "id": 16,
+      "joke": "Minha tartaruga é muito devagar. Comprei uma bicicletinha para ela. Agora ela é devagar, mas elegante."
+    },
+    {
+      "id": 17,
+      "joke": "A galinha atravessou a rua para chegar ao outro lado. No meio do caminho, esqueceu o motivo e voltou."
+    },
+    {
+      "id": 18,
+      "joke": "Minha mãe me ligou à meia-noite para perguntar como desligar o celular. Eu disse para apertar o botão vermelho. Ela apertou. E foi o fim da ligação."
+    },
+    {
+      "id": 19,
+      "joke": "Plantei tomates na horta. Os pássaros comeram todos. Este ano, acho que os pássaros estão plantando os próprios tomates."
+    },
+    {
+      "id": 20,
+      "joke": "Meu cachorro esconde os ossos no jardim. Ontem encontrei doze ossos e uma meia. A meia continua sendo um mistério."
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "language": "pt",
+  "stories": [
+    {
+      "id": 131,
+      "story": "Um menino usa luvas quentinhas num dia de neve. Ele faz uma bola de neve grande, e as mãos dele ficam quentinhas dentro das luvas. Ele joga a bola de neve e ri. O que mantém as mãos dele quentinhas?",
+      "options": [
+        "O chapéu dele",
+        "O cachecol dele",
+        "As botas dele",
+        "As luvas dele"
+      ],
+      "answerIndex": 3,
+      "hint": "O que cobre as mãos dele?",
+      "icon": "celebration"
+    },
+    {
+      "id": 132,
+      "story": "Uma menina usa um chapéu de sol largo no jardim. O chapéu protege o rosto dela do sol forte. Ela brinca a tarde toda sem apertar os olhos. O que protege o rosto dela?",
+      "options": [
+        "O guarda-chuva dela",
+        "O chapéu de sol dela",
+        "O cachecol dela",
+        "Os óculos dela"
+      ],
+      "answerIndex": 1,
+      "hint": "O que é largo na cabeça dela?",
+      "icon": "celebration"
+    },
+    {
+      "id": 133,
+      "story": "Na primavera, as flores caem das árvores do parque. Pétalas rosas cobrem o caminho como um tapete macio. As crianças caminham suaves sobre as pétalas. O que cobre o caminho na primavera?",
+      "options": [
+        "A neve",
+        "As folhas",
+        "As pétalas rosas",
+        "As pedras"
+      ],
+      "answerIndex": 2,
+      "hint": "O que cai das árvores em flor?",
+      "icon": "celebration"
+    },
+    {
+      "id": 134,
+      "story": "A mãe passa a camisa do pai na tábua de passar. O vapor sobe, e as rugas somem uma por uma. A camisa fica lisa e fresca. O que some da camisa?",
+      "options": [
+        "As rugas",
+        "Os botões",
+        "Os bolsos",
+        "A cor"
+      ],
+      "answerIndex": 0,
+      "hint": "O que o ferro alisa?",
+      "icon": "celebration"
+    },
+    {
+      "id": 135,
+      "story": "O pai corta a grama do jardim. A grama fica curta e arrumada, e o jardim cheira fresco e verde. As crianças brincam felizes na grama macia. O que o pai corta?",
+      "options": [
+        "As flores",
+        "As árvores",
+        "A cerca",
+        "A grama"
+      ],
+      "answerIndex": 3,
+      "hint": "O que cresce no gramado?",
+      "icon": "celebration"
+    },
+    {
+      "id": 136,
+      "story": "O cachorro branco rola feliz na grama verde. Ele levanta e se sacode, e o pelo dele fica com manchas verdes por todo lado. O dono dele ri do cachorro engraçado. De que cor são as manchas no cachorro?",
+      "options": [
+        "Marrons",
+        "Verdes",
+        "Azuis",
+        "Vermelhas"
+      ],
+      "answerIndex": 1,
+      "hint": "De que cor é a grama?",
+      "icon": "celebration"
+    },
+    {
+      "id": 137,
+      "story": "A gata bebe leite no pires dela. Os bigodes dela ficam molhados de leite, então ela lambe um por um até limpar. Depois ela se enrola e dorme. O que fica molhado de leite?",
+      "options": [
+        "O rabo dela",
+        "As orelhas dela",
+        "Os bigodes dela",
+        "As patas dela"
+      ],
+      "answerIndex": 2,
+      "hint": "O que toca o leite primeiro?",
+      "icon": "celebration"
+    },
+    {
+      "id": 138,
+      "story": "Um passarinho faz um ninho com gravetos secos na árvore. Ela põe três ovinhos azuis no ninho e senta neles para mantê-los quentinhos. Quantos ovos há no ninho?",
+      "options": [
+        "Três",
+        "Dois",
+        "Cinco",
+        "Dez"
+      ],
+      "answerIndex": 0,
+      "hint": "Conte os ovos azuis.",
+      "icon": "celebration"
+    },
+    {
+      "id": 139,
+      "story": "Num dia quente, o porco rola na lama fresca. A lama mantém o porco fresco e feliz. O porco grunhe suave e fecha os olhos. Por que o porco rola na lama?",
+      "options": [
+        "Para ficar limpo",
+        "Para se esconder",
+        "Para dormir",
+        "Para ficar fresco"
+      ],
+      "answerIndex": 3,
+      "hint": "O que a lama faz num dia quente?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 140,
+      "story": "Uma cabra sobe numa pedrinha no campo. Da pedra, ela alcança um galho baixo e come as folhas verdes. Ela mastiga feliz no sol. O que a cabra come do galho?",
+      "options": [
+        "Flores",
+        "Folhas",
+        "Frutas",
+        "Grama"
+      ],
+      "answerIndex": 1,
+      "hint": "O que cresce no galho?",
+      "icon": "celebration"
+    }
+  ]
+}

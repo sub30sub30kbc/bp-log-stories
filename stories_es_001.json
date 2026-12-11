@@ -1,0 +1,135 @@
+{
+  "language": "es",
+  "stories": [
+    {
+      "id": 1,
+      "story": "Cada mañana, mi gata se sienta junto a la ventana y mira la calle. Cuando pasa el coche azul, sigue dormida. Cuando pasa el coche rojo, corre a la puerta. ¿Qué espera la gata?",
+      "options": [
+        "Su dueño",
+        "El cartero",
+        "Su desayuno",
+        "El sol"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Quién vuelve a casa en el coche rojo?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 2,
+      "story": "Por la mañana, la leche se acabó y hay migas en el suelo. El perro durmió toda la noche. El gato durmió toda la noche. El niño tiene leche en la barbilla. ¿Quién se bebió la leche?",
+      "options": [
+        "La nevera",
+        "El gato",
+        "El niño",
+        "El perro"
+      ],
+      "answerIndex": 2,
+      "hint": "Fíjate en la leche en la barbilla de alguien.",
+      "icon": "local_drink"
+    },
+    {
+      "id": 3,
+      "story": "Un zapato está junto a la puerta. El otro zapato está en el jardín. El perro duerme junto al zapato en el jardín. ¿Qué pasó con el zapato?",
+      "options": [
+        "Se la llevó el viento",
+        "Se la llevó el perro",
+        "Se fue sola",
+        "La escondió el gato"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Quién duerme junto al zapato?",
+      "icon": "meeting_room"
+    },
+    {
+      "id": 4,
+      "story": "La abuela puso doce galletas en un plato y salió. Los niños jugaban en el jardín. El abuelo leía un libro en la cocina. Una hora después, solo quedaban cuatro galletas. ¿Quién se comió las galletas?",
+      "options": [
+        "El abuelo",
+        "Los niños",
+        "El gato",
+        "El perro"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Quién estuvo en la cocina todo el tiempo?",
+      "icon": "cookie"
+    },
+    {
+      "id": 5,
+      "story": "Hoy no llovió. Papá regó el jardín con la manguera. El perro corrió por el agua. El paraguas estaba en el jardín. Ahora el paraguas está mojado. ¿Qué lo mojó?",
+      "options": [
+        "La lluvia",
+        "El río",
+        "El baño",
+        "El agua de la manguera"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Quién regaba el jardín?",
+      "icon": "umbrella"
+    },
+    {
+      "id": 6,
+      "story": "El timbre sonó cinco veces hoy, pero no había nadie en la puerta. El cartero no vino. Los vecinos no vinieron. Nuestro loro estaba sentado junto a la puerta, muy contento. ¿Quién tocó el timbre?",
+      "options": [
+        "El loro",
+        "El cartero",
+        "El vecino",
+        "El viento"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Quién aprendió el sonido del timbre?",
+      "icon": "doorbell"
+    },
+    {
+      "id": 7,
+      "story": "Puse un espejito junto a la pecera. El pez nada hasta el espejo cada día y lo mira durante mucho rato. ¿Qué mira el pez?",
+      "options": [
+        "La comida",
+        "El espejo",
+        "A sí mismo",
+        "Otro pez"
+      ],
+      "answerIndex": 2,
+      "hint": "Solo hay un pez en la pecera.",
+      "icon": "water_drop"
+    },
+    {
+      "id": 8,
+      "story": "En el tren, un niño contaba algo en los campos. Contó cuarenta y tres. Al final dijo: «¡Van ganando!». ¿Qué estaba contando?",
+      "options": [
+        "Nubes",
+        "Vacas",
+        "Coches",
+        "Pájaros"
+      ],
+      "answerIndex": 1,
+      "hint": "Están en el campo y comen hierba.",
+      "icon": "train"
+    },
+    {
+      "id": 9,
+      "story": "Cada mañana a las cuatro, toda la calle huele a pan caliente. La tienda sigue cerrada. El panadero ya trabaja dentro. ¿Quién despierta a la calle con el olor?",
+      "options": [
+        "El panadero",
+        "El lechero",
+        "El sol",
+        "El gallo"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Quién trabaja antes de que salga el sol?",
+      "icon": "bakery_dining"
+    },
+    {
+      "id": 10,
+      "story": "Le compré a mi gata una cama blanda. Nunca duerme en ella. Cada noche duerme en la caja de cartón en la que venía la cama. ¿Dónde duerme la gata?",
+      "options": [
+        "En la cama",
+        "En la silla",
+        "Debajo de la mesa",
+        "En la caja"
+      ],
+      "answerIndex": 3,
+      "hint": "¿En qué venía la cama?",
+      "icon": "pets"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "language": "fr",
+  "stories": [
+    {
+      "id": 161,
+      "story": "Une petite chenille verte mange des feuilles de chou toute la semaine. Un matin, elle pend à une feuille dans un petit cocon. Une semaine plus tard, un beau papillon s'envole. En quoi la chenille s'est-elle transformée?",
+      "options": [
+        "Une abeille",
+        "Un oiseau",
+        "Une coccinelle",
+        "Un papillon"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce qui s'envole du petit cocon?",
+      "icon": "celebration"
+    },
+    {
+      "id": 162,
+      "story": "Un petit têtard nage dans l'étang. Chaque jour, il grandit un peu. Bientôt, il lui pousse deux pattes, puis quatre, et il perd sa queue. En quoi le têtard se transforme-t-il?",
+      "options": [
+        "Un poisson",
+        "Une grenouille",
+        "Un canard",
+        "Un escargot"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce qui saute au bord de l'étang?",
+      "icon": "celebration"
+    },
+    {
+      "id": 163,
+      "story": "Un hérisson trouve de la nourriture dans le jardin. Un chien s'approche, et le hérisson se roule en une boule serrée. Le chien le renifle et s'en va. Que fait le hérisson quand le chien s'approche?",
+      "options": [
+        "Il se roule en boule",
+        "Il s'enfuit en courant",
+        "Il grimpe à un arbre",
+        "Il s'éloigne en nageant"
+      ],
+      "answerIndex": 0,
+      "hint": "Quelle forme prend-il?",
+      "icon": "celebration"
+    },
+    {
+      "id": 164,
+      "story": "Un écureuil ramasse des glands en automne et les cache sous les feuilles. En hiver, le sol est blanc de neige, mais l'écureuil trouve encore de la nourriture. Où l'écureuil a-t-il caché sa nourriture?",
+      "options": [
+        "Dans la rivière",
+        "Dans le ciel",
+        "Sous les feuilles",
+        "Sur le toit"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce qui couvre le sol en automne?",
+      "icon": "celebration"
+    },
+    {
+      "id": 165,
+      "story": "Pendant la journée, une chauve-souris pend au toit de la vieille grange. Elle dort avec les ailes repliées, suspendue par ses pattes. Quand la nuit vient, elle se réveille et s'envole. Comment dort la chauve-souris?",
+      "options": [
+        "Debout",
+        "Couchée par terre",
+        "En nageant dans l'étang",
+        "Suspendue la tête en bas"
+      ],
+      "answerIndex": 3,
+      "hint": "Comment pend-elle au toit?",
+      "icon": "celebration"
+    },
+    {
+      "id": 166,
+      "story": "En automne, un ours mange beaucoup et grossit. Quand la neige arrive, il dort dans une grotte tout l'hiver. Au printemps, il se réveille affamé. Quand l'ours dort-il tout l'hiver?",
+      "options": [
+        "En été",
+        "En hiver",
+        "En automne",
+        "Au printemps"
+      ],
+      "answerIndex": 1,
+      "hint": "Quand y a-t-il de la neige dans la grotte?",
+      "icon": "celebration"
+    },
+    {
+      "id": 167,
+      "story": "Un cygne blanc glisse sur le lac. Son long cou se penche, et il mange les plantes vertes sous l'eau. Les petits canetons le suivent en file. De quelle couleur est le cygne?",
+      "options": [
+        "Blanc",
+        "Noir",
+        "Brun",
+        "Gris"
+      ],
+      "answerIndex": 0,
+      "hint": "De quelle couleur est la neige?",
+      "icon": "celebration"
+    },
+    {
+      "id": 168,
+      "story": "Au zoo, un paon ouvre sa queue. La queue est pleine de plumes brillantes bleues et vertes avec des yeux dorés. Tous les visiteurs s'arrêtent pour regarder. Qu'est-ce que le paon ouvre?",
+      "options": [
+        "Son bec",
+        "Ses ailes",
+        "Sa queue",
+        "Son nid"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce qui est plein de plumes brillantes?",
+      "icon": "celebration"
+    },
+    {
+      "id": 169,
+      "story": "Un corbeau assoiffé trouve une grande cruche avec un peu d'eau au fond. Son bec ne peut pas atteindre l'eau. Le corbeau laisse tomber des petits cailloux dans la cruche, et l'eau monte. Qu'est-ce qui fait monter l'eau?",
+      "options": [
+        "La pluie",
+        "Le soleil",
+        "Le vent",
+        "Les petits cailloux"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce que le corbeau a laissé tomber?",
+      "icon": "celebration"
+    },
+    {
+      "id": 170,
+      "story": "Un petit crabe marche sur le sable mouillé. Il ne marche pas droit comme les autres animaux. Il marche de côté, clic-clac, vers la mer. Comment le crabe marche-t-il?",
+      "options": [
+        "En arrière",
+        "De côté",
+        "En cercles",
+        "Sur la tête"
+      ],
+      "answerIndex": 1,
+      "hint": "Dans quelle direction ses pattes le portent-elles?",
+      "icon": "celebration"
+    }
+  ]
+}

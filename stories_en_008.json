@@ -1,0 +1,135 @@
+{
+  "language": "en",
+  "stories": [
+    {
+      "id": 71,
+      "story": "The baker mixes flour and water into soft dough. He leaves the dough in a warm place. The dough grows bigger and bigger until it fills the bowl. What happens to the dough in the warm place?",
+      "options": [
+        "It freezes",
+        "It melts",
+        "It falls asleep",
+        "It grows bigger"
+      ],
+      "answerIndex": 3,
+      "hint": "What does warm dough do?",
+      "icon": "celebration"
+    },
+    {
+      "id": 72,
+      "story": "A little mouse lives in the kitchen cupboard. Every night, he nibbles the yellow cheese and leaves tiny holes in it. In the morning, Mother sees the holes and smiles. What does the mouse eat?",
+      "options": [
+        "Bread",
+        "Cheese",
+        "Apples",
+        "Rice"
+      ],
+      "answerIndex": 1,
+      "hint": "What has tiny holes in it?",
+      "icon": "kitchen"
+    },
+    {
+      "id": 73,
+      "story": "A boy bites into a red apple. His loose tooth wiggles and comes out in the apple. His mother puts the little tooth in a small box to keep it safe. Where did the tooth come out?",
+      "options": [
+        "In the soup",
+        "In the bed",
+        "In the apple",
+        "In his pocket"
+      ],
+      "answerIndex": 2,
+      "hint": "What was he biting?",
+      "icon": "celebration"
+    },
+    {
+      "id": 74,
+      "story": "Rain falls all night. A bucket under the roof fills up with rainwater. The next day, the gardener uses that water for the thirsty plants. What filled the bucket?",
+      "options": [
+        "The rain",
+        "The hose",
+        "The river",
+        "The tap"
+      ],
+      "answerIndex": 0,
+      "hint": "What fell all night?",
+      "icon": "grass"
+    },
+    {
+      "id": 75,
+      "story": "The dog gets a big bone from his owner. He digs a hole in the garden with his paws, puts the bone in, and covers it with earth. Where did the dog hide his bone?",
+      "options": [
+        "In the house",
+        "In the pond",
+        "In the tree",
+        "In the ground"
+      ],
+      "answerIndex": 3,
+      "hint": "What did the dog dig?",
+      "icon": "grass"
+    },
+    {
+      "id": 76,
+      "story": "The cat chases a yellow butterfly around the garden. The butterfly flies up and over the fence into the next garden. The cat stops at the fence and watches it go. Where did the butterfly go?",
+      "options": [
+        "Into the house",
+        "Over the fence",
+        "Under the table",
+        "Into the pond"
+      ],
+      "answerIndex": 1,
+      "hint": "What did the butterfly fly over?",
+      "icon": "grass"
+    },
+    {
+      "id": 77,
+      "story": "A boy rides his bicycle down the street and rings his bell. The people on the path hear the bell and step aside. The boy rides past safely and waves. What makes the people step aside?",
+      "options": [
+        "The wind",
+        "The dog",
+        "The bicycle bell",
+        "The rain"
+      ],
+      "answerIndex": 2,
+      "hint": "What did the boy ring?",
+      "icon": "park"
+    },
+    {
+      "id": 78,
+      "story": "A girl reads her book under the big tree. The warm sun makes her sleepy, and she falls asleep. The book rests on her chest while she dreams. Where did the book rest while she slept?",
+      "options": [
+        "On her chest",
+        "On the grass",
+        "In her bag",
+        "On a branch"
+      ],
+      "answerIndex": 0,
+      "hint": "Where did it rest while she slept?",
+      "icon": "menu_book"
+    },
+    {
+      "id": 79,
+      "story": "The gardener's hose has a small hole in it. Water leaks out all morning and makes a puddle on the grass. Two thirsty ducks come and drink from the puddle. What made the puddle?",
+      "options": [
+        "The rain",
+        "The river",
+        "The bath",
+        "The leaking hose"
+      ],
+      "answerIndex": 3,
+      "hint": "What has a hole in it?",
+      "icon": "grass"
+    },
+    {
+      "id": 80,
+      "story": "Mother makes toast for breakfast, but the toast turns black and smoke rises from it. Mother opens the window wide. Why does she open the window?",
+      "options": [
+        "To let the cat in",
+        "To let the smoke out",
+        "To hear the birds",
+        "To cool the soup"
+      ],
+      "answerIndex": 1,
+      "hint": "What rises from the burnt toast?",
+      "icon": "window"
+    }
+  ]
+}

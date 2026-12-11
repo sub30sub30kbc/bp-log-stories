@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "jokes": [
+    {
+      "id": 201,
+      "joke": "The sailor waved from his boat. He has been waving for twenty years, and the sea still waves back."
+    },
+    {
+      "id": 202,
+      "joke": "The lighthouse keeper turns the light on every night. The ships say thank you with their horns."
+    },
+    {
+      "id": 203,
+      "joke": "We climbed a mountain. At the top, we could see three towns and one very small car. The mountain made everything look tiny."
+    },
+    {
+      "id": 204,
+      "joke": "We put up a tent in the garden. It fell down twice, but the third time it stayed. The tent likes to sleep outside too."
+    },
+    {
+      "id": 205,
+      "joke": "We sat around the campfire and told stories. The fire listened to every story and clapped with its sparks."
+    },
+    {
+      "id": 206,
+      "joke": "We spread our picnic blanket under a big tree. The tree dropped a leaf on our sandwiches, like a little present."
+    },
+    {
+      "id": 207,
+      "joke": "My father lit the barbecue, and the smoke went straight to the next garden. Our friends came over with plates, and now it is their barbecue too."
+    },
+    {
+      "id": 208,
+      "joke": "I turned on the garden hose, and it sprayed me instead of the flowers. The flowers laughed, I think."
+    },
+    {
+      "id": 209,
+      "joke": "The gardener trims the hedge into the shape of a big ball. The neighbours think we have a green balloon in the garden."
+    },
+    {
+      "id": 210,
+      "joke": "The beekeeper wears a big hat with a net. The bees try to find his face, but the net always wins."
+    }
+  ]
+}

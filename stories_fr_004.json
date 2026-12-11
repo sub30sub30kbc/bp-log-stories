@@ -1,0 +1,135 @@
+{
+  "language": "fr",
+  "stories": [
+    {
+      "id": 31,
+      "story": "Chaque matin, le lapin du voisin visite notre jardin. Il ne touche jamais aux fleurs. Il s'arrête toujours dans le carré de choux et mange une feuille de chou. Pourquoi le lapin vient-il ?",
+      "options": [
+        "Les fleurs",
+        "L'herbe",
+        "Les choux",
+        "La clôture"
+      ],
+      "answerIndex": 2,
+      "hint": "Que mange-t-il chaque matin ?",
+      "icon": "pets"
+    },
+    {
+      "id": 32,
+      "story": "Grand-père ne trouve pas ses lunettes. Il a cherché dans la cuisine et dans le jardin. Puis il a ouvert son livre et les a trouvées sur la page qu'il lisait. Où étaient ses lunettes ?",
+      "options": [
+        "Dans son livre",
+        "Dans la cuisine",
+        "Dans le jardin",
+        "Dans sa poche"
+      ],
+      "answerIndex": 0,
+      "hint": "Où lisait-il ?",
+      "icon": "visibility"
+    },
+    {
+      "id": 33,
+      "story": "Tom a fait voler son cerf-volant dans le parc. Le vent s'est arrêté et le cerf-volant est tombé dans un grand arbre. Son père est monté dans l'arbre et a descendu le cerf-volant. Qu'est-ce qui tenait le cerf-volant dans l'arbre ?",
+      "options": [
+        "Le vent",
+        "Les nuages",
+        "Les oiseaux",
+        "Les branches"
+      ],
+      "answerIndex": 3,
+      "hint": "Avec quoi les arbres retiennent-ils les choses ?",
+      "icon": "air"
+    },
+    {
+      "id": 34,
+      "story": "Maman a étendu des chemises blanches sur la corde à linge. Le vent a fait tomber une chemise sur l'herbe. Le chien a couru dessus avec ses pattes pleines de boue. De quelle couleur sont les traces de pattes sur la chemise ?",
+      "options": [
+        "Blanc",
+        "Marron",
+        "Bleu",
+        "Vert"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'y a-t-il sur les pattes du chien ?",
+      "icon": "checkroom"
+    },
+    {
+      "id": 35,
+      "story": "Le matin, les oiseaux chantent dans le jardin. L'après-midi, ils restent tranquillement à l'ombre du grand arbre. Pourquoi les oiseaux restent-ils à l'ombre ?",
+      "options": [
+        "Il fait froid",
+        "Il pleut",
+        "Il fait chaud",
+        "Il fait nuit"
+      ],
+      "answerIndex": 2,
+      "hint": "Quand cherche-t-on de l'ombre ?",
+      "icon": "music_note"
+    },
+    {
+      "id": 36,
+      "story": "Le fermier compte ses poules chaque soir. Un soir, il en a compté neuf, mais il en a dix. Le matin, la dixième poule était assise sur les œufs dans le nid. Où était la dixième poule ?",
+      "options": [
+        "Sur les œufs dans le nid",
+        "Dans le champ",
+        "Sur le toit",
+        "Dans la rivière"
+      ],
+      "answerIndex": 0,
+      "hint": "Où les poules s'assoient-elles la nuit ?",
+      "icon": "agriculture"
+    },
+    {
+      "id": 37,
+      "story": "Ma sœur peint des tableaux de la mer. Elle utilise de la peinture bleue pour l'eau et de la peinture jaune pour le sable. Aujourd'hui, elle a peint un soleil rouge dans le ciel. De quelle couleur est le soleil dans son tableau ?",
+      "options": [
+        "Bleu",
+        "Rouge",
+        "Jaune",
+        "Vert"
+      ],
+      "answerIndex": 1,
+      "hint": "De quelle couleur a-t-elle peint le soleil ?",
+      "icon": "palette"
+    },
+    {
+      "id": 38,
+      "story": "La vieille horloge du salon sonne chaque heure. À midi, elle sonne douze fois. Ma petite sœur compte les coups et dit ensuite que c'est l'heure du déjeuner. Comment sait-elle que c'est l'heure du déjeuner ?",
+      "options": [
+        "L'horloge indique l'heure",
+        "Elle a le ventre vide",
+        "Le soleil est haut",
+        "L'horloge sonne douze fois"
+      ],
+      "answerIndex": 3,
+      "hint": "Combien de fois sonne-t-elle à midi ?",
+      "icon": "alarm"
+    },
+    {
+      "id": 39,
+      "story": "Un escargot a traversé le chemin du jardin. Derrière lui, le chemin brillait. Les enfants ont ri et ont dit que l'escargot avait laissé une route d'argent. Qu'est-ce que l'escargot a laissé derrière lui ?",
+      "options": [
+        "Une pierre",
+        "Une feuille",
+        "Une trace brillante",
+        "Une fleur"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce qui brillait derrière lui ?",
+      "icon": "route"
+    },
+    {
+      "id": 40,
+      "story": "Chaque hiver, l'étang gèle. Les canards marchent sur la glace. Les poissons restent sous la glace. Où sont les poissons en hiver ?",
+      "options": [
+        "Sous la glace",
+        "Sur le toit",
+        "Dans les arbres",
+        "Dans la grange"
+      ],
+      "answerIndex": 0,
+      "hint": "Où est l'eau ?",
+      "icon": "waves"
+    }
+  ]
+}

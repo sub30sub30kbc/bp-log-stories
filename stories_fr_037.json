@@ -1,0 +1,135 @@
+{
+  "language": "fr",
+  "stories": [
+    {
+      "id": 361,
+      "story": "Chaque matin, un garçon glisse une petite pièce dans sa tirelire rose. Il la secoue et entend un bruit joyeux. Après un mois, la tirelire est lourde dans sa main. Il sourit, car ses économies grandissent. Qu'y a-t-il dans la tirelire ?",
+      "options": [
+        "Des jouets",
+        "Des bonbons",
+        "Des pièces",
+        "Des pierres"
+      ],
+      "answerIndex": 2,
+      "hint": "Que glisse-t-il dedans chaque matin ?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 362,
+      "story": "Une fille laisse un verre d'eau sur la table du jardin pendant une nuit froide. Le matin, l'eau est dure et claire comme du verre. Elle la touche avec une cuillère, et elle ne bouge pas du tout. Qu'est-il arrivé à l'eau pendant la nuit froide ?",
+      "options": [
+        "Elle a gelé",
+        "Elle a bouilli",
+        "Elle s'est enfuie",
+        "Elle est devenue du lait"
+      ],
+      "answerIndex": 0,
+      "hint": "Que fait la nuit froide à l’eau ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 363,
+      "story": "Une fille plie un carré de papier blanc encore et encore. Elle découpe de petites formes sur les bords avec ses ciseaux. Puis elle ouvre le papier lentement, et un joli motif apparaît. Qu'a fait la fille avec le papier ?",
+      "options": [
+        "Un bateau en papier",
+        "Un chapeau en papier",
+        "Un avion en papier",
+        "Un flocon de neige en papier"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce qui tombe du ciel en hiver ?",
+      "icon": "waves"
+    },
+    {
+      "id": 364,
+      "story": "Une fille cueille des baies sombres sur le grand buisson près de la clôture. Les baies sont sucrées, et ses doigts deviennent violets pendant qu'elle les cueille. Elle remplit son panier et les rapporte pour une tarte. Qu'a cueillie la fille ?",
+      "options": [
+        "Des fraises",
+        "Des mûres",
+        "Des cerises",
+        "Du raisin"
+      ],
+      "answerIndex": 1,
+      "hint": "De quelle couleur sont ses doigts maintenant ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 365,
+      "story": "Un garçon soulève le paillasson de la porte d'entrée et trouve une petite clé en argent dessous. Il essaie la clé dans la remise du jardin, et la serrure s'ouvre avec un clic. Maintenant, il peut prendre son ballon dans la remise. Qu'était caché sous le paillasson ?",
+      "options": [
+        "Une pièce",
+        "Une clé",
+        "Une pierre",
+        "Une feuille"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce qui ouvre la remise ?",
+      "icon": "sports_soccer"
+    },
+    {
+      "id": 366,
+      "story": "Une fille met sa poupée préférée dans un petit lit au coin de sa chambre. Elle couvre la poupée d'une petite couverture rose et lui chante une douce chanson. La poupée dort toute la nuit dans son petit lit. Qui dort dans le petit lit ?",
+      "options": [
+        "Le chat",
+        "Son frère",
+        "Le chien",
+        "Sa poupée"
+      ],
+      "answerIndex": 3,
+      "hint": "Qui porte la petite couverture rose ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 367,
+      "story": "Un garçon met sa petite voiture rouge en haut d'une longue rampe dans le jardin. Il la lâche, et la voiture descend la rampe en trombe et traverse l'herbe. Elle s'arrête près de la clôture, et le garçon court la chercher. Qu'est-ce qui descend la rampe en trombe ?",
+      "options": [
+        "Une petite voiture",
+        "Un ballon",
+        "Un cerf-volant",
+        "Une pierre"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'a-t-il mis en haut de la rampe ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 368,
+      "story": "Chaque soir, un garçon regarde la lune depuis sa fenêtre. Un soir, c'est un fin sourire d'argent. Une semaine plus tard, elle est grande, ronde et brillante. Le garçon la regarde grandir chaque soir. Qu'est-ce qui grandit dans le ciel ?",
+      "options": [
+        "Le soleil",
+        "Une étoile",
+        "La lune",
+        "Un nuage"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce qui change de forme dans le ciel de nuit ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 369,
+      "story": "Un garçon trouve une plume blanche et douce sur le chemin du jardin. Elle est légère comme l'air, et elle flotte quand il souffle dessus. Il met la plume dans son chapeau et rentre chez lui fièrement. Qu'a trouvé le garçon sur le chemin ?",
+      "options": [
+        "Une feuille",
+        "Une pierre",
+        "Une fleur",
+        "Une plume"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce qui est léger comme l'air ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 370,
+      "story": "Une fille marche sur la plage quand la mer se retire. Elle soulève une pierre plate dans une petite flaque d'eau et trouve un minuscule crabe caché dessous. Le crabe agite ses petites pinces et s'enfuit. Qu'est-ce qui se cache sous la pierre dans la flaque ?",
+      "options": [
+        "Un poisson",
+        "Un minuscule crabe",
+        "Une étoile de mer",
+        "Un coquillage"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce qui agite ses petites pinces ?",
+      "icon": "celebration"
+    }
+  ]
+}

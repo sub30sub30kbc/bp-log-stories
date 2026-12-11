@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "jokes": [
+    {
+      "id": 411,
+      "joke": "Compré un mapa para orientarme en el pueblo nuevo. Lo doblé mal, y ahora todo el pueblo está al revés."
+    },
+    {
+      "id": 412,
+      "joke": "Mi hijo metió el mando a distancia en la nevera. Dijo que el mando tenía calor y necesitaba enfriarse."
+    },
+    {
+      "id": 413,
+      "joke": "Escuché una canción en la radio y la tarareé todo el día. Olvidé la letra, así que la tarareé más fuerte."
+    },
+    {
+      "id": 414,
+      "joke": "Mi hijo intentó atrapar su sombra. Corrió en círculos toda la tarde, y su sombra corrió con él."
+    },
+    {
+      "id": 415,
+      "joke": "Mi hijo cuenta ovejas para dormirse. Anoche las ovejas lo contaron a él, y ahora los dos están despiertos."
+    },
+    {
+      "id": 416,
+      "joke": "Compré una entrada para ver una película. Me dormí en los primeros cinco minutos y soñé toda la película yo mismo."
+    },
+    {
+      "id": 417,
+      "joke": "Empujé una puerta durante cinco minutos antes de ver el cartel. El cartel decía \"Tirar\". La puerta fue muy paciente conmigo."
+    },
+    {
+      "id": 418,
+      "joke": "Mi hija dibujó un cuadro en la pared del salón. Dijo que no es un desorden, es un papel pintado con historia."
+    },
+    {
+      "id": 419,
+      "joke": "Compré un cinturón demasiado largo. Ahora lo enrollo dos veces, y mis pantalones creen que tienen dos cinturones."
+    },
+    {
+      "id": 420,
+      "joke": "Mi hijo esconde las verduras debajo del plato. Dice que el plato se las comió, y el plato nunca discute."
+    }
+  ]
+}

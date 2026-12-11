@@ -1,0 +1,135 @@
+{
+  "language": "es",
+  "stories": [
+    {
+      "id": 211,
+      "story": "El granjero pone un hombre de paja en su campo para asustar a los pájaros. Pero los cuervos no tienen miedo. Se sientan en el sombrero del hombre de paja y charlan todo el día. ¿Quién se sienta en el sombrero del espantapájaros?",
+      "options": [
+        "Los cuervos",
+        "El granjero",
+        "Los conejos",
+        "Las abejas"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Quién no tiene miedo del hombre de paja?",
+      "icon": "celebration"
+    },
+    {
+      "id": 212,
+      "story": "Un niño dobla un barco de papel y lo pone en el arroyito. El barco flota, dobla la curva y pasa bajo el puentecito. El niño corre por la orilla, saludando a su barco. ¿Qué flota por el arroyo?",
+      "options": [
+        "Una hoja",
+        "El barco de papel",
+        "Una piedra",
+        "Un pez"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué puso el niño en el agua?",
+      "icon": "celebration"
+    },
+    {
+      "id": 213,
+      "story": "Un niño planta una semilla de calabaza en el jardín. La riega todos los días. La calabaza crece tanto que no puede levantarla solo. Su padre trae una carretilla para llevarla a casa. ¿Qué crece tanto que no se puede levantar?",
+      "options": [
+        "Una zanahoria",
+        "Un tomate",
+        "Una calabaza",
+        "Una manzana"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué semilla plantó el niño?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 214,
+      "story": "Una niña busca un trébol de la suerte en la hierba. Encuentra uno con tres hojas, luego uno con dos hojas. Por fin encuentra uno con cuatro hojas y sonríe. ¿Cuántas hojas tiene el trébol de la suerte?",
+      "options": [
+        "Dos",
+        "Tres",
+        "Cinco",
+        "Cuatro"
+      ],
+      "answerIndex": 3,
+      "hint": "Cuenta las hojas del trébol de la suerte.",
+      "icon": "celebration"
+    },
+    {
+      "id": 215,
+      "story": "De noche, una pequeña polilla marrón vuela una y otra vez alrededor de la lámpara brillante. Choca con la lámpara una y otra vez. Nunca se va volando al jardín oscuro. ¿Alrededor de qué vuela la polilla?",
+      "options": [
+        "La luna",
+        "El árbol",
+        "La ventana",
+        "La lámpara"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué brilla en la noche?",
+      "icon": "celebration"
+    },
+    {
+      "id": 216,
+      "story": "En una noche cálida de verano, un grillo canta en la hierba. Cri, cri, cri, toda la noche. El niño escucha desde su ventana y se duerme. ¿Qué canta en la hierba de noche?",
+      "options": [
+        "Un pájaro",
+        "Una rana",
+        "Un grillo",
+        "Una abeja"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué hace el sonido de cri, cri?",
+      "icon": "celebration"
+    },
+    {
+      "id": 217,
+      "story": "Un saltamontes verde se sienta en una hoja de hierba. Un niño extiende la mano para tocarlo. ¡Salto! El saltamontes salta alto en el aire y cae muy lejos. ¿Cómo se escapa el saltamontes?",
+      "options": [
+        "Vuela",
+        "Salta",
+        "Nada",
+        "Se esconde bajo una piedra"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué hacen sus patas fuertes?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 218,
+      "story": "Una libélula azul vuela sobre el estanque con alas brillantes. Se para en el aire, luego sale disparada como un avioncito. El niño la mira toda la tarde. ¿Qué vuela sobre el estanque?",
+      "options": [
+        "Una libélula",
+        "Una mariposa",
+        "Una abeja",
+        "Un pájaro"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué tiene alas brillantes y se para en el aire?",
+      "icon": "celebration"
+    },
+    {
+      "id": 219,
+      "story": "Dos caracoles hacen una carrera por el camino del jardín. El caracol grande se para a comer una hoja verde. El caracol pequeño sigue despacio, despacio, y llega primero a la maceta. ¿Quién gana la carrera?",
+      "options": [
+        "El caracol pequeño",
+        "El caracol grande",
+        "La hormiga",
+        "El gusano"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Quién siguió sin parar?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 220,
+      "story": "Después de la lluvia, la hierba está mojada y blanda. Un gusano gordo sale de la tierra. Un petirrojo baja de un salto, saca el gusano y se lo lleva volando. ¿Quién se lleva el gusano?",
+      "options": [
+        "El gato",
+        "El petirrojo",
+        "La rana",
+        "El cuervo"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Quién baja de un salto del árbol?",
+      "icon": "celebration"
+    }
+  ]
+}

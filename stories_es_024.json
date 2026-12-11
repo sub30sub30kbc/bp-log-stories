@@ -1,0 +1,135 @@
+{
+  "language": "es",
+  "stories": [
+    {
+      "id": 231,
+      "story": "Un caballito de mar diminuto nada en el mar, bien derechito. Enrolla su colita en un trozo de alga para que las olas no se lo lleven. ¿A qué se agarra el caballito de mar?",
+      "options": [
+        "Una roca",
+        "Una concha",
+        "Un pez",
+        "El alga"
+      ],
+      "answerIndex": 3,
+      "hint": "¿En qué enrolla su cola?",
+      "icon": "sports_soccer"
+    },
+    {
+      "id": 232,
+      "story": "Un lagarto verde pequeño se sienta en una roca cálida al sol. No se mueve nada. Cuando una sombra cae sobre la roca, el lagarto sale corriendo en un instante. ¿Dónde se sienta el lagarto?",
+      "options": [
+        "En el estanque",
+        "Bajo una hoja",
+        "En una roca cálida",
+        "En un agujero"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué calienta el sol?",
+      "icon": "celebration"
+    },
+    {
+      "id": 233,
+      "story": "Un camaleón se sienta en una hoja verde. Su piel cambia poco a poco y se vuelve verde como la hoja. Un niño lo busca y no lo ve. ¿De qué color se vuelve el camaleón?",
+      "options": [
+        "Rojo",
+        "Verde",
+        "Azul",
+        "Amarillo"
+      ],
+      "answerIndex": 1,
+      "hint": "¿De qué color es la hoja?",
+      "icon": "celebration"
+    },
+    {
+      "id": 234,
+      "story": "Una serpiente se frota contra una piedra áspera del jardín. Su piel vieja se cae en una pieza larga, y debajo aparece una piel nueva y brillante. La piel vieja queda en la hierba. ¿Qué deja la serpiente en la hierba?",
+      "options": [
+        "Su piel vieja",
+        "Su cola",
+        "Una piedra",
+        "Un huevo"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué se cae en una pieza larga?",
+      "icon": "celebration"
+    },
+    {
+      "id": 235,
+      "story": "De noche, un zorro rojo entra en el jardín. No toca a las gallinas de su casa. Come las manzanas dulces que cayeron del árbol. ¿Qué come el zorro?",
+      "options": [
+        "Las manzanas",
+        "Las gallinas",
+        "Las zanahorias",
+        "El pan"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué cayó del árbol?",
+      "icon": "celebration"
+    },
+    {
+      "id": 236,
+      "story": "Al amanecer, un ciervo sale del bosque hasta el arroyito. Baja la cabeza y bebe el agua fría y clara. Luego corre de vuelta a los árboles. ¿Qué bebe el ciervo?",
+      "options": [
+        "Leche",
+        "Agua",
+        "Zumo",
+        "Lluvia"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué corre por el arroyo?",
+      "icon": "celebration"
+    },
+    {
+      "id": 237,
+      "story": "Un topo cava túneles bajo el jardín toda la noche. Por la mañana, pequeños montones de tierra fresca forman una fila en el césped. El jardinero sabe quién estuvo ocupado en la oscuridad. ¿Quién hizo los montoncitos?",
+      "options": [
+        "El conejo",
+        "El ratón",
+        "El topo",
+        "El gusano"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Quién cava bajo la tierra?",
+      "icon": "celebration"
+    },
+    {
+      "id": 238,
+      "story": "Un castor nada en el río con un palo entre los dientes. Lleva palos y barro a un lugar y construye un muro a través del río. El agua se para y forma un estanque pequeño. ¿Qué construye el castor?",
+      "options": [
+        "Un nido",
+        "Una casa",
+        "Un puente",
+        "Una presa"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué para el agua del río?",
+      "icon": "celebration"
+    },
+    {
+      "id": 239,
+      "story": "Una nutria sube por la orilla lodosa del río. Luego se desliza al agua sobre su barriga, ¡chap! Sube y se desliza otra vez, una y otra vez. ¿Por qué se desliza la nutria?",
+      "options": [
+        "Un árbol",
+        "Una roca",
+        "Una colina",
+        "La orilla lodosa"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué está lodoso junto al río?",
+      "icon": "celebration"
+    },
+    {
+      "id": 240,
+      "story": "En el zoo, un león grande abre la boca y ruge. El sonido es tan fuerte que todos los visitantes se paran a escuchar. Los cachorros se esconden detrás de su madre. ¿Qué sonido hace el león?",
+      "options": [
+        "Un ladrido",
+        "Una canción",
+        "Un rugido",
+        "Un silbido"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué es más fuerte que un ladrido?",
+      "icon": "celebration"
+    }
+  ]
+}

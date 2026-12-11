@@ -1,0 +1,135 @@
+{
+  "language": "en",
+  "stories": [
+    {
+      "id": 401,
+      "story": "A girl picks up a brown pine cone in the forest. It is closed up tight. She takes it home, and in the warm room, it slowly opens like a flower. What opens up in the warm room?",
+      "options": [
+        "A flower",
+        "A nut",
+        "A leaf",
+        "A pine cone"
+      ],
+      "answerIndex": 3,
+      "hint": "What opens like a flower?",
+      "icon": "spa"
+    },
+    {
+      "id": 402,
+      "story": "A boy walks in the woods and sees a red mushroom with white spots under a tree. It stands on a thin white stem like a little umbrella. He looks at it but does not touch it. What does the boy find under the tree?",
+      "options": [
+        "A flower",
+        "A mushroom",
+        "An apple",
+        "A stone"
+      ],
+      "answerIndex": 1,
+      "hint": "What stands like a little umbrella?",
+      "icon": "park"
+    },
+    {
+      "id": 403,
+      "story": "A girl picks a small yellow flower from the grass. She holds it under her chin, and her chin glows yellow in the light. Her friends laugh and take turns. What yellow flower glows under her chin?",
+      "options": [
+        "A daisy",
+        "A sunflower",
+        "A buttercup",
+        "A tulip"
+      ],
+      "answerIndex": 2,
+      "hint": "What makes her chin glow yellow?",
+      "icon": "spa"
+    },
+    {
+      "id": 404,
+      "story": "At night, a girl carries a lantern along the dark garden path. The warm light shines on the stones and the flowers. She can see the way to the gate, and she is not afraid. What lights her way in the dark?",
+      "options": [
+        "A lantern",
+        "A candle",
+        "A torch",
+        "The moon"
+      ],
+      "answerIndex": 0,
+      "hint": "What shines on the dark path?",
+      "icon": "grass"
+    },
+    {
+      "id": 405,
+      "story": "A boy looks through a long tube at the night sky. The moon looks big and close, and he can see the round craters on its face. He watches for a long time in wonder. What does the boy look through to see the moon?",
+      "options": [
+        "A telescope",
+        "A mirror",
+        "A window",
+        "A camera"
+      ],
+      "answerIndex": 0,
+      "hint": "What makes the moon look big and close?",
+      "icon": "nights_stay"
+    },
+    {
+      "id": 406,
+      "story": "A girl holds two small tubes to her eyes in the park. Far away, a bird on a branch looks big and clear. She can see its red breast and its tiny beak. What does the girl hold to her eyes?",
+      "options": [
+        "Glasses",
+        "A mirror",
+        "A camera",
+        "Binoculars"
+      ],
+      "answerIndex": 3,
+      "hint": "What makes far things look near?",
+      "icon": "park"
+    },
+    {
+      "id": 407,
+      "story": "A boy holds a round glass over a green leaf. Through the glass, the leaf looks huge, and he can see every tiny line on it. The glass makes small things look big. What makes the leaf look huge?",
+      "options": [
+        "A mirror",
+        "A magnifying glass",
+        "A window",
+        "A torch"
+      ],
+      "answerIndex": 1,
+      "hint": "What makes small things look big?",
+      "icon": "celebration"
+    },
+    {
+      "id": 408,
+      "story": "A boy blows a small whistle in the park. Tweet! The dog hears the sound and comes running fast across the grass. The boy pats the dog and gives him a treat. What sound calls the dog back?",
+      "options": [
+        "A bell",
+        "A drum",
+        "A whistle",
+        "A song"
+      ],
+      "answerIndex": 2,
+      "hint": "What sound does the boy blow?",
+      "icon": "park"
+    },
+    {
+      "id": 409,
+      "story": "A girl plays a long wooden pipe at school. She covers the little holes with her fingers and blows gently. A sweet tune comes out, and her friends listen quietly. What instrument does the girl play?",
+      "options": [
+        "A drum",
+        "A recorder",
+        "A piano",
+        "A guitar"
+      ],
+      "answerIndex": 1,
+      "hint": "What has little holes for fingers?",
+      "icon": "school"
+    },
+    {
+      "id": 410,
+      "story": "A boy sits at a big black piano and presses the white keys. Clear notes ring out, one after another, and soon he plays a little tune. His mother listens and smiles. What does the boy play?",
+      "options": [
+        "A piano",
+        "A drum",
+        "A flute",
+        "A guitar"
+      ],
+      "answerIndex": 0,
+      "hint": "What has black and white keys?",
+      "icon": "key"
+    }
+  ]
+}

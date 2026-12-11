@@ -1,0 +1,135 @@
+{
+  "language": "de",
+  "stories": [
+    {
+      "id": 351,
+      "story": "Ein Junge malt mit bunter Kreide eine große Sonne und ein Haus auf den Gehweg. Sein Bild ist hell und fröhlich. Dann beginnt es zu regnen, und der Regen wäscht das Bild weg. Was wäscht das Kreidebild weg?",
+      "options": [
+        "Der Regen",
+        "Der Wind",
+        "Der Hund",
+        "Die Sonne"
+      ],
+      "answerIndex": 0,
+      "hint": "Was fällt vom Himmel?",
+      "icon": "celebration"
+    },
+    {
+      "id": 352,
+      "story": "Jeden Morgen wartet der Hund am Gartentor. Wenn der Postbote kommt, nimmt der Hund die Zeitung ins Maul und trägt sie ins Haus. Sein Herrchen klopft ihm auf den Kopf und sagt: «Brave Hund!». Was trägt der Hund ins Haus?",
+      "options": [
+        "Einen Stock",
+        "Die Zeitung",
+        "Einen Schuh",
+        "Einen Knochen"
+      ],
+      "answerIndex": 1,
+      "hint": "Was bringt der Postbote?",
+      "icon": "celebration"
+    },
+    {
+      "id": 353,
+      "story": "Einem Jungen fällt ein Zahn aus, und er legt ihn vor dem Schlafengehen unter sein Kissen. Am Morgen ist der Zahn weg, und eine glänzende Münze liegt unter seinem Kissen. Wer legt eine Münze unter das Kissen?",
+      "options": [
+        "Seine Mutter",
+        "Sein Vater",
+        "Die Zahnfee",
+        "Der Postbote"
+      ],
+      "answerIndex": 2,
+      "hint": "Was passiert, während der Junge schläft?",
+      "icon": "celebration"
+    },
+    {
+      "id": 354,
+      "story": "Ein Junge kann nicht einschlafen, also schließt er die Augen und zählt Schafe, die über einen Zaun springen. Eins, zwei, drei, vier, fünf, sechs, sieben. Bei sieben schließen sich seine Augen, und er schläft fest ein. Wie viele Schafe zählt er, bevor er schläft?",
+      "options": [
+        "Drei",
+        "Fünf",
+        "Sieben",
+        "Zehn"
+      ],
+      "answerIndex": 2,
+      "hint": "Zähle die Schafe mit ihm.",
+      "icon": "celebration"
+    },
+    {
+      "id": 355,
+      "story": "Mittags steht die Sonne hoch am Himmel. Ein Mädchen schaut nach unten und sieht ihren Schatten direkt unter ihren Füßen versteckt. Er ist kurz und klein, nicht lang wie am Abend. Wann ist der Schatten des Mädchens kurz und klein?",
+      "options": [
+        "Mittags",
+        "Um Mitternacht",
+        "Am Abend",
+        "Am Morgen"
+      ],
+      "answerIndex": 0,
+      "hint": "Wann steht die Sonne hoch am Himmel?",
+      "icon": "celebration"
+    },
+    {
+      "id": 356,
+      "story": "Ein kleiner roter Marienkäfer landet auf einem grünen Blatt. Ein Mädchen schaut genau hin und zählt die schwarzen Punkte auf seinem Rücken: eins, zwei, drei, vier, fünf, sechs, sieben. Wie viele Punkte hat der Marienkäfer?",
+      "options": [
+        "Fünf",
+        "Sieben",
+        "Drei",
+        "Neun"
+      ],
+      "answerIndex": 1,
+      "hint": "Zähle die schwarzen Punkte mit dem Mädchen.",
+      "icon": "celebration"
+    },
+    {
+      "id": 357,
+      "story": "Eine fleißige Biene landet auf einer leuchtend gelben Blume. Sie trinkt den süßen Saft und läuft in der Blume herum. Als sie davonfliegt, sind ihre kleinen Beine mit gelbem Staub bedeckt. Was bedeckt die Beine der Biene?",
+      "options": [
+        "Wasser",
+        "Regen",
+        "Pollen",
+        "Schlamm"
+      ],
+      "answerIndex": 2,
+      "hint": "Welcher gelbe Staub ist in der Blume?",
+      "icon": "bed"
+    },
+    {
+      "id": 358,
+      "story": "Regen fällt sanft vom grauen Himmel. Ein kleines Mädchen öffnet den Mund weit und fängt die Regentropfen mit der Zunge. Sie lacht und fängt noch mehr. Was fängt das Mädchen mit der Zunge?",
+      "options": [
+        "Schneeflocken",
+        "Blätter",
+        "Steine",
+        "Regentropfen"
+      ],
+      "answerIndex": 3,
+      "hint": "Was fällt sanft vom Himmel?",
+      "icon": "celebration"
+    },
+    {
+      "id": 359,
+      "story": "Ein Junge gräbt ein tiefes Loch in den Sand am Strand. Er gräbt und gräbt, bis das Loch sehr tief ist. Dann kommt das Meer, und Wasser füllt das Loch bis oben hin. Was füllt das Loch mit Wasser?",
+      "options": [
+        "Das Meer",
+        "Der Regen",
+        "Der Fluss",
+        "Der Wasserhahn"
+      ],
+      "answerIndex": 0,
+      "hint": "Was kommt am Strand an?",
+      "icon": "celebration"
+    },
+    {
+      "id": 360,
+      "story": "Ein Mädchen fängt mit ihrem Netz einen schönen Schmetterling im Garten. Sie schaut einen Moment lang seine leuchtenden Flügel an. Dann öffnet sie das Netz und lässt ihn zu den Blumen davonfliegen. Was macht das Mädchen mit dem Schmetterling?",
+      "options": [
+        "Sie behält ihn",
+        "Sie lässt ihn frei",
+        "Sie füttert ihn",
+        "Sie malt ihn"
+      ],
+      "answerIndex": 1,
+      "hint": "Was passiert, wenn sie das Netz öffnet?",
+      "icon": "celebration"
+    }
+  ]
+}

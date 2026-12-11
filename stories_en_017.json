@@ -1,0 +1,135 @@
+{
+  "language": "en",
+  "stories": [
+    {
+      "id": 161,
+      "story": "A small green caterpillar eats leaves on a cabbage all week. One morning it hangs from a leaf in a tiny case. A week later, a beautiful butterfly flies out. What did the caterpillar become?",
+      "options": [
+        "A bee",
+        "A bird",
+        "A ladybird",
+        "A butterfly"
+      ],
+      "answerIndex": 3,
+      "hint": "What flies out of the tiny case?",
+      "icon": "pets"
+    },
+    {
+      "id": 162,
+      "story": "A tiny tadpole swims in the pond. Every day it grows a little. Soon it grows two legs, then four, and loses its tail. What does the tadpole become?",
+      "options": [
+        "A fish",
+        "A frog",
+        "A duck",
+        "A snail"
+      ],
+      "answerIndex": 1,
+      "hint": "What jumps on the bank of the pond?",
+      "icon": "water"
+    },
+    {
+      "id": 163,
+      "story": "A hedgehog finds food in the garden. A dog comes near, and the hedgehog rolls into a tight ball. The dog sniffs it and walks away. What does the hedgehog do when the dog comes near?",
+      "options": [
+        "It rolls into a ball",
+        "It runs away",
+        "It climbs a tree",
+        "It swims away"
+      ],
+      "answerIndex": 0,
+      "hint": "What shape does it make?",
+      "icon": "grass"
+    },
+    {
+      "id": 164,
+      "story": "A squirrel gathers acorns in autumn and hides them under the leaves. In winter, the ground is white with snow, but the squirrel still finds food. Where did the squirrel hide its food?",
+      "options": [
+        "In the river",
+        "In the sky",
+        "Under the leaves",
+        "On the roof"
+      ],
+      "answerIndex": 2,
+      "hint": "What covers the ground in autumn?",
+      "icon": "ac_unit"
+    },
+    {
+      "id": 165,
+      "story": "In the daytime, a bat hangs from the roof of the old barn. It sleeps with its wings folded, hanging by its feet. When night comes, it wakes and flies away. How does the bat sleep?",
+      "options": [
+        "Standing up",
+        "Lying on the ground",
+        "Swimming in the pond",
+        "Hanging upside down"
+      ],
+      "answerIndex": 3,
+      "hint": "How does it hang from the roof?",
+      "icon": "nights_stay"
+    },
+    {
+      "id": 166,
+      "story": "In autumn, a bear eats a lot and grows fat. When the snow comes, it sleeps in a cave all winter. In spring, it wakes up hungry. When does the bear sleep all winter?",
+      "options": [
+        "In summer",
+        "In winter",
+        "In autumn",
+        "In spring"
+      ],
+      "answerIndex": 1,
+      "hint": "When is the cave full of snow?",
+      "icon": "ac_unit"
+    },
+    {
+      "id": 167,
+      "story": "A white swan glides on the lake. Its long neck bends down, and it eats the green plants under the water. The little ducklings follow it in a line. What colour is the swan?",
+      "options": [
+        "White",
+        "Black",
+        "Brown",
+        "Grey"
+      ],
+      "answerIndex": 0,
+      "hint": "What colour is the snow?",
+      "icon": "celebration"
+    },
+    {
+      "id": 168,
+      "story": "At the zoo, a peacock opens its tail. The tail is full of bright blue and green feathers with golden eyes. All the visitors stop to look. What does the peacock open?",
+      "options": [
+        "Its beak",
+        "Its wings",
+        "Its tail",
+        "Its nest"
+      ],
+      "answerIndex": 2,
+      "hint": "What is full of bright feathers?",
+      "icon": "celebration"
+    },
+    {
+      "id": 169,
+      "story": "A thirsty crow finds a tall jug with a little water at the bottom. Its beak cannot reach the water. The crow drops small stones into the jug, and the water rises. What makes the water rise?",
+      "options": [
+        "The rain",
+        "The sun",
+        "The wind",
+        "The small stones"
+      ],
+      "answerIndex": 3,
+      "hint": "What did the crow drop in?",
+      "icon": "celebration"
+    },
+    {
+      "id": 170,
+      "story": "A little crab walks on the wet sand. It does not walk straight like the other animals. It walks sideways, click-clack, into the sea. How does the crab walk?",
+      "options": [
+        "Backwards",
+        "Sideways",
+        "In circles",
+        "On its head"
+      ],
+      "answerIndex": 1,
+      "hint": "Which way do its legs carry it?",
+      "icon": "waves"
+    }
+  ]
+}

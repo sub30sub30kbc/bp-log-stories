@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "jokes": [
+    {
+      "id": 361,
+      "joke": "La farola de fuera de mi ventana parpadea toda la noche. Creo que me está enviando un mensaje en luz, pero no conozco el código."
+    },
+    {
+      "id": 362,
+      "joke": "Abro el frigorífico solo para comprobar si la luz sigue encendida. Siempre lo está. El frigorífico nunca duerme."
+    },
+    {
+      "id": 363,
+      "joke": "Estuvimos tanto tiempo en el atasco que el conductor de delante terminó su almuerzo, leyó su periódico y nos dijo adiós con la mano."
+    },
+    {
+      "id": 364,
+      "joke": "La señal de tráfico dice \"Despacio\". Voy despacio, y la señal sigue pareciendo preocupada."
+    },
+    {
+      "id": 365,
+      "joke": "Encontré un sitio para aparcar justo delante de la tienda. Estaba tan contento que me quedé cinco minutos sentado en el coche solo para disfrutarlo."
+    },
+    {
+      "id": 366,
+      "joke": "El lechero deja la leche en mi puerta antes del amanecer. Nunca lo he visto, pero la leche siempre está ahí. Es un amigo silencioso."
+    },
+    {
+      "id": 367,
+      "joke": "El limpiacristales lava las ventanas del décimo piso. Saluda a la gente de dentro, y ellos le devuelven el saludo como vecinos."
+    },
+    {
+      "id": 368,
+      "joke": "El deshollinador entró limpio y salió negro. La chimenea estaba contenta, y el deshollinador era una persona nueva."
+    },
+    {
+      "id": 369,
+      "joke": "El cerrajero abrió mi puerta en diez segundos. Dice que cada puerta tiene un secreto, y él los conoce todos."
+    },
+    {
+      "id": 370,
+      "joke": "El relojero arregló mi viejo reloj. Vuelve a hacer tic-tac después de diez años. El reloj solo estaba descansando."
+    }
+  ]
+}

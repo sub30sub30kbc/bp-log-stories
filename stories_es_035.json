@@ -1,0 +1,135 @@
+{
+  "language": "es",
+  "stories": [
+    {
+      "id": 341,
+      "story": "Un despertador pequeño está sobre la mesilla del niño. A las siete de la mañana, suena fuerte, ¡rin, rin, rin! El niño se despierta, se frota los ojos y sale de la cama. ¿Qué despierta al niño?",
+      "options": [
+        "El sol",
+        "El perro",
+        "El despertador",
+        "El gallo"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué suena a las siete?",
+      "icon": "celebration"
+    },
+    {
+      "id": 342,
+      "story": "Papá levanta su cámara en el jardín. «¡Sonreíd!», dice. Toda la familia sonríe, y papá les hace una foto a todos. La foto muestra a todos riendo. ¿Con qué hace papá la foto?",
+      "options": [
+        "El espejo",
+        "La televisión",
+        "La radio",
+        "La cámara"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué levanta papá?",
+      "icon": "celebration"
+    },
+    {
+      "id": 343,
+      "story": "Un niño sube las escaleras a su dormitorio. Cuenta mientras sube: uno, dos, tres, hasta doce. Arriba, abre la puerta de su dormitorio. ¿Cuántas escaleras cuenta el niño?",
+      "options": [
+        "Doce escalones",
+        "Diez escalones",
+        "Ocho escalones",
+        "Cinco escalones"
+      ],
+      "answerIndex": 0,
+      "hint": "Cuenta las escaleras con él.",
+      "icon": "celebration"
+    },
+    {
+      "id": 344,
+      "story": "Un anciano se sienta en un banco del parque con una bolsa de migajas. Las palomas bajan revoloteando y picotean las migajas del suelo. Arrullan suavemente y caminan alrededor de sus pies. ¿Quién picotea las migajas en el parque?",
+      "options": [
+        "Los patos",
+        "Las palomas",
+        "Las gallinas",
+        "Los cuervos"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Quién baja revoloteando del cielo?",
+      "icon": "celebration"
+    },
+    {
+      "id": 345,
+      "story": "En una tarde fría, el humo sube en espiral desde la chimenea de la casita. Dentro, un fuego cálido arde en la chimenea, y la familia se sienta a su alrededor. La casa es cálida y acogedora. ¿De dónde sale el humo?",
+      "options": [
+        "La ventana",
+        "La puerta",
+        "La chimenea",
+        "El tejado"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué se levanta alto sobre el tejado?",
+      "icon": "celebration"
+    },
+    {
+      "id": 346,
+      "story": "Una niña llena una caja larga de su alféizar con tierra. Planta florecitas en la tierra y las riega todos los días. Pronto las flores florecen con colores vivos junto a la ventana. ¿Dónde cultiva la niña sus flores?",
+      "options": [
+        "En el jardín",
+        "En el parque",
+        "En una maceta",
+        "En la jardinera"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué está en su alféizar?",
+      "icon": "celebration"
+    },
+    {
+      "id": 347,
+      "story": "Un conejo blanco vive en una casita en el jardín. Por la mañana, la niña abre la casita y le da al conejo una zanahoria fresca. El conejo la mordisquea contento con sus dientecitos. ¿Qué le da la niña al conejo?",
+      "options": [
+        "Una zanahoria",
+        "Una manzana",
+        "Una galleta",
+        "Una flor"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué es largo y naranja?",
+      "icon": "celebration"
+    },
+    {
+      "id": 348,
+      "story": "Por la mañana, un canario amarillo canta dulcemente en su jaula junto a la ventana. Su canto despierta a toda la casa, y todos sonríen. El canario canta una y otra vez. ¿Quién canta junto a la ventana por la mañana?",
+      "options": [
+        "El loro",
+        "El canario",
+        "El cuervo",
+        "El búho"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué pajarito amarillo canta?",
+      "icon": "celebration"
+    },
+    {
+      "id": 349,
+      "story": "La gata quiere salir, así que empuja con la nariz la puertita de la puerta trasera. La puertita se abre de golpe, y la gata se desliza al jardín. ¿Qué empuja la gata para abrir?",
+      "options": [
+        "La ventana",
+        "La verja",
+        "La gatera",
+        "La valla"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué puertita hay en la puerta trasera?",
+      "icon": "celebration"
+    },
+    {
+      "id": 350,
+      "story": "El cartero mete las cartas por la ranurita de la puerta principal. Las cartas caen sobre el felpudo con un suave golpe. El perro oye el sonido y ladra fuerte. ¿Por dónde caen las cartas?",
+      "options": [
+        "La ventana",
+        "La chimenea",
+        "La verja",
+        "El buzón"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué ranurita hay en la puerta principal?",
+      "icon": "directions_car"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "jokes": [
+    {
+      "id": 11,
+      "joke": "El perro de mi vecino ladra al cartero todos los días. Ayer el cartero le ladró también. El perro se quedó muy sorprendido."
+    },
+    {
+      "id": 12,
+      "joke": "Intenté hacerle una foto a mi gata mientras dormía. Abrió un ojo, como si dijera: \"Págame primero.\""
+    },
+    {
+      "id": 13,
+      "joke": "Mi abuelo perdió sus gafas. Las encontró en su cabeza. Dijo: \"Estaban escondidas en el lugar más seguro.\""
+    },
+    {
+      "id": 14,
+      "joke": "La cabra se comió mi tarea. Mi maestra dijo: \"Al menos la cabra está aprendiendo algo.\""
+    },
+    {
+      "id": 15,
+      "joke": "Pedí al camarero una mesa para dos. Me dio una mesa para uno y un espejo."
+    },
+    {
+      "id": 16,
+      "joke": "Mi tortuga es muy lenta. Le compré una bicicleta pequeña. Ahora sigue siendo lenta, pero con estilo."
+    },
+    {
+      "id": 17,
+      "joke": "La gallina cruzó la calle para llegar al otro lado. A mitad de camino, olvidó por qué y volvió a cruzar."
+    },
+    {
+      "id": 18,
+      "joke": "Mi madre me llamó a medianoche para preguntar cómo apagar su teléfono. Le dije que pulsara el botón rojo. Lo pulsó. Y ahí terminó la llamada."
+    },
+    {
+      "id": 19,
+      "joke": "Planté tomates en el jardín. Los pájaros se los comieron todos. Este año los pájaros están cultivando sus propios tomates, creo yo."
+    },
+    {
+      "id": 20,
+      "joke": "Mi perro esconde sus huesos en el jardín. Ayer encontré doce huesos y un calcetín. El calcetín sigue siendo un misterio."
+    }
+  ]
+}

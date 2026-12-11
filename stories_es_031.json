@@ -1,0 +1,135 @@
+{
+  "language": "es",
+  "stories": [
+    {
+      "id": 301,
+      "story": "Después de una lluvia fuerte, el granjero cruza el campo mojado con su tractor. Las ruedas grandes se hunden en el barro blando. El tractor no puede avanzar ni retroceder. El granjero debe esperar a que se seque el campo. ¿Qué detiene al tractor?",
+      "options": [
+        "El barro",
+        "La nieve",
+        "La arena",
+        "La lluvia"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué está blando después de la lluvia?",
+      "icon": "celebration"
+    },
+    {
+      "id": 302,
+      "story": "Un hámster pequeño está en su jaula y come semillas. Se mete las semillas en las dos mejillas hasta que quedan redondas y gordas. Luego lleva las semillas a su nidito. ¿Dónde guarda el hámster las semillas?",
+      "options": [
+        "En su cola",
+        "En sus mejillas",
+        "En sus patas",
+        "En sus orejas"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué se pone redondo y gordo?",
+      "icon": "celebration"
+    },
+    {
+      "id": 303,
+      "story": "Una niña planta semillas en el bancal del jardín. Cada mañana, los pájaros picotean las semillas de la tierra. La niña cubre el bancal con una red fina. Ahora los pájaros no pueden llegar a las semillas. ¿Qué mantiene a los pájaros lejos de las semillas?",
+      "options": [
+        "Una valla",
+        "Un tejado",
+        "Una red",
+        "Una manta"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué cubre el bancal?",
+      "icon": "celebration"
+    },
+    {
+      "id": 304,
+      "story": "Un niño dobla un trozo grande de periódico una y otra vez. Hace un sombrero alto y puntiagudo con el papel. Se lo pone en la cabeza y marcha por el jardín como un soldado. ¿Qué hace el niño con el periódico?",
+      "options": [
+        "Un barco de papel",
+        "Un avión de papel",
+        "Un abanico de papel",
+        "Un sombrero de papel"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué se pone en la cabeza?",
+      "icon": "celebration"
+    },
+    {
+      "id": 305,
+      "story": "Un pez dorado nada en su pecera redonda sobre la mesa. Salta alto fuera del agua y cae sobre la mesa. La niña lo recoge con cuidado y lo devuelve al agua. El pez se aleja nadando contento. ¿Dónde cayó el pez dorado?",
+      "options": [
+        "Sobre la mesa",
+        "En el suelo",
+        "En el jardín",
+        "En el estanque"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué hay debajo de la pecera?",
+      "icon": "celebration"
+    },
+    {
+      "id": 306,
+      "story": "Un niño patea su balón con fuerza en el jardín. El balón rueda hasta el bancal de flores y aplasta las flores. Mamá mira las flores y mueve la cabeza. El niño pide perdón. ¿Qué le hizo el balón a las flores?",
+      "options": [
+        "Las regó",
+        "Las aplastó",
+        "Las recogió",
+        "Las plantó"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Adónde rodó el balón?",
+      "icon": "celebration"
+    },
+    {
+      "id": 307,
+      "story": "Mamá pone la ropa en la lavadora y la enciende. La ropa gira y gira dentro. El gato se sienta en el suelo y mira la máquina con los ojos muy abiertos. ¿Qué mira el gato?",
+      "options": [
+        "La televisión",
+        "El reloj",
+        "La lavadora",
+        "La nevera"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué hace girar la ropa?",
+      "icon": "celebration"
+    },
+    {
+      "id": 308,
+      "story": "Una musiquita suena en la calle. Es el camión de los helados que dobla la esquina. El perro oye la música y corre hacia la puerta. El niño corre tras él con sus monedas. ¿Qué toca música en la calle?",
+      "options": [
+        "El cartero",
+        "El autobús escolar",
+        "El granjero",
+        "El camión de los helados"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué vende helados en la calle?",
+      "icon": "celebration"
+    },
+    {
+      "id": 309,
+      "story": "En verano, un campo está lleno de flores rojas brillantes. Se mecen con el viento entre la hierba alta. Los niños recogen algunas y las ponen en un jarrón en casa. ¿Qué flores rojas crecen en el campo?",
+      "options": [
+        "Amapolas",
+        "Rosas",
+        "Tulipanes",
+        "Margaritas"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué flores rojas crecen silvestres en un campo?",
+      "icon": "celebration"
+    },
+    {
+      "id": 310,
+      "story": "Mamá hace chocolate caliente en una tarde fría. Lo sirve en una taza grande. Pone dulces blancos y suaves encima, y flotan sobre la bebida. Los niños lo beben despacio y sonríen. ¿Qué flota sobre el chocolate caliente?",
+      "options": [
+        "Cubitos de hielo",
+        "Malvaviscos",
+        "Piedras",
+        "Galletas"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué dulces blancos y suaves flotan encima?",
+      "icon": "celebration"
+    }
+  ]
+}

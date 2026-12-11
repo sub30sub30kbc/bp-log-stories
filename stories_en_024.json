@@ -1,0 +1,135 @@
+{
+  "language": "en",
+  "stories": [
+    {
+      "id": 231,
+      "story": "A tiny seahorse swims in the sea, standing up straight. It curls its little tail around a piece of seaweed so the waves cannot carry it away. What does the seahorse hold on to?",
+      "options": [
+        "A rock",
+        "A shell",
+        "A fish",
+        "The seaweed"
+      ],
+      "answerIndex": 3,
+      "hint": "What does its tail curl around?",
+      "icon": "waves"
+    },
+    {
+      "id": 232,
+      "story": "A small green lizard sits on a warm rock in the sun. It does not move at all. When a shadow falls over the rock, the lizard darts away in a flash. Where does the lizard sit?",
+      "options": [
+        "In the pond",
+        "Under a leaf",
+        "On a warm rock",
+        "In a hole"
+      ],
+      "answerIndex": 2,
+      "hint": "What does the sun warm?",
+      "icon": "wb_sunny"
+    },
+    {
+      "id": 233,
+      "story": "A chameleon sits on a green leaf. Its skin slowly changes and becomes green like the leaf. A boy looks for it and cannot see it at all. What colour does the chameleon become?",
+      "options": [
+        "Red",
+        "Green",
+        "Blue",
+        "Yellow"
+      ],
+      "answerIndex": 1,
+      "hint": "What colour is the leaf?",
+      "icon": "celebration"
+    },
+    {
+      "id": 234,
+      "story": "A snake rubs against a rough stone in the garden. Its old skin comes off in one long piece, and underneath is a new shiny skin. The old skin lies on the grass. What does the snake leave on the grass?",
+      "options": [
+        "Its old skin",
+        "Its tail",
+        "A stone",
+        "An egg"
+      ],
+      "answerIndex": 0,
+      "hint": "What comes off in one long piece?",
+      "icon": "grass"
+    },
+    {
+      "id": 235,
+      "story": "At night, a red fox comes into the garden. It does not touch the hens in their house. It eats the sweet apples that fell from the tree. What does the fox eat?",
+      "options": [
+        "The apples",
+        "The hens",
+        "The carrots",
+        "The bread"
+      ],
+      "answerIndex": 0,
+      "hint": "What fell from the tree?",
+      "icon": "grass"
+    },
+    {
+      "id": 236,
+      "story": "At dawn, a deer comes out of the forest to the little stream. It bends its head down and drinks the cold clear water. Then it runs back into the trees. What does the deer drink?",
+      "options": [
+        "Milk",
+        "Water",
+        "Juice",
+        "Rain"
+      ],
+      "answerIndex": 1,
+      "hint": "What flows in the stream?",
+      "icon": "park"
+    },
+    {
+      "id": 237,
+      "story": "A mole digs tunnels under the garden all night. In the morning, little hills of fresh earth stand in a row on the lawn. The gardener knows who was busy in the dark. Who made the little hills?",
+      "options": [
+        "The rabbit",
+        "The mouse",
+        "The mole",
+        "The worm"
+      ],
+      "answerIndex": 2,
+      "hint": "Who digs under the ground?",
+      "icon": "grass"
+    },
+    {
+      "id": 238,
+      "story": "A beaver swims in the river with a stick in its teeth. It carries sticks and mud to one place and builds a wall across the river. The water stops and makes a small pond. What does the beaver build?",
+      "options": [
+        "A nest",
+        "A house",
+        "A bridge",
+        "A dam"
+      ],
+      "answerIndex": 3,
+      "hint": "What stops the river water?",
+      "icon": "water"
+    },
+    {
+      "id": 239,
+      "story": "An otter climbs up the muddy river bank. Then it slides down into the water on its belly, splash! It climbs up and slides down again and again. What does the otter slide down?",
+      "options": [
+        "A tree",
+        "A rock",
+        "A hill",
+        "The muddy bank"
+      ],
+      "answerIndex": 3,
+      "hint": "What is muddy beside the river?",
+      "icon": "water"
+    },
+    {
+      "id": 240,
+      "story": "At the zoo, a big lion opens its mouth wide and roars. The sound is so loud that all the visitors stop and listen. The little lion cubs hide behind their mother. What sound does the lion make?",
+      "options": [
+        "A bark",
+        "A song",
+        "A roar",
+        "A whistle"
+      ],
+      "answerIndex": 2,
+      "hint": "What is louder than a bark?",
+      "icon": "celebration"
+    }
+  ]
+}

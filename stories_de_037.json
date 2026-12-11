@@ -1,0 +1,135 @@
+{
+  "language": "de",
+  "stories": [
+    {
+      "id": 361,
+      "story": "Jeden Morgen wirft ein Junge eine kleine Münze in sein rosa Sparschwein. Er schüttelt es und hört ein fröhliches Klappern. Nach einem Monat fühlt es sich schwer in seiner Hand an. Er lächelt, denn seine Ersparnisse wachsen. Was ist im Sparschwein?",
+      "options": [
+        "Spielzeug",
+        "Süßigkeiten",
+        "Münzen",
+        "Steine"
+      ],
+      "answerIndex": 2,
+      "hint": "Was wirft er jeden Morgen hinein?",
+      "icon": "celebration"
+    },
+    {
+      "id": 362,
+      "story": "Ein Mädchen lässt an einer kalten Nacht ein Glas Wasser auf dem Gartentisch stehen. Am Morgen ist das Wasser hart und klar wie Glas. Sie klopft mit einem Löffel dagegen, und es bewegt sich gar nicht. Was ist in der kalten Nacht mit dem Wasser passiert?",
+      "options": [
+        "Es ist gefroren",
+        "Es hat gekocht",
+        "Es ist weggelaufen",
+        "Es wurde zu Milch"
+      ],
+      "answerIndex": 0,
+      "hint": "Was macht die kalte Nacht mit dem Wasser?",
+      "icon": "celebration"
+    },
+    {
+      "id": 363,
+      "story": "Ein Mädchen faltet ein Quadrat aus weißem Papier immer wieder. Sie schneidet mit ihrer Schere kleine Formen aus den Rändern. Dann öffnet sie das Papier langsam, und ein hübsches Muster erscheint. Was hat das Mädchen aus dem Papier gemacht?",
+      "options": [
+        "Ein Papierboot",
+        "Ein Papierhut",
+        "Ein Papierflieger",
+        "Eine Schneeflocke aus Papier"
+      ],
+      "answerIndex": 3,
+      "hint": "Was fällt im Winter vom Himmel?",
+      "icon": "celebration"
+    },
+    {
+      "id": 364,
+      "story": "Ein Mädchen pflückt dunkle Beeren vom großen Busch am Zaun. Die Beeren sind süß, und ihre Finger werden lila, während sie pflückt. Sie füllt ihren Korb und nimmt sie für einen Kuchen mit nach Hause. Was hat das Mädchen gepflückt?",
+      "options": [
+        "Erdbeeren",
+        "Brombeeren",
+        "Kirschen",
+        "Trauben"
+      ],
+      "answerIndex": 1,
+      "hint": "Welche Farbe haben ihre Finger jetzt?",
+      "icon": "celebration"
+    },
+    {
+      "id": 365,
+      "story": "Ein Junge hebt die Fußmatte an der Haustür hoch und findet darunter einen kleinen silbernen Schlüssel. Er probiert den Schlüssel am Gartenschuppen aus, und das Schloss öffnet sich mit einem Klick. Jetzt kann er seinen Ball aus dem Schuppen holen. Was war unter der Fußmatte versteckt?",
+      "options": [
+        "Eine Münze",
+        "Ein Schlüssel",
+        "Ein Stein",
+        "Ein Blatt"
+      ],
+      "answerIndex": 1,
+      "hint": "Was öffnet den Schuppen?",
+      "icon": "sports_soccer"
+    },
+    {
+      "id": 366,
+      "story": "Ein Mädchen legt ihre Lieblingspuppe in ein winziges Bett in der Ecke ihres Zimmers. Sie deckt die Puppe mit einer kleinen rosa Decke zu und singt ihr ein leises Lied. Die Puppe schläft die ganze Nacht in ihrem kleinen Bett. Wer schläft in dem winzigen Bett?",
+      "options": [
+        "Die Katze",
+        "Ihr Bruder",
+        "Der Hund",
+        "Ihre Puppe"
+      ],
+      "answerIndex": 3,
+      "hint": "Wer trägt die kleine rosa Decke?",
+      "icon": "music_note"
+    },
+    {
+      "id": 367,
+      "story": "Ein Junge stellt sein rotes Spielzeugauto oben auf eine lange Rampe im Garten. Er lässt es los, und das Auto saust die Rampe hinunter und über das Gras. Es bleibt am Zaun stehen, und der Junge läuft, um es zu holen. Was saust die Rampe hinunter?",
+      "options": [
+        "Ein Spielzeugauto",
+        "Ein Ball",
+        "Ein Drachen",
+        "Ein Stein"
+      ],
+      "answerIndex": 0,
+      "hint": "Was hat er oben auf die Rampe gestellt?",
+      "icon": "celebration"
+    },
+    {
+      "id": 368,
+      "story": "Jeden Abend schaut ein Junge aus seinem Fenster den Mond an. In einer Nacht ist er ein dünnes silbernes Lächeln. Eine Woche später ist er groß, rund und hell. Der Junge sieht, wie er jede Nacht größer wird. Was wird am Himmel größer?",
+      "options": [
+        "Die Sonne",
+        "Ein Stern",
+        "Der Mond",
+        "Eine Wolke"
+      ],
+      "answerIndex": 2,
+      "hint": "Was verändert seine Form am Nachthimmel?",
+      "icon": "celebration"
+    },
+    {
+      "id": 369,
+      "story": "Ein Junge findet eine weiche weiße Feder auf dem Gartenweg. Sie ist leicht wie Luft und schwebt, wenn er darauf bläst. Er steckt die Feder in seinen Hut und geht stolz nach Hause. Was hat der Junge auf dem Weg gefunden?",
+      "options": [
+        "Ein Blatt",
+        "Ein Stein",
+        "Eine Blume",
+        "Eine Feder"
+      ],
+      "answerIndex": 3,
+      "hint": "Was ist leicht wie Luft?",
+      "icon": "celebration"
+    },
+    {
+      "id": 370,
+      "story": "Ein Mädchen geht am Strand spazieren, wenn das Meer zurückgeht. Sie hebt einen flachen Stein in einer kleinen Wasserpfütze hoch und findet eine winzige Krabbe, die sich darunter versteckt. Die Krabbe winkt mit ihren kleinen Scheren und huscht davon. Was versteckt sich unter dem Stein in der Pfütze?",
+      "options": [
+        "Ein Fisch",
+        "Eine winzige Krabbe",
+        "Ein Seestern",
+        "Eine Muschel"
+      ],
+      "answerIndex": 1,
+      "hint": "Was winkt mit seinen kleinen Scheren?",
+      "icon": "celebration"
+    }
+  ]
+}

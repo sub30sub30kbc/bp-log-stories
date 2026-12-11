@@ -1,0 +1,135 @@
+{
+  "language": "en",
+  "stories": [
+    {
+      "id": 411,
+      "story": "Every evening, Grandmother lights a tall white candle on the table. Its small flame dances and gives a warm light. When the wind blows through the window, the flame goes out. A thin line of smoke rises into the air. What gives the warm light?",
+      "options": [
+        "The candle",
+        "The lamp",
+        "The sun",
+        "The torch"
+      ],
+      "answerIndex": 0,
+      "hint": "It melts a little every time it burns.",
+      "icon": "local_fire_department"
+    },
+    {
+      "id": 412,
+      "story": "Mother fills a metal pot with water and puts it on the stove. Soon the water starts to bubble and sing. A thin whistle comes from the spout, and steam rises into the air. Mother turns off the stove and pours the hot water. What sings when the water boils?",
+      "options": [
+        "The teapot",
+        "The kettle",
+        "The pan",
+        "The cup"
+      ],
+      "answerIndex": 1,
+      "hint": "It has a spout and a whistle.",
+      "icon": "music_note"
+    },
+    {
+      "id": 413,
+      "story": "On a hot day, a girl pours orange juice into a tall glass. She drops three clear cubes into the juice. The cubes make the juice cold, but slowly they grow smaller and smaller. At last, they are gone, and the juice is cold. What made the juice cold?",
+      "options": [
+        "The glass",
+        "The spoon",
+        "The ice",
+        "The orange"
+      ],
+      "answerIndex": 2,
+      "hint": "It melts in a warm drink.",
+      "icon": "celebration"
+    },
+    {
+      "id": 414,
+      "story": "Mother puts the dirty shirts into a big white box in the kitchen. She adds soap and presses a button. The box hums and spins round and round. An hour later, the shirts come out clean and wet. What washed the shirts?",
+      "options": [
+        "The sink",
+        "The basket",
+        "The tap",
+        "The washing machine"
+      ],
+      "answerIndex": 3,
+      "hint": "It spins the clothes round and round.",
+      "icon": "kitchen"
+    },
+    {
+      "id": 415,
+      "story": "After a hot shower, the boy looks at the bathroom mirror. The mirror is all cloudy, and he cannot see his face. He wipes it with his hand, and a clear patch appears. Soon the cloud comes back again. What is cloudy after the hot shower?",
+      "options": [
+        "The mirror",
+        "The window",
+        "The picture",
+        "The door"
+      ],
+      "answerIndex": 0,
+      "hint": "You look into it to see your face.",
+      "icon": "visibility"
+    },
+    {
+      "id": 416,
+      "story": "Grandmother pours hot water into a round pot with a spout. She adds tea leaves and waits a little while. Then she pours the brown tea into small cups for everyone. The pot is empty at the end, and everyone is warm. What holds the tea?",
+      "options": [
+        "The kettle",
+        "The teapot",
+        "The cup",
+        "The jug"
+      ],
+      "answerIndex": 1,
+      "hint": "It has a spout and a little lid.",
+      "icon": "celebration"
+    },
+    {
+      "id": 417,
+      "story": "In autumn, dry leaves cover the garden path. Father takes a long stick with stiff hairs at the end. He sweeps the leaves into a big pile by the fence. The path is clean again in ten minutes. What cleaned the path?",
+      "options": [
+        "The rake",
+        "The shovel",
+        "The broom",
+        "The hose"
+      ],
+      "answerIndex": 2,
+      "hint": "It has stiff hairs at the end of a long stick.",
+      "icon": "grass"
+    },
+    {
+      "id": 418,
+      "story": "Every Monday morning, the big green bin by the gate is full of bags. A loud truck stops at our house, and two men lift the bin and tip it into the truck. The bin comes back empty, ready for a new week. What holds the rubbish all week?",
+      "options": [
+        "The box",
+        "The bag",
+        "The basket",
+        "The dustbin"
+      ],
+      "answerIndex": 3,
+      "hint": "It stands by the gate and the truck empties it.",
+      "icon": "celebration"
+    },
+    {
+      "id": 419,
+      "story": "The postman stops at our gate and opens the small metal box on the wall. He puts a white envelope inside and walks on to the next house. Mother opens the box and smiles when she sees the letter from her sister. What did the postman bring?",
+      "options": [
+        "The letter",
+        "The parcel",
+        "The newspaper",
+        "The key"
+      ],
+      "answerIndex": 0,
+      "hint": "It comes in a white envelope.",
+      "icon": "mail"
+    },
+    {
+      "id": 420,
+      "story": "On her birthday, a girl finds a square box on the table. It is wrapped in bright paper with a red ribbon on top. She pulls the ribbon, opens the box, and finds a soft toy bear inside. She hugs it all day. What was in the bright paper?",
+      "options": [
+        "A cake",
+        "A present",
+        "A book",
+        "A hat"
+      ],
+      "answerIndex": 1,
+      "hint": "You open it on your birthday.",
+      "icon": "celebration"
+    }
+  ]
+}

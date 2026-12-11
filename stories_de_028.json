@@ -1,0 +1,135 @@
+{
+  "language": "de",
+  "stories": [
+    {
+      "id": 271,
+      "story": "Mama pflückt gelbe Zitronen vom Baum. Sie presst den Saft in einen Krug, gibt Zucker und kaltes Wasser dazu und rührt gut um. Die Kinder trinken es an einem heißen Tag und lächeln. Was macht Mama aus den Zitronen?",
+      "options": [
+        "Milch",
+        "Tee",
+        "Limonade",
+        "Suppe"
+      ],
+      "answerIndex": 2,
+      "hint": "Welches Getränk macht man aus Zitronen?",
+      "icon": "celebration"
+    },
+    {
+      "id": 272,
+      "story": "Ein Mädchen springt nach dem Regen in die Pfützen. Sie spritzt und lacht und springt von einer Pfütze zur nächsten. Als sie nach Hause kommt, ist ihr Kleid voller brauner Flecken. Was hat die braunen Flecken auf ihrem Kleid gemacht?",
+      "options": [
+        "Der Regen",
+        "Das Gras",
+        "Der Sand",
+        "Die schlammigen Pfützen"
+      ],
+      "answerIndex": 3,
+      "hint": "Worin ist sie gesprungen?",
+      "icon": "celebration"
+    },
+    {
+      "id": 273,
+      "story": "Mama stellt die Einkäufe in einer großen Papiertüte auf den Tisch. Die Tüte bewegt sich! Eine kleine Pfote kommt heraus, dann erscheint ein kleines Köpfchen. Die Katze hat sich die ganze Zeit in der Tüte versteckt. Wo hat sich die Katze versteckt?",
+      "options": [
+        "In der Papiertüte",
+        "Im Garten",
+        "Unter dem Bett",
+        "Auf dem Dach"
+      ],
+      "answerIndex": 0,
+      "hint": "Was raschelt, wenn es sich bewegt?",
+      "icon": "celebration"
+    },
+    {
+      "id": 274,
+      "story": "Im Herbst weht der Wind stark durch den Apfelbaum. Die Zweige schütteln sich hin und her. Reife Äpfel fallen einer nach dem anderen zu Boden. Die Kinder füllen ihre Körbe mit Äpfeln. Was schüttelt die Äpfel herunter?",
+      "options": [
+        "Der Regen",
+        "Der Wind",
+        "Die Vögel",
+        "Der Bauer"
+      ],
+      "answerIndex": 1,
+      "hint": "Was weht im Herbst stark?",
+      "icon": "celebration"
+    },
+    {
+      "id": 275,
+      "story": "Ein Mädchen geht an einem windigen Morgen zur Schule. Ihr langes Haar weht ihr ins Gesicht, und sie schiebt es immer wieder zurück. Ihr Hut fliegt fast auch weg. Was weht ihr Haar ins Gesicht?",
+      "options": [
+        "Der Regen",
+        "Die Sonne",
+        "Der Wind",
+        "Der Ventilator"
+      ],
+      "answerIndex": 2,
+      "hint": "Was weht an einem windigen Tag?",
+      "icon": "celebration"
+    },
+    {
+      "id": 276,
+      "story": "Ein Kaninchen frisst Gras auf der Wiese, als es ein lautes Geräusch hört. Es klopft wieder und wieder mit einem Hinterbein auf den Boden. Die anderen Kaninchen hören den Klang und hüpfen in Sicherheit. Wie warnt das Kaninchen die anderen?",
+      "options": [
+        "Es läuft weg",
+        "Es schläft",
+        "Es frisst Gras",
+        "Es klopft mit dem Bein auf den Boden"
+      ],
+      "answerIndex": 3,
+      "hint": "Was macht es mit seinem Hinterbein?",
+      "icon": "celebration"
+    },
+    {
+      "id": 277,
+      "story": "Ein Bauer trägt einen Eimer Hafer zum Stall. Sein Pferd hört den Eimer und wiehert laut. Das Pferd frisst den Hafer glücklich aus dem Eimer. Der Bauer lächelt und streichelt das Pferd. Was frisst das Pferd aus dem Eimer?",
+      "options": [
+        "Hafer",
+        "Karotten",
+        "Äpfel",
+        "Heu"
+      ],
+      "answerIndex": 0,
+      "hint": "Was hat der Bauer im Eimer getragen?",
+      "icon": "celebration"
+    },
+    {
+      "id": 278,
+      "story": "Ein Junge fährt mit dem Fahrrad zur Schule. Er tritt kräftig in die Pedale, aber das Fahrrad bewegt sich nicht. Er schaut nach unten und sieht, dass die Kette vom Rad gesprungen ist. Was hat das Fahrrad gestoppt?",
+      "options": [
+        "Die Klingel ist kaputt",
+        "Die Kette ist abgesprungen",
+        "Der Reifen ist geplatzt",
+        "Der Sattel ist abgefallen"
+      ],
+      "answerIndex": 1,
+      "hint": "Was verbindet die Pedale mit dem Rad?",
+      "icon": "celebration"
+    },
+    {
+      "id": 279,
+      "story": "Eine Katze schläft in einem warmen Sonnenfleck auf dem Teppich. Wenn die Sonne durch das Zimmer wandert, wandert auch der Sonnenfleck. Die Katze wacht auf, geht hinüber und legt sich wieder in den sonnigen Fleck. Wem folgt die Katze durch das Zimmer?",
+      "options": [
+        "Dem Hund",
+        "Dem Futter",
+        "Dem warmen Sonnenlicht",
+        "Dem Mond"
+      ],
+      "answerIndex": 2,
+      "hint": "Was ist warm auf dem Teppich?",
+      "icon": "celebration"
+    },
+    {
+      "id": 280,
+      "story": "Mama hängt die saubere Wäsche zum Trocknen auf die Leine. Eine Ziege von nebenan kommt in den Garten. Sie reckt sich und frisst ein weißes Hemd von der Leine. Mama lacht, aber das Hemd ist weg. Was hat die Ziege gefressen?",
+      "options": [
+        "Das Gras",
+        "Den Zaun",
+        "Die Blumen",
+        "Das weiße Hemd"
+      ],
+      "answerIndex": 3,
+      "hint": "Wer frisst fast alles gern?",
+      "icon": "celebration"
+    }
+  ]
+}

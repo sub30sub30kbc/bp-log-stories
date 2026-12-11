@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "jokes": [
+    {
+      "id": 111,
+      "joke": "Planté zanahorias en el jardín. Crecieron con formas extrañas. Una parece un hombre bailando. La guardamos como la estrella del jardín."
+    },
+    {
+      "id": 112,
+      "joke": "Las manzanas cayeron de nuestro árbol. Hicimos tarta de manzana, zumo de manzana y mermelada de manzana. El árbol nos dio un menú completo."
+    },
+    {
+      "id": 113,
+      "joke": "Mis rosas tienen espinas. Llevo guantes, pero las rosas ganan a veces."
+    },
+    {
+      "id": 114,
+      "joke": "Las abejas visitan mis flores todas las mañanas. Creo que tienen un horario, y mi jardín es su primera parada."
+    },
+    {
+      "id": 115,
+      "joke": "Planté menta en el jardín. Ahora la menta crece por todas partes. El jardín huele bien y la menta es la dueña del jardín."
+    },
+    {
+      "id": 116,
+      "joke": "Nuestra calabaza creció tanto que no podía cargarla. La llevamos a casa rodando como una rueda."
+    },
+    {
+      "id": 117,
+      "joke": "Mi hijo plantó una semilla y la riega todos los días. Cada mañana le pregunta: \"¿Ya eres un árbol?\""
+    },
+    {
+      "id": 118,
+      "joke": "La lluvia llenó mi regadera. La naturaleza regó el jardín por mí, y yo me llevé el mérito."
+    },
+    {
+      "id": 119,
+      "joke": "Plantamos flores para las mariposas. Las mariposas vinieron, y ahora mi jardín es un hotel de mariposas."
+    },
+    {
+      "id": 120,
+      "joke": "Hice un espantapájaros para el jardín. Los pájaros se sientan en sus hombros y lo usan como parada de autobús."
+    }
+  ]
+}

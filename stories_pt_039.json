@@ -1,0 +1,135 @@
+{
+  "language": "pt",
+  "stories": [
+    {
+      "id": 381,
+      "story": "Uma menina abre vagens verdes no jardim e encontra filas de ervilhas pequenas e redondas lá dentro. As ervilhas saltam uma a uma para a sua tigela. Ela come uma e sabe a doce e fresco. O que salta das vagens verdes?",
+      "options": [
+        "Feijões",
+        "Ervilhas",
+        "Pedras",
+        "Sementes"
+      ],
+      "answerIndex": 1,
+      "hint": "O que é pequeno, redondo e verde?",
+      "icon": "celebration"
+    },
+    {
+      "id": 382,
+      "story": "O pai cozinha milho na espiga para o jantar. O milho é amarelo e doce, e a manteiga derrete sobre ele. O menino segura-o com as duas mãos e come-o às voltas. O que come o menino com as duas mãos?",
+      "options": [
+        "Uma cenoura",
+        "Uma sanduíche",
+        "Uma maçã",
+        "Milho na espiga"
+      ],
+      "answerIndex": 3,
+      "hint": "O que é amarelo e doce?",
+      "icon": "celebration"
+    },
+    {
+      "id": 383,
+      "story": "Todas as manhãs, o pai faz uma bebida quente na cozinha. O vapor sobe da sua chávena e o cheiro acorda toda a casa. Ele bebe-a devagar e lê o jornal. Que bebida quente faz o pai todas as manhãs?",
+      "options": [
+        "Chá",
+        "Leite",
+        "Café",
+        "Sumo"
+      ],
+      "answerIndex": 2,
+      "hint": "O que cheira e acorda a casa?",
+      "icon": "celebration"
+    },
+    {
+      "id": 384,
+      "story": "Um menino colhe fruta da árvore do jardim. A fruta é redonda, roxa e doce. Ele come uma e o sumo escorre-lhe pelo queixo. O seu cesto depressa fica cheio. Que fruta colhe o menino?",
+      "options": [
+        "Ameixas",
+        "Maçãs",
+        "Laranjas",
+        "Peras"
+      ],
+      "answerIndex": 0,
+      "hint": "Que fruta é redonda e roxa?",
+      "icon": "celebration"
+    },
+    {
+      "id": 385,
+      "story": "Uma menina colhe fruta da árvore velha junto ao muro. A fruta é verde e doce, e é macia quando ela a aperta com cuidado. Ela põe quatro no cesto para o almoço. Que fruta colhe a menina?",
+      "options": [
+        "Maçãs",
+        "Ameixas",
+        "Limões",
+        "Peras"
+      ],
+      "answerIndex": 3,
+      "hint": "Que fruta é verde e macia?",
+      "icon": "celebration"
+    },
+    {
+      "id": 386,
+      "story": "A mãe descasca uma cebola na cozinha para fazer sopa. Os olhos dela começam a lacrimejar e depressa as lágrimas escorrem-lhe pelas bochechas. Ela ri e abre a janela. O que faz lacrimejar os olhos da mãe?",
+      "options": [
+        "O fumo",
+        "O sabão",
+        "Uma cebola",
+        "A pimenta"
+      ],
+      "answerIndex": 2,
+      "hint": "O que pomos na sopa?",
+      "icon": "celebration"
+    },
+    {
+      "id": 387,
+      "story": "Uma menina corta um legume comprido e verde na tábua. Por dentro, é verde-claro e cheio de água. Ela come uma fatia e é fresco e frio. Que legume corta a menina?",
+      "options": [
+        "Um pepino",
+        "Uma cenoura",
+        "Uma batata",
+        "Uma couve"
+      ],
+      "answerIndex": 0,
+      "hint": "O que é comprido, verde e fresco?",
+      "icon": "celebration"
+    },
+    {
+      "id": 388,
+      "story": "Uma menina tem um porquinho-da-índia numa casota no jardim. Quando ela traz alface fresca, o animalzinho guincha de alegria e mordisca-a feliz. Tem pelo castanho macio e patinhas pequenas. O que guincha por alface?",
+      "options": [
+        "Um rato",
+        "Um porquinho-da-índia",
+        "Um coelho",
+        "Um hamster"
+      ],
+      "answerIndex": 1,
+      "hint": "Quem guincha de alegria?",
+      "icon": "celebration"
+    },
+    {
+      "id": 389,
+      "story": "Um periquito azul vive numa gaiola junto à janela. Todas as manhãs, ele canta uma canção doce e às vezes diz uma palavra clara: «Olá!». Toda a família sorri quando o ouve. Que pássaro diz «Olá!»?",
+      "options": [
+        "Um periquito",
+        "Um canário",
+        "Um pisco",
+        "Um papagaio"
+      ],
+      "answerIndex": 0,
+      "hint": "Quem diz uma palavra clara?",
+      "icon": "celebration"
+    },
+    {
+      "id": 390,
+      "story": "Um pardal castanho salta pelo caminho do jardim. É pequeno e rápido, e bica as migalhas que a menina deixou no degrau. Depois voa para a árvore e canta. Que passarinho castanho salta pelo caminho?",
+      "options": [
+        "Um pisco",
+        "Um pardal",
+        "Um pombo",
+        "Um corvo"
+      ],
+      "answerIndex": 1,
+      "hint": "O que é pequeno e castanho?",
+      "icon": "celebration"
+    }
+  ]
+}

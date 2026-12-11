@@ -1,0 +1,68 @@
+{
+  "series_id": "S047",
+  "language": "fr",
+  "title": "Le voyage en montgolfière",
+  "type": "travel",
+  "episodes": [
+    {
+      "episode": 1,
+      "id": "S047E01",
+      "title": "Le vieux ballon",
+      "text": "Dans le village de Green Valley vivait un vieux pilote de ballon nommé M. Albert. Il avait soixante-dix ans, des cheveux blancs et des yeux bleus bienveillants. Dans son jardin se tenait un grand ballon à air chaud appelé Le Nuage. Ses couleurs étaient le rouge, le jaune et le bleu, et il avait volé au-dessus de la vallée pendant quarante ans. Un matin de printemps, M. Albert mit une pancarte sur sa porte. Elle disait : Vols en ballon gratuits, un villageois à la fois, chaque samedi. Tout le village parla de la pancarte. Qui volerait le premier ? M. Albert sourit et regarda son vieux ballon. Le brûleur était vieux et fatigué, mais il espérait qu'il durerait encore un été."
+    },
+    {
+      "episode": 2,
+      "id": "S047E02",
+      "title": "Anna la boulangère vole la première",
+      "text": "Le premier samedi, Anna la boulangère fut la première à voler. Elle monta dans la nacelle avec un petit pain porte-bonheur. M. Albert alluma le brûleur, et le ballon s'éleva lentement au-dessus des toits du village. Anna rit de joie. De là-haut, le village ressemblait à un village de jouets. Elle vit sa boulangerie, l'église et la rivière qui brillait au soleil. M. Albert montra les champs de blé et le vieux moulin. Anna fit signe à son mari en bas. Puis le vent changea, et le ballon commença à dériver lentement vers la rivière. M. Albert tira sur la corde, mais le vent était fort. Ils allaient atterrir près de l'eau."
+    },
+    {
+      "episode": 3,
+      "id": "S047E03",
+      "title": "Un atterrissage près de la rivière",
+      "text": "Le ballon descendit doucement sur l'herbe près de la rivière. M. Albert et Anna sortirent et rirent. Le pêcheur, le vieux M. Ben, était assis près de l'eau avec sa canne à pêche. Il avait regardé tout le vol et il leur fit signe. Il les aida à plier le ballon et à porter la nacelle jusqu'à la route. M. Albert le remercia et lui promit un vol pour lui. Anna donna le petit pain à M. Ben, et il sourit. De retour au village, tout le monde demanda à Anna de raconter le vol. Elle leur parla du village de jouets en bas et de la rivière brillante. Le samedi suivant, l'instituteur M. Green volerait. Mais d'abord, M. Albert regarda le ballon et vit une petite déchirure dans la toile."
+    },
+    {
+      "episode": 4,
+      "id": "S047E04",
+      "title": "La petite déchirure",
+      "text": "M. Albert trouva une petite déchirure dans la toile rouge du ballon. Elle n'était pas plus grande que son pouce, mais une déchirure peut grandir avec le vent. Il ne pouvait pas voler avant de la réparer. Sa petite-fille Emma vint aider. Emma avait douze ans et elle aimait le ballon plus que tout. Ensemble, ils cousirent la déchirure avec du fil solide, et Emma tint la toile pendant que son grand-père travaillait. Cela prit tout l'après-midi, mais enfin la déchirure fut fermée. M. Albert essaya le ballon avec un court vol au-dessus de son jardin. Il vola bien. Le samedi suivant, l'instituteur M. Green monta dans la nacelle. De là-haut, il vit son école et ses élèves qui saluaient dans la cour. Puis Emma, qui regardait depuis le sol, vit quelque chose d'étrange. Le vieux moulin près de la rivière semblait cassé."
+    },
+    {
+      "episode": 5,
+      "id": "S047E05",
+      "title": "Le vieux moulin",
+      "text": "Emma raconta à son grand-père l'histoire du vieux moulin. Depuis le ballon, son toit semblait cassé et sa roue avait cessé de tourner. Le meunier, M. Sam, n'avait pas d'argent pour le réparer, et le village avait besoin de farine pour le pain. M. Albert eut une idée. Le samedi suivant, il emmena M. Sam dans le ballon pour que le meunier puisse voir son moulin d'en haut. M. Sam regarda son moulin, ses champs et la rivière. Il vit où le toit était cassé et où la roue était bloquée. Quand ils atterrirent, M. Sam sourit. Maintenant, il savait exactement quoi réparer. Mais pendant qu'ils pliaient le ballon, M. Albert regarda le ciel. Un nuage d'orage sombre arrivait par-dessus les collines."
+    },
+    {
+      "episode": 6,
+      "id": "S047E06",
+      "title": "Le nuage d'orage",
+      "text": "L'orage arriva vite par-dessus les collines, avec des nuages sombres et un vent fort. M. Albert était dans les airs avec le fermier, M. Joe, quand le vent commença à pousser le ballon vers les collines. M. Albert tira sur les cordes et fit descendre le ballon vite. Ils atterrirent dans un champ de foin, et le ballon resta couché sur le foin doux. M. Joe rit et aida M. Albert à plier la toile. La femme du fermier leur apporta du lait chaud et du pain, et ils attendirent que l'orage passe. M. Joe dit que le ballon avait eu de la chance d'atterrir dans son champ. Mais pendant qu'ils rangeaient la nacelle, M. Albert entendit un bruit étrange du brûleur. Il toussa et trembla, et il fronça les sourcils. Le vieux brûleur allait de plus en plus mal."
+    },
+    {
+      "episode": 7,
+      "id": "S047E07",
+      "title": "La pièce neuve du forgeron",
+      "text": "M. Albert porta le vieux brûleur chez le forgeron, M. Paul. Le forgeron le regarda et secoua la tête. Une petite pièce était usée, et sans elle le brûleur ne marchait pas bien. M. Paul dit qu'il pouvait faire une pièce neuve, mais cela prendrait trois jours. M. Albert attendit, et le troisième jour il retourna à la forge. La pièce neuve brillait à la lumière du feu, et M. Paul la mit dans le brûleur. M. Albert le remercia et lui promit un vol. Le samedi suivant, M. Paul monta dans la nacelle. Ils volèrent au-dessus de la forge, du marché et des champs verts. Mais pendant qu'ils volaient, M. Albert se sentit fatigué. Ses mains lui faisaient mal à force de tenir les cordes, et il pensa à la fête d'été. Il ne restait que deux semaines."
+    },
+    {
+      "episode": 8,
+      "id": "S047E08",
+      "title": "La lettre perdue",
+      "text": "Le village était occupé à préparer la fête d'été. M. Albert prévoyait un grand vol au-dessus de toute la vallée le jour de la fête. Mais d'abord, il restait un vol de samedi. Le facteur, M. Lee, monta dans la nacelle avec son sac de lettres. Pendant qu'ils volaient au-dessus de la vallée, une lettre glissa du sac et flotta comme un oiseau blanc. M. Lee fut très triste. La lettre était pour une femme du village voisin, et elle était très importante. M. Albert tourna le ballon et suivit la lettre vers le bas. Elle tomba doucement dans un champ de fleurs. M. Lee la ramassa et sourit, soulagé. Mais quand ils atterrirent, M. Albert regarda le ciel et fronça les sourcils. Le vent soufflait dans le mauvais sens pour la fête."
+    },
+    {
+      "episode": 9,
+      "id": "S047E09",
+      "title": "Le mauvais vent",
+      "text": "C'était la veille de la fête, et le vent était toujours mauvais. Il soufflait du nord, vers les collines, et M. Albert avait besoin d'un vent du sud pour voler au-dessus de la vallée. Toute la journée, le village regarda les drapeaux et les nuages. Emma resta avec son grand-père et l'aida à vérifier le ballon, les cordes et le brûleur. Tout était prêt, mais le vent ne tournait pas. Ce soir-là, les villageois vinrent dans le jardin de M. Albert avec des lanternes. Ils chantèrent des chansons et lui dirent de ne pas s'inquiéter. Si le vent restait mauvais, ils auraient quand même une belle fête. M. Albert les remercia et alla se coucher. À l'aube, Emma courut dans sa chambre. Le vent avait tourné."
+    },
+    {
+      "episode": 10,
+      "id": "S047E10",
+      "title": "Le vol de la fête",
+      "text": "Le matin de la fête, le vent soufflait doux et chaud depuis le sud. Tout le village vint au champ de la fête pour regarder. M. Albert et Emma montèrent ensemble dans la nacelle, et le ballon s'éleva lentement vers le ciel bleu. En dessous d'eux s'étendait toute la vallée : le village, la rivière, le moulin avec son toit neuf, les champs de blé et la place du marché pleine de gens. Emma salua tout le monde, et la foule applaudit et salua en retour. Ils volèrent au-dessus de la vallée pendant longtemps, puis M. Albert fit descendre le ballon doucement dans le champ de la fête. Tout le monde applaudit et cria de joie. M. Albert sourit à Emma. Le vieux ballon volerait encore l'été prochain."
+    }
+  ]
+}

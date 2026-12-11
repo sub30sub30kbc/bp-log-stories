@@ -1,0 +1,135 @@
+{
+  "language": "pt",
+  "stories": [
+    {
+      "id": 261,
+      "story": "Uma menina deixa sua meia branca na grama durante a noite. Não choveu nada. De manhã, a meia está molhada por todos os lados. A grama também está molhada. O que molhou a meia?",
+      "options": [
+        "O orvalho",
+        "A chuva",
+        "O rio",
+        "O cachorro"
+      ],
+      "answerIndex": 0,
+      "hint": "O que molha a grama numa manhã fresca?",
+      "icon": "celebration"
+    },
+    {
+      "id": 262,
+      "story": "Uma menina amarra uma fita vermelha no cabelo. O vento a leva e ela cai numa árvore. Um pássaro a pega e a leva embora. O pássaro está construindo algo na árvore. O que o pássaro faz com a fita?",
+      "options": [
+        "Come a fita",
+        "Usa a fita no ninho",
+        "Veste a fita",
+        "Joga a fita fora"
+      ],
+      "answerIndex": 1,
+      "hint": "O que o pássaro está construindo na árvore?",
+      "icon": "celebration"
+    },
+    {
+      "id": 263,
+      "story": "Um menino está junto à grande fonte da praça. Ele segura uma moedinha na mão. Ele fecha os olhos, joga a moeda na água e sorri. O que o menino faz na fonte?",
+      "options": [
+        "Compra uma bebida",
+        "Lava as mãos",
+        "Faz um pedido",
+        "Alimenta os peixes"
+      ],
+      "answerIndex": 2,
+      "hint": "O que as pessoas fazem quando jogam uma moeda na fonte?",
+      "icon": "celebration"
+    },
+    {
+      "id": 264,
+      "story": "Uma menina esquece de regar sua planta por uma semana. As folhas verdes murcham e parecem tristes. Ela dá à planta um bom gole de água. À noite, as folhas se levantam de novo. O que fez a planta se levantar de novo?",
+      "options": [
+        "O sol",
+        "O vento",
+        "A música",
+        "A água"
+      ],
+      "answerIndex": 3,
+      "hint": "Do que as plantas com sede precisam?",
+      "icon": "celebration"
+    },
+    {
+      "id": 265,
+      "story": "Um menino segura um balão vermelho grande no jardim. O vento o empurra contra uma roseira. Há um espinho afiado na rosa. Pum! O balão some. O que estourou o balão?",
+      "options": [
+        "Um espinho",
+        "O sol",
+        "A chuva",
+        "O vento"
+      ],
+      "answerIndex": 0,
+      "hint": "O que é afiado numa rosa?",
+      "icon": "celebration"
+    },
+    {
+      "id": 266,
+      "story": "Um menino pega uma maçã vermelha da árvore e morde. Dentro da maçã, ele vê um buraquinho e um bichinho branco. O bichinho comeu parte da maçã. O que comeu parte da maçã?",
+      "options": [
+        "Um pássaro",
+        "Um bichinho",
+        "A chuva",
+        "O sol"
+      ],
+      "answerIndex": 1,
+      "hint": "Que bichinho vive dentro das maçãs?",
+      "icon": "celebration"
+    },
+    {
+      "id": 267,
+      "story": "No jardim, uma fileira de girassóis altos está junto à cerca. De manhã, todos olham para o leste. À tarde, todos olham para o oeste. Eles seguem algo pelo céu o dia todo. O que os girassóis seguem?",
+      "options": [
+        "A lua",
+        "O vento",
+        "O sol",
+        "A chuva"
+      ],
+      "answerIndex": 2,
+      "hint": "O que cruza o céu de leste a oeste?",
+      "icon": "celebration"
+    },
+    {
+      "id": 268,
+      "story": "Um menino corre pelo jardim sob o sol. Algo corre com ele, mas nunca faz barulho. É escuro e comprido na grama. À noite, desaparece. O que corre com o menino sob o sol?",
+      "options": [
+        "Seu cachorro",
+        "Seu amigo",
+        "Sua pipa",
+        "Sua sombra"
+      ],
+      "answerIndex": 3,
+      "hint": "O que desaparece no escuro?",
+      "icon": "celebration"
+    },
+    {
+      "id": 269,
+      "story": "Uma vaca caminha devagar pelo campo, comendo grama. Enquanto caminha, um som suave de sino a acompanha. O som vem de um sino ao redor do pescoço dela. O fazendeiro ouve o sino e sabe onde ela está. O que toca enquanto a vaca caminha?",
+      "options": [
+        "Seu sino",
+        "Seu rabo",
+        "O portão",
+        "O vento"
+      ],
+      "answerIndex": 0,
+      "hint": "O que está pendurado no pescoço dela?",
+      "icon": "celebration"
+    },
+    {
+      "id": 270,
+      "story": "O jardineiro colhe rosas vermelhas da roseira. As rosas têm espinhos afiados nos caules. Ele usa luvas grossas nas mãos para os espinhos não o machucarem. O que protege as mãos dele dos espinhos?",
+      "options": [
+        "Seu chapéu",
+        "Suas luvas",
+        "Suas botas",
+        "Seu cachecol"
+      ],
+      "answerIndex": 1,
+      "hint": "O que cobre as mãos dele?",
+      "icon": "directions_car"
+    }
+  ]
+}

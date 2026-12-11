@@ -1,0 +1,135 @@
+{
+  "language": "pt",
+  "stories": [
+    {
+      "id": 161,
+      "story": "Uma pequena lagarta verde come folhas de um repolho a semana toda. Uma manhã ela fica pendurada numa folha dentro de uma casinha. Uma semana depois, uma linda borboleta sai voando. Em que a lagarta se transformou?",
+      "options": [
+        "Uma abelha",
+        "Um pássaro",
+        "Uma joaninha",
+        "Uma borboleta"
+      ],
+      "answerIndex": 3,
+      "hint": "O que sai voando da casinha?",
+      "icon": "celebration"
+    },
+    {
+      "id": 162,
+      "story": "Um pequeno girino nada no lago. Cada dia ele cresce um pouco. Logo nascem duas pernas, depois quatro, e ele perde a cauda. Em que o girino se transforma?",
+      "options": [
+        "Um peixe",
+        "Um sapo",
+        "Um pato",
+        "Um caracol"
+      ],
+      "answerIndex": 1,
+      "hint": "O que pula na margem do lago?",
+      "icon": "celebration"
+    },
+    {
+      "id": 163,
+      "story": "Um ouriço encontra comida no jardim. Um cão se aproxima, e o ouriço se enrola numa bola apertada. O cão cheira e vai embora. O que o ouriço faz quando o cão se aproxima?",
+      "options": [
+        "Se enrola numa bola",
+        "Foge correndo",
+        "Sobe numa árvore",
+        "Vai embora nadando"
+      ],
+      "answerIndex": 0,
+      "hint": "Que forma ele toma?",
+      "icon": "celebration"
+    },
+    {
+      "id": 164,
+      "story": "Um esquilo recolhe bolotas no outono e as esconde sob as folhas. No inverno, o chão está branco de neve, mas o esquilo ainda encontra comida. Onde o esquilo escondeu sua comida?",
+      "options": [
+        "No rio",
+        "No céu",
+        "Sob as folhas",
+        "No telhado"
+      ],
+      "answerIndex": 2,
+      "hint": "O que cobre o chão no outono?",
+      "icon": "celebration"
+    },
+    {
+      "id": 165,
+      "story": "Durante o dia, um morcego fica pendurado no telhado do celeiro velho. Ele dorme com as asas dobradas, pendurado pelos pés. Quando chega a noite, ele acorda e voa. Como o morcego dorme?",
+      "options": [
+        "Em pé",
+        "Deitado no chão",
+        "Nadando no lago",
+        "Pendurado de cabeça para baixo"
+      ],
+      "answerIndex": 3,
+      "hint": "Como ele fica pendurado no telhado?",
+      "icon": "celebration"
+    },
+    {
+      "id": 166,
+      "story": "No outono, um urso come muito e engorda. Quando chega a neve, ele dorme numa caverna o inverno todo. Na primavera, ele acorda com fome. Quando o urso dorme o inverno todo?",
+      "options": [
+        "No verão",
+        "No inverno",
+        "No outono",
+        "Na primavera"
+      ],
+      "answerIndex": 1,
+      "hint": "Quando há neve na caverna?",
+      "icon": "celebration"
+    },
+    {
+      "id": 167,
+      "story": "Um cisne branco desliza sobre o lago. Seu pescoço longo se dobra, e ele come as plantas verdes debaixo da água. Os patinhos o seguem em fila. De que cor é o cisne?",
+      "options": [
+        "Branco",
+        "Preto",
+        "Marrom",
+        "Cinza"
+      ],
+      "answerIndex": 0,
+      "hint": "De que cor é a neve?",
+      "icon": "celebration"
+    },
+    {
+      "id": 168,
+      "story": "No zoológico, um pavão abre sua cauda. A cauda está cheia de penas brilhantes azuis e verdes com olhos dourados. Todos os visitantes param para olhar. O que o pavão abre?",
+      "options": [
+        "Seu bico",
+        "Suas asas",
+        "Sua cauda",
+        "Seu ninho"
+      ],
+      "answerIndex": 2,
+      "hint": "O que está cheio de penas brilhantes?",
+      "icon": "celebration"
+    },
+    {
+      "id": 169,
+      "story": "Um corvo com sede encontra um jarro alto com um pouco de água no fundo. Seu bico não alcança a água. O corvo joga pedrinhas no jarro, e a água sobe. O que faz a água subir?",
+      "options": [
+        "A chuva",
+        "O sol",
+        "O vento",
+        "As pedrinhas"
+      ],
+      "answerIndex": 3,
+      "hint": "O que o corvo jogou dentro?",
+      "icon": "celebration"
+    },
+    {
+      "id": 170,
+      "story": "Um caranguejinho anda na areia molhada. Ele não anda reto como os outros animais. Ele anda de lado, clec-clec, para o mar. Como o caranguejo anda?",
+      "options": [
+        "Para trás",
+        "De lado",
+        "Em círculos",
+        "De cabeça para baixo"
+      ],
+      "answerIndex": 1,
+      "hint": "Para onde suas patas o levam?",
+      "icon": "directions_car"
+    }
+  ]
+}

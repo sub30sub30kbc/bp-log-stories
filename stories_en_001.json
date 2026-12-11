@@ -1,0 +1,135 @@
+{
+  "language": "en",
+  "stories": [
+    {
+      "id": 1,
+      "story": "Every morning, my cat sits by the window and watches the street. When the blue car passes, she stays asleep. When the red car passes, she runs to the door. What is the cat waiting for?",
+      "options": [
+        "Her owner",
+        "The postman",
+        "Her breakfast",
+        "The sun"
+      ],
+      "answerIndex": 0,
+      "hint": "Who comes home in the red car?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 2,
+      "story": "In the morning, the milk is gone and there are crumbs on the floor. The dog slept all night. The cat slept all night. The little boy has milk on his chin. Who drank the milk?",
+      "options": [
+        "The fridge",
+        "The cat",
+        "The little boy",
+        "The dog"
+      ],
+      "answerIndex": 2,
+      "hint": "Look at the milk on someone's chin.",
+      "icon": "local_drink"
+    },
+    {
+      "id": 3,
+      "story": "One shoe is by the door. The other shoe is in the garden. The dog is sleeping next to the shoe in the garden. What happened to the shoe?",
+      "options": [
+        "The wind took it",
+        "The dog took it",
+        "It walked away",
+        "The cat hid it"
+      ],
+      "answerIndex": 1,
+      "hint": "Who is sleeping next to the shoe?",
+      "icon": "meeting_room"
+    },
+    {
+      "id": 4,
+      "story": "Grandmother put twelve cookies on a plate and went outside. The children were playing in the garden. Grandfather was reading a book in the kitchen. An hour later, only four cookies were left. Who ate the cookies?",
+      "options": [
+        "Grandfather",
+        "The children",
+        "The cat",
+        "The dog"
+      ],
+      "answerIndex": 0,
+      "hint": "Who was in the kitchen the whole time?",
+      "icon": "cookie"
+    },
+    {
+      "id": 5,
+      "story": "It did not rain today. Father watered the garden with the hose. The dog ran through the water. The umbrella was standing in the garden. Now the umbrella is wet. What made it wet?",
+      "options": [
+        "The rain",
+        "The river",
+        "The bath",
+        "The hose water"
+      ],
+      "answerIndex": 3,
+      "hint": "Who was watering the garden?",
+      "icon": "umbrella"
+    },
+    {
+      "id": 6,
+      "story": "The doorbell rang five times today, but nobody was at the door. The postman did not come. The neighbours did not come. Our parrot was sitting by the door, looking very pleased. Who rang the bell?",
+      "options": [
+        "The parrot",
+        "The postman",
+        "The neighbour",
+        "The wind"
+      ],
+      "answerIndex": 0,
+      "hint": "Who learned the sound of the doorbell?",
+      "icon": "doorbell"
+    },
+    {
+      "id": 7,
+      "story": "I put a small mirror next to the fish tank. The fish swims to the mirror every day and looks at it for a long time. What is the fish looking at?",
+      "options": [
+        "The food",
+        "The mirror",
+        "Himself",
+        "Another fish"
+      ],
+      "answerIndex": 2,
+      "hint": "There is only one fish in the tank.",
+      "icon": "water_drop"
+    },
+    {
+      "id": 8,
+      "story": "On the train, a little boy counted something in the fields. He counted forty-three. At the end he said: \"They are winning!\" What was he counting?",
+      "options": [
+        "Clouds",
+        "Cows",
+        "Cars",
+        "Birds"
+      ],
+      "answerIndex": 1,
+      "hint": "They stand in the fields and eat grass.",
+      "icon": "train"
+    },
+    {
+      "id": 9,
+      "story": "Every morning at four, the whole street smells like warm bread. The shop is still closed. The baker is already working inside. Who wakes the street up with the smell?",
+      "options": [
+        "The baker",
+        "The milkman",
+        "The sun",
+        "The rooster"
+      ],
+      "answerIndex": 0,
+      "hint": "Who works before the sun comes up?",
+      "icon": "bakery_dining"
+    },
+    {
+      "id": 10,
+      "story": "I bought my cat a soft bed. She never sleeps in it. Every night she sleeps in the cardboard box the bed came in. Where does the cat sleep?",
+      "options": [
+        "In the bed",
+        "On the chair",
+        "Under the table",
+        "In the box"
+      ],
+      "answerIndex": 3,
+      "hint": "What did the bed come in?",
+      "icon": "pets"
+    }
+  ]
+}

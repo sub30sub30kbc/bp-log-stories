@@ -1,0 +1,135 @@
+{
+  "language": "de",
+  "stories": [
+    {
+      "id": 171,
+      "story": "Ein Mädchen findet einen Seestern am Strand, nachdem die Flut zurückgegangen ist. Der Seestern hat fünf Arme und liegt auf dem Sand. Sie legt ihn vorsichtig zurück ins Meer. Wie viele Arme hat der Seestern?",
+      "options": [
+        "Drei",
+        "Vier",
+        "Fünf",
+        "Sechs"
+      ],
+      "answerIndex": 2,
+      "hint": "Zähle die Arme.",
+      "icon": "celebration"
+    },
+    {
+      "id": 172,
+      "story": "Ein Junge isst Pommes am Strand. Eine Möwe stürzt herab und schnappt ihm eine Pommes aus der Hand. Der Junge lacht und hält sein Essen fester. Was hat die Möwe genommen?",
+      "options": [
+        "Eine Pommes",
+        "Einen Hut",
+        "Einen Schuh",
+        "Einen Ball"
+      ],
+      "answerIndex": 0,
+      "hint": "Was hat der Junge gegessen?",
+      "icon": "celebration"
+    },
+    {
+      "id": 173,
+      "story": "Nachts dreht sich ein helles Licht immer wieder auf dem hohen Turm am Meer. Die Schiffe sehen das Licht und bleiben von den Felsen fern. Wobei hilft das Licht den Schiffen?",
+      "options": [
+        "Fische finden",
+        "Von den Felsen fernbleiben",
+        "Nachts schlafen",
+        "Schneller fahren"
+      ],
+      "answerIndex": 1,
+      "hint": "Welche Gefahr gibt es in der Nähe des Ufers?",
+      "icon": "celebration"
+    },
+    {
+      "id": 174,
+      "story": "Ein Mädchen pflückt einen flauschigen weißen Löwenzahn. Sie pustet darauf, und die winzigen Samen schweben im Wind davon wie kleine Fallschirme. Wohin schweben die Samen davon?",
+      "options": [
+        "In den Teich",
+        "Unter den Tisch",
+        "In den Kühlschrank",
+        "Im Wind"
+      ],
+      "answerIndex": 3,
+      "hint": "Was trägt die Samen?",
+      "icon": "celebration"
+    },
+    {
+      "id": 175,
+      "story": "Nachdem der Regen aufhört, kommt die Sonne heraus. Ein wunderschönes Band aus Farben spannt sich über den Himmel. Die Kinder zählen die Farben und lächeln. Wann erscheint der Regenbogen?",
+      "options": [
+        "Nach dem Regen",
+        "Um Mitternacht",
+        "Im Schnee",
+        "Vor dem Sturm"
+      ],
+      "answerIndex": 0,
+      "hint": "Was hört kurz vorher auf?",
+      "icon": "celebration"
+    },
+    {
+      "id": 176,
+      "story": "Nach dem Regen schaut ein Junge in eine Pfütze. Er sieht den blauen Himmel und die weißen Wolken im Wasser. Er lächelt sein eigenes Gesicht in der Pfütze an. Was sieht der Junge in der Pfütze?",
+      "options": [
+        "Die Fische",
+        "Die Sterne",
+        "Den Himmel und die Wolken",
+        "Den Mond"
+      ],
+      "answerIndex": 2,
+      "hint": "Was ist über ihm?",
+      "icon": "celebration"
+    },
+    {
+      "id": 177,
+      "story": "An einem kalten Morgen ist das Fenster mit winzigen weißen Mustern bedeckt. Das Kind malt mit einem Finger eine Blume in den Frost. Die Muster sehen aus wie silberne Blätter. Was bedeckt das Fenster?",
+      "options": [
+        "Der Regen",
+        "Der Staub",
+        "Die Farbe",
+        "Der Frost"
+      ],
+      "answerIndex": 3,
+      "hint": "Was kommt an einem kalten Morgen?",
+      "icon": "bed"
+    },
+    {
+      "id": 178,
+      "story": "Eine Schneeflocke fällt auf die warme Hand eines Mädchens. Sie ist für einen Moment weiß und perfekt. Dann wird sie zu einem winzigen Wassertropfen. Wozu wird die Schneeflocke?",
+      "options": [
+        "Ein Stein",
+        "Ein Wassertropfen",
+        "Eine Blume",
+        "Ein Blatt"
+      ],
+      "answerIndex": 1,
+      "hint": "Was machen warme Hände mit Schnee?",
+      "icon": "celebration"
+    },
+    {
+      "id": 179,
+      "story": "Ein langer Eiszapfen hängt vom Dach. Die Sonne scheint darauf, und Wassertropfen fallen von seiner Spitze. Am Abend ist der Eiszapfen viel kürzer. Was passiert mit dem Eiszapfen in der Sonne?",
+      "options": [
+        "Er schmilzt",
+        "Er wird länger",
+        "Er wird rot",
+        "Er fliegt weg"
+      ],
+      "answerIndex": 0,
+      "hint": "Was macht die Sonne mit Eis?",
+      "icon": "celebration"
+    },
+    {
+      "id": 180,
+      "story": "Auf einem windigen Hügel dreht sich eine Windmühle immer wieder. Ihre großen Flügel fangen den Wind und drehen die Steine drinnen. Der Müller macht Mehl aus dem Weizen. Was dreht die Windmühle?",
+      "options": [
+        "Der Regen",
+        "Die Sonne",
+        "Der Wind",
+        "Der Fluss"
+      ],
+      "answerIndex": 2,
+      "hint": "Was weht auf dem Hügel?",
+      "icon": "celebration"
+    }
+  ]
+}

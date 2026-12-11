@@ -1,0 +1,135 @@
+{
+  "language": "es",
+  "stories": [
+    {
+      "id": 381,
+      "story": "Una niña abre vainas verdes en el jardín y encuentra filas de guisantes pequeños y redondos dentro. Los guisantes salen uno a uno a su cuenco. Come uno y sabe dulce y fresco. ¿Qué sale de las vainas verdes?",
+      "options": [
+        "Judías",
+        "Guisantes",
+        "Piedras",
+        "Semillas"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué es pequeño, redondo y verde?",
+      "icon": "celebration"
+    },
+    {
+      "id": 382,
+      "story": "Papá cocina mazorcas de maíz para la cena. El maíz es amarillo y dulce, y la mantequilla se derrite sobre él. El niño lo sostiene con las dos manos y lo come dando vueltas. ¿Qué come el niño con las dos manos?",
+      "options": [
+        "Una zanahoria",
+        "Un sándwich",
+        "Una manzana",
+        "Mazorca de maíz"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué es amarillo y dulce?",
+      "icon": "celebration"
+    },
+    {
+      "id": 383,
+      "story": "Cada mañana, papá prepara una bebida caliente en la cocina. El vapor sube de su taza y el aroma despierta toda la casa. La bebe despacio y lee su periódico. ¿Qué bebida caliente prepara papá cada mañana?",
+      "options": [
+        "Té",
+        "Leche",
+        "Café",
+        "Zumo"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué huele y despierta la casa?",
+      "icon": "celebration"
+    },
+    {
+      "id": 384,
+      "story": "Un niño recoge fruta del árbol del jardín. La fruta es redonda, morada y dulce. Come una y el jugo le corre por la barbilla. Su cesta pronto se llena. ¿Qué fruta recoge el niño?",
+      "options": [
+        "Ciruelas",
+        "Manzanas",
+        "Naranjas",
+        "Peras"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué fruta es redonda y morada?",
+      "icon": "celebration"
+    },
+    {
+      "id": 385,
+      "story": "Una niña recoge fruta del árbol viejo junto al muro. La fruta es verde y dulce, y está blanda cuando la aprieta con cuidado. Pone cuatro en su cesta para el almuerzo. ¿Qué fruta recoge la niña?",
+      "options": [
+        "Manzanas",
+        "Ciruelas",
+        "Limones",
+        "Peras"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué fruta es verde y blanda?",
+      "icon": "celebration"
+    },
+    {
+      "id": 386,
+      "story": "Mamá pela una cebolla en la cocina para hacer sopa. Sus ojos empiezan a llorar y pronto las lágrimas le corren por las mejillas. Se ríe y abre la ventana. ¿Qué hace llorar los ojos de mamá?",
+      "options": [
+        "El humo",
+        "El jabón",
+        "Una cebolla",
+        "La pimienta"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué ponemos en la sopa?",
+      "icon": "celebration"
+    },
+    {
+      "id": 387,
+      "story": "Una niña corta una verdura larga y verde en la tabla. Por dentro es verde pálida y está llena de agua. Come una rodaja y está fresca y fría. ¿Qué verdura corta la niña?",
+      "options": [
+        "Un pepino",
+        "Una zanahoria",
+        "Una patata",
+        "Una col"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué es largo, verde y fresco?",
+      "icon": "celebration"
+    },
+    {
+      "id": 388,
+      "story": "Una niña tiene un conejillo de Indias en una jaula en el jardín. Cuando le trae lechuga fresca, el animalito chilla de alegría y la mordisquea feliz. Tiene un pelaje marrón suave y patitas pequeñas. ¿Qué chilla por la lechuga?",
+      "options": [
+        "Un ratón",
+        "Un conejillo de Indias",
+        "Un conejo",
+        "Un hámster"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Quién chilla de alegría?",
+      "icon": "celebration"
+    },
+    {
+      "id": 389,
+      "story": "Un periquito azul vive en una jaula junto a la ventana. Cada mañana canta una canción dulce y a veces dice una palabra clara: «¡Hola!». Toda la familia sonríe al oírlo. ¿Qué pájaro dice «¡Hola!»?",
+      "options": [
+        "Un periquito",
+        "Un canario",
+        "Un petirrojo",
+        "Un loro"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Quién dice una palabra clara?",
+      "icon": "celebration"
+    },
+    {
+      "id": 390,
+      "story": "Un gorrión marrón salta por el camino del jardín. Es pequeño y rápido, y picotea las migas que la niña dejó en el escalón. Luego vuela al árbol y canta. ¿Qué pajarito marrón salta por el camino?",
+      "options": [
+        "Un petirrojo",
+        "Un gorrión",
+        "Una paloma",
+        "Un cuervo"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué es pequeño y marrón?",
+      "icon": "celebration"
+    }
+  ]
+}

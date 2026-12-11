@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "jokes": [
+    {
+      "id": 251,
+      "joke": "El anciano del banco del parque da de comer a las palomas todos los días. Las palomas conocen su abrigo, su sombrero y su bolsillo lleno de migas."
+    },
+    {
+      "id": 252,
+      "joke": "Mi hijo dice que el parque infantil es el mejor lugar del mundo. Ha estado allí cien veces, y sigue siendo el mejor lugar."
+    },
+    {
+      "id": 253,
+      "joke": "El cuidador del zoológico da de comer a la jirafa desde una escalera alta. La jirafa come desde arriba, y el cuidador come su almuerzo abajo."
+    },
+    {
+      "id": 254,
+      "joke": "En el acuario, los tiburones nadan en círculos lentos. Los peces pequeños los miran desde detrás del cristal y se sienten muy valientes."
+    },
+    {
+      "id": 255,
+      "joke": "El perro del granjero corre detrás del tractor todas las mañanas. El tractor es lento, pero el perro finge que es una carrera."
+    },
+    {
+      "id": 256,
+      "joke": "El huerto tiene tantos manzanos que recogimos manzanas toda la tarde. Volvimos a casa con una cesta llena y el estómago lleno también."
+    },
+    {
+      "id": 257,
+      "joke": "Las peras cayeron del árbol antes de que pudiéramos recogerlas. Ahora las peras pertenecen a la hierba, y la hierba está muy contenta."
+    },
+    {
+      "id": 258,
+      "joke": "Puse una hamaca entre dos árboles. Me dormí en ella en cinco minutos. Los árboles me sostuvieron como una cuna grande."
+    },
+    {
+      "id": 259,
+      "joke": "Las hormigas del pícnic encontraron nuestro pastel antes que nosotros. Se lo llevaron migaja a migaja, como un equipo de pequeños mudadores."
+    },
+    {
+      "id": 260,
+      "joke": "Las luciérnagas del jardín se encienden una a una, como lamparitas que se prenden. Mi hija dice que el jardín tiene sus propias estrellas."
+    }
+  ]
+}

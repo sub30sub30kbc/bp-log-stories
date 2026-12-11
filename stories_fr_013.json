@@ -1,0 +1,135 @@
+{
+  "language": "fr",
+  "stories": [
+    {
+      "id": 121,
+      "story": "Au marché, le vendeur met des oranges sur sa balance. La balance penche sous leur poids. Il ajoute une orange de plus, et la balance s'équilibre. Que pèse le vendeur ?",
+      "options": [
+        "Des pommes",
+        "Du pain",
+        "Des oranges",
+        "Des fleurs"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'y a-t-il sur la balance ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 122,
+      "story": "Le boulanger vend sa dernière miche de pain à un client souriant. La boutique est vide maintenant. Il dit, revenez demain pour du pain frais. Qu'a vendu le boulanger ?",
+      "options": [
+        "La dernière miche",
+        "Un gâteau",
+        "Une tarte",
+        "Un petit pain"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'est-ce qui restait en dernier dans la boutique ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 123,
+      "story": "La fleuriste arrose ses tulipes le matin. Le soleil brille chaudement sur elles, et les tulipes s'ouvrent grand avec des couleurs vives. Tout le monde s'arrête pour les regarder. Qu'est-ce qui ouvre les tulipes ?",
+      "options": [
+        "La pluie",
+        "La neige",
+        "Le vent",
+        "Le soleil"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce qui brille sur elles ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 124,
+      "story": "La bibliothécaire tamponne le livre du garçon avec une date. Le garçon emporte le livre à la maison pour le lire. Il doit le rapporter à la bibliothèque dans une semaine. Quand le garçon doit-il rapporter le livre ?",
+      "options": [
+        "Demain",
+        "Dans une semaine",
+        "Dans un mois",
+        "Dans un an"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'a dit la bibliothécaire ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 125,
+      "story": "Le bus s'arrête au coin de la rue. Le chauffeur ouvre la porte, et les enfants montent un par un. Ils s'assoient, et le bus les emmène à l'école. Comment les enfants montent-ils dans le bus ?",
+      "options": [
+        "Par la fenêtre",
+        "Par le toit",
+        "Par la porte ouverte",
+        "Par l'arrière"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce que le chauffeur a ouvert ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 126,
+      "story": "Le contrôleur marche dans le train et poinçonne chaque billet. Un petit trou rond apparaît dans chaque billet. Le voyageur garde le billet dans sa poche. Qu'est-ce qui apparaît dans le billet ?",
+      "options": [
+        "Un petit trou",
+        "Une image",
+        "Un nom",
+        "Une pièce"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'est-ce qu'un poinçon fait ?",
+      "icon": "train"
+    },
+    {
+      "id": 127,
+      "story": "Le marin hisse la voile blanche de son bateau. Le vent remplit la voile, et le bateau avance doucement sur le lac. Le marin sourit à l'eau bleue. Qu'est-ce qui fait avancer le bateau ?",
+      "options": [
+        "La pluie",
+        "Le soleil",
+        "Le poisson",
+        "Le vent"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce qui remplit la voile ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 128,
+      "story": "Le jardinier sort des pommes de terre de la terre. Il en trouve une grosse en forme de cœur. Il la montre aux enfants, et ils rient tous. Quelle forme a la grosse pomme de terre ?",
+      "options": [
+        "Une étoile",
+        "Un cœur",
+        "Un cercle",
+        "Un carré"
+      ],
+      "answerIndex": 1,
+      "hint": "Quelle forme le jardinier a-t-il trouvée ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 129,
+      "story": "La cuisinière épluche des pommes de terre pour la soupe. Les épluchures tombent dans la poubelle, et les pommes de terre propres vont dans la marmite. Bientôt, la soupe sent merveilleusement bon. Où vont les épluchures de pommes de terre ?",
+      "options": [
+        "Dans la marmite",
+        "Dans le jardin",
+        "Dans la poubelle",
+        "Dans le frigo"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce qui est pour les ordures ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 130,
+      "story": "Une fille mange une glace par une journée chaude. La glace fond vite et coule sur sa main. Elle la lèche vite et rit. Qu'est-ce qui fond au soleil chaud ?",
+      "options": [
+        "La glace",
+        "Le gâteau",
+        "Le pain",
+        "La pomme"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'est-ce qui coule sur sa main ?",
+      "icon": "celebration"
+    }
+  ]
+}

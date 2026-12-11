@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "jokes": [
+    {
+      "id": 251,
+      "joke": "Le vieil homme sur le banc du parc nourrit les pigeons tous les jours. Les pigeons connaissent son manteau, son chapeau et sa poche pleine de miettes."
+    },
+    {
+      "id": 252,
+      "joke": "Mon fils dit que l'aire de jeux est le meilleur endroit du monde. Il y est allé cent fois, et c'est toujours le meilleur endroit."
+    },
+    {
+      "id": 253,
+      "joke": "Le gardien du zoo nourrit la girafe depuis une grande échelle. La girafe mange depuis le haut, et le gardien mange son déjeuner en bas."
+    },
+    {
+      "id": 254,
+      "joke": "À l'aquarium, les requins nagent en cercles lents. Les petits poissons les regardent derrière la vitre et se sentent très courageux."
+    },
+    {
+      "id": 255,
+      "joke": "Le chien du fermier court après le tracteur tous les matins. Le tracteur est lent, mais le chien fait semblant que c'est une course."
+    },
+    {
+      "id": 256,
+      "joke": "Le verger a tellement de pommiers que nous avons cueilli des pommes tout l'après-midi. Nous sommes rentrés avec un panier plein et le ventre plein aussi."
+    },
+    {
+      "id": 257,
+      "joke": "Les poires sont tombées de l'arbre avant que nous puissions les cueillir. Maintenant, les poires appartiennent à l'herbe, et l'herbe est très contente."
+    },
+    {
+      "id": 258,
+      "joke": "J'ai mis un hamac entre deux arbres. Je me suis endormi dedans en cinq minutes. Les arbres m'ont porté comme un grand berceau."
+    },
+    {
+      "id": 259,
+      "joke": "Les fourmis du pique-nique ont trouvé notre gâteau avant nous. Elles l'ont emporté miette par miette, comme une équipe de petits déménageurs."
+    },
+    {
+      "id": 260,
+      "joke": "Les lucioles du jardin s'allument une par une, comme des petites lampes qui s'allument. Ma fille dit que le jardin a ses propres étoiles."
+    }
+  ]
+}

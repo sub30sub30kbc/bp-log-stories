@@ -1,0 +1,135 @@
+{
+  "language": "es",
+  "stories": [
+    {
+      "id": 71,
+      "story": "El panadero mezcla harina y agua y hace una masa blanda. Deja la masa en un lugar caliente. La masa crece y crece hasta llenar el cuenco. ¿Qué le pasa a la masa en el lugar caliente?",
+      "options": [
+        "Se congela",
+        "Se derrite",
+        "Se duerme",
+        "Crece"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué hace la masa con el calor?",
+      "icon": "celebration"
+    },
+    {
+      "id": 72,
+      "story": "Un ratoncito vive en el armario de la cocina. Cada noche, mordisquea el queso amarillo y deja agujeritos en él. Por la mañana, mamá ve los agujeros y sonríe. ¿Qué come el ratoncito?",
+      "options": [
+        "Pan",
+        "Queso",
+        "Manzanas",
+        "Arroz"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué tiene agujeritos?",
+      "icon": "celebration"
+    },
+    {
+      "id": 73,
+      "story": "Un niño muerde una manzana roja. Su diente flojo se mueve y sale en la manzana. Su madre guarda el dientecito en una cajita para que no se pierda. ¿Dónde salió el diente?",
+      "options": [
+        "En la sopa",
+        "En la cama",
+        "En la manzana",
+        "En su bolsillo"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué estaba mordiendo?",
+      "icon": "celebration"
+    },
+    {
+      "id": 74,
+      "story": "La lluvia cae toda la noche. Un cubo bajo el tejado se llena de agua de lluvia. Al día siguiente, el jardinero usa esa agua para las plantas sedientas. ¿Qué llenó el cubo?",
+      "options": [
+        "La lluvia",
+        "La manguera",
+        "El río",
+        "El grifo"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué cayó toda la noche?",
+      "icon": "celebration"
+    },
+    {
+      "id": 75,
+      "story": "El perro recibe un hueso grande de su dueño. Cava un hoyo en el jardín con las patas, pone el hueso dentro y lo tapa con tierra. ¿Dónde escondió el perro su hueso?",
+      "options": [
+        "En la casa",
+        "En el estanque",
+        "En el árbol",
+        "En la tierra"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué cavó el perro?",
+      "icon": "celebration"
+    },
+    {
+      "id": 76,
+      "story": "La gata persigue una mariposa amarilla por el jardín. La mariposa vuela por encima de la valla al jardín de al lado. La gata se para en la valla y la mira irse. ¿Adónde fue la mariposa?",
+      "options": [
+        "A la casa",
+        "Por encima de la valla",
+        "Debajo de la mesa",
+        "Al estanque"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Por encima de qué voló la mariposa?",
+      "icon": "celebration"
+    },
+    {
+      "id": 77,
+      "story": "Un niño va en bicicleta por la calle y toca su timbre. La gente del camino oye el timbre y se aparta. El niño pasa sin peligro y saluda. ¿Qué hace que la gente se aparte?",
+      "options": [
+        "El viento",
+        "El perro",
+        "El timbre de la bicicleta",
+        "La lluvia"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué tocó el niño?",
+      "icon": "celebration"
+    },
+    {
+      "id": 78,
+      "story": "Una niña lee su libro bajo el árbol grande. El sol caliente le da sueño y se duerme. El libro descansa sobre su pecho mientras sueña. ¿Dónde descansó el libro mientras dormía?",
+      "options": [
+        "Sobre su pecho",
+        "Sobre la hierba",
+        "En su bolsa",
+        "En una rama"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Dónde descansó mientras dormía?",
+      "icon": "celebration"
+    },
+    {
+      "id": 79,
+      "story": "La manguera del jardinero tiene un agujerito. El agua sale toda la mañana y forma un charco en la hierba. Dos patos con sed vienen y beben del charco. ¿Qué hizo el charco?",
+      "options": [
+        "La lluvia",
+        "El río",
+        "El baño",
+        "La manguera con fuga"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué tiene un agujero?",
+      "icon": "celebration"
+    },
+    {
+      "id": 80,
+      "story": "Mamá hace tostadas para desayunar, pero la tostada se pone negra y sale humo. Mamá abre la ventana de par en par. ¿Por qué abre la ventana?",
+      "options": [
+        "Para que entre el gato",
+        "Para que salga el humo",
+        "Para oír los pájaros",
+        "Para enfriar la sopa"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué sale de la tostada quemada?",
+      "icon": "celebration"
+    }
+  ]
+}

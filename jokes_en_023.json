@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "jokes": [
+    {
+      "id": 221,
+      "joke": "My brother plays the guitar on the balcony. The birds sing along, and sometimes they sing louder than him."
+    },
+    {
+      "id": 222,
+      "joke": "My son got a drum for his birthday. Now our house has music all day, and even the walls tap along."
+    },
+    {
+      "id": 223,
+      "joke": "The violin is so small that my daughter carries it like a little suitcase. She says it is the smallest suitcase with the loudest voice."
+    },
+    {
+      "id": 224,
+      "joke": "Our town choir sings on Sundays. When they sing together, the birds in the trees stop to listen."
+    },
+    {
+      "id": 225,
+      "joke": "The magician pulled a rabbit out of his hat. The rabbit looked surprised too, because it was asleep a minute ago."
+    },
+    {
+      "id": 226,
+      "joke": "The clown at the party made a dog from a balloon. The balloon dog barked, and all the children laughed."
+    },
+    {
+      "id": 227,
+      "joke": "The puppet show made the children laugh so much that the puppets took a bow three times."
+    },
+    {
+      "id": 228,
+      "joke": "At the cinema, the film was so funny that the man in front of me laughed through the whole film. I watched him more than the film."
+    },
+    {
+      "id": 229,
+      "joke": "At the theatre, the actors were so loud that the people in the back row could hear every word. The people in the front row could feel every word."
+    },
+    {
+      "id": 230,
+      "joke": "The bookshop has so many books that I get lost inside. I go in for one book and come out with five."
+    }
+  ]
+}

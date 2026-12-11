@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "jokes": [
+    {
+      "id": 281,
+      "joke": "The zebra has black and white stripes. Nobody knows if he is a white horse with black stripes or a black horse with white stripes. The zebra knows, but he is not telling."
+    },
+    {
+      "id": 282,
+      "joke": "The kangaroo hops everywhere. He never walks, and he never runs. Hopping is his only way, and he likes it."
+    },
+    {
+      "id": 283,
+      "joke": "The panda eats bamboo all day. He sits, he eats, he rolls over, and he eats again. It is the calmest job in the zoo."
+    },
+    {
+      "id": 284,
+      "joke": "The octopus has eight arms. He can open jars, hold cups, and wave at everyone at the same time."
+    },
+    {
+      "id": 285,
+      "joke": "The starfish lies on the sand all day. It has five arms and no worries."
+    },
+    {
+      "id": 286,
+      "joke": "The seahorse swims standing up. He is the only fish that looks like he is standing in a queue."
+    },
+    {
+      "id": 287,
+      "joke": "My toaster burns one side of every slice. It thinks bread should have a tan."
+    },
+    {
+      "id": 288,
+      "joke": "My kettle whistles when the water is ready. It sounds like a small train leaving the kitchen."
+    },
+    {
+      "id": 289,
+      "joke": "My microwave beeps when the food is ready, and beeps again if I ignore it. It is the only one in the house who reminds me twice."
+    },
+    {
+      "id": 290,
+      "joke": "My blender is so loud that the neighbours think I am drilling a hole in the kitchen."
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "language": "fr",
+  "stories": [
+    {
+      "id": 51,
+      "story": "Ma tante élève des abeilles dans le jardin. Les abeilles volent vers les fleurs chaque jour. En automne, elle prend le miel des ruches. Qu'est-ce que les abeilles donnent à ma tante ?",
+      "options": [
+        "Des fleurs",
+        "Du lait",
+        "Du miel",
+        "Du pain"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce qu'elle prend dans les ruches ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 52,
+      "story": "Chaque samedi, le fermier charge sa charrette d'œufs et va au marché. Il vend tous les œufs avant midi. Où le fermier vend-il ses œufs ?",
+      "options": [
+        "Au marché",
+        "Dans sa boutique",
+        "Dans le jardin",
+        "Dans le train"
+      ],
+      "answerIndex": 0,
+      "hint": "Où va-t-il chaque samedi ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 53,
+      "story": "Le jardinier a planté un arbre il y a dix ans. Maintenant, l'arbre est plus grand que la maison. Les enfants grimpent dessus chaque été. Qu'est-ce que le jardinier a planté ?",
+      "options": [
+        "Une fleur",
+        "Un buisson",
+        "Une carotte",
+        "Un arbre"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce qui est plus grand que la maison ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 54,
+      "story": "Les jours de pluie, les enfants jouent à l'intérieur. Ils construisent un château avec des chaises et des couvertures. Le chat dort dans le château. Qui dort dans le château ?",
+      "options": [
+        "Le chien",
+        "Le chat",
+        "La maîtresse",
+        "L'oiseau"
+      ],
+      "answerIndex": 1,
+      "hint": "Regarde dans les chaises et les couvertures.",
+      "icon": "celebration"
+    },
+    {
+      "id": 55,
+      "story": "Le cheval du fermier tire la charrette jusqu'au marché. La charrette est pleine de pommes. Au marché, le cheval attend et mange du foin. Qu'y a-t-il dans la charrette ?",
+      "options": [
+        "Des pommes",
+        "Du foin",
+        "Du pain",
+        "Des carottes"
+      ],
+      "answerIndex": 0,
+      "hint": "Que vend le fermier au marché ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 56,
+      "story": "Une petite fille a planté une graine de tournesol. Elle l'a arrosée tous les jours. Le tournesol est devenu plus grand qu'elle. Qu'est-ce qui a poussé dans son jardin ?",
+      "options": [
+        "Une rose",
+        "Un arbre",
+        "Un tournesol",
+        "Une carotte"
+      ],
+      "answerIndex": 2,
+      "hint": "Quelle graine a-t-elle plantée ?",
+      "icon": "umbrella"
+    },
+    {
+      "id": 57,
+      "story": "Le pêcheur sort dans son bateau avant le lever du soleil. Il revient avec un panier plein de poissons. Sa femme cuisine les poissons pour le dîner. Qu'est-ce que le pêcheur rapporte à la maison ?",
+      "options": [
+        "Du pain",
+        "Des fleurs",
+        "Des pierres",
+        "Des poissons"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'y a-t-il dans son panier ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 58,
+      "story": "Le berger compte ses moutons avant la nuit. Il manque un mouton. Il le trouve en train de dormir sous le grand chêne. Où était le mouton perdu ?",
+      "options": [
+        "Dans la rivière",
+        "Sous le chêne",
+        "Sur le toit",
+        "Dans la grange"
+      ],
+      "answerIndex": 1,
+      "hint": "Regarde sous le grand arbre.",
+      "icon": "train"
+    },
+    {
+      "id": 59,
+      "story": "La femme du boulanger fait de la confiture avec les fraises du jardin. Elle met la confiture dans de petits pots. Les enfants l'étalent sur le pain. De quel fruit est faite la confiture ?",
+      "options": [
+        "Des fraises",
+        "Des pommes",
+        "Des raisins",
+        "Des oranges"
+      ],
+      "answerIndex": 0,
+      "hint": "Quel fruit pousse dans le jardin ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 60,
+      "story": "Deux amis partagent un parapluie sous la pluie. L'un tient le parapluie, l'autre porte les sacs de courses. Ils restent tous les deux au sec. Pourquoi restent-ils au sec ?",
+      "options": [
+        "Ils courent vite",
+        "Ils portent des manteaux",
+        "Ils partagent le parapluie",
+        "Ils restent à la maison"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce qui les protège de la pluie ?",
+      "icon": "celebration"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "language": "es",
+  "stories": [
+    {
+      "id": 451,
+      "story": "Papá pone una sartén plana y redonda sobre el fuego y añade un poco de aceite. Rompe dos huevos en la sartén, y chisporrotean y se ponen blancos. El olor llena la cocina, y pronto el desayuno está listo. ¿Qué cocinó los huevos?",
+      "options": [
+        "La sartén",
+        "La olla",
+        "El plato",
+        "El horno"
+      ],
+      "answerIndex": 0,
+      "hint": "Es plana y redonda, y los huevos chisporrotean en ella.",
+      "icon": "celebration"
+    },
+    {
+      "id": 452,
+      "story": "Mamá remueve la sopa en una olla grande. Usa una cuchara larga de madera, y no se calienta en su mano. Prueba la sopa, añade un poco de sal, y remueve otra vez. ¿Qué remueve la sopa?",
+      "options": [
+        "El tenedor",
+        "La cuchara de madera",
+        "El cuchillo",
+        "El cucharón"
+      ],
+      "answerIndex": 1,
+      "hint": "Está hecha de madera y no se calienta.",
+      "icon": "celebration"
+    },
+    {
+      "id": 453,
+      "story": "Una niña bebe té de una tacita con un asa pequeña. Un día, ve una grieta diminuta en el borde de la taza. Su madre dice que la taza sigue buena, pero debe tener cuidado con ella. ¿Qué tiene una grieta diminuta en su borde?",
+      "options": [
+        "El plato",
+        "El vaso",
+        "La tacita",
+        "El cuenco"
+      ],
+      "answerIndex": 2,
+      "hint": "Es pequeña, con un asa para el té.",
+      "icon": "celebration"
+    },
+    {
+      "id": 454,
+      "story": "Un niño lleva un plato redondo y plano a la mesa. Se le resbala de la mano y cae al suelo. Se rompe en cinco trozos, y mamá los barre. El niño está triste, pero mamá dice que los accidentes pasan. ¿Qué se rompió en cinco trozos?",
+      "options": [
+        "La taza",
+        "El cuenco",
+        "El vaso",
+        "El plato"
+      ],
+      "answerIndex": 3,
+      "hint": "Es redondo y plano, y comes en él.",
+      "icon": "celebration"
+    },
+    {
+      "id": 455,
+      "story": "Mamá cubre la mesa con un mantel grande y blanco antes del almuerzo. Un niño derrama su zumo rojo, y queda una mancha roja en el mantel. Mamá quita el mantel y lo lava, y la mancha se va. ¿Qué tenía una mancha roja del zumo?",
+      "options": [
+        "El mantel",
+        "La servilleta",
+        "La toalla",
+        "La cortina"
+      ],
+      "answerIndex": 0,
+      "hint": "Cubre toda la mesa antes del almuerzo.",
+      "icon": "celebration"
+    },
+    {
+      "id": 456,
+      "story": "En el almuerzo, papá sacude un botecito sobre su sopa. Caen trocitos negros en la sopa, y la sopa sabe cálida y picante. Papá respira y estornuda fuerte, y todos se ríen. ¿Qué hizo estornudar a papá?",
+      "options": [
+        "La sal",
+        "La pimienta",
+        "El azúcar",
+        "La sopa"
+      ],
+      "answerIndex": 1,
+      "hint": "Los trocitos negros te hacen estornudar.",
+      "icon": "celebration"
+    },
+    {
+      "id": 457,
+      "story": "En el armario de la cocina, hay un cuenco pequeño de granos blancos. Las hormigas encontraron el cuenco, y ahora marchan en una larga fila para llevarse los granos dulces. Mamá mueve el cuenco a un estante alto. ¿Qué se llevan las hormigas?",
+      "options": [
+        "La sal",
+        "El arroz",
+        "El azúcar",
+        "La harina"
+      ],
+      "answerIndex": 2,
+      "hint": "Es dulce y blanco, y a las hormigas les encanta.",
+      "icon": "directions_car"
+    },
+    {
+      "id": 458,
+      "story": "En el armario hay un tarro de cristal de dulzura dorada. La tapa está atascada, y papá no puede abrirla. Pasa el tarro bajo agua caliente, y por fin la tapa gira. La tostada sabe dulce y dorada. ¿Qué estaba atascado en el tarro?",
+      "options": [
+        "La mermelada",
+        "La mantequilla",
+        "El jarabe",
+        "La miel"
+      ],
+      "answerIndex": 3,
+      "hint": "Es dorada y dulce, y la hacen las abejas.",
+      "icon": "celebration"
+    },
+    {
+      "id": 459,
+      "story": "Mamá abre un libro grueso para hacer un pastel. Las páginas están pegajosas, y dos páginas están pegadas. Las separa con cuidado y encuentra la receta del pastel con las notas de su abuela en el margen. ¿Qué tiene dentro la receta del pastel?",
+      "options": [
+        "El libro de recetas",
+        "El cuaderno",
+        "La carta",
+        "El menú"
+      ],
+      "answerIndex": 0,
+      "hint": "Está lleno de recetas, con notas en el margen.",
+      "icon": "celebration"
+    },
+    {
+      "id": 460,
+      "story": "Antes de hornear, mamá se ata un paño alrededor de la cintura y el cuello. Cubre su vestido para que la harina no lo ponga blanco. Después de hornear, el paño está blanco de harina, pero su vestido está limpio. ¿Qué mantuvo limpio su vestido?",
+      "options": [
+        "La toalla",
+        "El delantal",
+        "La camisa",
+        "Los guantes"
+      ],
+      "answerIndex": 1,
+      "hint": "Te lo atas alrededor de la cintura antes de cocinar.",
+      "icon": "celebration"
+    }
+  ]
+}

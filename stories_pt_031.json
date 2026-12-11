@@ -1,0 +1,135 @@
+{
+  "language": "pt",
+  "stories": [
+    {
+      "id": 301,
+      "story": "Depois de uma chuva forte, o fazendeiro atravessa o campo molhado com seu trator. As rodas grandes afundam na lama macia. O trator não pode ir para frente nem para trás. O fazendeiro precisa esperar o campo secar. O que para o trator?",
+      "options": [
+        "A lama",
+        "A neve",
+        "A areia",
+        "A chuva"
+      ],
+      "answerIndex": 0,
+      "hint": "O que está macio depois da chuva?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 302,
+      "story": "Um hamsterzinho está na gaiola comendo sementes. Ele enfia as sementes nas duas bochechas até ficarem redondas e gordas. Depois leva as sementes para seu ninho. Onde o hamster guarda as sementes?",
+      "options": [
+        "No rabo",
+        "Nas bochechas",
+        "Nas patas",
+        "Nas orelhas"
+      ],
+      "answerIndex": 1,
+      "hint": "O que fica redondo e gordo?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 303,
+      "story": "Uma menina planta sementes no canteiro do jardim. Toda manhã, os pássaros bicam as sementes da terra. A menina cobre o canteiro com uma rede fina. Agora os pássaros não podem alcançar as sementes. O que mantém os pássaros longe das sementes?",
+      "options": [
+        "Uma cerca",
+        "Um telhado",
+        "Uma rede",
+        "Um cobertor"
+      ],
+      "answerIndex": 2,
+      "hint": "O que cobre o canteiro?",
+      "icon": "celebration"
+    },
+    {
+      "id": 304,
+      "story": "Um menino dobra um grande pedaço de jornal de novo e de novo. Ele faz um chapéu alto e pontudo de papel. Ele o põe na cabeça e marcha pelo jardim como um soldado. O que o menino faz com o jornal?",
+      "options": [
+        "Um barco de papel",
+        "Um avião de papel",
+        "Um leque de papel",
+        "Um chapéu de papel"
+      ],
+      "answerIndex": 3,
+      "hint": "O que ele põe na cabeça?",
+      "icon": "celebration"
+    },
+    {
+      "id": 305,
+      "story": "Um peixinho dourado nada em seu aquário redondo sobre a mesa. Ele pula alto para fora da água e cai sobre a mesa. A menina o pega com cuidado e o devolve à água. O peixe nada para longe feliz. Onde o peixinho dourado caiu?",
+      "options": [
+        "Sobre a mesa",
+        "No chão",
+        "No jardim",
+        "Na lagoa"
+      ],
+      "answerIndex": 0,
+      "hint": "O que há debaixo do aquário?",
+      "icon": "celebration"
+    },
+    {
+      "id": 306,
+      "story": "Um menino chuta sua bola com força no jardim. A bola rola até o canteiro de flores e amassa as flores. A mamãe olha as flores e balança a cabeça. O menino pede desculpas. O que a bola fez com as flores?",
+      "options": [
+        "Regou as flores",
+        "Amassou as flores",
+        "Colheu as flores",
+        "Plantou as flores"
+      ],
+      "answerIndex": 1,
+      "hint": "Para onde a bola rolou?",
+      "icon": "celebration"
+    },
+    {
+      "id": 307,
+      "story": "A mamãe põe as roupas na máquina de lavar e a liga. As roupas giram e giram lá dentro. A gata senta no chão e olha a máquina com os olhos bem abertos. O que a gata olha?",
+      "options": [
+        "A televisão",
+        "O relógio",
+        "A máquina de lavar",
+        "A geladeira"
+      ],
+      "answerIndex": 2,
+      "hint": "O que gira as roupas?",
+      "icon": "celebration"
+    },
+    {
+      "id": 308,
+      "story": "Uma musiquinha toca na rua. É o carrinho de sorvete virando a esquina. O cachorro ouve a música e corre para o portão. O menino corre atrás dele com suas moedas. O que toca música na rua?",
+      "options": [
+        "O carteiro",
+        "O ônibus escolar",
+        "O fazendeiro",
+        "O carrinho de sorvete"
+      ],
+      "answerIndex": 3,
+      "hint": "O que vende sorvete na rua?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 309,
+      "story": "No verão, um campo está cheio de flores vermelhas brilhantes. Elas balançam com o vento entre a grama alta. As crianças colhem algumas e as põem num vaso em casa. Que flores vermelhas crescem no campo?",
+      "options": [
+        "Papoulas",
+        "Rosas",
+        "Tulipas",
+        "Margaridas"
+      ],
+      "answerIndex": 0,
+      "hint": "Que flores vermelhas crescem livres num campo?",
+      "icon": "celebration"
+    },
+    {
+      "id": 310,
+      "story": "A mamãe faz chocolate quente numa tarde fria. Ela o serve numa caneca grande. Ela põe doces brancos e macios por cima, e eles flutuam sobre a bebida. As crianças bebem devagar e sorriem. O que flutua sobre o chocolate quente?",
+      "options": [
+        "Cubos de gelo",
+        "Marshmallows",
+        "Pedras",
+        "Biscoitos"
+      ],
+      "answerIndex": 1,
+      "hint": "Que doces brancos e macios flutuam por cima?",
+      "icon": "celebration"
+    }
+  ]
+}

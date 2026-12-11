@@ -1,0 +1,135 @@
+{
+  "language": "fr",
+  "stories": [
+    {
+      "id": 301,
+      "story": "Après une forte pluie, le fermier traverse le champ mouillé avec son tracteur. Les grandes roues s'enfoncent dans la boue molle. Le tracteur ne peut ni avancer ni reculer. Le fermier doit attendre que le champ sèche. Qu'est-ce qui arrête le tracteur ?",
+      "options": [
+        "La boue",
+        "La neige",
+        "Le sable",
+        "La pluie"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'est-ce qui est mou après la pluie ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 302,
+      "story": "Un petit hamster est dans sa cage et mange des graines. Il met les graines dans ses deux joues jusqu'à ce qu'elles soient rondes et grosses. Puis il porte les graines dans son petit nid. Où le hamster range-t-il les graines ?",
+      "options": [
+        "Dans sa queue",
+        "Dans ses joues",
+        "Dans ses pattes",
+        "Dans ses oreilles"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce qui devient rond et gros ?",
+      "icon": "umbrella"
+    },
+    {
+      "id": 303,
+      "story": "Une fille plante des graines dans le carré du jardin. Chaque matin, les oiseaux picorent les graines dans la terre. La fille couvre le carré d'un filet fin. Maintenant les oiseaux ne peuvent plus atteindre les graines. Qu'est-ce qui éloigne les oiseaux des graines ?",
+      "options": [
+        "Une clôture",
+        "Un toit",
+        "Un filet",
+        "Une couverture"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce qui couvre le carré ?",
+      "icon": "umbrella"
+    },
+    {
+      "id": 304,
+      "story": "Un garçon plie un grand morceau de journal encore et encore. Il fait un chapeau haut et pointu avec le papier. Il le met sur sa tête et marche dans le jardin comme un soldat. Que fait le garçon avec le journal ?",
+      "options": [
+        "Un bateau en papier",
+        "Un avion en papier",
+        "Un éventail en papier",
+        "Un chapeau en papier"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce qu'il met sur sa tête ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 305,
+      "story": "Un poisson rouge nage dans son bocal rond sur la table. Il saute haut hors de l'eau et tombe sur la table. La fille le ramasse doucement et le remet dans l'eau. Le poisson s'éloigne en nageant, content. Où le poisson rouge est-il tombé ?",
+      "options": [
+        "Sur la table",
+        "Par terre",
+        "Dans le jardin",
+        "Dans l'étang"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'y a-t-il sous le bocal ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 306,
+      "story": "Un garçon frappe fort son ballon dans le jardin. Le ballon roule dans le parterre de fleurs et écrase les fleurs. Maman regarde les fleurs et secoue la tête. Le garçon s'excuse. Qu'est-ce que le ballon a fait aux fleurs ?",
+      "options": [
+        "Il les a arrosées",
+        "Il les a écrasées",
+        "Il les a cueillies",
+        "Il les a plantées"
+      ],
+      "answerIndex": 1,
+      "hint": "Où le ballon a-t-il roulé ?",
+      "icon": "sports_soccer"
+    },
+    {
+      "id": 307,
+      "story": "Maman met le linge dans la machine à laver et l'allume. Le linge tourne et tourne à l'intérieur. Le chat s'assoit par terre et regarde la machine avec de grands yeux. Qu'est-ce que le chat regarde ?",
+      "options": [
+        "La télévision",
+        "L'horloge",
+        "La machine à laver",
+        "Le frigo"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce qui fait tourner le linge ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 308,
+      "story": "Une petite musique joue dans la rue. C'est le camion de glaces qui tourne au coin. Le chien entend la musique et court vers la porte. Le garçon court après lui avec ses pièces. Qu'est-ce qui joue de la musique dans la rue ?",
+      "options": [
+        "Le facteur",
+        "Le bus scolaire",
+        "Le fermier",
+        "Le camion de glaces"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce qui vend des glaces dans la rue ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 309,
+      "story": "En été, un champ est plein de fleurs rouges éclatantes. Elles se balancent dans le vent parmi les hautes herbes. Les enfants en cueillent et les mettent dans un vase à la maison. Quelles fleurs rouges poussent dans le champ ?",
+      "options": [
+        "Des coquelicots",
+        "Des roses",
+        "Des tulipes",
+        "Des pâquerettes"
+      ],
+      "answerIndex": 0,
+      "hint": "Quelles fleurs rouges poussent librement dans un champ ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 310,
+      "story": "Maman fait du chocolat chaud par une soirée froide. Elle le verse dans une grande tasse. Elle pose des bonbons blancs et mous dessus, et ils flottent sur la boisson. Les enfants le boivent lentement et sourient. Qu'est-ce qui flotte sur le chocolat chaud ?",
+      "options": [
+        "Des glaçons",
+        "Des chamallows",
+        "Des pierres",
+        "Des biscuits"
+      ],
+      "answerIndex": 1,
+      "hint": "Quels bonbons blancs et mous flottent dessus ?",
+      "icon": "celebration"
+    }
+  ]
+}

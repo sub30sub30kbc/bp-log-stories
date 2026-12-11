@@ -1,0 +1,135 @@
+{
+  "language": "en",
+  "stories": [
+    {
+      "id": 191,
+      "story": "A boy puts bread in the toaster and pushes the lever down. In a minute, the bread pops up, brown and crisp. He spreads butter on it. What pops up from the toaster?",
+      "options": [
+        "The cake",
+        "The egg",
+        "The cheese",
+        "The toast"
+      ],
+      "answerIndex": 3,
+      "hint": "What was the bread before?",
+      "icon": "bakery_dining"
+    },
+    {
+      "id": 192,
+      "story": "A girl lights a candle on the table. The wind blows through the open window, and the flame goes out. She lights it again and closes the window. What blows out the candle?",
+      "options": [
+        "The wind",
+        "The rain",
+        "The cat",
+        "The sun"
+      ],
+      "answerIndex": 0,
+      "hint": "What comes through the open window?",
+      "icon": "local_fire_department"
+    },
+    {
+      "id": 193,
+      "story": "A boy stirs sugar into his hot tea. The sugar disappears, but the tea tastes sweet. The spoon comes out clean. What happened to the sugar?",
+      "options": [
+        "It melted",
+        "It turned into salt",
+        "It dissolved in the tea",
+        "It floated away"
+      ],
+      "answerIndex": 2,
+      "hint": "What makes the tea sweet?",
+      "icon": "celebration"
+    },
+    {
+      "id": 194,
+      "story": "A girl drops ice cubes into her lemonade. The cubes float and slowly get smaller. The drink becomes cold and fresh. What happens to the ice cubes?",
+      "options": [
+        "They grow bigger",
+        "They melt",
+        "They turn red",
+        "They sink like stones"
+      ],
+      "answerIndex": 1,
+      "hint": "What does ice do in a cold drink?",
+      "icon": "celebration"
+    },
+    {
+      "id": 195,
+      "story": "Mother puts corn in a hot pot with a lid. The corn pops and pops, and white popcorn fills the pot. The children eat it warm and salty. What fills the pot?",
+      "options": [
+        "Rice",
+        "Popcorn",
+        "Bread",
+        "Noodles"
+      ],
+      "answerIndex": 1,
+      "hint": "What pops in the pot?",
+      "icon": "celebration"
+    },
+    {
+      "id": 196,
+      "story": "Father pours batter into the pan. The pancake bubbles and turns golden. He flips it high, and it lands back in the pan. What does Father flip?",
+      "options": [
+        "A cake",
+        "A pie",
+        "A pancake",
+        "A biscuit"
+      ],
+      "answerIndex": 2,
+      "hint": "What cooks in the pan?",
+      "icon": "celebration"
+    },
+    {
+      "id": 197,
+      "story": "A boy puts butter on hot toast. The butter turns soft and runny and soaks into the bread. The toast tastes rich and warm. What happens to the butter on hot toast?",
+      "options": [
+        "It melts",
+        "It freezes",
+        "It turns green",
+        "It flies away"
+      ],
+      "answerIndex": 0,
+      "hint": "What does heat do to butter?",
+      "icon": "bakery_dining"
+    },
+    {
+      "id": 198,
+      "story": "A boy keeps a chocolate bar in his pocket on a hot day. When he takes it out, the chocolate is soft and sticky. His hands get messy. What happened to the chocolate?",
+      "options": [
+        "It froze",
+        "It turned to stone",
+        "It grew bigger",
+        "It melted"
+      ],
+      "answerIndex": 3,
+      "hint": "What does the hot sun do to chocolate?",
+      "icon": "celebration"
+    },
+    {
+      "id": 199,
+      "story": "A girl bites a yellow lemon. Her face scrunches up, and her eyes close tight. \"Sour!\" she says, and everyone laughs. How does the lemon taste?",
+      "options": [
+        "Sweet",
+        "Sour",
+        "Salty",
+        "Bitter"
+      ],
+      "answerIndex": 1,
+      "hint": "What did the girl say?",
+      "icon": "celebration"
+    },
+    {
+      "id": 200,
+      "story": "A boy eats a slice of watermelon in the garden. He spits the black seeds into his hand and plants one in the soil. Next summer, a watermelon grows there. What does the boy plant?",
+      "options": [
+        "An apple seed",
+        "A flower seed",
+        "A watermelon seed",
+        "A carrot seed"
+      ],
+      "answerIndex": 2,
+      "hint": "What is black in the fruit?",
+      "icon": "grass"
+    }
+  ]
+}

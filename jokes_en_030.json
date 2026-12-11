@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "jokes": [
+    {
+      "id": 291,
+      "joke": "My dishwasher cleans the plates, but it leaves one spot on every glass. It is its signature."
+    },
+    {
+      "id": 292,
+      "joke": "My kitchen sponge is old and flat. It has washed a thousand plates and asked for nothing."
+    },
+    {
+      "id": 293,
+      "joke": "My broom stands in the corner all day. It only works when I hold its hand."
+    },
+    {
+      "id": 294,
+      "joke": "I mopped the floor. It was clean for five minutes, and then the dog walked across it with muddy paws."
+    },
+    {
+      "id": 295,
+      "joke": "My shoelaces untie themselves every day. I think they are planning to escape."
+    },
+    {
+      "id": 296,
+      "joke": "My wallet is so empty that the coins inside echo."
+    },
+    {
+      "id": 297,
+      "joke": "My keychain has twelve keys. I only know what two of them open."
+    },
+    {
+      "id": 298,
+      "joke": "My phone charger is so short that I have to sit on the floor to charge my phone. The floor is now my office."
+    },
+    {
+      "id": 299,
+      "joke": "My Wi-Fi is slow in the kitchen. The signal stops at the door, like it is afraid of the cooking."
+    },
+    {
+      "id": 300,
+      "joke": "One key on my keyboard stopped working. It is the space bar, so now all my words run together."
+    }
+  ]
+}

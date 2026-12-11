@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "jokes": [
+    {
+      "id": 111,
+      "joke": "J'ai planté des carottes dans le jardin. Elles ont poussé dans des formes étranges. L'une ressemble à un homme qui danse. Nous la gardons comme la star du jardin."
+    },
+    {
+      "id": 112,
+      "joke": "Les pommes sont tombées de notre arbre. Nous avons fait une tarte aux pommes, du jus de pomme et de la confiture de pomme. L'arbre nous a donné un menu complet."
+    },
+    {
+      "id": 113,
+      "joke": "Mes roses ont des épines. Je porte des gants, mais les roses gagnent parfois."
+    },
+    {
+      "id": 114,
+      "joke": "Les abeilles visitent mes fleurs tous les matins. Je crois qu'elles ont un horaire, et que mon jardin est leur premier arrêt."
+    },
+    {
+      "id": 115,
+      "joke": "J'ai planté de la menthe dans le jardin. Maintenant, la menthe pousse partout. Le jardin sent bon, et la menthe est la patronne du jardin."
+    },
+    {
+      "id": 116,
+      "joke": "Notre citrouille a tellement grandi que je ne pouvais plus la porter. Nous l'avons roulée jusqu'à la maison comme une roue."
+    },
+    {
+      "id": 117,
+      "joke": "Mon fils a planté une graine et l'arrose tous les jours. Chaque matin, il lui demande : \"Tu es déjà un arbre ?\""
+    },
+    {
+      "id": 118,
+      "joke": "La pluie a rempli mon arrosoir. La nature a arrosé le jardin pour moi, et j'ai pris le mérite."
+    },
+    {
+      "id": 119,
+      "joke": "Nous avons planté des fleurs pour les papillons. Les papillons sont venus, et maintenant mon jardin est un hôtel pour papillons."
+    },
+    {
+      "id": 120,
+      "joke": "J'ai fait un épouvantail pour le jardin. Les oiseaux s'assoient sur ses épaules et l'utilisent comme un arrêt de bus."
+    }
+  ]
+}

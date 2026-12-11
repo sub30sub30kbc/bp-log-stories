@@ -1,0 +1,135 @@
+{
+  "language": "de",
+  "stories": [
+    {
+      "id": 261,
+      "story": "Ein Mädchen lässt ihre weiße Socke über Nacht auf dem Gras liegen. Es hat überhaupt nicht geregnet. Am Morgen ist die Socke überall nass. Das Gras ist auch nass. Was hat die Socke nass gemacht?",
+      "options": [
+        "Der Tau",
+        "Der Regen",
+        "Der Fluss",
+        "Der Hund"
+      ],
+      "answerIndex": 0,
+      "hint": "Was macht das Gras an einem kühlen Morgen nass?",
+      "icon": "celebration"
+    },
+    {
+      "id": 262,
+      "story": "Ein Mädchen bindet sich ein rotes Band ins Haar. Der Wind weht es weg und es landet in einem Baum. Ein Vogel nimmt es und fliegt damit weg. Der Vogel baut etwas im Baum. Was macht der Vogel mit dem Band?",
+      "options": [
+        "Er frisst es",
+        "Er benutzt es für sein Nest",
+        "Er trägt es",
+        "Er wirft es weg"
+      ],
+      "answerIndex": 1,
+      "hint": "Was baut der Vogel im Baum?",
+      "icon": "celebration"
+    },
+    {
+      "id": 263,
+      "story": "Ein Junge steht am großen Brunnen auf dem Platz. Er hält eine kleine Münze in der Hand. Er schließt die Augen, wirft die Münze ins Wasser und lächelt. Was macht der Junge am Brunnen?",
+      "options": [
+        "Er kauft ein Getränk",
+        "Er wäscht sich die Hände",
+        "Er wünscht sich etwas",
+        "Er füttert die Fische"
+      ],
+      "answerIndex": 2,
+      "hint": "Was tun die Leute, wenn sie eine Münze in einen Brunnen werfen?",
+      "icon": "celebration"
+    },
+    {
+      "id": 264,
+      "story": "Ein Mädchen vergisst eine Woche lang, ihre Pflanze zu gießen. Die grünen Blätter hängen herunter und sehen traurig aus. Sie gibt der Pflanze einen großen Schluck Wasser. Am Abend stehen die Blätter wieder aufrecht. Was hat die Pflanze wieder aufgerichtet?",
+      "options": [
+        "Die Sonne",
+        "Der Wind",
+        "Die Musik",
+        "Das Wasser"
+      ],
+      "answerIndex": 3,
+      "hint": "Was brauchen durstige Pflanzen?",
+      "icon": "celebration"
+    },
+    {
+      "id": 265,
+      "story": "Ein Junge hält einen großen roten Luftballon im Garten. Der Wind drückt ihn gegen einen Rosenstrauch. An der Rose ist ein scharfer Dorn. Peng! Der Ballon ist weg. Was hat den Ballon zum Platzen gebracht?",
+      "options": [
+        "Ein Dorn",
+        "Die Sonne",
+        "Der Regen",
+        "Der Wind"
+      ],
+      "answerIndex": 0,
+      "hint": "Was ist an einer Rose scharf?",
+      "icon": "sports_soccer"
+    },
+    {
+      "id": 266,
+      "story": "Ein Junge pflückt einen roten Apfel vom Baum und beißt hinein. Im Apfel sieht er ein winziges Loch und einen kleinen weißen Wurm. Der Wurm hat einen Teil des Apfels gegessen. Was hat einen Teil des Apfels gegessen?",
+      "options": [
+        "Ein Vogel",
+        "Ein Wurm",
+        "Der Regen",
+        "Die Sonne"
+      ],
+      "answerIndex": 1,
+      "hint": "Welches winzige Tier lebt in Äpfeln?",
+      "icon": "celebration"
+    },
+    {
+      "id": 267,
+      "story": "Im Garten steht eine Reihe hoher Sonnenblumen am Zaun. Morgens schauen sie alle nach Osten. Abends schauen sie alle nach Westen. Sie folgen den ganzen Tag etwas über den Himmel. Wem folgen die Sonnenblumen?",
+      "options": [
+        "Dem Mond",
+        "Dem Wind",
+        "Der Sonne",
+        "Dem Regen"
+      ],
+      "answerIndex": 2,
+      "hint": "Was zieht von Osten nach Westen über den Himmel?",
+      "icon": "celebration"
+    },
+    {
+      "id": 268,
+      "story": "Ein Junge läuft im Sonnenschein durch den Garten. Etwas läuft mit ihm, aber es macht nie ein Geräusch. Es ist dunkel und lang auf dem Gras. Nachts verschwindet es. Was läuft mit dem Jungen im Sonnenschein?",
+      "options": [
+        "Sein Hund",
+        "Sein Freund",
+        "Sein Drachen",
+        "Sein Schatten"
+      ],
+      "answerIndex": 3,
+      "hint": "Was verschwindet im Dunkeln?",
+      "icon": "celebration"
+    },
+    {
+      "id": 269,
+      "story": "Eine Kuh geht langsam über das Feld und frisst Gras. Während sie geht, folgt ihr ein leises Glockenklingen. Der Klang kommt von einer Glocke um ihren Hals. Der Bauer hört die Glocke und weiß, wo sie ist. Was klingelt, während die Kuh geht?",
+      "options": [
+        "Ihre Glocke",
+        "Ihr Schwanz",
+        "Das Tor",
+        "Der Wind"
+      ],
+      "answerIndex": 0,
+      "hint": "Was hängt um ihren Hals?",
+      "icon": "celebration"
+    },
+    {
+      "id": 270,
+      "story": "Der Gärtner pflückt rote Rosen vom Strauch. Die Rosen haben scharfe Dornen an den Stielen. Er trägt dicke Handschuhe, damit die Dornen ihm nicht wehtun. Was schützt seine Hände vor den Dornen?",
+      "options": [
+        "Sein Hut",
+        "Seine Handschuhe",
+        "Seine Stiefel",
+        "Sein Schal"
+      ],
+      "answerIndex": 1,
+      "hint": "Was bedeckt seine Hände?",
+      "icon": "celebration"
+    }
+  ]
+}

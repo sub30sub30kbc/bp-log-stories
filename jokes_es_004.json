@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "jokes": [
+    {
+      "id": 31,
+      "joke": "Mi vecino canta en la ducha todas las mañanas. Ayer cantó en el jardín por error. Las flores se quedaron muy confundidas."
+    },
+    {
+      "id": 32,
+      "joke": "Seguí la receta al pie de la letra. El arroz salió duro como piedras pequeñas. Llamé al plato \"sopa de montaña\" y todos lo comieron."
+    },
+    {
+      "id": 33,
+      "joke": "Mi perro aprendió a abrir el frigorífico. Ahora me trae algo de comer cuando parezco triste. Es mejor amigo que la mayoría de la gente."
+    },
+    {
+      "id": 34,
+      "joke": "La maestra preguntó a mi hija qué quiere ser cuando sea mayor. Ella dijo: \"Un gato, porque los gatos duermen todo el día y todo el mundo los quiere.\""
+    },
+    {
+      "id": 35,
+      "joke": "Planté un girasol en el jardín. Creció tan alto que puede ver el jardín del vecino. Ahora el girasol conoce todos los chismes."
+    },
+    {
+      "id": 36,
+      "joke": "Mi paraguas se rompió bajo la lluvia. Usé un periódico en su lugar. Las noticias de hoy estaban muy mojadas."
+    },
+    {
+      "id": 37,
+      "joke": "Compré un despertador nuevo. Suena tan fuerte que ahora hasta los vecinos se despiertan a tiempo."
+    },
+    {
+      "id": 38,
+      "joke": "Mi gata ve la televisión conmigo todas las noches. Solo le gustan los programas de pájaros. Cambia de canal con la pata."
+    },
+    {
+      "id": 39,
+      "joke": "El muñeco de nieve de nuestro jardín se derritió con el sol. Dejó una zanahoria y una nota que decía: \"Hasta el próximo invierno.\""
+    },
+    {
+      "id": 40,
+      "joke": "Mi hermano pequeño escondió mi teléfono y lo llamó una búsqueda del tesoro. Todavía estoy buscando el tesoro."
+    }
+  ]
+}

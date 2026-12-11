@@ -1,0 +1,135 @@
+{
+  "language": "fr",
+  "stories": [
+    {
+      "id": 221,
+      "story": "Des nuages sombres couvrent le village, et de petites boules de glace tombent du ciel. Elles rebondissent sur le toit et sur la route. Les enfants les ramassent dans un bol et rient. Qu'est-ce qui tombe du ciel ?",
+      "options": [
+        "La neige",
+        "La pluie",
+        "La grêle",
+        "Les feuilles"
+      ],
+      "answerIndex": 2,
+      "hint": "Quelles petites boules de glace rebondissent sur le toit ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 222,
+      "story": "Tôt le matin, un épais brouillard couvre toute la vallée. Les maisons et les arbres se voient à peine. Puis le soleil se lève, et le brouillard fond lentement. Qu'est-ce qui fond au soleil du matin ?",
+      "options": [
+        "La neige",
+        "La pluie",
+        "La rivière",
+        "Le brouillard"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce qui couvre la vallée le matin ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 223,
+      "story": "Un garçon se tient près de la rivière et lance une pierre plate sur l'eau. La pierre rebondit une, deux, trois, puis quatre, puis cinq fois, avant de couler. Combien de fois la pierre rebondit-elle ?",
+      "options": [
+        "Deux",
+        "Trois",
+        "Quatre",
+        "Cinq"
+      ],
+      "answerIndex": 3,
+      "hint": "Compte les petits bonds sur l'eau.",
+      "icon": "celebration"
+    },
+    {
+      "id": 224,
+      "story": "Un garçon marche jusqu'à la grande cascade dans les collines. L'eau tombe avec un fort rugissement. De petites gouttes d'eau volent dans l'air et lui mouillent le visage. Qu'est-ce qui mouille le visage du garçon ?",
+      "options": [
+        "La pluie",
+        "La neige",
+        "La brume de la cascade",
+        "La rivière"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce qui vole dans l'air près de l'eau qui tombe ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 225,
+      "story": "Une fille trouve un grand coquillage rose sur la plage. Elle le met à son oreille et écoute. Elle entend un doux bruit comme la mer, très loin. Qu'est-ce que la fille entend dans le coquillage ?",
+      "options": [
+        "Une chanson",
+        "Le bruit de la mer",
+        "Un oiseau",
+        "Le vent dans les arbres"
+      ],
+      "answerIndex": 1,
+      "hint": "Quel bruit fait la plage ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 226,
+      "story": "Un petit bernard-l'ermite vit dans une petite coquille sur la plage. Le crabe grandit de plus en plus. Un jour il trouve une coquille plus grande et déménage dans sa nouvelle maison. Dans quoi le crabe déménage-t-il ?",
+      "options": [
+        "Une coquille plus grande",
+        "Un rocher",
+        "Un trou",
+        "Un seau"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'est-ce qui devient trop petit pour le crabe ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 227,
+      "story": "Un garçon marche sur la plage et voit une méduse sur le sable. Elle est molle et claire comme de la gelée, avec de longs fils qui pendent. Son père dit, ne la touche pas. Qu'est-ce que le garçon ne doit pas toucher ?",
+      "options": [
+        "La méduse",
+        "L'étoile de mer",
+        "Le coquillage",
+        "Le crabe"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'est-ce qui est mou et clair comme de la gelée ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 228,
+      "story": "Une grande baleine nage dans la mer. Elle monte à la surface et souffle de l'eau très haut par un trou sur son dos. L'eau retombe comme une fontaine. Qu'est-ce que la baleine souffle dans l'air ?",
+      "options": [
+        "Du sable",
+        "De l'eau",
+        "Des bulles",
+        "Des poissons"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce qui retombe comme une fontaine ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 229,
+      "story": "Un dauphin saute hors de la mer bleue et retombe avec un grand plouf. Il saute encore et encore, en jouant dans les vagues. Les enfants sur le bateau applaudissent et rient. Qu'est-ce qui saute hors de la mer ?",
+      "options": [
+        "Un poisson",
+        "Un requin",
+        "Un dauphin",
+        "Une baleine"
+      ],
+      "answerIndex": 2,
+      "hint": "Qui joue dans les vagues ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 230,
+      "story": "Un phoque est couché sur les rochers chauds près de la mer. Il frappe ses nageoires l'une contre l'autre, et les visiteurs rient. Puis il glisse dans l'eau et nage au loin. Qu'est-ce que le phoque frappe ?",
+      "options": [
+        "Sa queue",
+        "Sa tête",
+        "Son nez",
+        "Ses nageoires"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce qu'il frappe ensemble ?",
+      "icon": "celebration"
+    }
+  ]
+}

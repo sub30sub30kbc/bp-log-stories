@@ -1,0 +1,135 @@
+{
+  "language": "de",
+  "stories": [
+    {
+      "id": 191,
+      "story": "Ein Junge legt Brot in den Toaster und drückt den Hebel nach unten. In einer Minute springt das Brot heraus, braun und knusprig. Er streicht Butter darauf. Was springt aus dem Toaster?",
+      "options": [
+        "Der Kuchen",
+        "Das Ei",
+        "Der Käse",
+        "Der Toast"
+      ],
+      "answerIndex": 3,
+      "hint": "Was war das Brot vorher?",
+      "icon": "celebration"
+    },
+    {
+      "id": 192,
+      "story": "Ein Mädchen zündet eine Kerze auf dem Tisch an. Der Wind weht durch das offene Fenster, und die Flamme geht aus. Sie zündet sie wieder an und schließt das Fenster. Was bläst die Kerze aus?",
+      "options": [
+        "Der Wind",
+        "Der Regen",
+        "Die Katze",
+        "Die Sonne"
+      ],
+      "answerIndex": 0,
+      "hint": "Was kommt durch das offene Fenster?",
+      "icon": "celebration"
+    },
+    {
+      "id": 193,
+      "story": "Ein Junge rührt Zucker in seinen heißen Tee. Der Zucker verschwindet, aber der Tee schmeckt süß. Der Löffel kommt sauber heraus. Was ist mit dem Zucker passiert?",
+      "options": [
+        "Er ist geschmolzen",
+        "Er wurde zu Salz",
+        "Er hat sich im Tee aufgelöst",
+        "Er ist weggeschwommen"
+      ],
+      "answerIndex": 2,
+      "hint": "Was macht den Tee süß?",
+      "icon": "celebration"
+    },
+    {
+      "id": 194,
+      "story": "Ein Mädchen gibt Eiswürfel in ihre Limonade. Die Würfel schwimmen und werden langsam kleiner. Das Getränk wird kalt und frisch. Was passiert mit den Eiswürfeln?",
+      "options": [
+        "Sie werden größer",
+        "Sie schmelzen",
+        "Sie werden rot",
+        "Sie sinken wie Steine"
+      ],
+      "answerIndex": 1,
+      "hint": "Was macht Eis in einem kalten Getränk?",
+      "icon": "celebration"
+    },
+    {
+      "id": 195,
+      "story": "Mutter gibt Mais in einen heißen Topf mit Deckel. Der Mais poppt und poppt, und weißes Popcorn füllt den Topf. Die Kinder essen es warm und salzig. Was füllt den Topf?",
+      "options": [
+        "Der Reis",
+        "Das Popcorn",
+        "Das Brot",
+        "Die Nudeln"
+      ],
+      "answerIndex": 1,
+      "hint": "Was poppt im Topf?",
+      "icon": "celebration"
+    },
+    {
+      "id": 196,
+      "story": "Vater gießt Teig in die Pfanne. Der Pfannkuchen blubbert und wird goldbraun. Er wirft ihn hoch, und er landet wieder in der Pfanne. Was wirft Vater hoch?",
+      "options": [
+        "Einen Kuchen",
+        "Eine Torte",
+        "Einen Pfannkuchen",
+        "Einen Keks"
+      ],
+      "answerIndex": 2,
+      "hint": "Was brät in der Pfanne?",
+      "icon": "celebration"
+    },
+    {
+      "id": 197,
+      "story": "Ein Junge streicht Butter auf heißen Toast. Die Butter wird weich und flüssig und zieht ins Brot ein. Der Toast schmeckt lecker und warm. Was passiert mit der Butter auf heißem Toast?",
+      "options": [
+        "Sie schmilzt",
+        "Sie friert",
+        "Sie wird grün",
+        "Sie fliegt weg"
+      ],
+      "answerIndex": 0,
+      "hint": "Was macht Hitze mit Butter?",
+      "icon": "celebration"
+    },
+    {
+      "id": 198,
+      "story": "Ein Junge steckt an einem heißen Tag einen Schokoriegel in seine Tasche. Als er ihn herausnimmt, ist die Schokolade weich und klebrig. Seine Hände werden schmutzig. Was ist mit der Schokolade passiert?",
+      "options": [
+        "Sie ist gefroren",
+        "Sie wurde zu Stein",
+        "Sie ist größer geworden",
+        "Sie ist geschmolzen"
+      ],
+      "answerIndex": 3,
+      "hint": "Was macht die heiße Sonne mit Schokolade?",
+      "icon": "celebration"
+    },
+    {
+      "id": 199,
+      "story": "Ein Mädchen beißt in eine gelbe Zitrone. Ihr Gesicht verzieht sich, und ihre Augen schließen sich fest. \"Sauer!\" sagt sie, und alle lachen. Wie schmeckt die Zitrone?",
+      "options": [
+        "Süß",
+        "Sauer",
+        "Salzig",
+        "Bitter"
+      ],
+      "answerIndex": 1,
+      "hint": "Was hat das Mädchen gesagt?",
+      "icon": "celebration"
+    },
+    {
+      "id": 200,
+      "story": "Ein Junge isst im Garten ein Stück Wassermelone. Er spuckt die schwarzen Kerne in seine Hand und pflanzt einen in die Erde. Im nächsten Sommer wächst dort eine Wassermelone. Was pflanzt der Junge?",
+      "options": [
+        "Einen Apfelkern",
+        "Einen Blumensamen",
+        "Einen Wassermelonenkern",
+        "Einen Karottensamen"
+      ],
+      "answerIndex": 2,
+      "hint": "Was ist schwarz in der Frucht?",
+      "icon": "celebration"
+    }
+  ]
+}

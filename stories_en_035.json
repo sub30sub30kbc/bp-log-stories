@@ -1,0 +1,135 @@
+{
+  "language": "en",
+  "stories": [
+    {
+      "id": 341,
+      "story": "A little alarm clock sits on the boy's bedside table. At seven o'clock in the morning, it rings loudly, ring, ring, ring! The boy wakes up, rubs his eyes, and gets out of bed. What wakes the boy up?",
+      "options": [
+        "The sun",
+        "The dog",
+        "The alarm clock",
+        "The rooster"
+      ],
+      "answerIndex": 2,
+      "hint": "What rings at seven o'clock?",
+      "icon": "schedule"
+    },
+    {
+      "id": 342,
+      "story": "Father holds up his camera in the garden. 'Smile!' he says. The whole family smiles, and Father takes a photo of them all. The picture shows everyone laughing. What does Father take a photo with?",
+      "options": [
+        "The mirror",
+        "The television",
+        "The radio",
+        "The camera"
+      ],
+      "answerIndex": 3,
+      "hint": "What does Father hold up?",
+      "icon": "grass"
+    },
+    {
+      "id": 343,
+      "story": "A boy climbs the stairs to his bedroom. He counts as he goes: one, two, three, all the way to twelve. At the top, he opens his bedroom door. How many stairs does the boy count?",
+      "options": [
+        "Twelve stairs",
+        "Ten stairs",
+        "Eight stairs",
+        "Five stairs"
+      ],
+      "answerIndex": 0,
+      "hint": "Count the stairs with him.",
+      "icon": "meeting_room"
+    },
+    {
+      "id": 344,
+      "story": "An old man sits on a bench in the park with a bag of crumbs. The pigeons flutter down and peck the crumbs from the ground. They coo softly and walk round his feet. Who pecks the crumbs in the park?",
+      "options": [
+        "The ducks",
+        "The pigeons",
+        "The hens",
+        "The crows"
+      ],
+      "answerIndex": 1,
+      "hint": "Who flutters down from the sky?",
+      "icon": "park"
+    },
+    {
+      "id": 345,
+      "story": "On a cold evening, smoke curls up from the chimney of the little house. Inside, a warm fire burns in the fireplace, and the family sits round it. The house is warm and cosy. Where does the smoke come from?",
+      "options": [
+        "The window",
+        "The door",
+        "The chimney",
+        "The roof"
+      ],
+      "answerIndex": 2,
+      "hint": "What stands tall on the roof?",
+      "icon": "local_fire_department"
+    },
+    {
+      "id": 346,
+      "story": "A girl fills a long box on her windowsill with soil. She plants little flowers in the soil and waters them every day. Soon the flowers bloom in bright colours by the window. Where does the girl grow her flowers?",
+      "options": [
+        "In the garden",
+        "In the park",
+        "In a pot",
+        "In the window box"
+      ],
+      "answerIndex": 3,
+      "hint": "What sits on her windowsill?",
+      "icon": "spa"
+    },
+    {
+      "id": 347,
+      "story": "A white rabbit lives in a little hutch in the garden. In the morning, the girl opens the hutch and gives the rabbit a fresh carrot. The rabbit nibbles it happily with its little teeth. What does the girl give the rabbit?",
+      "options": [
+        "A carrot",
+        "An apple",
+        "A biscuit",
+        "A flower"
+      ],
+      "answerIndex": 0,
+      "hint": "What is long and orange?",
+      "icon": "grass"
+    },
+    {
+      "id": 348,
+      "story": "In the morning, a little yellow canary sings sweetly in its cage by the window. Its song wakes the whole house, and everyone smiles. The canary sings again and again. Who sings by the window in the morning?",
+      "options": [
+        "The parrot",
+        "The canary",
+        "The crow",
+        "The owl"
+      ],
+      "answerIndex": 1,
+      "hint": "What little yellow bird sings?",
+      "icon": "music_note"
+    },
+    {
+      "id": 349,
+      "story": "The cat wants to go outside, so she pushes the little door in the back door with her nose. The little door swings open, and the cat slips out into the garden. What does the cat push open?",
+      "options": [
+        "The window",
+        "The gate",
+        "The cat flap",
+        "The fence"
+      ],
+      "answerIndex": 2,
+      "hint": "What little door is in the back door?",
+      "icon": "grass"
+    },
+    {
+      "id": 350,
+      "story": "The postman pushes the letters through the little slot in the front door. The letters fall onto the mat with a soft flap. The dog hears the sound and barks loudly. What do the letters fall through?",
+      "options": [
+        "The window",
+        "The chimney",
+        "The gate",
+        "The letterbox"
+      ],
+      "answerIndex": 3,
+      "hint": "What little slot is in the front door?",
+      "icon": "pets"
+    }
+  ]
+}

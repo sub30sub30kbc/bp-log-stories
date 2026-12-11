@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "jokes": [
+    {
+      "id": 331,
+      "joke": "J'ai essayé de photographier la lune avec mon téléphone. La lune est sortie comme un petit point blanc. Mon téléphone pense que la lune est une étoile."
+    },
+    {
+      "id": 332,
+      "joke": "La radio de mon grand-père ne capte qu'une seule station. Il dit que les autres stations sont trop bruyantes, trop rapides ou trop jeunes."
+    },
+    {
+      "id": 333,
+      "joke": "J'ai planté des haricots dans un pot. Ils ont grimpé par la fenêtre jusqu'au toit. Maintenant les haricots ont une meilleure vue que moi."
+    },
+    {
+      "id": 334,
+      "joke": "Le vendeur du marché pèse mes pommes avec ses mains. Il dit que ses mains ne se trompent jamais. Mes pommes pèsent toujours plus lourd à la maison."
+    },
+    {
+      "id": 335,
+      "joke": "Je me suis allongé dans la neige pour faire un ange. L'ange était si beau que je ne voulais pas me lever. Je suis resté jusqu'à ce que mon dos soit froid."
+    },
+    {
+      "id": 336,
+      "joke": "Mon fils a fait un avion en papier. Il a volé à travers la pièce et a atterri dans la soupe. Maintenant c'est un avion de soupe."
+    },
+    {
+      "id": 337,
+      "joke": "Le nouveau pont de la ville est si long que j'ai besoin d'un goûter à mi-chemin. J'apporte le déjeuner pour le pont."
+    },
+    {
+      "id": 338,
+      "joke": "J'ai essayé d'écrire avec un stylo sans encre. J'ai appuyé plus fort, et le papier a eu un trou. Le stylo a gagné."
+    },
+    {
+      "id": 339,
+      "joke": "Ma fille compte les pas jusqu'à l'école chaque matin. Il y en a deux cent quatorze. Elle dit que les marches jusqu'à la classe sont la partie la plus difficile."
+    },
+    {
+      "id": 340,
+      "joke": "J'ai fait un bonhomme de neige avec trois boutons. Le bonhomme avait l'air si content que je lui ai donné mon écharpe. Maintenant c'est le bonhomme de neige le plus chaud de la rue."
+    }
+  ]
+}

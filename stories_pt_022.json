@@ -1,0 +1,135 @@
+{
+  "language": "pt",
+  "stories": [
+    {
+      "id": 211,
+      "story": "O fazendeiro põe um homem de palha no campo para assustar os pássaros. Mas os corvos não têm medo nenhum. Eles sentam no chapéu do homem de palha e conversam o dia todo. Quem senta no chapéu do espantalho?",
+      "options": [
+        "Os corvos",
+        "O fazendeiro",
+        "Os coelhos",
+        "As abelhas"
+      ],
+      "answerIndex": 0,
+      "hint": "Quem não tem medo do homem de palha?",
+      "icon": "celebration"
+    },
+    {
+      "id": 212,
+      "story": "Um menino dobra um barco de papel e o põe no riacho. O barco flutua, vira a curva e passa debaixo da pontinha. O menino corre pela margem, acenando para o seu barco. O que flutua pelo riacho?",
+      "options": [
+        "Uma folha",
+        "O barco de papel",
+        "Uma pedra",
+        "Um peixe"
+      ],
+      "answerIndex": 1,
+      "hint": "O que o menino pôs na água?",
+      "icon": "celebration"
+    },
+    {
+      "id": 213,
+      "story": "Um menino planta uma semente de abóbora no jardim. Ele rega todos os dias. A abóbora cresce tanto que ele não consegue levantá-la sozinho. O pai traz um carrinho de mão para levá-la para casa. O que cresce tanto que não dá para levantar?",
+      "options": [
+        "Uma cenoura",
+        "Um tomate",
+        "Uma abóbora",
+        "Uma maçã"
+      ],
+      "answerIndex": 2,
+      "hint": "Que semente o menino plantou?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 214,
+      "story": "Uma menina procura um trevo da sorte na grama. Ela acha um com três folhas, depois um com duas folhas. Por fim, ela acha um com quatro folhas e sorri. Quantas folhas tem o trevo da sorte?",
+      "options": [
+        "Duas",
+        "Três",
+        "Cinco",
+        "Quatro"
+      ],
+      "answerIndex": 3,
+      "hint": "Conte as folhas do trevo da sorte.",
+      "icon": "celebration"
+    },
+    {
+      "id": 215,
+      "story": "À noite, uma mariposa marrom voa sem parar ao redor da lâmpada brilhante. Ela bate na lâmpada de novo e de novo. Ela nunca voa para o jardim escuro. Ao redor do que a mariposa voa?",
+      "options": [
+        "A lua",
+        "A árvore",
+        "A janela",
+        "A lâmpada"
+      ],
+      "answerIndex": 3,
+      "hint": "O que brilha à noite?",
+      "icon": "celebration"
+    },
+    {
+      "id": 216,
+      "story": "Numa noite quente de verão, um grilo canta na grama. Cri, cri, cri, a noite toda. O menino escuta da janela e adormece. O que canta na grama à noite?",
+      "options": [
+        "Um pássaro",
+        "Um sapo",
+        "Um grilo",
+        "Uma abelha"
+      ],
+      "answerIndex": 2,
+      "hint": "O que faz o som de cri, cri?",
+      "icon": "celebration"
+    },
+    {
+      "id": 217,
+      "story": "Um gafanhoto verde senta numa folha de grama. Um menino estende a mão para tocá-lo. Pulo! O gafanhoto salta alto no ar e cai bem longe. Como o gafanhoto escapa?",
+      "options": [
+        "Ele voa",
+        "Ele pula",
+        "Ele nada",
+        "Ele se esconde debaixo de uma pedra"
+      ],
+      "answerIndex": 1,
+      "hint": "O que as suas pernas fortes fazem?",
+      "icon": "celebration"
+    },
+    {
+      "id": 218,
+      "story": "Uma libélula azul voa sobre o lago com asas brilhantes. Ela para no ar, depois sai voando como um aviãozinho. O menino olha para ela a tarde toda. O que voa sobre o lago?",
+      "options": [
+        "Uma libélula",
+        "Uma borboleta",
+        "Uma abelha",
+        "Um pássaro"
+      ],
+      "answerIndex": 0,
+      "hint": "O que tem asas brilhantes e para no ar?",
+      "icon": "celebration"
+    },
+    {
+      "id": 219,
+      "story": "Dois caracóis fazem uma corrida pelo caminho do jardim. O caracol grande para para comer uma folha verde. O caracol pequeno continua devagar, devagar, e chega primeiro ao vaso de flores. Quem ganha a corrida?",
+      "options": [
+        "O caracol pequeno",
+        "O caracol grande",
+        "A formiga",
+        "A minhoca"
+      ],
+      "answerIndex": 0,
+      "hint": "Quem continuou sem parar?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 220,
+      "story": "Depois da chuva, a grama está molhada e macia. Uma minhoca gorda sai da terra. Um passarinho de peito vermelho desce saltando, puxa a minhoca e voa embora com ela. Quem leva a minhoca?",
+      "options": [
+        "O gato",
+        "O passarinho de peito vermelho",
+        "O sapo",
+        "O corvo"
+      ],
+      "answerIndex": 1,
+      "hint": "Quem desce saltando da árvore?",
+      "icon": "celebration"
+    }
+  ]
+}

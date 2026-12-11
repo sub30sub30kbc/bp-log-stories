@@ -1,0 +1,135 @@
+{
+  "language": "es",
+  "stories": [
+    {
+      "id": 321,
+      "story": "Un pulpo pequeño nada entre las rocas en el fondo del mar. Pasa un pez grande, y el pulpo cambia de color para parecerse a las rocas grises. El pez sigue nadando sin verlo. ¿Cómo se esconde el pulpo?",
+      "options": [
+        "Nada rápido",
+        "Se esconde en una concha",
+        "Salta fuera del agua",
+        "Cambia de color"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué hace para parecerse a las rocas?",
+      "icon": "celebration"
+    },
+    {
+      "id": 322,
+      "story": "Una tortuga marina grande nada despacio por el mar cálido. De noche, se arrastra hasta la playa de arena. Cava un hoyo en la arena y pone sus huevos allí. ¿Dónde pone sus huevos la tortuga marina?",
+      "options": [
+        "En el mar",
+        "En la playa de arena",
+        "En una roca",
+        "En un nido en un árbol"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Adónde se arrastra de noche?",
+      "icon": "celebration"
+    },
+    {
+      "id": 323,
+      "story": "De noche, un sapo gordo salta despacio por el jardín. No come las flores ni las hojas. Come las babositas que mastican la lechuga. El jardinero se alegra de verlo. ¿Qué come el sapo?",
+      "options": [
+        "Las flores",
+        "Las hojas",
+        "Las babosas",
+        "Las semillas"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué mastica la lechuga?",
+      "icon": "celebration"
+    },
+    {
+      "id": 324,
+      "story": "En el picnic, una avispa zumba una y otra vez alrededor del tarro abierto de mermelada. Se posa en el borde y prueba la mermelada dulce. Los niños la espantan, pero vuelve enseguida. ¿Qué zumba alrededor del tarro de mermelada?",
+      "options": [
+        "La avispa",
+        "La abeja",
+        "La mariposa",
+        "La mosca"
+      ],
+      "answerIndex": 0,
+      "hint": "¿A quién le encanta la mermelada dulce?",
+      "icon": "celebration"
+    },
+    {
+      "id": 325,
+      "story": "En el picnic, el niño sostiene un sándwich en la mano. El sándwich se le escapa de los dedos y cae sobre la hierba. Rápido como un rayo, el perro corre y se lo come. ¿Quién se come el sándwich caído?",
+      "options": [
+        "El gato",
+        "El perro",
+        "El pájaro",
+        "El conejo"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Quién corre en un instante?",
+      "icon": "celebration"
+    },
+    {
+      "id": 326,
+      "story": "Es el cumpleaños del niño, y mamá enciende las velas del pastel. El niño las cuenta: una, dos, tres, cuatro, cinco. Respira hondo y las apaga todas de un soplo. ¿Cuántas velas hay en el pastel?",
+      "options": [
+        "Tres",
+        "Cuatro",
+        "Cinco",
+        "Seis"
+      ],
+      "answerIndex": 2,
+      "hint": "Cuenta las velas con el niño.",
+      "icon": "celebration"
+    },
+    {
+      "id": 327,
+      "story": "Una niña encuentra una caja grande de cartón en el jardín. Corta una puertita y una ventana, y la pinta de rosa con sus lápices de colores. Ahora juega dentro de ella todos los días. ¿Qué hace la niña con la caja?",
+      "options": [
+        "Una casita",
+        "Un barco",
+        "Un coche",
+        "Un sombrero"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Dentro de qué juega?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 328,
+      "story": "Un niño pone su trenecito de juguete en la vía. Pulsa un botón, y el tren avanza traqueteando una y otra vez por la vía. Echa humo y silba al pasar junto a las casitas. ¿Qué da vueltas y vueltas por la vía?",
+      "options": [
+        "El autobús",
+        "El tren de juguete",
+        "El coche",
+        "El avión"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué traquetea y silba?",
+      "icon": "celebration"
+    },
+    {
+      "id": 329,
+      "story": "Una niña sostiene un yoyó en la mano y lo lanza hacia abajo. El yoyó gira hasta el final de su cuerda y luego vuelve a subir. Baja, sube, baja, sube, una y otra vez. ¿Qué sube y baja con una cuerda?",
+      "options": [
+        "Una cometa",
+        "Un globo",
+        "El yoyó",
+        "Un columpio"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué gira al final de su cuerda?",
+      "icon": "celebration"
+    },
+    {
+      "id": 330,
+      "story": "Una niña se pone un aro grande alrededor de la cintura y lo hace girar. El aro da vueltas y vueltas sin caerse. Ella se ríe y lo gira cada vez más rápido. ¿Qué gira alrededor de su cintura?",
+      "options": [
+        "Una cuerda",
+        "Un cinturón",
+        "Una bufanda",
+        "El aro"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué da vueltas sin caerse?",
+      "icon": "celebration"
+    }
+  ]
+}

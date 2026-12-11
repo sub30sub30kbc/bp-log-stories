@@ -1,0 +1,135 @@
+{
+  "language": "pt",
+  "stories": [
+    {
+      "id": 471,
+      "story": "No armário, há uma lata redonda cheia de linhas coloridas, alfinetes e botões. Quando um botão cai de uma camisa, a mãe abre a lata e encontra uma linha igual. O que guarda todas as linhas e botões?",
+      "options": [
+        "A gaveta",
+        "O saco",
+        "A caixa de costura",
+        "O cesto"
+      ],
+      "answerIndex": 2,
+      "hint": "Está cheia de linhas coloridas e botões.",
+      "icon": "celebration"
+    },
+    {
+      "id": 472,
+      "story": "Na prateleira está um livro grosso com bolsos transparentes. Lá dentro estão fotos da família: aniversários, férias e primeiros dias de escola. A avó vira as páginas devagar e sorri com cada foto. O que guarda todas as fotos da família?",
+      "options": [
+        "A moldura",
+        "A caixa",
+        "O diário",
+        "O álbum de fotos"
+      ],
+      "answerIndex": 3,
+      "hint": "Viras as suas páginas para ver fotos antigas.",
+      "icon": "celebration"
+    },
+    {
+      "id": 473,
+      "story": "Uma menina tem um livrinho com um cadeado pequeno e uma chave. Todas as noites, escreve sobre o seu dia: as suas amigas, a sua escola e os seus sonhos. Ninguém mais pode lê-lo, porque só ela tem a chave. O que guarda os seus segredos?",
+      "options": [
+        "O diário",
+        "O caderno",
+        "A carta",
+        "O livro"
+      ],
+      "answerIndex": 0,
+      "hint": "Tem um cadeadinho, e só ela tem a chave.",
+      "icon": "celebration"
+    },
+    {
+      "id": 474,
+      "story": "Na parede da cozinha está pendurado um papel grande com quadrados para cada dia. A mãe desenha um círculo vermelho à volta do dia da visita de estudo. Cada manhã, as crianças riscam um dia. O que mostra os dias até à visita de estudo?",
+      "options": [
+        "O relógio",
+        "O calendário",
+        "O diário",
+        "O mapa"
+      ],
+      "answerIndex": 1,
+      "hint": "Riscas um quadrado cada manhã.",
+      "icon": "celebration"
+    },
+    {
+      "id": 475,
+      "story": "O pai traz no bolso uma carteira pequena de couro. Lá dentro estão notas e moedas brilhantes. Na loja, abre-a, paga o pão e guarda o troco lá dentro. O que guarda o seu dinheiro?",
+      "options": [
+        "O bolso",
+        "O saco",
+        "A carteira",
+        "A caixa"
+      ],
+      "answerIndex": 2,
+      "hint": "É uma carteira pequena de couro no seu bolso.",
+      "icon": "directions_car"
+    },
+    {
+      "id": 476,
+      "story": "A família vai de férias amanhã. A mãe abre uma mala grande e dura sobre a cama e guarda roupa, sapatos e livros lá dentro. O pai levanta a mala, e ela pesa muito. Tem rodinhas e uma pega. O que guarda a roupa das férias?",
+      "options": [
+        "O saco",
+        "A caixa",
+        "O cesto",
+        "A mala"
+      ],
+      "answerIndex": 3,
+      "hint": "Tem rodinhas e uma pega.",
+      "icon": "celebration"
+    },
+    {
+      "id": 477,
+      "story": "Amanhã, a família voa para outro país. O pai verifica um livrinho azul com a sua foto lá dentro. Sem este livro, não podem entrar no avião. Guarda-o em segurança no bolso do casaco. O que precisam para entrar no avião?",
+      "options": [
+        "O passaporte",
+        "O bilhete",
+        "O dinheiro",
+        "O mapa"
+      ],
+      "answerIndex": 0,
+      "hint": "É um livrinho azul com a tua foto lá dentro.",
+      "icon": "celebration"
+    },
+    {
+      "id": 478,
+      "story": "Um menino vai visitar a sua avó de comboio. Na estação, o pai compra um cartãozinho de papel e dá-o ao menino. No comboio, um homem de uniforme pede para ver o cartão. O que comprou o pai na estação?",
+      "options": [
+        "Um mapa",
+        "O bilhete de comboio",
+        "Um livro",
+        "Um passaporte"
+      ],
+      "answerIndex": 1,
+      "hint": "É um cartãozinho de papel para o comboio.",
+      "icon": "directions_car"
+    },
+    {
+      "id": 479,
+      "story": "Todas as manhãs, as crianças esperam junto a um poste alto com um sinal na estrada. O sinal mostra um desenho de um autocarro. Quando chega o autocarro amarelo, para junto ao poste, e as crianças entram. Onde esperam as crianças pelo autocarro?",
+      "options": [
+        "A estação",
+        "A esquina",
+        "A paragem de autocarro",
+        "A escola"
+      ],
+      "answerIndex": 2,
+      "hint": "É um poste alto com um sinal de autocarro.",
+      "icon": "directions_car"
+    },
+    {
+      "id": 480,
+      "story": "Na estrada grande, um poste alto tem três luzes redondas: vermelha, amarela e verde. Quando brilha a luz vermelha, os carros param. Quando brilha a luz verde, os carros avançam. O que diz aos carros quando devem parar e avançar?",
+      "options": [
+        "O sinal",
+        "O polícia",
+        "O relógio",
+        "O semáforo"
+      ],
+      "answerIndex": 3,
+      "hint": "Tem três luzes redondas: vermelha, amarela e verde.",
+      "icon": "directions_car"
+    }
+  ]
+}

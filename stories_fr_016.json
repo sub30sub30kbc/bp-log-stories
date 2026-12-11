@@ -1,0 +1,135 @@
+{
+  "language": "fr",
+  "stories": [
+    {
+      "id": 151,
+      "story": "Une fille plante une graine dans une tasse sur le rebord de la fenêtre. Elle l'arrose tous les jours. Une petite pousse verte grandit et se penche vers la lumière. Vers où la pousse grandit-elle ?",
+      "options": [
+        "Vers l'obscurité",
+        "Sous la table",
+        "Vers le frigo",
+        "Vers la lumière"
+      ],
+      "answerIndex": 3,
+      "hint": "Vers quoi les plantes poussent-elles ?",
+      "icon": "umbrella"
+    },
+    {
+      "id": 152,
+      "story": "Un garçon porte de bonnes bottes par un jour de pluie. Il éclabousse dans les flaques, et l'eau vole très haut. Ses pieds restent secs dans ses bottes. Qu'est-ce qui garde ses pieds au sec dans les flaques ?",
+      "options": [
+        "Ses chaussettes",
+        "Ses bottes",
+        "Son chapeau",
+        "Ses gants"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce qui couvre ses pieds ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 153,
+      "story": "Maman recoud un bouton lâche sur la chemise de Papa. Elle enroule le fil encore et encore, et le bouton tient bien et fort. Qu'est-ce que Maman recoud ?",
+      "options": [
+        "Une poche",
+        "Un col",
+        "Un bouton",
+        "Une fermeture éclair"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce qui était lâche ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 154,
+      "story": "Papa construit une petite maison en bois pour les oiseaux avec ses outils. Il l'accroche à une branche du grand arbre. Le lendemain, des petits oiseaux viennent la visiter. Qu'est-ce que Papa accroche à l'arbre ?",
+      "options": [
+        "Une maison pour oiseaux",
+        "Une lanterne",
+        "Une balançoire",
+        "Un cerf-volant"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'est-ce qu'il a construit en bois ?",
+      "icon": "waves"
+    },
+    {
+      "id": 155,
+      "story": "Une fille chante une douce berceuse à son petit frère bébé. Le bébé ferme les yeux et s'endort avec un sourire. La pièce est calme et chaude. Qu'est-ce qui aide le bébé à s'endormir ?",
+      "options": [
+        "La cloche forte",
+        "La lumière vive",
+        "Le vent froid",
+        "La douce berceuse"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce que la fille a chanté ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 156,
+      "story": "Un garçon partage ses crayons de couleur avec son ami à l'école. Son ami dessine une grande voiture rouge avec eux. Les deux garçons sourient devant le dessin joyeux. Qu'est-ce que le garçon partage ?",
+      "options": [
+        "Ses chaussures",
+        "Ses crayons de couleur",
+        "Son déjeuner",
+        "Son chapeau"
+      ],
+      "answerIndex": 1,
+      "hint": "Avec quoi son ami dessine-t-il ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 157,
+      "story": "Notre voisine fait du pain frais à la maison. Elle frappe à notre porte et nous apporte une miche chaude. Nous la mangeons avec du beurre au dîner, et c'est délicieux. Qui a apporté le pain ?",
+      "options": [
+        "Le facteur",
+        "La maîtresse",
+        "La voisine",
+        "Le fermier"
+      ],
+      "answerIndex": 2,
+      "hint": "Qui a frappé avec une miche ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 158,
+      "story": "Un garçon lance un bâton très loin dans le parc. Son chien court vite, ramasse le bâton et le lui rapporte. Le garçon le lance de nouveau, et le chien court de nouveau. Qu'est-ce que le chien rapporte ?",
+      "options": [
+        "Le bâton",
+        "Le ballon",
+        "La chaussure",
+        "La feuille"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'est-ce que le garçon a lancé ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 159,
+      "story": "Une fille dirige une petite lumière rouge sur le mur. Le chat voit le point rouge et le poursuit, en sautant et en bondissant. La fille bouge la lumière, et le chat la suit. Qu'est-ce que le chat poursuit ?",
+      "options": [
+        "Une souris",
+        "Un papillon",
+        "Un ballon",
+        "Le point rouge de lumière"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'est-ce qui brille sur le mur ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 160,
+      "story": "La nuit, les enfants comptent les petites lumières dans le jardin. Dix petites lucioles brillent doucement et volent lentement parmi les fleurs. Les enfants les regardent avec émerveillement. Qu'est-ce qui brille la nuit dans le jardin ?",
+      "options": [
+        "La lune",
+        "Les lucioles",
+        "Les lampes",
+        "Les bougies"
+      ],
+      "answerIndex": 1,
+      "hint": "Quelles petites lumières volent ?",
+      "icon": "grass"
+    }
+  ]
+}

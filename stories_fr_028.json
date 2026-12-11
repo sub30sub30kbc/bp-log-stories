@@ -1,0 +1,135 @@
+{
+  "language": "fr",
+  "stories": [
+    {
+      "id": 271,
+      "story": "Maman cueille des citrons jaunes de l'arbre. Elle presse le jus dans une cruche, ajoute du sucre et de l'eau froide, et remue bien. Les enfants le boivent par une journée chaude et sourient. Que fait Maman avec les citrons ?",
+      "options": [
+        "Du lait",
+        "Du thé",
+        "De la limonade",
+        "De la soupe"
+      ],
+      "answerIndex": 2,
+      "hint": "Quelle boisson fait-on avec des citrons ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 272,
+      "story": "Une fille saute dans les flaques après la pluie. Elle éclabousse et rit, sautant d'une flaque à l'autre. Quand elle rentre à la maison, sa robe est couverte de taches brunes. Qu'est-ce qui a fait les taches brunes sur sa robe ?",
+      "options": [
+        "La pluie",
+        "L'herbe",
+        "Le sable",
+        "Les flaques de boue"
+      ],
+      "answerIndex": 3,
+      "hint": "Dans quoi a-t-elle sauté ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 273,
+      "story": "Maman pose les courses sur la table dans un grand sac en papier. Le sac bouge ! Une petite patte sort, puis une petite tête apparaît. Le chat était caché dans le sac depuis le début. Où le chat se cachait-il ?",
+      "options": [
+        "Dans le sac en papier",
+        "Dans le jardin",
+        "Sous le lit",
+        "Sur le toit"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'est-ce qui froisse quand ça bouge ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 274,
+      "story": "En automne, le vent souffle fort dans le pommier. Les branches se secouent et se secouent. Les pommes mûres tombent par terre une par une. Les enfants remplissent leurs paniers de pommes. Qu'est-ce qui fait tomber les pommes ?",
+      "options": [
+        "La pluie",
+        "Le vent",
+        "Les oiseaux",
+        "Le fermier"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce qui souffle fort en automne ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 275,
+      "story": "Une fille marche vers l'école par une matinée venteuse. Ses longs cheveux lui traversent le visage, et elle les repousse encore et encore. Son chapeau manque aussi de s'envoler. Qu'est-ce qui souffle ses cheveux sur son visage ?",
+      "options": [
+        "La pluie",
+        "Le soleil",
+        "Le vent",
+        "Le ventilateur"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce qui souffle par une journée venteuse ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 276,
+      "story": "Un lapin mange de l'herbe dans le pré quand il entend un bruit fort. Il tape le sol avec une patte arrière encore et encore. Les autres lapins entendent le son et sautent vers un endroit sûr. Comment le lapin prévient-il les autres ?",
+      "options": [
+        "Il s'enfuit en courant",
+        "Il dort",
+        "Il mange de l'herbe",
+        "Il tape le sol avec sa patte"
+      ],
+      "answerIndex": 3,
+      "hint": "Que fait-il avec sa patte arrière ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 277,
+      "story": "Un fermier porte un seau d'avoine à l'écurie. Son cheval entend le seau et hennit fort. Le cheval mange l'avoine avec plaisir dans le seau. Le fermier sourit et caresse le cheval. Que mange le cheval dans le seau ?",
+      "options": [
+        "De l'avoine",
+        "Des carottes",
+        "Des pommes",
+        "Du foin"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'est-ce que le fermier a porté dans le seau ?",
+      "icon": "waves"
+    },
+    {
+      "id": 278,
+      "story": "Un garçon va à l'école à vélo. Il pédale fort, mais le vélo ne bouge pas. Il regarde en bas et voit que la chaîne est sortie de la roue. Qu'est-ce qui a arrêté le vélo ?",
+      "options": [
+        "La sonnette s'est cassée",
+        "La chaîne est sortie",
+        "Le pneu a crevé",
+        "La selle est tombée"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce qui relie les pédales à la roue ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 279,
+      "story": "Un chat dort dans un coin de soleil chaud sur le tapis. Quand le soleil se déplace dans la pièce, le coin de soleil se déplace aussi. Le chat se réveille, marche et se recouche dans le coin ensoleillé. Que suit le chat dans la pièce ?",
+      "options": [
+        "Le chien",
+        "La nourriture",
+        "La lumière chaude du soleil",
+        "La lune"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce qui est chaud sur le tapis ?",
+      "icon": "celebration"
+    },
+    {
+      "id": 280,
+      "story": "Maman accroche le linge propre sur le fil à linge pour le faire sécher. Une chèvre de la maison voisine entre dans le jardin. Elle se dresse et mange une chemise blanche sur le fil. Maman rit, mais la chemise a disparu. Qu'est-ce que la chèvre a mangé ?",
+      "options": [
+        "L'herbe",
+        "La clôture",
+        "Les fleurs",
+        "La chemise blanche"
+      ],
+      "answerIndex": 3,
+      "hint": "Qui adore manger presque tout ?",
+      "icon": "celebration"
+    }
+  ]
+}

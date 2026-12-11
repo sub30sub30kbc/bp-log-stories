@@ -1,0 +1,135 @@
+{
+  "language": "pt",
+  "stories": [
+    {
+      "id": 271,
+      "story": "A mamãe colhe limões amarelos da árvore. Ela espreme o suco numa jarra, acrescenta açúcar e água fria, e mistura bem. As crianças bebem num dia quente e sorriem. O que a mamãe faz com os limões?",
+      "options": [
+        "Leite",
+        "Chá",
+        "Limonada",
+        "Sopa"
+      ],
+      "answerIndex": 2,
+      "hint": "Que bebida é feita de limões?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 272,
+      "story": "Uma menina pula nas poças depois da chuva. Ela espirra água e ri, pulando de uma poça para outra. Quando volta para casa, seu vestido está coberto de manchas marrons. O que fez as manchas marrons no vestido dela?",
+      "options": [
+        "A chuva",
+        "A grama",
+        "A areia",
+        "As poças de lama"
+      ],
+      "answerIndex": 3,
+      "hint": "No que ela pulou?",
+      "icon": "celebration"
+    },
+    {
+      "id": 273,
+      "story": "A mamãe põe as compras sobre a mesa num grande saco de papel. O saco se mexe! Sai uma patinha, depois aparece uma cabecinha. A gata estava escondida dentro do saco o tempo todo. Onde a gata estava escondida?",
+      "options": [
+        "No saco de papel",
+        "No jardim",
+        "Debaixo da cama",
+        "No telhado"
+      ],
+      "answerIndex": 0,
+      "hint": "O que faz barulho quando se mexe?",
+      "icon": "celebration"
+    },
+    {
+      "id": 274,
+      "story": "No outono, o vento sopra forte pela macieira. Os galhos balançam e balançam. As maçãs maduras caem no chão uma por uma. As crianças enchem suas cestas de maçãs. O que derruba as maçãs?",
+      "options": [
+        "A chuva",
+        "O vento",
+        "Os pássaros",
+        "O fazendeiro"
+      ],
+      "answerIndex": 1,
+      "hint": "O que sopra forte no outono?",
+      "icon": "celebration"
+    },
+    {
+      "id": 275,
+      "story": "Uma menina caminha para a escola numa manhã de brisa. Seu cabelo comprido cruza o rosto dela, e ela o empurra para trás de novo e de novo. Seu chapéu quase voa também. O que sopra o cabelo dela pelo rosto?",
+      "options": [
+        "A chuva",
+        "O sol",
+        "O vento",
+        "O ventilador"
+      ],
+      "answerIndex": 2,
+      "hint": "O que sopra num dia de brisa?",
+      "icon": "celebration"
+    },
+    {
+      "id": 276,
+      "story": "Um coelho está comendo grama no prado quando ouve um barulho alto. Ele bate uma pata traseira no chão de novo e de novo. Os outros coelhos ouvem o som e pulam para um lugar seguro. Como o coelho avisa os outros?",
+      "options": [
+        "Ele foge correndo",
+        "Ele dorme",
+        "Ele come grama",
+        "Ele bate a pata no chão"
+      ],
+      "answerIndex": 3,
+      "hint": "O que ele faz com a pata traseira?",
+      "icon": "celebration"
+    },
+    {
+      "id": 277,
+      "story": "Um fazendeiro leva um balde de aveia ao estábulo. Seu cavalo ouve o balde e relincha alto. O cavalo come a aveia feliz do balde. O fazendeiro sorri e afaga o cavalo. O que o cavalo come do balde?",
+      "options": [
+        "Aveia",
+        "Cenouras",
+        "Maçãs",
+        "Feno"
+      ],
+      "answerIndex": 0,
+      "hint": "O que o fazendeiro levou no balde?",
+      "icon": "celebration"
+    },
+    {
+      "id": 278,
+      "story": "Um menino vai de bicicleta para a escola. Ele pedala forte, mas a bicicleta não se move. Ele olha para baixo e vê que a corrente saiu da roda. O que parou a bicicleta?",
+      "options": [
+        "A campainha quebrou",
+        "A corrente saiu",
+        "O pneu furou",
+        "O assento caiu"
+      ],
+      "answerIndex": 1,
+      "hint": "O que liga os pedais à roda?",
+      "icon": "celebration"
+    },
+    {
+      "id": 279,
+      "story": "Uma gata dorme num pedaço quente de sol sobre o tapete. Quando o sol se move pela sala, o pedaço de sol também se move. A gata acorda, caminha e se deita de novo no pedaço ensolarado. O que a gata segue pela sala?",
+      "options": [
+        "O cachorro",
+        "A comida",
+        "A luz quente do sol",
+        "A lua"
+      ],
+      "answerIndex": 2,
+      "hint": "O que está quente sobre o tapete?",
+      "icon": "celebration"
+    },
+    {
+      "id": 280,
+      "story": "A mamãe pendura a roupa limpa no varal para secar. Uma cabra da casa ao lado entra no jardim. Ela se estica e come uma camisa branca do varal. A mamãe ri, mas a camisa sumiu. O que a cabra comeu?",
+      "options": [
+        "A grama",
+        "A cerca",
+        "As flores",
+        "A camisa branca"
+      ],
+      "answerIndex": 3,
+      "hint": "Quem adora comer quase tudo?",
+      "icon": "directions_car"
+    }
+  ]
+}

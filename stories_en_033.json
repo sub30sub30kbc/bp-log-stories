@@ -1,0 +1,135 @@
+{
+  "language": "en",
+  "stories": [
+    {
+      "id": 321,
+      "story": "A little octopus swims among the rocks at the bottom of the sea. A big fish swims past, and the octopus changes colour to look just like the grey rocks. The fish swims on without seeing it. How does the octopus hide?",
+      "options": [
+        "It swims away fast",
+        "It hides in a shell",
+        "It jumps out of the water",
+        "It changes colour"
+      ],
+      "answerIndex": 3,
+      "hint": "What does it do to look like the rocks?",
+      "icon": "waves"
+    },
+    {
+      "id": 322,
+      "story": "A big sea turtle swims slowly through the warm sea. At night, she crawls up onto the sandy beach. She digs a hole in the sand and lays her eggs there. Where does the sea turtle lay her eggs?",
+      "options": [
+        "In the sea",
+        "On the sandy beach",
+        "On a rock",
+        "In a nest in a tree"
+      ],
+      "answerIndex": 1,
+      "hint": "Where does she crawl at night?",
+      "icon": "waves"
+    },
+    {
+      "id": 323,
+      "story": "At night, a fat toad hops slowly round the garden. He does not eat the flowers or the leaves. He eats the little slugs that chew the lettuce. The gardener is glad to see him. What does the toad eat?",
+      "options": [
+        "The flowers",
+        "The leaves",
+        "The slugs",
+        "The seeds"
+      ],
+      "answerIndex": 2,
+      "hint": "What chews the lettuce?",
+      "icon": "grass"
+    },
+    {
+      "id": 324,
+      "story": "At the picnic, a wasp buzzes round and round the open jam jar. It lands on the rim and tastes the sweet jam. The children wave it away, but it comes straight back. What buzzes round the jam jar?",
+      "options": [
+        "The wasp",
+        "The bee",
+        "The butterfly",
+        "The fly"
+      ],
+      "answerIndex": 0,
+      "hint": "What loves sweet jam?",
+      "icon": "celebration"
+    },
+    {
+      "id": 325,
+      "story": "At the picnic, the boy holds a sandwich in his hand. The sandwich slips from his fingers and falls on the grass. Quick as a flash, the dog runs over and eats it up. Who eats the fallen sandwich?",
+      "options": [
+        "The cat",
+        "The dog",
+        "The bird",
+        "The rabbit"
+      ],
+      "answerIndex": 1,
+      "hint": "Who runs over in a flash?",
+      "icon": "pets"
+    },
+    {
+      "id": 326,
+      "story": "It is the boy's birthday, and Mother lights the candles on his cake. The boy counts them: one, two, three, four, five. He takes a deep breath and blows them all out. How many candles are on the cake?",
+      "options": [
+        "Three",
+        "Four",
+        "Five",
+        "Six"
+      ],
+      "answerIndex": 2,
+      "hint": "Count the candles with the boy.",
+      "icon": "local_fire_department"
+    },
+    {
+      "id": 327,
+      "story": "A girl finds a big cardboard box in the garden. She cuts a little door and a window in it, and paints it pink with her crayons. Now she plays inside it every day. What does the girl make from the box?",
+      "options": [
+        "A playhouse",
+        "A boat",
+        "A car",
+        "A hat"
+      ],
+      "answerIndex": 0,
+      "hint": "What does she play inside?",
+      "icon": "grass"
+    },
+    {
+      "id": 328,
+      "story": "A boy puts his little toy train on its track. He pushes a button, and the train chugs round and round the track. It puffs and whistles as it goes past the little houses. What goes round and round the track?",
+      "options": [
+        "The bus",
+        "The toy train",
+        "The car",
+        "The aeroplane"
+      ],
+      "answerIndex": 1,
+      "hint": "What chugs and whistles?",
+      "icon": "train"
+    },
+    {
+      "id": 329,
+      "story": "A girl holds a yo-yo in her hand and throws it down. The yo-yo spins to the bottom of its string, then climbs back up again. Down it goes, up it comes, again and again. What goes up and down on a string?",
+      "options": [
+        "A kite",
+        "A balloon",
+        "The yo-yo",
+        "A swing"
+      ],
+      "answerIndex": 2,
+      "hint": "What spins at the bottom of its string?",
+      "icon": "celebration"
+    },
+    {
+      "id": 330,
+      "story": "A girl puts a big hula hoop round her waist and spins it. The hoop goes round and round without falling down. She laughs and spins it faster and faster. What spins round her waist?",
+      "options": [
+        "A rope",
+        "A belt",
+        "A scarf",
+        "The hula hoop"
+      ],
+      "answerIndex": 3,
+      "hint": "What goes round and round without falling?",
+      "icon": "celebration"
+    }
+  ]
+}

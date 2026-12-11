@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "jokes": [
+    {
+      "id": 211,
+      "joke": "Le maître-nageur de la piscine surveille tout le monde pendant qu'ils nagent. Il a la meilleure place de toute la ville, et il ne se mouille jamais."
+    },
+    {
+      "id": 212,
+      "joke": "Le vent a emporté mon parasol de plage et l'a porté le long du sable. J'ai couru après lui, et le parasol était plus rapide que moi."
+    },
+    {
+      "id": 213,
+      "joke": "J'ai essayé de nager, mais l'eau me repoussait toujours vers le bord. La piscine veut que je reste près des marches."
+    },
+    {
+      "id": 214,
+      "joke": "J'ai essayé le ski pour la première fois. Je suis tombé sept fois, et la neige m'a aidé à me relever chaque fois."
+    },
+    {
+      "id": 215,
+      "joke": "La patineuse sur glace tourne si vite qu'elle ressemble à une petite tempête de neige. Le public la regarde et oublie de cligner des yeux."
+    },
+    {
+      "id": 216,
+      "joke": "Mon ami court tous les matins avant le lever du soleil. Il dit que l'air du matin a meilleur goût avant que la ville se réveille."
+    },
+    {
+      "id": 217,
+      "joke": "L'entraîneur de football crie si fort que même les oiseaux sur la clôture écoutent ses plans."
+    },
+    {
+      "id": 218,
+      "joke": "Je me suis inscrit à une salle de sport. Le premier jour, j'ai soulevé un petit poids et je me suis senti comme un héros. Le deuxième jour, mes bras ont demandé des vacances."
+    },
+    {
+      "id": 219,
+      "joke": "Ma tante fait du yoga tous les matins. Elle se tient sur une jambe comme un oiseau, et l'oiseau dehors l'imite."
+    },
+    {
+      "id": 220,
+      "joke": "Ma fille s'entraîne au piano tous les soirs. Les voisins connaissent ses morceaux maintenant, et ils fredonnent avec elle depuis leurs fenêtres."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "language": "pt",
+  "jokes": [
+    {
+      "id": 1,
+      "joke": "Meu gato sentou no meu computador e digitou um e-mail comprido. Enviei mesmo assim. Meu chefe respondeu: \"O melhor relatório que você já escreveu.\""
+    },
+    {
+      "id": 2,
+      "joke": "Eu disse ao meu cachorro que íamos passear. Ele trouxe a coleira, meus sapatos e o cachorro do vizinho."
+    },
+    {
+      "id": 3,
+      "joke": "Minha avó tentou me ligar por vídeo. Ligou para a torradeira por engano. A torrada ficou muito feliz em vê-la."
+    },
+    {
+      "id": 4,
+      "joke": "Comprei uma planta para a casa parecer mais viva. A planta morreu. Agora a casa parece honesta."
+    },
+    {
+      "id": 5,
+      "joke": "Meu galo canta às 5 da manhã todos os dias. Perguntei por quê. Ele disse que gosta de começar o dia antes do despertador."
+    },
+    {
+      "id": 6,
+      "joke": "Escondi o chocolate na prateleira de cima para as crianças não encontrarem. Agora nem eu consigo alcançar. O chocolate venceu."
+    },
+    {
+      "id": 7,
+      "joke": "Nosso papagaio aprendeu a dizer \"olá\". Agora ele diz isso para o carteiro, para o gato e para a geladeira."
+    },
+    {
+      "id": 8,
+      "joke": "Meu peixe fica me olhando o dia todo. Acho que está esperando eu fazer alguma coisa interessante. Vai esperar muito tempo."
+    },
+    {
+      "id": 9,
+      "joke": "Eu disse ao meu filho para arrumar o quarto. Ele colocou tudo embaixo da cama. Ele chama isso de \"arrumar com teto\"."
+    },
+    {
+      "id": 10,
+      "joke": "O pão do padeiro estava tão fresco que a rua inteira cheirava a café da manhã. Até os gatos vieram comprar um pouco."
+    }
+  ]
+}

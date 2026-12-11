@@ -1,0 +1,135 @@
+{
+  "language": "de",
+  "stories": [
+    {
+      "id": 371,
+      "story": "Ein Junge schlägt im Garten auf seine große Trommel. Bumm, bumm, bumm! Der Klang ist laut und fröhlich. Seine kleine Schwester lacht und klatscht im Takt in die Hände. Worauf schlägt der Junge?",
+      "options": [
+        "Ein Tisch",
+        "Eine Kiste",
+        "Eine Trommel",
+        "Ein Topf"
+      ],
+      "answerIndex": 2,
+      "hint": "Was macht ein Bumm, bumm?",
+      "icon": "celebration"
+    },
+    {
+      "id": 372,
+      "story": "Ein Mädchen kaut ein Stück rosa Kaugummi. Sie bläst vorsichtig, und eine große rosa Blase wächst und wächst. Plopp! Die Blase platzt auf ihrer Nase, und sie lacht. Was platzt auf ihrer Nase?",
+      "options": [
+        "Eine Kaugummiblase",
+        "Eine Seifenblase",
+        "Ein Luftballon",
+        "Ein Regentropfen"
+      ],
+      "answerIndex": 0,
+      "hint": "Was wird groß und rosa, wenn sie bläst?",
+      "icon": "celebration"
+    },
+    {
+      "id": 373,
+      "story": "Im Winter friert der Teich hart und glatt zu. Ein Mädchen zieht ihre Schlittschuhe an und gleitet über das Eis, rundherum. Ihre Wangen sind rosa, und sie lacht, während sie sich dreht. Was trägt das Mädchen, um über das Eis zu gleiten?",
+      "options": [
+        "Schlittschuhe",
+        "Stiefel",
+        "Sandalen",
+        "Socken"
+      ],
+      "answerIndex": 0,
+      "hint": "Was gleitet über das Eis?",
+      "icon": "ac_unit"
+    },
+    {
+      "id": 374,
+      "story": "Ein Mädchen malt mit ihren bunten Kreiden Kästchen auf den Gehweg. Sie wirft einen kleinen Stein auf das erste Kästchen und hüpft dann auf einem Bein von Kästchen zu Kästchen. Sie darf nicht auf die Linien treten. Welches Spiel spielt das Mädchen?",
+      "options": [
+        "Verstecken",
+        "Fangen",
+        "Himmel und Hölle",
+        "Seilspringen"
+      ],
+      "answerIndex": 2,
+      "hint": "Zähle die Kästchen auf dem Gehweg.",
+      "icon": "celebration"
+    },
+    {
+      "id": 375,
+      "story": "Zwei Freunde sitzen auf einem langen Brett im Park. Wenn einer nach oben geht, geht der andere nach unten. Hoch, runter, hoch, runter, sie lachen, während sie fahren. Worauf fahren die Freunde im Park?",
+      "options": [
+        "Eine Schaukel",
+        "Eine Wippe",
+        "Eine Rutsche",
+        "Ein Karussell"
+      ],
+      "answerIndex": 1,
+      "hint": "Wenn einer nach oben geht, was geht nach unten?",
+      "icon": "park"
+    },
+    {
+      "id": 376,
+      "story": "Ein Mädchen sitzt auf einer Schaukel im Park und stößt sich mit den Füßen ab. Immer höher geht es, und der Wind weht durch ihr Haar. Sie fühlt sich, als könnte sie den Himmel berühren. Worauf schaukelt das Mädchen?",
+      "options": [
+        "Ein Seil",
+        "Ein Ast",
+        "Eine Leiter",
+        "Eine Schaukel"
+      ],
+      "answerIndex": 3,
+      "hint": "Was geht immer höher?",
+      "icon": "park"
+    },
+    {
+      "id": 377,
+      "story": "An einem heißen Tag füllt die Mutter ein kleines Becken mit kühlem Wasser im Garten. Die Kinder planschen und strampeln im Wasser und lachen laut. Ihre Kleidung wird nass, aber das stört sie nicht. Wo planschen die Kinder an einem heißen Tag?",
+      "options": [
+        "Im Teich",
+        "In der Badewanne",
+        "In einem Planschbecken",
+        "Im Fluss"
+      ],
+      "answerIndex": 2,
+      "hint": "Wo ist das kühle Wasser?",
+      "icon": "celebration"
+    },
+    {
+      "id": 378,
+      "story": "Ein Junge füllt seine Wasserpistole am Wasserhahn und läuft in den Garten. Er zielt auf seinen Freund und drückt ab. Ein Wasserstrahl spritzt seinen Freund nass, und beide lachen. Womit spritzt der Junge Wasser?",
+      "options": [
+        "Eine Wasserpistole",
+        "Ein Schlauch",
+        "Ein Eimer",
+        "Ein Becher"
+      ],
+      "answerIndex": 0,
+      "hint": "Was füllt man am Wasserhahn?",
+      "icon": "celebration"
+    },
+    {
+      "id": 379,
+      "story": "Ein Mädchen macht in der Küche Mittagessen. Sie legt Käse und Tomate zwischen zwei Scheiben Brot und schneidet es in der Mitte durch. Sie legt es auf einen Teller und nimmt es mit in den Garten. Was hat das Mädchen zum Mittagessen gemacht?",
+      "options": [
+        "Ein Kuchen",
+        "Ein Sandwich",
+        "Eine Suppe",
+        "Eine Torte"
+      ],
+      "answerIndex": 1,
+      "hint": "Was kommt zwischen zwei Scheiben Brot?",
+      "icon": "celebration"
+    },
+    {
+      "id": 380,
+      "story": "Ein Junge schält zum Frühstück eine große Orange. Der süße Saft läuft ihm über das Kinn, und der Duft erfüllt die Küche. Er isst sie Stück für Stück und lächelt. Was schält und isst der Junge?",
+      "options": [
+        "Ein Apfel",
+        "Eine Banane",
+        "Eine Zitrone",
+        "Eine Orange"
+      ],
+      "answerIndex": 3,
+      "hint": "Was ist süß und duftet so gut?",
+      "icon": "celebration"
+    }
+  ]
+}

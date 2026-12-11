@@ -1,0 +1,135 @@
+{
+  "language": "es",
+  "stories": [
+    {
+      "id": 31,
+      "story": "Cada mañana, el conejo de al lado visita nuestro jardín. Nunca toca las flores. Siempre se para en el bancal de repollos y se come una hoja de repollo. ¿A qué viene el conejo?",
+      "options": [
+        "Las flores",
+        "La hierba",
+        "Los repollos",
+        "La valla"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué come cada mañana?",
+      "icon": "pets"
+    },
+    {
+      "id": 32,
+      "story": "El abuelo no encuentra sus gafas. Buscó en la cocina y en el jardín. Luego abrió su libro y las encontró en la página que estaba leyendo. ¿Dónde estaban sus gafas?",
+      "options": [
+        "En su libro",
+        "En la cocina",
+        "En el jardín",
+        "En su bolsillo"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Dónde estaba leyendo?",
+      "icon": "visibility"
+    },
+    {
+      "id": 33,
+      "story": "Tom voló su cometa en el parque. El viento paró y la cometa cayó en un árbol alto. Su padre subió al árbol y bajó la cometa. ¿Qué sujetaba la cometa en el árbol?",
+      "options": [
+        "El viento",
+        "Las nubes",
+        "Los pájaros",
+        "Las ramas"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Con qué sujetan los árboles las cosas?",
+      "icon": "air"
+    },
+    {
+      "id": 34,
+      "story": "Mamá colgó camisas blancas en el tendedero. El viento tiró una camisa a la hierba. El perro corrió sobre ella con las patas llenas de barro. ¿De qué color son las huellas en la camisa?",
+      "options": [
+        "Blanco",
+        "Marrón",
+        "Azul",
+        "Verde"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué hay en las patas del perro?",
+      "icon": "checkroom"
+    },
+    {
+      "id": 35,
+      "story": "Por la mañana, los pájaros cantan en el jardín. Por la tarde, se sientan en silencio a la sombra del árbol grande. ¿Por qué se sientan los pájaros a la sombra?",
+      "options": [
+        "Hace frío",
+        "Está lloviendo",
+        "Hace calor",
+        "Es de noche"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Cuándo buscamos sombra?",
+      "icon": "music_note"
+    },
+    {
+      "id": 36,
+      "story": "El granjero cuenta sus gallinas cada noche. Una noche contó nueve, pero tiene diez gallinas. Por la mañana, la décima gallina estaba sentada sobre los huevos en el nido. ¿Dónde estaba la décima gallina?",
+      "options": [
+        "Sobre los huevos en el nido",
+        "En el campo",
+        "En el tejado",
+        "En el río"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Dónde se sientan las gallinas por la noche?",
+      "icon": "agriculture"
+    },
+    {
+      "id": 37,
+      "story": "Mi hermana pinta cuadros del mar. Usa pintura azul para el agua y pintura amarilla para la arena. Hoy pintó un sol rojo en el cielo. ¿De qué color es el sol en su cuadro?",
+      "options": [
+        "Azul",
+        "Rojo",
+        "Amarillo",
+        "Verde"
+      ],
+      "answerIndex": 1,
+      "hint": "¿De qué color pintó el sol?",
+      "icon": "palette"
+    },
+    {
+      "id": 38,
+      "story": "El reloj viejo del salón suena cada hora. Al mediodía suena doce veces. Mi hermanita cuenta las campanadas y luego dice que es la hora de comer. ¿Cómo sabe que es la hora de comer?",
+      "options": [
+        "El reloj marca la hora",
+        "Tiene el estómago vacío",
+        "El sol está alto",
+        "El reloj suena doce veces"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Cuántas veces suena al mediodía?",
+      "icon": "alarm"
+    },
+    {
+      "id": 39,
+      "story": "Un caracol cruzó el camino del jardín. Detrás de él, el camino brillaba. Los niños se rieron y dijeron que el caracol dejó un camino de plata. ¿Qué dejó el caracol?",
+      "options": [
+        "Una piedra",
+        "Una hoja",
+        "Un rastro brillante",
+        "Una flor"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué brillaba detrás de él?",
+      "icon": "route"
+    },
+    {
+      "id": 40,
+      "story": "Cada invierno, el estanque se congela. Los patos caminan sobre el hielo. Los peces se quedan bajo el hielo. ¿Dónde están los peces en invierno?",
+      "options": [
+        "Bajo el hielo",
+        "En el tejado",
+        "En los árboles",
+        "En el granero"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Dónde está el agua?",
+      "icon": "waves"
+    }
+  ]
+}

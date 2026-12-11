@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "jokes": [
+    {
+      "id": 161,
+      "joke": "Je me suis assis sur le fauteuil du dentiste. Il bougeait vers le haut, vers le bas et sur les côtés. Je me sentais comme sur un manège à la fête, mais sans le plaisir."
+    },
+    {
+      "id": 162,
+      "joke": "Ma coiffeuse parle tellement que ma coupe de cheveux dure deux heures. Mes cheveux repoussent avant qu'elle ait fini."
+    },
+    {
+      "id": 163,
+      "joke": "Le facteur a apporté un colis si grand qu'il ne passait pas par la porte. Il l'a laissé dehors, et maintenant le colis garde la maison."
+    },
+    {
+      "id": 164,
+      "joke": "Les pingouins du zoo marchent en file, l'un derrière l'autre. On dirait qu'ils vont à l'école, et que personne ne veut être en retard."
+    },
+    {
+      "id": 165,
+      "joke": "J'ai rendu un livre de la bibliothèque avec cinq ans de retard. La bibliothécaire a dit : \"Merci. Nous pensions que le livre avait déménagé.\""
+    },
+    {
+      "id": 166,
+      "joke": "Je suis resté longtemps devant un tableau. Le gardien m'a demandé si je l'aimais. J'ai dit : \"J'attends que l'homme du tableau finisse son déjeuner.\""
+    },
+    {
+      "id": 167,
+      "joke": "J'ai couru pour le train et je suis arrivé sur le quai juste au moment où les portes se fermaient. Le train m'a fait signe avec ses lumières et il est parti sans moi."
+    },
+    {
+      "id": 168,
+      "joke": "Je suis allé à la pêche et je n'ai rien attrapé de toute la journée. Sur le chemin du retour, j'ai acheté du poisson au marché. Ma famille croit que je suis un grand pêcheur."
+    },
+    {
+      "id": 169,
+      "joke": "Le gâteau d'anniversaire de ma grand-mère avait tellement de bougies que nous avons eu besoin d'un deuxième gâteau rien que pour les tenir toutes."
+    },
+    {
+      "id": 170,
+      "joke": "Au mariage, mon oncle a tellement dansé que ses chaussures ont abandonné les premières. Il a fini la danse en chaussettes."
+    }
+  ]
+}

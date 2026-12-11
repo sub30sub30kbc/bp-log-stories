@@ -1,0 +1,135 @@
+{
+  "language": "pt",
+  "stories": [
+    {
+      "id": 421,
+      "story": "Na parede está pendurada uma imagem numa moldura de madeira. Mostra uma menina nova de cabelo comprido junto a uma árvore grande. A avó aponta para a imagem e diz que a menina é ela, há sessenta anos. A imagem não mudou nada. O que mostra a avó em nova?",
+      "options": [
+        "Uma pintura",
+        "Um espelho",
+        "Uma fotografia",
+        "Um livro"
+      ],
+      "answerIndex": 2,
+      "hint": "Foi tirada com uma câmara há muito tempo.",
+      "icon": "celebration"
+    },
+    {
+      "id": 422,
+      "story": "Na prateleira está uma bola de vidro redonda sobre uma base pequena. Dentro da bola há uma casinha com o telhado nevado. Quando o menino abana a bola, flocos brancos caem sobre a casinha como neve. O que faz nevar dentro da casinha?",
+      "options": [
+        "Uma casa de brincar",
+        "Uma bola de vidro",
+        "Um boneco de neve",
+        "A bola de neve"
+      ],
+      "answerIndex": 3,
+      "hint": "Abana-a e caem flocos brancos.",
+      "icon": "celebration"
+    },
+    {
+      "id": 423,
+      "story": "Um menino caminha no bosque com uma caixinha redonda na mão. Dentro da caixa, uma agulha fina e vermelha move-se e depois para. Aponta sempre para o norte, por isso o menino sabe por onde caminhar para casa. O que aponta sempre para o norte?",
+      "options": [
+        "A bússola",
+        "O relógio",
+        "O mapa",
+        "A lanterna"
+      ],
+      "answerIndex": 0,
+      "hint": "A sua agulha encontra sempre o norte.",
+      "icon": "celebration"
+    },
+    {
+      "id": 424,
+      "story": "O pai abre um grande papel dobrado sobre a mesa. Mostra estradas, rios e aldeias com linhas finas e cores. Põe o dedo numa aldeia e diz que estamos aqui, e o lago está ali. Depois dobra o papel outra vez. O que mostra as estradas e as aldeias?",
+      "options": [
+        "Um livro",
+        "Um mapa",
+        "Uma carta",
+        "Um quadro"
+      ],
+      "answerIndex": 1,
+      "hint": "Dobras-o e levas-o em viagem.",
+      "icon": "celebration"
+    },
+    {
+      "id": 425,
+      "story": "À noite, as luzes apagam-se em casa. Um menino tira um tubo pequeno de metal da gaveta e carrega num botão. Um feixe brilhante ilumina as escadas escuras, e ele pode caminhar em segurança. De manhã, o feixe está fraco, e a luz morre. O que iluminou as escadas escuras?",
+      "options": [
+        "Uma vela",
+        "Um candeeiro",
+        "A lanterna",
+        "O sol"
+      ],
+      "answerIndex": 2,
+      "hint": "Precisa de pilhas novas quando a luz morre.",
+      "icon": "directions_car"
+    },
+    {
+      "id": 426,
+      "story": "A mãe segura um alfinetezinho de prata com um buraquinho numa ponta. Passa um fio comprido pelo buraco e dá um nó. Depois cose o botão solto da camisa do pai com pontinhos rápidos e pequenos. O que cose o botão outra vez?",
+      "options": [
+        "O fio",
+        "A tesoura",
+        "O alfinete",
+        "A agulha"
+      ],
+      "answerIndex": 3,
+      "hint": "Tem um buraquinho para o fio.",
+      "icon": "celebration"
+    },
+    {
+      "id": 427,
+      "story": "À camisa do menino falta uma coisinha redonda à frente. A sua camisa não fica fechada, e o vento abre-a. A mãe encontra a coisinha redonda no chão e cose-a outra vez. Agora a camisa fica fechada. O que mantém a camisa fechada?",
+      "options": [
+        "O botão",
+        "O fecho",
+        "O bolso",
+        "O colarinho"
+      ],
+      "answerIndex": 0,
+      "hint": "É pequeno, redondo, e passa por um buraquinho.",
+      "icon": "celebration"
+    },
+    {
+      "id": 428,
+      "story": "Uma menina veste o seu casaco quente numa manhã fria. Puxa uma pecinha de metal de baixo até cima. Os dois lados do casaco juntam-se, e ela fica quentinha. Mas um dia a pecinha fica presa a meio do caminho, e o casaco fica aberto. O que junta os dois lados do casaco?",
+      "options": [
+        "Um botão",
+        "O fecho",
+        "Uma fita",
+        "Um cinto"
+      ],
+      "answerIndex": 1,
+      "hint": "Puxas a sua pecinha para cima e para baixo.",
+      "icon": "celebration"
+    },
+    {
+      "id": 429,
+      "story": "Todas as manhãs e noites, um menino tira um pauzinho com pelos macios da prateleira da casa de banho. Põe pasta branca nos pelos e escova os dentes para cima e para baixo. Os seus dentes ficam limpos, e o seu hálito cheira a fresco. O que limpa os seus dentes?",
+      "options": [
+        "O sabão",
+        "A toalha",
+        "A escova de dentes",
+        "O pente"
+      ],
+      "answerIndex": 2,
+      "hint": "Pões pasta branca nela.",
+      "icon": "celebration"
+    },
+    {
+      "id": 430,
+      "story": "No banho, uma menina esfrega uma barra branca e macia nas mãos. Faz bolhas suaves e cheira a flores. Cada semana a barra fica um pouco mais pequena, e um dia é tão pequena que ela não a consegue segurar. O que faz as bolhas no banho?",
+      "options": [
+        "A toalha",
+        "A água",
+        "A esponja",
+        "O sabão"
+      ],
+      "answerIndex": 3,
+      "hint": "Fica mais pequeno cada vez que o usas.",
+      "icon": "celebration"
+    }
+  ]
+}

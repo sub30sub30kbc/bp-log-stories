@@ -1,0 +1,135 @@
+{
+  "language": "fr",
+  "stories": [
+    {
+      "id": 471,
+      "story": "Dans le placard, il y a une boîte ronde pleine de fils colorés, d'épingles et de boutons. Quand un bouton tombe d'une chemise, maman ouvre la boîte et trouve un fil assorti. Qu'est-ce qui tient tous les fils et les boutons ?",
+      "options": [
+        "Le tiroir",
+        "Le sac",
+        "La boîte à couture",
+        "Le panier"
+      ],
+      "answerIndex": 2,
+      "hint": "Elle est pleine de fils colorés et de boutons.",
+      "icon": "directions_car"
+    },
+    {
+      "id": 472,
+      "story": "Sur l'étagère se trouve un gros livre avec des pochettes transparentes. Dedans, il y a des photos de la famille : anniversaires, vacances et premiers jours d'école. Grand-mère tourne les pages lentement et sourit à chaque photo. Qu'est-ce qui garde toutes les photos de la famille ?",
+      "options": [
+        "Le cadre",
+        "La boîte",
+        "Le journal",
+        "L'album photo"
+      ],
+      "answerIndex": 3,
+      "hint": "Tu tournes ses pages pour voir de vieilles photos.",
+      "icon": "celebration"
+    },
+    {
+      "id": 473,
+      "story": "Une fille a un petit livre avec un petit cadenas et une clé. Chaque soir, elle écrit sur sa journée : ses amies, son école et ses rêves. Personne d'autre ne peut le lire, car elle seule a la clé. Qu'est-ce qui garde ses secrets ?",
+      "options": [
+        "Le journal intime",
+        "Le cahier",
+        "La lettre",
+        "Le livre"
+      ],
+      "answerIndex": 0,
+      "hint": "Il a un petit cadenas, et elle seule a la clé.",
+      "icon": "directions_car"
+    },
+    {
+      "id": 474,
+      "story": "Au mur de la cuisine est accrochée une grande feuille avec des cases pour chaque jour. Maman dessine un cercle rouge autour du jour de la sortie scolaire. Chaque matin, les enfants barrent un jour. Qu'est-ce qui montre les jours jusqu'à la sortie scolaire ?",
+      "options": [
+        "L'horloge",
+        "Le calendrier",
+        "Le journal",
+        "La carte"
+      ],
+      "answerIndex": 1,
+      "hint": "Tu barres une case chaque matin.",
+      "icon": "celebration"
+    },
+    {
+      "id": 475,
+      "story": "Papa porte dans sa poche un petit portefeuille en cuir. Dedans, il y a des billets et des pièces brillantes. Au magasin, il l'ouvre, paie le pain et remet la monnaie dedans. Qu'est-ce qui tient son argent ?",
+      "options": [
+        "La poche",
+        "Le sac",
+        "Le portefeuille",
+        "La boîte"
+      ],
+      "answerIndex": 2,
+      "hint": "C'est un petit portefeuille en cuir dans sa poche.",
+      "icon": "celebration"
+    },
+    {
+      "id": 476,
+      "story": "La famille part en vacances demain. Maman ouvre une grande valise dure sur le lit et y range des vêtements, des chaussures et des livres. Papa soulève la valise, et elle est lourde. Elle a des petites roues et une poignée. Qu'est-ce qui tient les vêtements de vacances ?",
+      "options": [
+        "Le sac",
+        "La boîte",
+        "Le panier",
+        "La valise"
+      ],
+      "answerIndex": 3,
+      "hint": "Elle a des petites roues et une poignée.",
+      "icon": "celebration"
+    },
+    {
+      "id": 477,
+      "story": "Demain, la famille s'envole vers un autre pays. Papa vérifie un petit livre bleu avec sa photo dedans. Sans ce livre, ils ne peuvent pas monter dans l'avion. Il le met en sécurité dans la poche de sa veste. De quoi ont-ils besoin pour monter dans l'avion ?",
+      "options": [
+        "Le passeport",
+        "Le billet",
+        "L'argent",
+        "La carte"
+      ],
+      "answerIndex": 0,
+      "hint": "C'est un petit livre bleu avec ta photo dedans.",
+      "icon": "celebration"
+    },
+    {
+      "id": 478,
+      "story": "Un garçon va rendre visite à sa grand-mère en train. À la gare, papa achète une petite carte en papier et la donne au garçon. Dans le train, un homme en uniforme demande à voir la carte. Qu'est-ce que papa a acheté à la gare ?",
+      "options": [
+        "Une carte",
+        "Le billet de train",
+        "Un livre",
+        "Un passeport"
+      ],
+      "answerIndex": 1,
+      "hint": "C'est une petite carte en papier pour le train.",
+      "icon": "train"
+    },
+    {
+      "id": 479,
+      "story": "Chaque matin, les enfants attendent près d'un grand poteau avec un panneau sur la route. Le panneau montre un dessin de bus. Quand le bus jaune arrive, il s'arrête au poteau, et les enfants montent. Où les enfants attendent-ils le bus ?",
+      "options": [
+        "La gare",
+        "Le coin",
+        "L'arrêt de bus",
+        "L'école"
+      ],
+      "answerIndex": 2,
+      "hint": "C'est un grand poteau avec un panneau de bus.",
+      "icon": "celebration"
+    },
+    {
+      "id": 480,
+      "story": "Sur la grande route, un grand poteau a trois lumières rondes : rouge, jaune et verte. Quand la lumière rouge brille, les voitures s'arrêtent. Quand la lumière verte brille, les voitures avancent. Qu'est-ce qui dit aux voitures quand s'arrêter et quand avancer ?",
+      "options": [
+        "Le panneau",
+        "Le policier",
+        "L'horloge",
+        "Le feu de circulation"
+      ],
+      "answerIndex": 3,
+      "hint": "Il a trois lumières rondes : rouge, jaune et verte.",
+      "icon": "celebration"
+    }
+  ]
+}

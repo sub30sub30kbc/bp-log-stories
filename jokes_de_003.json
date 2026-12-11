@@ -1,0 +1,45 @@
+{
+  "language": "de",
+  "jokes": [
+    {
+      "id": 21,
+      "joke": "Die Bibliothekarin sagte mir, ich soll leise sein. Ich flüsterte: „Entschuldigung.\" Sie flüsterte zurück: „Das ist besser. Jetzt sei noch leiser.\""
+    },
+    {
+      "id": 22,
+      "joke": "Ich kaufte neue Schuhe zum Laufen. Ich lief zum Geschäft, kaufte die Schuhe und ging zu Fuß nach Hause. Die Schuhe waren sehr schnell."
+    },
+    {
+      "id": 23,
+      "joke": "Meine Katze stieß meine Tasse vom Tisch. Dann sah sie mich an, als wäre die Tasse von allein gesprungen."
+    },
+    {
+      "id": 24,
+      "joke": "Die Kuh des Bauern lernte, das Tor zu öffnen. Jetzt besucht die Kuh jeden Morgen die Nachbarn zum Frühstück."
+    },
+    {
+      "id": 25,
+      "joke": "Mein Freund wollte Brot backen. Das Brot wurde flach. Er sagte: „Es ist nicht flach. Es ist ein Pfannkuchen mit großen Träumen.\""
+    },
+    {
+      "id": 26,
+      "joke": "Mein Sohn fragte, warum der Mond unserem Auto folgt. Ich sagte ihm, der Mond sei nur neugierig. Jetzt winkt er ihm jede Nacht zu."
+    },
+    {
+      "id": 27,
+      "joke": "Die Ente ging in die Bäckerei und bat um Brot. Der Bäcker gab ihr Brot. Die Ente bezahlte mit einer Feder."
+    },
+    {
+      "id": 28,
+      "joke": "Ich verlor schon wieder meine Schlüssel. Ich fand sie im Kühlschrank, neben der Milch. Sogar meine Schlüssel wollen frühstücken."
+    },
+    {
+      "id": 29,
+      "joke": "Meine Tante spricht jeden Tag mit ihren Pflanzen. Die Pflanzen wachsen sehr schnell. Ich glaube, sie haben Angst vor ihren Geschichten."
+    },
+    {
+      "id": 30,
+      "joke": "Der Bus war voller Leute, die zur selben Hochzeit fuhren. Der Fahrer sagte: „Keine weiteren Fahrgäste!\" Alle lachten."
+    }
+  ]
+}

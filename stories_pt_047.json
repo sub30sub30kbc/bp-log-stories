@@ -1,0 +1,135 @@
+{
+  "language": "pt",
+  "stories": [
+    {
+      "id": 461,
+      "story": "Nos dias de chuva, os guarda-chuvas molhados pingam no chão do corredor. O pai põe um vaso alto e redondo junto à porta. Agora todos põem o seu guarda-chuva molhado no vaso, e o chão fica seco. O que mantém seco o chão do corredor?",
+      "options": [
+        "O suporte de guarda-chuvas",
+        "O cabide",
+        "O capacho",
+        "A sapateira"
+      ],
+      "answerIndex": 0,
+      "hint": "Os guarda-chuvas molhados estão nele junto à porta.",
+      "icon": "celebration"
+    },
+    {
+      "id": 462,
+      "story": "Junto à porta está um pau alto com ganchinhos. Quando chegam visitas, penduram os seus casacos nos ganchos. No inverno, o pau está cheio de casacos grossos e chapéus. O que guarda os casacos das visitas?",
+      "options": [
+        "A cadeira",
+        "O cabide",
+        "A prateleira",
+        "A porta"
+      ],
+      "answerIndex": 1,
+      "hint": "Tem ganchinhos para casacos e chapéus.",
+      "icon": "celebration"
+    },
+    {
+      "id": 463,
+      "story": "Junto à porta está uma estrutura baixa de madeira com prateleiras planas. Todas as noites, a família põe os seus sapatos nas prateleiras em pares arrumados. De manhã, cada um encontra os seus sapatos logo. O que guarda os sapatos em pares arrumados?",
+      "options": [
+        "A caixa",
+        "O cesto",
+        "A sapateira",
+        "O armário"
+      ],
+      "answerIndex": 2,
+      "hint": "Tem prateleiras planas para os sapatos junto à porta.",
+      "icon": "celebration"
+    },
+    {
+      "id": 464,
+      "story": "Diante da porta está um tapete áspero e castanho. Quando as pessoas entram do jardim, esfregam os seus sapatos no tapete. A lama fica no tapete, e o chão limpo fica limpo. O que apanha a lama dos sapatos?",
+      "options": [
+        "O tapete",
+        "A alcatifa",
+        "A toalha",
+        "O capacho"
+      ],
+      "answerIndex": 3,
+      "hint": "Esfregas os teus sapatos nele antes de entrar.",
+      "icon": "celebration"
+    },
+    {
+      "id": 465,
+      "story": "Um entregador conduz devagar pela nossa rua. Olha para cada porta, mas não encontra a casa certa. Então vê dois números pretos e grandes na nossa porta: 24. Sorri e traz-nos a caixa. O que lhe disse que esta era a casa certa?",
+      "options": [
+        "O número da casa",
+        "A caixa do correio",
+        "A campainha",
+        "O portão"
+      ],
+      "answerIndex": 0,
+      "hint": "São dois números pretos e grandes na porta.",
+      "icon": "celebration"
+    },
+    {
+      "id": 466,
+      "story": "De manhã, o sol brilha direto pela janela, e é demasiado brilhante para ler. A mãe puxa um cordão, e umas tiras compridas e planas cobrem a janela. O quarto está fresco e suave agora. O que cobriu a janela?",
+      "options": [
+        "A cortina",
+        "As persianas",
+        "O vidro",
+        "A porta"
+      ],
+      "answerIndex": 1,
+      "hint": "Puxas um cordão, e umas tiras compridas e planas fecham-se.",
+      "icon": "celebration"
+    },
+    {
+      "id": 467,
+      "story": "Num dia quente, o ar do quarto está parado e quente. O pai puxa um cordão no teto, e três pás compridas começam a girar. Uma brisa fresca sopra sobre todos, e o quarto fica fresco. O que fez a brisa fresca?",
+      "options": [
+        "A janela",
+        "O candeeiro",
+        "A ventoinha de teto",
+        "A porta"
+      ],
+      "answerIndex": 2,
+      "hint": "As suas três pás compridas giram no teto.",
+      "icon": "celebration"
+    },
+    {
+      "id": 468,
+      "story": "No inverno, o quarto está frio de manhã. Debaixo da janela está uma caixa branca de metal com água quente dentro. Dá calor o dia todo, e o quarto fica quente. O que aquece o quarto no inverno?",
+      "options": [
+        "O fogo",
+        "A manta",
+        "O candeeiro",
+        "O radiador"
+      ],
+      "answerIndex": 3,
+      "hint": "É uma caixa branca de metal debaixo da janela.",
+      "icon": "celebration"
+    },
+    {
+      "id": 469,
+      "story": "Na parede está pendurada uma caixinha redonda com números. O pai gira um botãozinho até ao 20, e a casa aquece. Quando a casa está quente o suficiente, o aquecimento desliga-se sozinho. O que diz ao aquecimento quando deve parar?",
+      "options": [
+        "O termostato",
+        "O relógio",
+        "O interruptor",
+        "A torneira"
+      ],
+      "answerIndex": 0,
+      "hint": "Giras o seu botãozinho para escolher o calor.",
+      "icon": "celebration"
+    },
+    {
+      "id": 470,
+      "story": "No teto da cozinha, há um disco branco e pequeno. Um dia, começa a apitar alto, sem parar. O pai agita uma toalha debaixo dele, e o apito para. Era o fumo da torrada. O que apitou por causa do fumo?",
+      "options": [
+        "O relógio",
+        "O alarme de fumo",
+        "A chaleira",
+        "O telefone"
+      ],
+      "answerIndex": 1,
+      "hint": "Está no teto e apita por causa do fumo.",
+      "icon": "celebration"
+    }
+  ]
+}

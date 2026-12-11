@@ -1,0 +1,135 @@
+{
+  "language": "en",
+  "stories": [
+    {
+      "id": 51,
+      "story": "My aunt keeps bees in the garden. The bees fly to the flowers every day. In autumn, she takes the honey from the hives. What do the bees give my aunt?",
+      "options": [
+        "Flowers",
+        "Milk",
+        "Honey",
+        "Bread"
+      ],
+      "answerIndex": 2,
+      "hint": "What does she take from the hives?",
+      "icon": "grass"
+    },
+    {
+      "id": 52,
+      "story": "Every Saturday, the farmer loads his cart with eggs and drives to the market. He sells all the eggs by noon. Where does the farmer sell his eggs?",
+      "options": [
+        "At the market",
+        "In his shop",
+        "In the garden",
+        "On the train"
+      ],
+      "answerIndex": 0,
+      "hint": "Where does he drive every Saturday?",
+      "icon": "store"
+    },
+    {
+      "id": 53,
+      "story": "The gardener planted a tree ten years ago. Now the tree is taller than the house. The children climb it every summer. What did the gardener plant?",
+      "options": [
+        "A flower",
+        "A bush",
+        "A carrot",
+        "A tree"
+      ],
+      "answerIndex": 3,
+      "hint": "What is taller than the house?",
+      "icon": "grass"
+    },
+    {
+      "id": 54,
+      "story": "On rainy days, the children play inside. They build a castle from chairs and blankets. The cat sleeps inside the castle. Who sleeps inside the castle?",
+      "options": [
+        "The dog",
+        "The cat",
+        "The teacher",
+        "The bird"
+      ],
+      "answerIndex": 1,
+      "hint": "Look inside the chairs and blankets.",
+      "icon": "umbrella"
+    },
+    {
+      "id": 55,
+      "story": "The farmer's horse pulls the cart to the market. The cart is full of apples. At the market, the horse waits and eats hay. What is in the cart?",
+      "options": [
+        "Apples",
+        "Hay",
+        "Bread",
+        "Carrots"
+      ],
+      "answerIndex": 0,
+      "hint": "What does the farmer sell at the market?",
+      "icon": "store"
+    },
+    {
+      "id": 56,
+      "story": "A little girl planted a sunflower seed. She watered it every day. The sunflower grew taller than her. What grew in her garden?",
+      "options": [
+        "A rose",
+        "A tree",
+        "A sunflower",
+        "A carrot"
+      ],
+      "answerIndex": 2,
+      "hint": "What seed did she plant?",
+      "icon": "grass"
+    },
+    {
+      "id": 57,
+      "story": "The fisherman goes out in his boat before the sun rises. He comes back with a basket full of fish. His wife cooks the fish for dinner. What does the fisherman bring home?",
+      "options": [
+        "Bread",
+        "Flowers",
+        "Stones",
+        "Fish"
+      ],
+      "answerIndex": 3,
+      "hint": "What is in his basket?",
+      "icon": "wb_sunny"
+    },
+    {
+      "id": 58,
+      "story": "The shepherd counts his sheep before night. One sheep is missing. He finds it sleeping under the big oak tree. Where was the missing sheep?",
+      "options": [
+        "In the river",
+        "Under the oak tree",
+        "On the roof",
+        "In the barn"
+      ],
+      "answerIndex": 1,
+      "hint": "Look under the big tree.",
+      "icon": "nights_stay"
+    },
+    {
+      "id": 59,
+      "story": "The baker's wife makes jam from the strawberries in the garden. She puts the jam in small jars. The children spread it on bread. What fruit is the jam made from?",
+      "options": [
+        "Strawberries",
+        "Apples",
+        "Grapes",
+        "Oranges"
+      ],
+      "answerIndex": 0,
+      "hint": "Which fruit grows in the garden?",
+      "icon": "grass"
+    },
+    {
+      "id": 60,
+      "story": "Two friends share one umbrella in the rain. One holds the umbrella, the other carries the shopping bags. They both stay dry. Why do they stay dry?",
+      "options": [
+        "They run fast",
+        "They wear coats",
+        "They share the umbrella",
+        "They stay at home"
+      ],
+      "answerIndex": 2,
+      "hint": "What keeps the rain off them?",
+      "icon": "umbrella"
+    }
+  ]
+}

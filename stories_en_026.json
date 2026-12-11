@@ -1,0 +1,135 @@
+{
+  "language": "en",
+  "stories": [
+    {
+      "id": 251,
+      "story": "A little wooden clock hangs on the wall in Grandmother's house. At twelve o'clock, a small door opens, and a little wooden bird pops out and sings, cuckoo! What pops out of the clock?",
+      "options": [
+        "A little wooden bird",
+        "A bell",
+        "A mouse",
+        "A star"
+      ],
+      "answerIndex": 0,
+      "hint": "What sings cuckoo at twelve o'clock?",
+      "icon": "pets"
+    },
+    {
+      "id": 252,
+      "story": "A girl has a big calendar on her wall. Every morning, she draws a cross on one day. There are only five crosses left before her birthday. What does she cross off each day?",
+      "options": [
+        "A picture",
+        "A day on the calendar",
+        "A flower",
+        "A star"
+      ],
+      "answerIndex": 1,
+      "hint": "What hangs on her wall?",
+      "icon": "celebration"
+    },
+    {
+      "id": 253,
+      "story": "Grandmother opens a big old book full of photographs. She shows the boy a picture of his father as a little boy with a big smile. The boy laughs at the old picture. What is in Grandmother's big old book?",
+      "options": [
+        "Stories",
+        "Drawings",
+        "Photographs",
+        "Letters"
+      ],
+      "answerIndex": 2,
+      "hint": "What shows his father as a little boy?",
+      "icon": "menu_book"
+    },
+    {
+      "id": 254,
+      "story": "A boy writes a letter to his grandmother. He draws a little sun at the top and writes about his new kite. He puts the letter in an envelope and gives it to the postman. Who does the boy write to?",
+      "options": [
+        "His teacher",
+        "His friend",
+        "The farmer",
+        "His grandmother"
+      ],
+      "answerIndex": 3,
+      "hint": "Who will read the letter?",
+      "icon": "wb_sunny"
+    },
+    {
+      "id": 255,
+      "story": "Grandmother turns on the old radio in the kitchen. Sweet music comes out of it, and Grandmother starts to dance. The boy claps his hands and dances with her. What makes the music?",
+      "options": [
+        "The television",
+        "The phone",
+        "The clock",
+        "The radio"
+      ],
+      "answerIndex": 3,
+      "hint": "What did Grandmother turn on?",
+      "icon": "kitchen"
+    },
+    {
+      "id": 256,
+      "story": "A boy is reading a big book about the forest. He finds a dry brown leaf on the path and puts it in his book. The next day, he opens the book at the very same page. What marks his page?",
+      "options": [
+        "A pencil",
+        "A stone",
+        "A dry leaf",
+        "A coin"
+      ],
+      "answerIndex": 2,
+      "hint": "What did he find on the path?",
+      "icon": "menu_book"
+    },
+    {
+      "id": 257,
+      "story": "A girl draws every day with her box of crayons. She uses the blue crayon more than any other. Now the blue crayon is the shortest one in the box. Which crayon is the shortest?",
+      "options": [
+        "The red crayon",
+        "The blue crayon",
+        "The green crayon",
+        "The yellow crayon"
+      ],
+      "answerIndex": 1,
+      "hint": "Which colour does she use most?",
+      "icon": "celebration"
+    },
+    {
+      "id": 258,
+      "story": "A boy picks up his school bag and it is so heavy that he can hardly lift it. Inside are ten books, his lunchbox, and a big bottle of water. He carries it slowly to school. Why is the bag so heavy?",
+      "options": [
+        "It is full of books",
+        "It is empty",
+        "It is wet",
+        "It is broken"
+      ],
+      "answerIndex": 0,
+      "hint": "What is inside the bag?",
+      "icon": "school"
+    },
+    {
+      "id": 259,
+      "story": "A girl puts a bottle of water in her school bag. The lid is not closed tight, and water leaks out all morning. Her books and her drawing are wet. What made her books wet?",
+      "options": [
+        "The leaking bottle",
+        "The rain",
+        "The river",
+        "The tap"
+      ],
+      "answerIndex": 0,
+      "hint": "What was inside her bag?",
+      "icon": "school"
+    },
+    {
+      "id": 260,
+      "story": "A girl takes her skipping rope to the park. She jumps over the rope again and again, one, two, three, all the way to fifty. Then she stops and laughs, out of breath. How far does she count while skipping?",
+      "options": [
+        "Ten",
+        "Fifty",
+        "Twenty",
+        "Five"
+      ],
+      "answerIndex": 1,
+      "hint": "Count her jumps with her.",
+      "icon": "park"
+    }
+  ]
+}

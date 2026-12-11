@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "jokes": [
+    {
+      "id": 71,
+      "joke": "Una mariposa se posó en mi nariz durante el desayuno. Me quedé quieto diez minutos para no asustar a mi nueva amiga."
+    },
+    {
+      "id": 72,
+      "joke": "Las ovejas del campo giran la cabeza cuando el granjero las llama. Parecen alumnos cuando la maestra dice la palabra tarea."
+    },
+    {
+      "id": 73,
+      "joke": "Un cangrejo de la playa caminó de lado hasta entrar en mi cubo. Se mudó sin pedir permiso."
+    },
+    {
+      "id": 74,
+      "joke": "La ardilla enterró nueces por todo mi jardín. Ahora un árbol crece en el lugar equivocado, y la ardilla olvidó dónde puso el resto."
+    },
+    {
+      "id": 75,
+      "joke": "Encontré un erizo en el jardín por la noche. Mi linterna lo asustó y se hizo una bola. Le pedí perdón a una bola."
+    },
+    {
+      "id": 76,
+      "joke": "El ganso de la granja me persiguió por todo el patio. Corrí más rápido que nunca en mi vida. Ahora el ganso cree que soy su compañero de entrenamiento."
+    },
+    {
+      "id": 77,
+      "joke": "Un cuervo robó mi sándwich de la mesa del pícnic mientras yo miraba las nubes."
+    },
+    {
+      "id": 78,
+      "joke": "Busqué mis zapatos esta mañana y encontré un gatito durmiendo en uno de ellos. El gatito encontró los zapatos primero."
+    },
+    {
+      "id": 79,
+      "joke": "Mi cachorro mordió mis zapatillas. Ahora tengo una zapatilla para dos pies, y el cachorro parece muy orgulloso de su trabajo."
+    },
+    {
+      "id": 80,
+      "joke": "El búho del árbol parpadea tan despacio que creo que me hace una foto cada noche."
+    }
+  ]
+}

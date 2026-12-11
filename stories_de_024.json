@@ -1,0 +1,135 @@
+{
+  "language": "de",
+  "stories": [
+    {
+      "id": 231,
+      "story": "Ein winziges Seepferdchen schwimmt aufrecht im Meer. Es wickelt seinen kleinen Schwanz um ein Stück Seetang, damit die Wellen es nicht forttragen. Woran hält sich das Seepferdchen fest?",
+      "options": [
+        "An einem Felsen",
+        "An einer Muschel",
+        "An einem Fisch",
+        "Am Seetang"
+      ],
+      "answerIndex": 3,
+      "hint": "Worum wickelt sich sein Schwanz?",
+      "icon": "celebration"
+    },
+    {
+      "id": 232,
+      "story": "Eine kleine grüne Eidechse sitzt auf einem warmen Felsen in der Sonne. Sie bewegt sich gar nicht. Wenn ein Schatten über den Felsen fällt, flitzt die Eidechse in einem Blitz davon. Wo sitzt die Eidechse?",
+      "options": [
+        "Im Teich",
+        "Unter einem Blatt",
+        "Auf einem warmen Felsen",
+        "In einem Loch"
+      ],
+      "answerIndex": 2,
+      "hint": "Was wärmt die Sonne?",
+      "icon": "celebration"
+    },
+    {
+      "id": 233,
+      "story": "Ein Chamäleon sitzt auf einem grünen Blatt. Seine Haut verändert sich langsam und wird grün wie das Blatt. Ein Junge sucht es und kann es gar nicht sehen. Welche Farbe bekommt das Chamäleon?",
+      "options": [
+        "Rot",
+        "Grün",
+        "Blau",
+        "Gelb"
+      ],
+      "answerIndex": 1,
+      "hint": "Welche Farbe hat das Blatt?",
+      "icon": "celebration"
+    },
+    {
+      "id": 234,
+      "story": "Eine Schlange reibt sich an einem rauen Stein im Garten. Ihre alte Haut fällt in einem langen Stück ab, und darunter kommt eine neue glänzende Haut. Die alte Haut liegt auf dem Gras. Was lässt die Schlange auf dem Gras zurück?",
+      "options": [
+        "Ihre alte Haut",
+        "Ihren Schwanz",
+        "Einen Stein",
+        "Ein Ei"
+      ],
+      "answerIndex": 0,
+      "hint": "Was fällt in einem langen Stück ab?",
+      "icon": "celebration"
+    },
+    {
+      "id": 235,
+      "story": "Nachts kommt ein roter Fuchs in den Garten. Er rührt die Hühner in ihrem Haus nicht an. Er frisst die süßen Äpfel, die vom Baum gefallen sind. Was frisst der Fuchs?",
+      "options": [
+        "Die Äpfel",
+        "Die Hühner",
+        "Die Karotten",
+        "Das Brot"
+      ],
+      "answerIndex": 0,
+      "hint": "Was ist vom Baum gefallen?",
+      "icon": "celebration"
+    },
+    {
+      "id": 236,
+      "story": "Im Morgengrauen kommt ein Hirsch aus dem Wald zum kleinen Bach. Er senkt den Kopf und trinkt das kalte klare Wasser. Dann läuft er zurück in die Bäume. Was trinkt der Hirsch?",
+      "options": [
+        "Milch",
+        "Wasser",
+        "Saft",
+        "Regen"
+      ],
+      "answerIndex": 1,
+      "hint": "Was fließt im Bach?",
+      "icon": "celebration"
+    },
+    {
+      "id": 237,
+      "story": "Ein Maulwurf gräbt die ganze Nacht Tunnel unter dem Garten. Am Morgen stehen kleine Hügel aus frischer Erde in einer Reihe auf dem Rasen. Der Gärtner weiß, wer im Dunkeln fleißig war. Wer hat die kleinen Hügel gemacht?",
+      "options": [
+        "Das Kaninchen",
+        "Die Maus",
+        "Der Maulwurf",
+        "Der Wurm"
+      ],
+      "answerIndex": 2,
+      "hint": "Wer gräbt unter der Erde?",
+      "icon": "celebration"
+    },
+    {
+      "id": 238,
+      "story": "Ein Biber schwimmt mit einem Stock zwischen den Zähnen im Fluss. Er trägt Stöcke und Schlamm an eine Stelle und baut eine Mauer quer über den Fluss. Das Wasser bleibt stehen und bildet einen kleinen Teich. Was baut der Biber?",
+      "options": [
+        "Ein Nest",
+        "Ein Haus",
+        "Eine Brücke",
+        "Einen Damm"
+      ],
+      "answerIndex": 3,
+      "hint": "Was hält das Flusswasser auf?",
+      "icon": "celebration"
+    },
+    {
+      "id": 239,
+      "story": "Ein Otter klettert die schlammige Flussbank hinauf. Dann rutscht er auf dem Bauch ins Wasser, platsch! Er klettert wieder hinauf und rutscht wieder, wieder und wieder. Worauf rutscht der Otter hinunter?",
+      "options": [
+        "Einen Baum",
+        "Einen Felsen",
+        "Einen Hügel",
+        "Die schlammige Bank"
+      ],
+      "answerIndex": 3,
+      "hint": "Was ist schlammig neben dem Fluss?",
+      "icon": "mail"
+    },
+    {
+      "id": 240,
+      "story": "Im Zoo öffnet ein großer Löwe sein Maul weit und brüllt. Der Klang ist so laut, dass alle Besucher stehen bleiben und zuhören. Die kleinen Löwenbabys verstecken sich hinter ihrer Mutter. Welchen Klang macht der Löwe?",
+      "options": [
+        "Ein Bellen",
+        "Ein Lied",
+        "Ein Brüllen",
+        "Ein Pfeifen"
+      ],
+      "answerIndex": 2,
+      "hint": "Was ist lauter als ein Bellen?",
+      "icon": "celebration"
+    }
+  ]
+}

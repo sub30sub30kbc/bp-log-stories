@@ -1,0 +1,135 @@
+{
+  "language": "en",
+  "stories": [
+    {
+      "id": 181,
+      "story": "The miller pours golden wheat into the mill. The big stones grind the wheat into soft white powder. The baker takes the powder to make bread. What does wheat become in the mill?",
+      "options": [
+        "Rice",
+        "Sugar",
+        "Salt",
+        "Flour"
+      ],
+      "answerIndex": 3,
+      "hint": "What does the baker use for bread?",
+      "icon": "bakery_dining"
+    },
+    {
+      "id": 182,
+      "story": "A potter puts soft clay on a spinning wheel. His hands shape the clay into a round pot. The pot dries in the sun and becomes hard. What does the potter shape?",
+      "options": [
+        "Wood",
+        "Clay",
+        "Stone",
+        "Glass"
+      ],
+      "answerIndex": 1,
+      "hint": "What is soft on the wheel?",
+      "icon": "wb_sunny"
+    },
+    {
+      "id": 183,
+      "story": "A girl mixes blue paint and yellow paint on her palette. She stirs them together, and a new colour appears. She paints the grass with it. What colour does she make?",
+      "options": [
+        "Green",
+        "Red",
+        "Purple",
+        "Orange"
+      ],
+      "answerIndex": 0,
+      "hint": "What colour is grass?",
+      "icon": "palette"
+    },
+    {
+      "id": 184,
+      "story": "A boy adds a drop of red paint to white paint. He mixes it slowly, and the paint turns a soft light colour. He paints a flower with it. What colour does he make?",
+      "options": [
+        "Blue",
+        "Brown",
+        "Pink",
+        "Black"
+      ],
+      "answerIndex": 2,
+      "hint": "What colour is a soft flower?",
+      "icon": "spa"
+    },
+    {
+      "id": 185,
+      "story": "A boy blows through a ring and makes a big soap bubble. The bubble floats up and shines with all the colours of the rainbow. Then it pops with a tiny sound. What does the boy blow?",
+      "options": [
+        "A balloon",
+        "A paper plane",
+        "A whistle",
+        "A soap bubble"
+      ],
+      "answerIndex": 3,
+      "hint": "What floats and shines?",
+      "icon": "umbrella"
+    },
+    {
+      "id": 186,
+      "story": "At night, a boy puts his hands in front of a lamp. The shadow on the wall looks like a dog with floppy ears. His sister laughs and claps. What does the shadow on the wall look like?",
+      "options": [
+        "A cat",
+        "A dog",
+        "A bird",
+        "A fish"
+      ],
+      "answerIndex": 1,
+      "hint": "What has floppy ears?",
+      "icon": "nights_stay"
+    },
+    {
+      "id": 187,
+      "story": "A boy shouts \"Hello!\" in the mountains. A moment later, he hears \"Hello!\" again, but nobody is there. The mountains send his voice back to him. What sends the boy's voice back?",
+      "options": [
+        "The river",
+        "The wind",
+        "The echo",
+        "The birds"
+      ],
+      "answerIndex": 2,
+      "hint": "What repeats his words?",
+      "icon": "landscape"
+    },
+    {
+      "id": 188,
+      "story": "A boy holds a magnet near some nails on the table. The nails jump up and stick to the magnet. The wooden blocks stay on the table. What sticks to the magnet?",
+      "options": [
+        "The wooden blocks",
+        "The paper",
+        "The water",
+        "The nails"
+      ],
+      "answerIndex": 3,
+      "hint": "What is made of metal?",
+      "icon": "celebration"
+    },
+    {
+      "id": 189,
+      "story": "A girl holds a compass in her hand. The little needle swings and stops, always pointing the same way. Her father says it points north. Where does the needle point?",
+      "options": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ],
+      "answerIndex": 0,
+      "hint": "What does Father say?",
+      "icon": "celebration"
+    },
+    {
+      "id": 190,
+      "story": "Mother puts the kettle on the stove. Soon the water boils, and steam pushes out of the spout with a loud whistle. Mother makes tea. What tells Mother the water is ready?",
+      "options": [
+        "The bell",
+        "The clock",
+        "The whistle",
+        "The cat"
+      ],
+      "answerIndex": 2,
+      "hint": "What sound does the kettle make?",
+      "icon": "celebration"
+    }
+  ]
+}

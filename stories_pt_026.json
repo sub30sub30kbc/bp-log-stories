@@ -1,0 +1,135 @@
+{
+  "language": "pt",
+  "stories": [
+    {
+      "id": 251,
+      "story": "Um relógio de madeira pequeno pendura na parede da casa da avó. Ao meio-dia em ponto, uma portinha se abre, e um passarinho de madeira sai e canta, cuco! O que sai do relógio?",
+      "options": [
+        "Um passarinho de madeira",
+        "Um sino",
+        "Um rato",
+        "Uma estrela"
+      ],
+      "answerIndex": 0,
+      "hint": "O que canta cuco ao meio-dia em ponto?",
+      "icon": "celebration"
+    },
+    {
+      "id": 252,
+      "story": "Uma menina tem um calendário grande na parede. Toda manhã, ela desenha uma cruz num dia. Só faltam cinco cruzes antes do aniversário dela. O que ela risca a cada dia?",
+      "options": [
+        "Um desenho",
+        "Um dia do calendário",
+        "Uma flor",
+        "Uma estrela"
+      ],
+      "answerIndex": 1,
+      "hint": "O que pendura na parede dela?",
+      "icon": "celebration"
+    },
+    {
+      "id": 253,
+      "story": "A avó abre um livro velho e grande cheio de fotografias. Ela mostra ao menino uma foto do pai dele quando era menino, com um grande sorriso. O menino ri da foto velha. O que há no livro velho e grande da avó?",
+      "options": [
+        "Histórias",
+        "Desenhos",
+        "Fotografias",
+        "Cartas"
+      ],
+      "answerIndex": 2,
+      "hint": "O que mostra o pai dele quando era menino?",
+      "icon": "celebration"
+    },
+    {
+      "id": 254,
+      "story": "Um menino escreve uma carta para a avó. Ele desenha um solzinho no topo e escreve sobre a sua pipa nova. Ele põe a carta num envelope e dá ao carteiro. Para quem o menino escreve?",
+      "options": [
+        "Sua professora",
+        "Seu amigo",
+        "O fazendeiro",
+        "Sua avó"
+      ],
+      "answerIndex": 3,
+      "hint": "Quem vai ler a carta?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 255,
+      "story": "A avó liga o rádio velho da cozinha. Sai uma música doce, e a avó começa a dançar. O menino bate palmas e dança com ela. O que faz a música?",
+      "options": [
+        "A televisão",
+        "O telefone",
+        "O relógio",
+        "O rádio"
+      ],
+      "answerIndex": 3,
+      "hint": "O que a avó ligou?",
+      "icon": "celebration"
+    },
+    {
+      "id": 256,
+      "story": "Um menino está lendo um livro grande sobre a floresta. Ele acha uma folha seca e marrom no caminho e a põe no livro. No dia seguinte, ele abre o livro na mesma página. O que marca a página dele?",
+      "options": [
+        "Um lápis",
+        "Uma pedra",
+        "Uma folha seca",
+        "Uma moeda"
+      ],
+      "answerIndex": 2,
+      "hint": "O que ele achou no caminho?",
+      "icon": "celebration"
+    },
+    {
+      "id": 257,
+      "story": "Uma menina desenha todos os dias com a sua caixa de lápis de cera. Ela usa o lápis azul mais que qualquer outro. Agora o lápis azul é o mais curto da caixa. Qual lápis é o mais curto?",
+      "options": [
+        "O lápis vermelho",
+        "O lápis azul",
+        "O lápis verde",
+        "O lápis amarelo"
+      ],
+      "answerIndex": 1,
+      "hint": "Que cor ela usa mais?",
+      "icon": "celebration"
+    },
+    {
+      "id": 258,
+      "story": "Um menino pega a sua mochila da escola e ela é tão pesada que ele mal consegue levantá-la. Dentro há dez livros, a sua lancheira e uma garrafa grande de água. Ele a carrega devagar para a escola. Por que a mochila é tão pesada?",
+      "options": [
+        "Está cheia de livros",
+        "Está vazia",
+        "Está molhada",
+        "Está quebrada"
+      ],
+      "answerIndex": 0,
+      "hint": "O que há dentro da mochila?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 259,
+      "story": "Uma menina põe uma garrafa de água na mochila. A tampa não está bem fechada, e a água vaza a manhã toda. Os livros e o desenho dela ficam molhados. O que molhou os livros dela?",
+      "options": [
+        "A garrafa que vaza",
+        "A chuva",
+        "O rio",
+        "A torneira"
+      ],
+      "answerIndex": 0,
+      "hint": "O que havia dentro da mochila dela?",
+      "icon": "celebration"
+    },
+    {
+      "id": 260,
+      "story": "Uma menina leva a sua corda de pular ao parque. Ela pula sobre a corda de novo e de novo, um, dois, três, até cinquenta. Depois ela para e ri, sem fôlego. Até quanto ela conta enquanto pula?",
+      "options": [
+        "Dez",
+        "Cinquenta",
+        "Vinte",
+        "Cinco"
+      ],
+      "answerIndex": 1,
+      "hint": "Conte os pulos com ela.",
+      "icon": "celebration"
+    }
+  ]
+}

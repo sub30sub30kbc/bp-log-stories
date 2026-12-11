@@ -1,0 +1,135 @@
+{
+  "language": "en",
+  "stories": [
+    {
+      "id": 471,
+      "story": "In the cupboard, there is a round tin full of coloured threads, pins, and buttons. When a button falls off a shirt, Mother opens the tin and finds a matching thread. What holds all the threads and buttons?",
+      "options": [
+        "The drawer",
+        "The bag",
+        "The sewing box",
+        "The basket"
+      ],
+      "answerIndex": 2,
+      "hint": "It is full of coloured threads and buttons.",
+      "icon": "celebration"
+    },
+    {
+      "id": 472,
+      "story": "On the shelf sits a thick book with clear pockets. Inside are pictures of the family: birthdays, holidays, and first days at school. Grandmother turns the pages slowly and smiles at every picture. What holds all the family pictures?",
+      "options": [
+        "The frame",
+        "The box",
+        "The diary",
+        "The photo album"
+      ],
+      "answerIndex": 3,
+      "hint": "You turn its pages to see old pictures.",
+      "icon": "school"
+    },
+    {
+      "id": 473,
+      "story": "A girl has a small book with a little lock and key. Every night, she writes about her day: her friends, her school, and her dreams. Nobody else can read it, because only she has the key. What keeps her secrets safe?",
+      "options": [
+        "The diary",
+        "The notebook",
+        "The letter",
+        "The book"
+      ],
+      "answerIndex": 0,
+      "hint": "It has a little lock, and only she has the key.",
+      "icon": "school"
+    },
+    {
+      "id": 474,
+      "story": "On the kitchen wall hangs a big paper with boxes for every day. Mother draws a red circle around the day of the school trip. Each morning, the children cross out one day. What shows the days until the school trip?",
+      "options": [
+        "The clock",
+        "The calendar",
+        "The diary",
+        "The map"
+      ],
+      "answerIndex": 1,
+      "hint": "You cross out one box every morning.",
+      "icon": "kitchen"
+    },
+    {
+      "id": 475,
+      "story": "Father carries a small leather fold in his pocket. Inside are paper notes and shiny coins. At the shop, he opens it, pays for the bread, and puts the change back inside. What holds his money?",
+      "options": [
+        "The pocket",
+        "The bag",
+        "The wallet",
+        "The box"
+      ],
+      "answerIndex": 2,
+      "hint": "It is a small leather fold in his pocket.",
+      "icon": "store"
+    },
+    {
+      "id": 476,
+      "story": "The family is going on holiday tomorrow. Mother opens a big hard case on the bed and packs clothes, shoes, and books inside. Father lifts the case, and it is heavy. It has little wheels and a handle. What holds the holiday clothes?",
+      "options": [
+        "The bag",
+        "The box",
+        "The basket",
+        "The suitcase"
+      ],
+      "answerIndex": 3,
+      "hint": "It has little wheels and a handle.",
+      "icon": "menu_book"
+    },
+    {
+      "id": 477,
+      "story": "Tomorrow, the family flies to another country. Father checks a small blue book with his photo inside. Without this book, they cannot get on the plane. He puts it safely in his jacket pocket. What do they need to get on the plane?",
+      "options": [
+        "The passport",
+        "The ticket",
+        "The money",
+        "The map"
+      ],
+      "answerIndex": 0,
+      "hint": "It is a small blue book with your photo inside.",
+      "icon": "menu_book"
+    },
+    {
+      "id": 478,
+      "story": "A boy is going to visit his grandmother by train. At the station, Father buys a small paper card and gives it to the boy. On the train, a man in a uniform asks to see the card. What did Father buy at the station?",
+      "options": [
+        "A map",
+        "The train ticket",
+        "A book",
+        "A passport"
+      ],
+      "answerIndex": 1,
+      "hint": "It is a small paper card for the train.",
+      "icon": "train"
+    },
+    {
+      "id": 479,
+      "story": "Every morning, children wait by a tall pole with a sign on the road. The sign shows a picture of a bus. When the yellow bus comes, it stops at the pole, and the children climb in. Where do the children wait for the bus?",
+      "options": [
+        "The station",
+        "The corner",
+        "The bus stop",
+        "The school"
+      ],
+      "answerIndex": 2,
+      "hint": "It is a tall pole with a bus sign.",
+      "icon": "celebration"
+    },
+    {
+      "id": 480,
+      "story": "At the big road, a tall pole has three round lights: red, yellow, and green. When the red light shines, the cars stop. When the green light shines, the cars go. What tells the cars when to stop and go?",
+      "options": [
+        "The sign",
+        "The policeman",
+        "The clock",
+        "The traffic light"
+      ],
+      "answerIndex": 3,
+      "hint": "It has three round lights: red, yellow, and green.",
+      "icon": "directions_car"
+    }
+  ]
+}

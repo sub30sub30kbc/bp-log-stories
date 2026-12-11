@@ -1,0 +1,135 @@
+{
+  "language": "fr",
+  "stories": [
+    {
+      "id": 191,
+      "story": "Un garçon met du pain dans le grille-pain et abaisse le levier. En une minute, le pain saute, doré et croustillant. Il y étale du beurre. Qu'est-ce qui saute du grille-pain?",
+      "options": [
+        "Le gâteau",
+        "L'œuf",
+        "Le fromage",
+        "Le toast"
+      ],
+      "answerIndex": 3,
+      "hint": "Qu'était le pain avant?",
+      "icon": "celebration"
+    },
+    {
+      "id": 192,
+      "story": "Une fille allume une bougie sur la table. Le vent souffle par la fenêtre ouverte, et la flamme s'éteint. Elle la rallume et ferme la fenêtre. Qu'est-ce qui éteint la bougie?",
+      "options": [
+        "Le vent",
+        "La pluie",
+        "Le chat",
+        "Le soleil"
+      ],
+      "answerIndex": 0,
+      "hint": "Qu'est-ce qui entre par la fenêtre ouverte?",
+      "icon": "celebration"
+    },
+    {
+      "id": 193,
+      "story": "Un garçon remue du sucre dans son thé chaud. Le sucre disparaît, mais le thé a un goût sucré. La cuillère ressort propre. Qu'est-il arrivé au sucre?",
+      "options": [
+        "Il a fondu",
+        "Il s'est transformé en sel",
+        "Il s'est dissous dans le thé",
+        "Il s'est envolé"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce qui rend le thé sucré?",
+      "icon": "celebration"
+    },
+    {
+      "id": 194,
+      "story": "Une fille met des glaçons dans sa limonade. Les glaçons flottent et deviennent lentement plus petits. La boisson devient froide et fraîche. Qu'arrive-t-il aux glaçons?",
+      "options": [
+        "Ils grandissent",
+        "Ils fondent",
+        "Ils deviennent rouges",
+        "Ils coulent comme des pierres"
+      ],
+      "answerIndex": 1,
+      "hint": "Que fait la glace dans une boisson froide?",
+      "icon": "celebration"
+    },
+    {
+      "id": 195,
+      "story": "Maman met du maïs dans une casserole chaude avec un couvercle. Le maïs éclate et éclate, et le pop-corn blanc remplit la casserole. Les enfants le mangent chaud et salé. Qu'est-ce qui remplit la casserole?",
+      "options": [
+        "Le riz",
+        "Le pop-corn",
+        "Le pain",
+        "Les nouilles"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'est-ce qui éclate dans la casserole?",
+      "icon": "celebration"
+    },
+    {
+      "id": 196,
+      "story": "Papa verse de la pâte dans la poêle. La crêpe fait des bulles et devient dorée. Il la lance en l'air, et elle retombe dans la poêle. Qu'est-ce que Papa lance?",
+      "options": [
+        "Un gâteau",
+        "Une tarte",
+        "Une crêpe",
+        "Un biscuit"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce qui cuit dans la poêle?",
+      "icon": "celebration"
+    },
+    {
+      "id": 197,
+      "story": "Un garçon met du beurre sur un toast chaud. Le beurre devient mou et fondant et imbibe le pain. Le toast est bon et chaud. Qu'arrive-t-il au beurre sur le toast chaud?",
+      "options": [
+        "Il fond",
+        "Il gèle",
+        "Il devient vert",
+        "Il s'envole"
+      ],
+      "answerIndex": 0,
+      "hint": "Que fait la chaleur au beurre?",
+      "icon": "celebration"
+    },
+    {
+      "id": 198,
+      "story": "Un garçon garde une tablette de chocolat dans sa poche par une journée chaude. Quand il la sort, le chocolat est mou et collant. Ses mains deviennent sales. Qu'est-il arrivé au chocolat?",
+      "options": [
+        "Il a gelé",
+        "Il est devenu de la pierre",
+        "Il a grandi",
+        "Il a fondu"
+      ],
+      "answerIndex": 3,
+      "hint": "Que fait le soleil chaud au chocolat?",
+      "icon": "celebration"
+    },
+    {
+      "id": 199,
+      "story": "Une fille croque dans un citron jaune. Son visage se plisse, et ses yeux se ferment fort. \"Acide !\" dit-elle, et tout le monde rit. Quel goût a le citron?",
+      "options": [
+        "Sucré",
+        "Acide",
+        "Salé",
+        "Amer"
+      ],
+      "answerIndex": 1,
+      "hint": "Qu'a dit la fille?",
+      "icon": "celebration"
+    },
+    {
+      "id": 200,
+      "story": "Un garçon mange une tranche de pastèque dans le jardin. Il crache les graines noires dans sa main et en plante une dans la terre. L'été suivant, une pastèque pousse là. Qu'est-ce que le garçon plante?",
+      "options": [
+        "Une graine de pomme",
+        "Une graine de fleur",
+        "Une graine de pastèque",
+        "Une graine de carotte"
+      ],
+      "answerIndex": 2,
+      "hint": "Qu'est-ce qui est noir dans le fruit?",
+      "icon": "umbrella"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "language": "de",
+  "stories": [
+    {
+      "id": 221,
+      "story": "Dunkle Wolken kommen über das Dorf, und kleine Eisbälle fallen vom Himmel. Sie hüpfen auf dem Dach und auf der Straße. Die Kinder fangen sie in einer Schüssel und lachen. Was fällt vom Himmel?",
+      "options": [
+        "Schnee",
+        "Regen",
+        "Hagel",
+        "Blätter"
+      ],
+      "answerIndex": 2,
+      "hint": "Welche kleinen Eisbälle hüpfen auf dem Dach?",
+      "icon": "celebration"
+    },
+    {
+      "id": 222,
+      "story": "Am frühen Morgen bedeckt ein dicker Nebel das ganze Tal. Die Häuser und Bäume sind kaum zu sehen. Dann geht die Sonne auf, und der Nebel löst sich langsam auf. Was löst sich in der Morgensonne auf?",
+      "options": [
+        "Der Schnee",
+        "Der Regen",
+        "Der Fluss",
+        "Der Nebel"
+      ],
+      "answerIndex": 3,
+      "hint": "Was bedeckt morgens das Tal?",
+      "icon": "bed"
+    },
+    {
+      "id": 223,
+      "story": "Ein Junge steht am Fluss und wirft einen flachen Stein über das Wasser. Der Stein hüpft einmal, zweimal, dreimal, dann viermal, dann fünfmal, bevor er sinkt. Wie oft hüpft der Stein?",
+      "options": [
+        "Zweimal",
+        "Dreimal",
+        "Viermal",
+        "Fünfmal"
+      ],
+      "answerIndex": 3,
+      "hint": "Zähle die kleinen Sprünge auf dem Wasser.",
+      "icon": "celebration"
+    },
+    {
+      "id": 224,
+      "story": "Ein Junge geht zu dem großen Wasserfall in den Hügeln. Das Wasser fällt mit lautem Brausen hinunter. Kleine Wassertropfen fliegen durch die Luft und machen sein Gesicht nass. Was macht das Gesicht des Jungen nass?",
+      "options": [
+        "Der Regen",
+        "Der Schnee",
+        "Der Nebel vom Wasserfall",
+        "Der Fluss"
+      ],
+      "answerIndex": 2,
+      "hint": "Was fliegt in der Luft nahe am fallenden Wasser?",
+      "icon": "celebration"
+    },
+    {
+      "id": 225,
+      "story": "Ein Mädchen findet eine große rosa Muschel am Strand. Sie hält sie an ihr Ohr und hört zu. Sie hört ein leises Geräusch wie das Meer, weit weg. Was hört das Mädchen in der Muschel?",
+      "options": [
+        "Ein Lied",
+        "Das Rauschen des Meeres",
+        "Ein Vogel",
+        "Der Wind in den Bäumen"
+      ],
+      "answerIndex": 1,
+      "hint": "Welches Geräusch macht der Strand?",
+      "icon": "celebration"
+    },
+    {
+      "id": 226,
+      "story": "Ein kleiner Einsiedlerkrebs lebt in einer kleinen Muschel am Strand. Der Krebs wird immer größer. Eines Tages findet er eine größere Muschel und zieht in sein neues Zuhause. Wohin zieht der Krebs um?",
+      "options": [
+        "In eine größere Muschel",
+        "Auf einen Felsen",
+        "In ein Loch",
+        "In einen Eimer"
+      ],
+      "answerIndex": 0,
+      "hint": "Was wird zu klein für den Krebs?",
+      "icon": "celebration"
+    },
+    {
+      "id": 227,
+      "story": "Ein Junge geht am Strand entlang und sieht eine Qualle auf dem Sand. Sie ist weich und klar wie Gelee, mit langen Fäden, die herunterhängen. Sein Vater sagt, fass sie nicht an. Was darf der Junge nicht anfassen?",
+      "options": [
+        "Die Qualle",
+        "Den Seestern",
+        "Die Muschel",
+        "Die Krabbe"
+      ],
+      "answerIndex": 0,
+      "hint": "Was ist weich und klar wie Gelee?",
+      "icon": "celebration"
+    },
+    {
+      "id": 228,
+      "story": "Ein großer Wal schwimmt im Meer. Er kommt an die Oberfläche und bläst Wasser hoch in die Luft aus einem Loch auf seinem Rücken. Das Wasser fällt wie ein Springbrunnen. Was bläst der Wal in die Luft?",
+      "options": [
+        "Sand",
+        "Wasser",
+        "Blasen",
+        "Fische"
+      ],
+      "answerIndex": 1,
+      "hint": "Was fällt wie ein Springbrunnen?",
+      "icon": "celebration"
+    },
+    {
+      "id": 229,
+      "story": "Ein Delfin springt aus dem blauen Meer und platscht mit einem großen Platsch zurück. Er springt wieder und wieder und spielt in den Wellen. Die Kinder auf dem Boot klatschen und lachen. Was springt aus dem Meer?",
+      "options": [
+        "Ein Fisch",
+        "Ein Hai",
+        "Ein Delfin",
+        "Ein Wal"
+      ],
+      "answerIndex": 2,
+      "hint": "Wer spielt in den Wellen?",
+      "icon": "celebration"
+    },
+    {
+      "id": 230,
+      "story": "Ein Seehund liegt auf den warmen Felsen am Meer. Er klatscht seine Flossen zusammen, und die Besucher lachen. Dann gleitet er ins Wasser und schwimmt davon. Was klatscht der Seehund zusammen?",
+      "options": [
+        "Seinen Schwanz",
+        "Seinen Kopf",
+        "Seine Nase",
+        "Seine Flossen"
+      ],
+      "answerIndex": 3,
+      "hint": "Was klatscht er zusammen?",
+      "icon": "celebration"
+    }
+  ]
+}

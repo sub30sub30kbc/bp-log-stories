@@ -1,0 +1,45 @@
+{
+  "language": "de",
+  "jokes": [
+    {
+      "id": 11,
+      "joke": "Der Hund meines Nachbarn bellt jeden Tag den Briefträger an. Gestern bellte der Briefträger zurück. Der Hund war sehr überrascht."
+    },
+    {
+      "id": 12,
+      "joke": "Ich wollte ein Foto von meiner schlafenden Katze machen. Sie öffnete ein Auge, als wollte sie sagen: „Erst bezahlen.\""
+    },
+    {
+      "id": 13,
+      "joke": "Mein Großvater verlor seine Brille. Er fand sie auf seinem Kopf. Er sagte: „Sie versteckte sich am sichersten Ort.\""
+    },
+    {
+      "id": 14,
+      "joke": "Die Ziege fraß meine Hausaufgaben. Meine Lehrerin sagte: „Wenigstens lernt die Ziege etwas.\""
+    },
+    {
+      "id": 15,
+      "joke": "Ich bat den Kellner um einen Tisch für zwei. Er gab mir einen Tisch für eine Person und einen Spiegel."
+    },
+    {
+      "id": 16,
+      "joke": "Meine Schildkröte ist sehr langsam. Ich kaufte ihr ein kleines Fahrrad. Jetzt ist sie langsam, aber schick."
+    },
+    {
+      "id": 17,
+      "joke": "Das Huhn überquerte die Straße, um auf die andere Seite zu kommen. Auf halbem Weg vergaß es, warum, und ging wieder zurück."
+    },
+    {
+      "id": 18,
+      "joke": "Meine Mutter rief mich um Mitternacht an und fragte, wie man ihr Telefon ausschaltet. Ich sagte, sie soll den roten Knopf drücken. Sie drückte ihn. Damit war das Gespräch zu Ende."
+    },
+    {
+      "id": 19,
+      "joke": "Ich pflanzte Tomaten im Garten. Die Vögel fraßen sie alle. Dieses Jahr bauen die Vögel wohl ihre eigenen Tomaten an, denke ich."
+    },
+    {
+      "id": 20,
+      "joke": "Mein Hund versteckt seine Knochen im Garten. Gestern fand ich zwölf Knochen und eine Socke. Die Socke bleibt ein Rätsel."
+    }
+  ]
+}

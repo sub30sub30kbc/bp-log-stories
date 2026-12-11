@@ -1,0 +1,45 @@
+{
+  "language": "de",
+  "jokes": [
+    {
+      "id": 261,
+      "joke": "Mein Sohn fährt zehnmal mit der Rolltreppe hoch und runter. Er sagt, es ist der einzige Berg im Einkaufszentrum."
+    },
+    {
+      "id": 262,
+      "joke": "Ich habe eine Münze in den Automaten geworfen. Er hat die Münze geschluckt und mir nichts gegeben. Ich glaube, der Automat macht eine Diät."
+    },
+    {
+      "id": 263,
+      "joke": "Die Ampel wurde grün, aber das Auto vor mir fuhr nicht los. Der Fahrer überlegte noch, was Grün bedeutet."
+    },
+    {
+      "id": 264,
+      "joke": "Die Fähre ist so langsam, dass die Enten sie überholen. Die Enten winken beim Vorbeischwimmen, und die Fähre winkt mit ihrem Horn zurück."
+    },
+    {
+      "id": 265,
+      "joke": "Der Flamingo steht den ganzen Tag auf einem Bein. Ich habe es eine Minute lang versucht und bin umgefallen. Der Flamingo gewinnt."
+    },
+    {
+      "id": 266,
+      "joke": "Der Pfau im Park hat seinen Schwanz geöffnet. Es sah aus, als würden hundert Augen mich ansehen, und allen gefiel mein Hut."
+    },
+    {
+      "id": 267,
+      "joke": "Der Specht klopft jeden Morgen an den Baum. Ich glaube, er fragt, ob jemand zu Hause ist. Niemand antwortet je."
+    },
+    {
+      "id": 268,
+      "joke": "Die Möwe hat mir am Strand meine Pommes gestohlen. Sie flog mit meinem Mittagessen davon und ließ mir nur das leere Papier."
+    },
+    {
+      "id": 269,
+      "joke": "Die Schwäne auf dem See gleiten langsam dahin. Unter dem Wasser arbeiten ihre Füße sehr hart. Sie zeigen es nie."
+    },
+    {
+      "id": 270,
+      "joke": "Der Esel auf dem Bauernhof trägt den ganzen Tag schwere Säcke. Er beschwert sich nie, aber er bleibt stehen, wenn er sich ausruhen will."
+    }
+  ]
+}

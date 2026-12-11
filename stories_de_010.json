@@ -1,0 +1,135 @@
+{
+  "language": "de",
+  "stories": [
+    {
+      "id": 91,
+      "story": "Die Kinder spielen Verstecken im Haus. Ein Mädchen versteckt sich hinter dem langen Vorhang, aber ihre Schuhe schauen unten heraus. Ihre Freunde sehen die Schuhe und finden sie lachend. Wie haben ihre Freunde sie gefunden?",
+      "options": [
+        "Sie haben den Hund gehört",
+        "Sie haben die Katze gesehen",
+        "Sie haben im Garten gesucht",
+        "Sie haben ihre Schuhe gesehen"
+      ],
+      "answerIndex": 3,
+      "hint": "Was schaute unter dem Vorhang heraus?",
+      "icon": "celebration"
+    },
+    {
+      "id": 92,
+      "story": "Der Donner grollt am Himmel und es beginnt zu regnen. Der Hund läuft ins Haus und versteckt sich unter dem Tisch. Er bleibt dort, bis das Gewitter vorbei ist. Wo versteckt sich der Hund?",
+      "options": [
+        "Auf dem Dach",
+        "Unter dem Tisch",
+        "Im Garten",
+        "In der Badewanne"
+      ],
+      "answerIndex": 1,
+      "hint": "Wo ist es drinnen sicher?",
+      "icon": "celebration"
+    },
+    {
+      "id": 93,
+      "story": "Ein Mädchen streichelt die Katze sanft auf ihrem Schoß. Die Katze schließt die Augen und schnurrt laut, glücklich und warm. Sie bleibt den ganzen Nachmittag auf dem Schoß des Mädchens. Was macht die Katze, wenn sie gestreichelt wird?",
+      "options": [
+        "Sie bellt",
+        "Sie läuft weg",
+        "Sie schnurrt",
+        "Sie schläft im Garten"
+      ],
+      "answerIndex": 2,
+      "hint": "Welchen Laut macht eine glückliche Katze?",
+      "icon": "celebration"
+    },
+    {
+      "id": 94,
+      "story": "Ein Junge zählt die Sterne am Nachthimmel. Plötzlich schießt ein heller Stern über den Himmel und ist weg. Der Junge schließt die Augen und wünscht sich etwas. Was hat der Junge gesehen?",
+      "options": [
+        "Eine Sternschnuppe",
+        "Ein Flugzeug",
+        "Den Mond",
+        "Ein Glühwürmchen"
+      ],
+      "answerIndex": 0,
+      "hint": "Was schießt über den Himmel?",
+      "icon": "celebration"
+    },
+    {
+      "id": 95,
+      "story": "Der Nachbar leiht dem Jungen eine lange Leiter. Der Junge klettert hoch und pflückt rote Kirschen vom höchsten Ast. Er füllt seinen kleinen Korb mit süßen Kirschen. Wie hat der Junge die hohen Kirschen erreicht?",
+      "options": [
+        "Mit einem Stuhl",
+        "Mit einem Seil",
+        "Durch Springen",
+        "Mit der Leiter"
+      ],
+      "answerIndex": 3,
+      "hint": "Was hat der Nachbar geliehen?",
+      "icon": "mail"
+    },
+    {
+      "id": 96,
+      "story": "Die Mutter backt eine Pizza im Ofen. Der Käse schmilzt und wird goldbraun. Der Junge hebt ein Stück hoch, und der Käse zieht lange, weiche Fäden. Was zieht Fäden, wenn der Junge ein Stück hochhebt?",
+      "options": [
+        "Das Brot",
+        "Der geschmolzene Käse",
+        "Die Tomate",
+        "Der Teller"
+      ],
+      "answerIndex": 1,
+      "hint": "Was schmilzt auf der Pizza?",
+      "icon": "celebration"
+    },
+    {
+      "id": 97,
+      "story": "Der Vater repariert den platten Reifen am Fahrrad des Jungen. Er benutzt eine Pumpe, und der Reifen füllt sich langsam mit Luft. Bald kann der Junge wieder Fahrrad fahren. Was füllt den Reifen?",
+      "options": [
+        "Wasser",
+        "Sand",
+        "Luft",
+        "Milch"
+      ],
+      "answerIndex": 2,
+      "hint": "Was drückt die Pumpe hinein?",
+      "icon": "celebration"
+    },
+    {
+      "id": 98,
+      "story": "Ein Mädchen wirft Brotkrümel in den Teich. Die Enten schwimmen schnell zu ihr und fressen die Krümel einen nach dem anderen. Sie quaken fröhlich und warten auf mehr. Wohin schwimmen die Enten?",
+      "options": [
+        "Zu den Brotkrümeln",
+        "Zu den Steinen",
+        "Zu den Blättern",
+        "Zu den Blumen"
+      ],
+      "answerIndex": 0,
+      "hint": "Was hat das Mädchen geworfen?",
+      "icon": "celebration"
+    },
+    {
+      "id": 99,
+      "story": "Ein Junge baut einen hohen Turm aus Holzklötzen. Der Turm wackelt und fällt mit einem Krachen um. Der Junge lacht und beginnt, ihn wieder aufzubauen, noch höher. Was passiert mit dem hohen Turm?",
+      "options": [
+        "Er fliegt weg",
+        "Er schmilzt",
+        "Er geht weg",
+        "Er fällt um"
+      ],
+      "answerIndex": 3,
+      "hint": "Was macht ein wackelnder Turm?",
+      "icon": "celebration"
+    },
+    {
+      "id": 100,
+      "story": "Der Vater arbeitet an seinem Laptop am Tisch. Die Katze springt hoch und setzt sich auf die warme Tastatur. Der Vater lacht und hebt die Katze vorsichtig auf ein Kissen. Wo sitzt die Katze?",
+      "options": [
+        "Auf dem Boden",
+        "Auf der Tastatur",
+        "Im Garten",
+        "Auf dem Dach"
+      ],
+      "answerIndex": 1,
+      "hint": "Was ist warm unter den Händen des Vaters?",
+      "icon": "celebration"
+    }
+  ]
+}

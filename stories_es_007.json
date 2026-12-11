@@ -1,0 +1,135 @@
+{
+  "language": "es",
+  "stories": [
+    {
+      "id": 61,
+      "story": "Mamá pone un pastel en el horno y pone el temporizador en treinta minutos. El temporizador suena fuerte. Mamá saca el pastel, dorado y caliente. ¿Cómo sabe mamá que el pastel está listo?",
+      "options": [
+        "El gato maúlla",
+        "Se pone el sol",
+        "Suena el temporizador",
+        "Suena el teléfono"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué suena después de treinta minutos?",
+      "icon": "celebration"
+    },
+    {
+      "id": 62,
+      "story": "El grifo de la cocina gotea todo el día, gota a gota. Nuestra gata se sienta junto al fregadero y bebe las gotas cuando caen. ¿De dónde bebe la gata?",
+      "options": [
+        "El grifo que gotea",
+        "El cuenco",
+        "El estanque",
+        "La botella"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Dónde caen las gotas?",
+      "icon": "celebration"
+    },
+    {
+      "id": 63,
+      "story": "Un niño deja su fiambrera en la mesa de casa. A la hora de comer, su madre corre a la puerta del colegio con la fiambrera. El niño come su almuerzo contento. ¿Quién llevó el almuerzo al colegio?",
+      "options": [
+        "Su profesora",
+        "Su amigo",
+        "El cocinero",
+        "Su madre"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Quién corrió a la puerta del colegio?",
+      "icon": "celebration"
+    },
+    {
+      "id": 64,
+      "story": "Una mamá pata camina hasta el estanque. Cinco patitos la siguen en fila, uno detrás de otro. Todos se meten en el agua juntos. ¿Cuántos patitos siguen a su madre?",
+      "options": [
+        "Cuatro",
+        "Cinco",
+        "Dos",
+        "Diez"
+      ],
+      "answerIndex": 1,
+      "hint": "Cuenta los patitos de la fila.",
+      "icon": "celebration"
+    },
+    {
+      "id": 65,
+      "story": "Los niños hacen un muñeco de nieve en el jardín. El sol calienta toda la tarde. El muñeco se hace más y más pequeño, y su nariz de zanahoria cae en la hierba. ¿Qué le pasó al muñeco de nieve?",
+      "options": [
+        "Se fue andando",
+        "Se fue volando",
+        "Se derritió con el sol",
+        "Se escondió en la casa"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué hace el sol caliente con la nieve?",
+      "icon": "celebration"
+    },
+    {
+      "id": 66,
+      "story": "Una niña planta judías junto a un palo alto en el jardín. Las riega todos los días. Las judías trepan y trepan hasta llegar arriba del palo. ¿Por dónde trepan las judías?",
+      "options": [
+        "Por el palo",
+        "Por la valla",
+        "Por el árbol",
+        "Por el muro"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Qué está junto a las judías?",
+      "icon": "celebration"
+    },
+    {
+      "id": 67,
+      "story": "El granjero ordeña su vaca cada mañana. La leche blanca llena el cubo. La gata espera cerca por un poco de leche para ella. ¿Qué llena el cubo?",
+      "options": [
+        "El agua",
+        "El zumo",
+        "La lluvia",
+        "La leche"
+      ],
+      "answerIndex": 3,
+      "hint": "¿Qué sale de la vaca?",
+      "icon": "celebration"
+    },
+    {
+      "id": 68,
+      "story": "Los niños hacen un castillo de arena grande en la playa. Las olas llegan y cubren la arena. El castillo se deshace, y los niños se ríen y lo hacen otra vez. ¿Qué se llevó el castillo?",
+      "options": [
+        "El viento",
+        "Las olas del mar",
+        "La lluvia",
+        "El perro"
+      ],
+      "answerIndex": 1,
+      "hint": "¿Qué llega desde el mar?",
+      "icon": "celebration"
+    },
+    {
+      "id": 69,
+      "story": "En otoño, una ardilla entierra bellotas bajo las hojas secas. Olvida una bellota en la tierra blanda. En primavera, un brote verde pequeño crece en ese mismo lugar. ¿Qué creció de la bellota olvidada?",
+      "options": [
+        "Una flor",
+        "Una zanahoria",
+        "Un roble pequeño",
+        "Un manzano"
+      ],
+      "answerIndex": 2,
+      "hint": "¿Qué crece de una bellota?",
+      "icon": "celebration"
+    },
+    {
+      "id": 70,
+      "story": "El gallo canta fuerte cuando sale el sol. El granjero se despierta y abre la puerta del granero. Todo el pueblo se despierta con el sonido. ¿Cuándo canta el gallo?",
+      "options": [
+        "Al amanecer",
+        "A medianoche",
+        "Al mediodía",
+        "Por la tarde"
+      ],
+      "answerIndex": 0,
+      "hint": "¿Cuándo sale el sol?",
+      "icon": "celebration"
+    }
+  ]
+}

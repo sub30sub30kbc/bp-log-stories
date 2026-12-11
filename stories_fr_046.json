@@ -1,0 +1,135 @@
+{
+  "language": "fr",
+  "stories": [
+    {
+      "id": 451,
+      "story": "Papa met une poêle plate et ronde sur le feu et ajoute un peu d'huile. Il casse deux œufs dans la poêle, et ils grésillent et deviennent blancs. L'odeur remplit la cuisine, et bientôt le petit-déjeuner est prêt. Qu'est-ce qui a cuit les œufs ?",
+      "options": [
+        "La poêle",
+        "La casserole",
+        "L'assiette",
+        "Le four"
+      ],
+      "answerIndex": 0,
+      "hint": "Elle est plate et ronde, et les œufs grésillent dedans.",
+      "icon": "celebration"
+    },
+    {
+      "id": 452,
+      "story": "Maman remue la soupe dans une grande casserole. Elle utilise une longue cuillère en bois, et elle ne devient pas chaude dans sa main. Elle goûte la soupe, ajoute un peu de sel, et remue à nouveau. Qu'est-ce qui remue la soupe ?",
+      "options": [
+        "La fourchette",
+        "La cuillère en bois",
+        "Le couteau",
+        "La louche"
+      ],
+      "answerIndex": 1,
+      "hint": "Elle est en bois et ne devient pas chaude.",
+      "icon": "celebration"
+    },
+    {
+      "id": 453,
+      "story": "Une fille boit du thé dans une petite tasse avec une petite anse. Un jour, elle voit une minuscule fente sur le bord de la tasse. Sa mère dit que la tasse est encore bonne, mais qu'elle doit faire attention. Qu'est-ce qui a une minuscule fente sur son bord ?",
+      "options": [
+        "L'assiette",
+        "Le verre",
+        "La tasse",
+        "Le bol"
+      ],
+      "answerIndex": 2,
+      "hint": "Elle est petite, avec une petite anse pour le thé.",
+      "icon": "celebration"
+    },
+    {
+      "id": 454,
+      "story": "Un garçon porte un plat rond et plat à la table. Il lui glisse de la main et tombe par terre. Il se casse en cinq morceaux, et maman les balaie. Le garçon est triste, mais maman dit que les accidents arrivent. Qu'est-ce qui s'est cassé en cinq morceaux ?",
+      "options": [
+        "La tasse",
+        "Le bol",
+        "Le verre",
+        "L'assiette"
+      ],
+      "answerIndex": 3,
+      "hint": "C'est rond et plat, et tu manges dedans.",
+      "icon": "celebration"
+    },
+    {
+      "id": 455,
+      "story": "Maman couvre la table d'une grande nappe blanche avant le déjeuner. Un garçon renverse son jus rouge, et une tache rouge reste sur la nappe. Maman enlève la nappe et la lave, et la tache disparaît. Qu'est-ce qui avait une tache rouge du jus ?",
+      "options": [
+        "La nappe",
+        "La serviette",
+        "La serviette de bain",
+        "Le rideau"
+      ],
+      "answerIndex": 0,
+      "hint": "Elle couvre toute la table avant le déjeuner.",
+      "icon": "celebration"
+    },
+    {
+      "id": 456,
+      "story": "Au déjeuner, papa secoue un petit pot au-dessus de sa soupe. De minuscules morceaux noirs tombent dans la soupe, et la soupe a un goût chaud et épicé. Papa respire et éternue fort, et tout le monde rit. Qu'est-ce qui a fait éternuer papa ?",
+      "options": [
+        "Le sel",
+        "Le poivre",
+        "Le sucre",
+        "La soupe"
+      ],
+      "answerIndex": 1,
+      "hint": "De minuscules morceaux noirs te font éternuer.",
+      "icon": "celebration"
+    },
+    {
+      "id": 457,
+      "story": "Dans le placard de la cuisine, il y a un petit bol de grains blancs. Les fourmis ont trouvé le bol, et maintenant elles marchent en longue file pour emporter les grains sucrés. Maman déplace le bol sur une étagère haute. Qu'est-ce que les fourmis emportent ?",
+      "options": [
+        "Le sel",
+        "Le riz",
+        "Le sucre",
+        "La farine"
+      ],
+      "answerIndex": 2,
+      "hint": "C'est doux et blanc, et les fourmis l'adorent.",
+      "icon": "umbrella"
+    },
+    {
+      "id": 458,
+      "story": "Dans le placard se tient un bocal en verre de douceur dorée. Le couvercle est coincé, et papa ne peut pas l'ouvrir. Il passe le bocal sous l'eau chaude, et enfin le couvercle tourne. Le pain grillé a un goût doux et doré. Qu'est-ce qui était coincé dans le bocal ?",
+      "options": [
+        "La confiture",
+        "Le beurre",
+        "Le sirop",
+        "Le miel"
+      ],
+      "answerIndex": 3,
+      "hint": "C'est doré et doux, et les abeilles le font.",
+      "icon": "directions_car"
+    },
+    {
+      "id": 459,
+      "story": "Maman ouvre un gros livre pour faire un gâteau. Les pages sont collantes, et deux pages sont collées ensemble. Elle les sépare doucement et trouve la recette du gâteau avec les notes de sa grand-mère dans la marge. Qu'est-ce qui contient la recette du gâteau ?",
+      "options": [
+        "Le livre de recettes",
+        "Le cahier",
+        "La lettre",
+        "Le menu"
+      ],
+      "answerIndex": 0,
+      "hint": "Il est plein de recettes, avec des notes dans la marge.",
+      "icon": "celebration"
+    },
+    {
+      "id": 460,
+      "story": "Avant de cuisiner, maman noue un tissu autour de sa taille et de son cou. Il couvre sa robe pour que la farine ne la rende pas blanche. Après la cuisine, le tissu est blanc de farine, mais sa robe est propre. Qu'est-ce qui a gardé sa robe propre ?",
+      "options": [
+        "La serviette",
+        "Le tablier",
+        "La chemise",
+        "Les gants"
+      ],
+      "answerIndex": 1,
+      "hint": "Tu le noues autour de ta taille avant de cuisiner.",
+      "icon": "celebration"
+    }
+  ]
+}

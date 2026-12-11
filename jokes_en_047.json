@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "jokes": [
+    {
+      "id": 461,
+      "joke": "I played chess with my grandfather. He took my queen and said sorry to her. Then he took my king and said nothing at all."
+    },
+    {
+      "id": 462,
+      "joke": "The self-checkout machine said: \"Unexpected item in the bagging area.\" I had not put anything there yet. The machine was worried about nothing."
+    },
+    {
+      "id": 463,
+      "joke": "I show my loyalty card at the shop every week. I have a thousand points now, and I still have no idea what they buy."
+    },
+    {
+      "id": 464,
+      "joke": "The receipt from the supermarket is longer than my shopping list. I read it on the way home like a short story."
+    },
+    {
+      "id": 465,
+      "joke": "I write reminders on sticky notes. The notes fall off the fridge, and then I forget what I forgot."
+    },
+    {
+      "id": 466,
+      "joke": "The glue stick glues my fingers together, but it does not glue the paper. The paper is free, and I am stuck."
+    },
+    {
+      "id": 467,
+      "joke": "My scissors cut paper very well, but they will not cut ribbon. The ribbon is too strong, and the scissors gave up."
+    },
+    {
+      "id": 468,
+      "joke": "My stapler has no staples in it. I press it, and it makes a click. It is not a stapler now, it is a clicker."
+    },
+    {
+      "id": 469,
+      "joke": "I measured the wall twice and cut the wood once. The wood is still too short. The wall must have grown."
+    },
+    {
+      "id": 470,
+      "joke": "My toolbox has every tool except the one I need. The tool I need is always in the other toolbox, at my neighbour's house."
+    }
+  ]
+}

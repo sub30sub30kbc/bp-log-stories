@@ -1,0 +1,135 @@
+{
+  "language": "en",
+  "stories": [
+    {
+      "id": 431,
+      "story": "After his bath, a boy is all wet. He takes a big soft cloth from the hook and rubs his arms and legs until he is dry. Then he hangs the cloth back on the hook, and it is wet now instead of him. What dried the boy?",
+      "options": [
+        "The towel",
+        "The soap",
+        "The sponge",
+        "The shirt"
+      ],
+      "answerIndex": 0,
+      "hint": "You hang it on a hook after your bath.",
+      "icon": "celebration"
+    },
+    {
+      "id": 432,
+      "story": "Every morning, a girl takes a flat brush from her drawer. She pulls it through her long hair again and again until her hair is smooth and tidy. The brush is full of loose hairs, and she cleans it with her fingers. What makes her hair smooth?",
+      "options": [
+        "The comb",
+        "The hairbrush",
+        "The mirror",
+        "The towel"
+      ],
+      "answerIndex": 1,
+      "hint": "You pull it through your hair.",
+      "icon": "celebration"
+    },
+    {
+      "id": 433,
+      "story": "In the kitchen sink, there is a soft yellow block full of little holes. When the girl squeezes it under the tap, it fills with water. When she squeezes it over a plate, the water runs out and the plate is clean. What soaks up the water?",
+      "options": [
+        "The cloth",
+        "The towel",
+        "The sponge",
+        "The soap"
+      ],
+      "answerIndex": 2,
+      "hint": "It is full of little holes and soaks up water.",
+      "icon": "kitchen"
+    },
+    {
+      "id": 434,
+      "story": "The kitchen floor is dirty after lunch. Mother fills a bucket with warm water and takes a long stick with soft strings at the end. She dips it in the bucket and wipes the floor until it shines. What cleaned the floor?",
+      "options": [
+        "The broom",
+        "The cloth",
+        "The brush",
+        "The mop"
+      ],
+      "answerIndex": 3,
+      "hint": "It has soft strings and goes into a bucket.",
+      "icon": "kitchen"
+    },
+    {
+      "id": 435,
+      "story": "A boy runs up to his bedroom every night. He counts the steps as he goes: one, two, three, all the way to twelve. At night, the steps creak under his feet, and his mother hears him from below. What does he climb to reach his bedroom?",
+      "options": [
+        "The stairs",
+        "The ladder",
+        "The lift",
+        "The hill"
+      ],
+      "answerIndex": 0,
+      "hint": "You count its steps as you climb.",
+      "icon": "nights_stay"
+    },
+    {
+      "id": 436,
+      "story": "At night, the room is dark. A girl reaches for a small white square on the wall by the door. She presses it down with one finger, and the room fills with bright light. She presses it again, and the room is dark once more. What turns the light on and off?",
+      "options": [
+        "The lamp",
+        "The light switch",
+        "The bulb",
+        "The candle"
+      ],
+      "answerIndex": 1,
+      "hint": "It is a small square on the wall by the door.",
+      "icon": "nights_stay"
+    },
+    {
+      "id": 437,
+      "story": "On the desk stands a tall light with a round shade. In the evening, Father turns it on to read his book. Its soft light falls on the pages, and the words are easy to see. When he is done, he turns it off and the room is dark. What lights the pages of the book?",
+      "options": [
+        "The candle",
+        "The sun",
+        "The lamp",
+        "The torch"
+      ],
+      "answerIndex": 2,
+      "hint": "It stands on the desk with a round shade.",
+      "icon": "menu_book"
+    },
+    {
+      "id": 438,
+      "story": "In the living room, a soft patterned cloth lies on the floor. One day, Mother rolls it up and carries it outside. Under it, the floor is dusty, and she sweeps it clean. Then she unrolls the cloth again, and the room looks new. What lies on the floor of the living room?",
+      "options": [
+        "The curtain",
+        "The blanket",
+        "The towel",
+        "The rug"
+      ],
+      "answerIndex": 3,
+      "hint": "You roll it up to clean the floor under it.",
+      "icon": "directions_car"
+    },
+    {
+      "id": 439,
+      "story": "On the sofa sits a soft square bag full of feathers. A boy takes it and puts it behind his back to sit comfortably. Later, it falls on the floor, and the dog sleeps on it all afternoon. What makes sitting on the sofa comfortable?",
+      "options": [
+        "The cushion",
+        "The blanket",
+        "The pillow",
+        "The chair"
+      ],
+      "answerIndex": 0,
+      "hint": "It is soft, square, and full of feathers.",
+      "icon": "pets"
+    },
+    {
+      "id": 440,
+      "story": "Against the wall stands a tall wooden frame with long flat boards. Mother keeps her books on the boards in neat rows. One day, the boy pulls out one book, and three more books fall to the floor. What holds the books in neat rows?",
+      "options": [
+        "The table",
+        "The bookshelf",
+        "The box",
+        "The drawer"
+      ],
+      "answerIndex": 1,
+      "hint": "It has long flat boards for the books.",
+      "icon": "menu_book"
+    }
+  ]
+}

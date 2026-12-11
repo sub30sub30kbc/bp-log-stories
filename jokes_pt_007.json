@@ -1,0 +1,45 @@
+{
+  "language": "pt",
+  "jokes": [
+    {
+      "id": 61,
+      "joke": "Meu hamster corre na rodinha a noite toda. Acho que ele está treinando para uma corrida que nunca acontece."
+    },
+    {
+      "id": 62,
+      "joke": "O sapo do nosso lago coaxa tão alto todas as noites que os vizinhos acham que temos um concerto no jardim."
+    },
+    {
+      "id": 63,
+      "joke": "Acenei para o macaco do zoológico. Ele acenou de volta. Agora acenamos um para o outro toda vez que visito."
+    },
+    {
+      "id": 64,
+      "joke": "Uma abelha pousou no meu sanduíche no piquenique. Dei o sanduíche inteiro para ela. Ela voltou com cinco amigas."
+    },
+    {
+      "id": 65,
+      "joke": "Disse bom dia para o caracol no caminho do jardim. Ele respondeu na hora do almoço."
+    },
+    {
+      "id": 66,
+      "joke": "Os patos do parque me seguem para todo lado. Dei pão para eles uma vez, e agora acham que eu trabalho lá."
+    },
+    {
+      "id": 67,
+      "joke": "O cavalo da fazenda relincha toda vez que eu canto. Acho que ele gosta das minhas músicas. O fazendeiro acha que ele está pedindo para eu parar."
+    },
+    {
+      "id": 68,
+      "joke": "O elefante do zoológico jogou água em nós num dia de calor. As crianças riram, eu me molhei e o elefante parecia muito orgulhoso."
+    },
+    {
+      "id": 69,
+      "joke": "Um rato roubou um pedaço de queijo da minha cozinha. Ele deixou um rastro de migalhas, como um mapinha."
+    },
+    {
+      "id": 70,
+      "joke": "Uma aranha fez uma teia no canto do meu quarto. Eu disse às crianças que é nossa decoração nova, e que foi de graça."
+    }
+  ]
+}

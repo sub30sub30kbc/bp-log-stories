@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "jokes": [
+    {
+      "id": 231,
+      "joke": "My son reads comics under his blanket with a torch. He says the stories are better in the dark."
+    },
+    {
+      "id": 232,
+      "joke": "The newspaper boy throws the paper over the fence every morning. One day it landed in the garden, and the flowers read the news first."
+    },
+    {
+      "id": 233,
+      "joke": "I wrote a letter to my friend. It took three days to arrive, and he wrote back in one day. His letter was faster than mine."
+    },
+    {
+      "id": 234,
+      "joke": "My grandfather still uses a phone with a cord. He says the cord keeps the phone from running away."
+    },
+    {
+      "id": 235,
+      "joke": "My computer is so slow that I can make tea while it starts. By the time it is ready, the tea is ready too."
+    },
+    {
+      "id": 236,
+      "joke": "I listen to the radio while I cook. The radio sings, I sing, and the soup listens."
+    },
+    {
+      "id": 237,
+      "joke": "My father takes photos of everything. Our family album is so big that it needs its own shelf."
+    },
+    {
+      "id": 238,
+      "joke": "The clock shop has a hundred clocks, and they all tick at different times. The shopkeeper says it is the noisiest quiet shop in town."
+    },
+    {
+      "id": 239,
+      "joke": "The toy shop has a train that goes around the whole shop. The children follow it like it is a real train."
+    },
+    {
+      "id": 240,
+      "joke": "The shoe shop has shoes in every colour. I tried on ten pairs, and my feet could not decide which ones to keep."
+    }
+  ]
+}

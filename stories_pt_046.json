@@ -1,0 +1,135 @@
+{
+  "language": "pt",
+  "stories": [
+    {
+      "id": 451,
+      "story": "O pai põe uma frigideira plana e redonda no fogão e junta um pouco de óleo. Parte dois ovos na frigideira, e eles chiam e ficam brancos. O cheiro enche a cozinha, e em breve o pequeno-almoço está pronto. O que cozinhou os ovos?",
+      "options": [
+        "A frigideira",
+        "A panela",
+        "O prato",
+        "O forno"
+      ],
+      "answerIndex": 0,
+      "hint": "É plana e redonda, e os ovos chiar nela.",
+      "icon": "celebration"
+    },
+    {
+      "id": 452,
+      "story": "A mãe mexe a sopa numa panela grande. Ela usa uma colher comprida de madeira, e ela não fica quente na sua mão. Prova a sopa, junta um pouco de sal, e mexe outra vez. O que mexe a sopa?",
+      "options": [
+        "O garfo",
+        "A colher de pau",
+        "A faca",
+        "A concha"
+      ],
+      "answerIndex": 1,
+      "hint": "É feita de madeira e não fica quente.",
+      "icon": "celebration"
+    },
+    {
+      "id": 453,
+      "story": "Uma menina bebe chá de uma chávena pequena com uma asinha. Um dia, vê uma racha minúscula na borda da chávena. A sua mãe diz que a chávena continua boa, mas ela deve ter cuidado com ela. O que tem uma racha minúscula na sua borda?",
+      "options": [
+        "O prato",
+        "O copo",
+        "A chávena",
+        "A tigela"
+      ],
+      "answerIndex": 2,
+      "hint": "É pequena, com uma asinha para o chá.",
+      "icon": "celebration"
+    },
+    {
+      "id": 454,
+      "story": "Um menino leva um prato redondo e plano para a mesa. Escorrega-lhe da mão e cai no chão. Parte-se em cinco bocados, e a mãe varre-os. O menino está triste, mas a mãe diz que os acidentes acontecem. O que se partiu em cinco bocados?",
+      "options": [
+        "A chávena",
+        "A tigela",
+        "O copo",
+        "O prato"
+      ],
+      "answerIndex": 3,
+      "hint": "É redondo e plano, e comes nele.",
+      "icon": "celebration"
+    },
+    {
+      "id": 455,
+      "story": "A mãe cobre a mesa com uma toalha grande e branca antes do almoço. Um menino entorna o seu sumo vermelho, e fica uma mancha vermelha na toalha. A mãe tira a toalha e lava-a, e a mancha desaparece. O que tinha uma mancha vermelha do sumo?",
+      "options": [
+        "A toalha de mesa",
+        "O guardanapo",
+        "A toalha",
+        "A cortina"
+      ],
+      "answerIndex": 0,
+      "hint": "Cobre a mesa toda antes do almoço.",
+      "icon": "celebration"
+    },
+    {
+      "id": 456,
+      "story": "Ao almoço, o pai sacode um potinho sobre a sua sopa. Caem pedacinhos pretos na sopa, e a sopa sabe quente e picante. O pai respira e espirra alto, e todos riem. O que fez o pai espirrar?",
+      "options": [
+        "O sal",
+        "A pimenta",
+        "O açúcar",
+        "A sopa"
+      ],
+      "answerIndex": 1,
+      "hint": "Os pedacinhos pretos fazem-te espirrar.",
+      "icon": "celebration"
+    },
+    {
+      "id": 457,
+      "story": "No armário da cozinha, há uma tigela pequena de grãos brancos. As formigas encontraram a tigela, e agora marcham numa longa fila para levar os grãos doces. A mãe muda a tigela para uma prateleira alta. O que estão as formigas a levar?",
+      "options": [
+        "O sal",
+        "O arroz",
+        "O açúcar",
+        "A farinha"
+      ],
+      "answerIndex": 2,
+      "hint": "É doce e branco, e as formigas adoram-no.",
+      "icon": "directions_car"
+    },
+    {
+      "id": 458,
+      "story": "No armário está um frasco de vidro de doçura dourada. A tampa está presa, e o pai não a consegue abrir. Passa o frasco por água quente, e por fim a tampa gira. A torrada sabe doce e dourada. O que estava preso no frasco?",
+      "options": [
+        "A compota",
+        "A manteiga",
+        "O xarope",
+        "O mel"
+      ],
+      "answerIndex": 3,
+      "hint": "É dourado e doce, e as abelhas fazem-no.",
+      "icon": "celebration"
+    },
+    {
+      "id": 459,
+      "story": "A mãe abre um livro grosso para fazer um bolo. As páginas estão pegajosas, e duas páginas estão coladas. Ela separa-as com cuidado e encontra a receita do bolo com as notas da sua avó na margem. O que tem dentro a receita do bolo?",
+      "options": [
+        "O livro de receitas",
+        "O caderno",
+        "A carta",
+        "O menu"
+      ],
+      "answerIndex": 0,
+      "hint": "Está cheio de receitas, com notas na margem.",
+      "icon": "celebration"
+    },
+    {
+      "id": 460,
+      "story": "Antes de cozer, a mãe ata um pano à volta da cintura e do pescoço. Cobre o seu vestido para a farinha não o deixar branco. Depois de cozer, o pano está branco de farinha, mas o seu vestido está limpo. O que manteve o seu vestido limpo?",
+      "options": [
+        "A toalha",
+        "O avental",
+        "A camisa",
+        "As luvas"
+      ],
+      "answerIndex": 1,
+      "hint": "Atas-o à volta da cintura antes de cozinhar.",
+      "icon": "celebration"
+    }
+  ]
+}

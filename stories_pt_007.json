@@ -1,0 +1,135 @@
+{
+  "language": "pt",
+  "stories": [
+    {
+      "id": 61,
+      "story": "A mãe põe um bolo no forno e ajusta o temporizador para trinta minutos. O temporizador toca alto. A mãe tira o bolo, dourado e quentinho. Como a mãe sabe que o bolo está pronto?",
+      "options": [
+        "O gato mia",
+        "O sol se põe",
+        "O temporizador toca",
+        "O telefone toca"
+      ],
+      "answerIndex": 2,
+      "hint": "O que toca depois de trinta minutos?",
+      "icon": "celebration"
+    },
+    {
+      "id": 62,
+      "story": "A torneira da cozinha pinga o dia todo, gota a gota. Nossa gata senta na pia e bebe as gotas quando caem. De onde a gata bebe?",
+      "options": [
+        "A torneira pingando",
+        "A tigela",
+        "O lago",
+        "A garrafa"
+      ],
+      "answerIndex": 0,
+      "hint": "Onde caem as gotas?",
+      "icon": "celebration"
+    },
+    {
+      "id": 63,
+      "story": "Um menino deixa a lancheira na mesa de casa. Na hora do almoço, a mãe dele corre até o portão da escola com a lancheira. O menino come o almoço feliz. Quem levou o almoço para a escola?",
+      "options": [
+        "A professora dele",
+        "O amigo dele",
+        "O cozinheiro",
+        "A mãe dele"
+      ],
+      "answerIndex": 3,
+      "hint": "Quem correu até o portão da escola?",
+      "icon": "celebration"
+    },
+    {
+      "id": 64,
+      "story": "Uma mamãe pata caminha até o lago. Cinco patinhos a seguem em fila, um atrás do outro. Todos entram na água juntos. Quantos patinhos seguem a mãe?",
+      "options": [
+        "Quatro",
+        "Cinco",
+        "Dois",
+        "Dez"
+      ],
+      "answerIndex": 1,
+      "hint": "Conte os patinhos na fila.",
+      "icon": "celebration"
+    },
+    {
+      "id": 65,
+      "story": "As crianças fazem um boneco de neve no jardim. O sol quente brilha a tarde toda. O boneco fica cada vez menor, e o nariz de cenoura dele cai na grama. O que aconteceu com o boneco de neve?",
+      "options": [
+        "Ele foi embora andando",
+        "Ele foi embora voando",
+        "Ele derreteu com o sol",
+        "Ele se escondeu em casa"
+      ],
+      "answerIndex": 2,
+      "hint": "O que o sol quente faz com a neve?",
+      "icon": "celebration"
+    },
+    {
+      "id": 66,
+      "story": "Uma menina planta feijões ao lado de um poste alto no jardim. Ela rega todos os dias. Os feijões sobem e sobem até chegarem ao topo do poste. Pelo que os feijões sobem?",
+      "options": [
+        "Pelo poste",
+        "Pela cerca",
+        "Pela árvore",
+        "Pelo muro"
+      ],
+      "answerIndex": 0,
+      "hint": "O que fica ao lado dos feijões?",
+      "icon": "celebration"
+    },
+    {
+      "id": 67,
+      "story": "O fazendeiro ordenha a vaca dele toda manhã. O leite branco enche o balde. A gata espera por perto por um pouco de leite para ela. O que enche o balde?",
+      "options": [
+        "A água",
+        "O suco",
+        "A chuva",
+        "O leite"
+      ],
+      "answerIndex": 3,
+      "hint": "O que sai da vaca?",
+      "icon": "celebration"
+    },
+    {
+      "id": 68,
+      "story": "As crianças fazem um grande castelo de areia na praia. As ondas chegam e cobrem a areia. O castelo se desmancha, e as crianças riem e fazem outro. O que levou o castelo embora?",
+      "options": [
+        "O vento",
+        "As ondas do mar",
+        "A chuva",
+        "O cachorro"
+      ],
+      "answerIndex": 1,
+      "hint": "O que vem do mar?",
+      "icon": "celebration"
+    },
+    {
+      "id": 69,
+      "story": "No outono, um esquilo enterra bolotas sob as folhas secas. Ele esquece uma bolota na terra macia. Na primavera, um brotinho verde cresce naquele mesmo lugar. O que cresceu da bolota esquecida?",
+      "options": [
+        "Uma flor",
+        "Uma cenoura",
+        "Um carvalhinho",
+        "Uma macieira"
+      ],
+      "answerIndex": 2,
+      "hint": "O que cresce de uma bolota?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 70,
+      "story": "O galo canta alto quando o sol nasce. O fazendeiro acorda e abre a porta do celeiro. A aldeia inteira acorda com o som. Quando o galo canta?",
+      "options": [
+        "Ao nascer do sol",
+        "À meia-noite",
+        "Ao meio-dia",
+        "À noite"
+      ],
+      "answerIndex": 0,
+      "hint": "Quando o sol nasce?",
+      "icon": "celebration"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "language": "pt",
+  "stories": [
+    {
+      "id": 121,
+      "story": "No mercado, o vendedor põe laranjas na balança dele. A balança desce com o peso delas. Ele põe mais uma laranja, e a balança equilibra. O que o vendedor pesa?",
+      "options": [
+        "Maçãs",
+        "Pão",
+        "Laranjas",
+        "Flores"
+      ],
+      "answerIndex": 2,
+      "hint": "O que está na balança?",
+      "icon": "celebration"
+    },
+    {
+      "id": 122,
+      "story": "O padeiro vende o último pão dele para um cliente sorridente. A loja fica vazia agora. Ele diz, volte amanhã para pão fresco. O que o padeiro vendeu?",
+      "options": [
+        "O último pão",
+        "Um bolo",
+        "Uma torta",
+        "Um pãozinho"
+      ],
+      "answerIndex": 0,
+      "hint": "O que era a última coisa na loja?",
+      "icon": "celebration"
+    },
+    {
+      "id": 123,
+      "story": "A florista rega as tulipas dela de manhã. O sol brilha quentinho nelas, e as tulipas abrem bem com cores vivas. Todo mundo para para olhar. O que abre as tulipas?",
+      "options": [
+        "A chuva",
+        "A neve",
+        "O vento",
+        "O sol"
+      ],
+      "answerIndex": 3,
+      "hint": "O que brilha nelas?",
+      "icon": "celebration"
+    },
+    {
+      "id": 124,
+      "story": "A bibliotecária carimba o livro do menino com uma data. O menino leva o livro para casa para ler. Ele deve devolver à biblioteca em uma semana. Quando o menino deve devolver o livro?",
+      "options": [
+        "Amanhã",
+        "Em uma semana",
+        "Em um mês",
+        "Em um ano"
+      ],
+      "answerIndex": 1,
+      "hint": "O que a bibliotecária disse?",
+      "icon": "directions_car"
+    },
+    {
+      "id": 125,
+      "story": "O ônibus para na esquina. O motorista abre a porta, e as crianças sobem uma por uma. Elas sentam, e o ônibus leva elas para a escola. Como as crianças entram no ônibus?",
+      "options": [
+        "Pela janela",
+        "Pelo telhado",
+        "Pela porta aberta",
+        "Por trás"
+      ],
+      "answerIndex": 2,
+      "hint": "O que o motorista abriu?",
+      "icon": "celebration"
+    },
+    {
+      "id": 126,
+      "story": "O cobrador caminha pelo trem e fura cada passagem. Um furinho redondo aparece em cada passagem. O passageiro guarda a passagem no bolso. O que aparece na passagem?",
+      "options": [
+        "Um furinho",
+        "Um desenho",
+        "Um nome",
+        "Uma moeda"
+      ],
+      "answerIndex": 0,
+      "hint": "O que um furador faz?",
+      "icon": "celebration"
+    },
+    {
+      "id": 127,
+      "story": "O marinheiro levanta a vela branca do barco dele. O vento enche a vela, e o barco se move suave pelo lago. O marinheiro sorri para a água azul. O que move o barco?",
+      "options": [
+        "A chuva",
+        "O sol",
+        "O peixe",
+        "O vento"
+      ],
+      "answerIndex": 3,
+      "hint": "O que enche a vela?",
+      "icon": "celebration"
+    },
+    {
+      "id": 128,
+      "story": "O jardineiro tira batatas da terra. Ele encontra uma batata grande em forma de coração. Ele mostra para as crianças, e todas riem. Que forma tem a batata grande?",
+      "options": [
+        "Uma estrela",
+        "Um coração",
+        "Um círculo",
+        "Um quadrado"
+      ],
+      "answerIndex": 1,
+      "hint": "Que forma o jardineiro encontrou?",
+      "icon": "celebration"
+    },
+    {
+      "id": 129,
+      "story": "A cozinheira descasca batatas para a sopa. As cascas caem no lixo, e as batatas limpas vão para a panela. Logo a sopa cheira uma delícia. Para onde vão as cascas de batata?",
+      "options": [
+        "Para a panela",
+        "Para o jardim",
+        "Para o lixo",
+        "Para a geladeira"
+      ],
+      "answerIndex": 2,
+      "hint": "Onde vai o que não se usa?",
+      "icon": "celebration"
+    },
+    {
+      "id": 130,
+      "story": "Uma menina come um sorvete num dia quente. O sorvete derrete rápido e pinga na mão dela. Ela lambe rapidinho e ri. O que derrete no sol quente?",
+      "options": [
+        "O sorvete",
+        "O bolo",
+        "O pão",
+        "A maçã"
+      ],
+      "answerIndex": 0,
+      "hint": "O que pinga na mão dela?",
+      "icon": "celebration"
+    }
+  ]
+}

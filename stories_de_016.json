@@ -1,0 +1,135 @@
+{
+  "language": "de",
+  "stories": [
+    {
+      "id": 151,
+      "story": "Ein Mädchen pflanzt einen Samen in einen Becher auf der Fensterbank. Sie gießt ihn jeden Tag. Ein winziger grüner Spross wächst hoch und neigt sich zum Licht. Wohin wächst der Spross?",
+      "options": [
+        "Zur Dunkelheit",
+        "Unter den Tisch",
+        "In den Kühlschrank",
+        "Zum Licht"
+      ],
+      "answerIndex": 3,
+      "hint": "Wohin wachsen Pflanzen?",
+      "icon": "celebration"
+    },
+    {
+      "id": 152,
+      "story": "Ein Junge trägt an einem Regentag starke Stiefel. Er plantscht in den Pfützen, und das Wasser spritzt hoch. Seine Füße bleiben in den Stiefeln trocken. Was hält seine Füße in den Pfützen trocken?",
+      "options": [
+        "Seine Socken",
+        "Seine Stiefel",
+        "Sein Hut",
+        "Seine Handschuhe"
+      ],
+      "answerIndex": 1,
+      "hint": "Was bedeckt seine Füße?",
+      "icon": "celebration"
+    },
+    {
+      "id": 153,
+      "story": "Die Mutter näht einen lockeren Knopf wieder an das Hemd des Vaters. Sie wickelt den Faden immer wieder herum, und der Knopf sitzt fest und stark. Was näht die Mutter wieder an?",
+      "options": [
+        "Eine Tasche",
+        "Einen Kragen",
+        "Einen Knopf",
+        "Einen Reißverschluss"
+      ],
+      "answerIndex": 2,
+      "hint": "Was war locker?",
+      "icon": "celebration"
+    },
+    {
+      "id": 154,
+      "story": "Der Vater baut mit seinen Werkzeugen ein kleines hölzernes Vogelhaus. Er hängt es an einen Ast des großen Baumes. Am nächsten Tag kommen kleine Vögel zu Besuch. Was hängt der Vater an den Baum?",
+      "options": [
+        "Ein Vogelhaus",
+        "Eine Laterne",
+        "Eine Schaukel",
+        "Einen Drachen"
+      ],
+      "answerIndex": 0,
+      "hint": "Was hat er aus Holz gebaut?",
+      "icon": "celebration"
+    },
+    {
+      "id": 155,
+      "story": "Ein Mädchen singt ihrem Babybruder ein leises Wiegenlied. Das Baby schließt die Augen und schläft mit einem Lächeln ein. Das Zimmer ist ruhig und warm. Was hilft dem Baby einzuschlafen?",
+      "options": [
+        "Die laute Glocke",
+        "Das helle Licht",
+        "Der kalte Wind",
+        "Das leise Wiegenlied"
+      ],
+      "answerIndex": 3,
+      "hint": "Was hat das Mädchen gesungen?",
+      "icon": "music_note"
+    },
+    {
+      "id": 156,
+      "story": "Ein Junge teilt seine Buntstifte mit seinem Freund in der Schule. Sein Freund malt damit ein großes rotes Auto. Beide Jungen lächeln über das fröhliche Bild. Was teilt der Junge?",
+      "options": [
+        "Seine Schuhe",
+        "Seine Buntstifte",
+        "Sein Mittagessen",
+        "Seinen Hut"
+      ],
+      "answerIndex": 1,
+      "hint": "Womit malt sein Freund?",
+      "icon": "celebration"
+    },
+    {
+      "id": 157,
+      "story": "Unsere Nachbarin backt zu Hause frisches Brot. Sie klopft an unsere Tür und bringt uns ein warmes Brot. Wir essen es mit Butter zum Abendessen, und es schmeckt wunderbar. Wer hat das Brot gebracht?",
+      "options": [
+        "Der Postbote",
+        "Die Lehrerin",
+        "Die Nachbarin",
+        "Der Bauer"
+      ],
+      "answerIndex": 2,
+      "hint": "Wer hat mit einem Brot geklopft?",
+      "icon": "celebration"
+    },
+    {
+      "id": 158,
+      "story": "Ein Junge wirft einen Stock weit über den Park. Sein Hund rennt schnell, holt den Stock und bringt ihn ihm zurück. Der Junge wirft ihn wieder, und der Hund rennt wieder. Was bringt der Hund zurück?",
+      "options": [
+        "Den Stock",
+        "Den Ball",
+        "Den Schuh",
+        "Das Blatt"
+      ],
+      "answerIndex": 0,
+      "hint": "Was hat der Junge geworfen?",
+      "icon": "park"
+    },
+    {
+      "id": 159,
+      "story": "Ein Mädchen richtet ein kleines rotes Licht auf die Wand. Die Katze sieht den roten Punkt und jagt ihn, springt und stürzt sich darauf. Das Mädchen bewegt das Licht, und die Katze folgt ihm. Was jagt die Katze?",
+      "options": [
+        "Eine Maus",
+        "Einen Schmetterling",
+        "Einen Ball",
+        "Den roten Lichtpunkt"
+      ],
+      "answerIndex": 3,
+      "hint": "Was leuchtet an der Wand?",
+      "icon": "celebration"
+    },
+    {
+      "id": 160,
+      "story": "Nachts zählen die Kinder die kleinen Lichter im Garten. Zehn winzige Glühwürmchen leuchten sanft und fliegen langsam zwischen den Blumen. Die Kinder schauen ihnen staunend zu. Was leuchtet nachts im Garten?",
+      "options": [
+        "Der Mond",
+        "Glühwürmchen",
+        "Die Lampen",
+        "Die Kerzen"
+      ],
+      "answerIndex": 1,
+      "hint": "Welche kleinen Lichter fliegen?",
+      "icon": "celebration"
+    }
+  ]
+}

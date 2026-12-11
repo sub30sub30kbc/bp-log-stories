@@ -1,0 +1,135 @@
+{
+  "language": "en",
+  "stories": [
+    {
+      "id": 211,
+      "story": "The farmer puts a straw man in his field to scare the birds away. The crows are not afraid at all. They sit on the straw man's hat and chat all day. Who sits on the scarecrow's hat?",
+      "options": [
+        "The crows",
+        "The farmer",
+        "The rabbits",
+        "The bees"
+      ],
+      "answerIndex": 0,
+      "hint": "Who is not afraid of the straw man?",
+      "icon": "pets"
+    },
+    {
+      "id": 212,
+      "story": "A boy folds a paper boat and puts it in the little stream. The boat floats away, round the bend, under the small bridge. The boy runs along the bank, waving at his boat. What floats down the stream?",
+      "options": [
+        "A leaf",
+        "The paper boat",
+        "A stone",
+        "A fish"
+      ],
+      "answerIndex": 1,
+      "hint": "What did the boy put in the water?",
+      "icon": "sailing"
+    },
+    {
+      "id": 213,
+      "story": "A boy plants a pumpkin seed in the garden. He waters it every day. The pumpkin grows so big that he cannot lift it alone. His father brings a wheelbarrow to carry it home. What grows too big to lift?",
+      "options": [
+        "A carrot",
+        "A tomato",
+        "A pumpkin",
+        "An apple"
+      ],
+      "answerIndex": 2,
+      "hint": "What seed did the boy plant?",
+      "icon": "grass"
+    },
+    {
+      "id": 214,
+      "story": "A girl looks for a lucky clover in the grass. She finds one with three leaves, then one with two leaves. At last she finds one with four leaves and smiles. How many leaves does the lucky clover have?",
+      "options": [
+        "Two",
+        "Three",
+        "Five",
+        "Four"
+      ],
+      "answerIndex": 3,
+      "hint": "Count the leaves on the lucky one.",
+      "icon": "celebration"
+    },
+    {
+      "id": 215,
+      "story": "At night, a small brown moth flies round and round the bright lamp. It bumps into the lamp again and again. It never flies away into the dark garden. What does the moth fly around?",
+      "options": [
+        "The moon",
+        "The tree",
+        "The window",
+        "The lamp"
+      ],
+      "answerIndex": 3,
+      "hint": "What shines bright at night?",
+      "icon": "grass"
+    },
+    {
+      "id": 216,
+      "story": "On a warm summer night, a cricket sings in the grass. Chirp, chirp, chirp, all night long. The boy listens from his window and falls asleep. What sings in the grass at night?",
+      "options": [
+        "A bird",
+        "A frog",
+        "A cricket",
+        "A bee"
+      ],
+      "answerIndex": 2,
+      "hint": "What makes the chirping sound?",
+      "icon": "nights_stay"
+    },
+    {
+      "id": 217,
+      "story": "A green grasshopper sits on a blade of grass. A boy reaches out to touch it. Jump! The grasshopper leaps high into the air and lands far away. How does the grasshopper get away?",
+      "options": [
+        "It flies",
+        "It jumps",
+        "It swims",
+        "It hides under a stone"
+      ],
+      "answerIndex": 1,
+      "hint": "What do its strong legs do?",
+      "icon": "store"
+    },
+    {
+      "id": 218,
+      "story": "A blue dragonfly zooms over the pond on shiny wings. It stops in the air, then darts away like a tiny aeroplane. The boy watches it all afternoon. What zooms over the pond?",
+      "options": [
+        "A dragonfly",
+        "A butterfly",
+        "A bee",
+        "A bird"
+      ],
+      "answerIndex": 0,
+      "hint": "What has shiny wings and stops in the air?",
+      "icon": "water"
+    },
+    {
+      "id": 219,
+      "story": "Two snails have a race across the garden path. The big snail stops to eat a green leaf. The small snail keeps going slowly, slowly, and reaches the flowerpot first. Who wins the race?",
+      "options": [
+        "The small snail",
+        "The big snail",
+        "The ant",
+        "The worm"
+      ],
+      "answerIndex": 0,
+      "hint": "Who kept going without stopping?",
+      "icon": "grass"
+    },
+    {
+      "id": 220,
+      "story": "After the rain, the grass is wet and soft. A fat worm wriggles out of the earth. A robin hops down, pulls the worm out, and flies away with it. Who takes the worm?",
+      "options": [
+        "The cat",
+        "The robin",
+        "The frog",
+        "The crow"
+      ],
+      "answerIndex": 1,
+      "hint": "Who hops down from the tree?",
+      "icon": "umbrella"
+    }
+  ]
+}

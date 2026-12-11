@@ -1,0 +1,135 @@
+{
+  "language": "en",
+  "stories": [
+    {
+      "id": 41,
+      "story": "My mother plants seeds in spring. She waters them every day. In summer, the garden is full of red flowers. What did the seeds become?",
+      "options": [
+        "Trees",
+        "Weeds",
+        "Stones",
+        "Red flowers"
+      ],
+      "answerIndex": 3,
+      "hint": "What grows in the garden in summer?",
+      "icon": "spa"
+    },
+    {
+      "id": 42,
+      "story": "The cat catches a mouse every week. She brings it to the door and shows it to us. We give her a bowl of milk. Why do we give her the milk?",
+      "options": [
+        "She is thirsty",
+        "To thank her",
+        "She is sleepy",
+        "She is cold"
+      ],
+      "answerIndex": 1,
+      "hint": "What is the milk for?",
+      "icon": "home"
+    },
+    {
+      "id": 43,
+      "story": "Tom lost his red ball in the park. He looked under the bench and behind the tree. Then he saw it floating in the pond. Where was the ball?",
+      "options": [
+        "In the pond",
+        "Under the bench",
+        "Behind the tree",
+        "On the roof"
+      ],
+      "answerIndex": 0,
+      "hint": "What was floating in the water?",
+      "icon": "sports_soccer"
+    },
+    {
+      "id": 44,
+      "story": "The teacher wrote the children's names on the board. One name was missing. The boy who was on holiday with his family stayed away that day. Whose name was missing?",
+      "options": [
+        "The teacher",
+        "The new girl",
+        "The boy on holiday",
+        "The headmaster"
+      ],
+      "answerIndex": 2,
+      "hint": "Who was not at school that day?",
+      "icon": "edit"
+    },
+    {
+      "id": 45,
+      "story": "A spider built a web in the corner of the window. Every morning, a fly gets caught in it. The spider eats well. What does the spider catch in the web?",
+      "options": [
+        "Birds",
+        "Bees",
+        "Butterflies",
+        "Flies"
+      ],
+      "answerIndex": 3,
+      "hint": "What gets caught every morning?",
+      "icon": "window"
+    },
+    {
+      "id": 46,
+      "story": "My father puts his keys in the same bowl every evening. One evening the bowl was empty. The keys were in his coat pocket. Where had he left the keys?",
+      "options": [
+        "In the bowl",
+        "In his coat pocket",
+        "On the table",
+        "In the car"
+      ],
+      "answerIndex": 1,
+      "hint": "What was he wearing?",
+      "icon": "key"
+    },
+    {
+      "id": 47,
+      "story": "When the sun sets, the street lamps come on one by one. The children stop playing and go home. What turns on in the evening?",
+      "options": [
+        "The street lamps",
+        "The sun",
+        "The moon",
+        "The shops"
+      ],
+      "answerIndex": 0,
+      "hint": "What lights the street at night?",
+      "icon": "nights_stay"
+    },
+    {
+      "id": 48,
+      "story": "A mouse lives in the wall of the bakery. Every night, it eats the crumbs under the oven. The baker leaves the crumbs for him. Who leaves the crumbs for the mouse?",
+      "options": [
+        "The cat",
+        "The customers",
+        "The baker",
+        "The dog"
+      ],
+      "answerIndex": 2,
+      "hint": "Who leaves the crumbs under the oven every night?",
+      "icon": "bakery_dining"
+    },
+    {
+      "id": 49,
+      "story": "In autumn, the leaves fall from the trees. The children rake them into a big pile. Then they jump into the pile and laugh. What do the children jump into?",
+      "options": [
+        "The river",
+        "The pond",
+        "The snow",
+        "The pile of leaves"
+      ],
+      "answerIndex": 3,
+      "hint": "What did they rake together?",
+      "icon": "park"
+    },
+    {
+      "id": 50,
+      "story": "The dog barks at the moon every night. The neighbour says the dog is singing to the moon. The dog stops when the clouds cover the moon. Why does the dog stop?",
+      "options": [
+        "He is tired",
+        "He cannot see the moon",
+        "He is hungry",
+        "He is cold"
+      ],
+      "answerIndex": 1,
+      "hint": "What do the clouds hide?",
+      "icon": "pets"
+    }
+  ]
+}
